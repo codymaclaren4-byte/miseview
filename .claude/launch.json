@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "app",
+      "runtimeExecutable": "npm.cmd",
+      "runtimeArgs": ["--prefix", "app", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}

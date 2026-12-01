@@ -13,8 +13,8 @@ Target: **functional private beta by 2026-12-07**.
 ## Beta scope, in priority order
 | # | Feature | Status |
 |---|---|---|
-| 1 | Secure registration & authentication (verify email, reset password) | Migration written; app not started |
-| 2 | Restaurant workspaces (orgs, locations, roles, invitations) | Migration written (RLS); untested |
+| 1 | Secure registration & authentication (verify email, reset password) | Built; login/logout/redirects tested in browser. Email links untested (need real inbox) |
+| 2 | Restaurant workspaces (orgs, locations, roles, invitations) | DB done + tested on staging; onboarding + team list built. Invite UI next |
 | 3 | Persistent AI invoice scanning & storage | Not started |
 | 4 | AI recipe scanning & storage | Not started |
 | 5 | Automatic ingredient matching | Not started |
@@ -67,6 +67,17 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
   **Bug found on real Supabase:** new projects don't grant table privileges to `service_role` by default
   (local harness had assumed they did). Fixed by migration `..._service_role_grants.sql`; local tests now
   run under both grant styles.
+- [x] 2026-11-30 App scaffold (`app/`, Next.js 16, React 19, @supabase/ssr): sign-up, login, logout, forgot/reset
+  password, email-link handlers (`/auth/callback` code exchange, `/auth/confirm` token-hash), session-refresh proxy,
+  onboarding (create restaurant via RPC), app shell, Overview (no fabricated numbers), Team list.
+  Security headers, open-redirect guard on `next`, POST-only logout, no keys in browser bundle (verified).
+  Browser-tested on localhost against staging with a synthetic user (deleted after).
+- [ ] Team invitations UI + invite emails (needs Postmark; see below).
+- [ ] Postmark SMTP in Supabase. **Until then Supabase's built-in email only delivers to members of the
+  Supabase organization (the founder's address) and a few per hour**, so other people can't sign up yet.
+- [ ] Switch Supabase email templates to `/auth/confirm?token_hash=...` links so confirmation works when the
+  email is opened on a different device (current default links need the same browser).
+- [ ] CSP for the app (needs nonce setup in Next.js); currently other security headers only.
 - [ ] **Rotate the staging secret key before beta** (it was pasted in chat on 2026-11-30): Supabase → API Keys →
   create a new secret key, put it in `app/.env.local` and Netlify, delete the old one.
 - [ ] Scaffold `app/` and `packages/core`; CI on GitHub Actions.
@@ -98,4 +109,6 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
 | 2026-11-30 | Database (RLS, roles, invitations, scanner quotas) | `cd supabase/tests; npm test` | 27/27 pass |
 | 2026-11-30 | Public scanner (offline, mocked APIs) | `cd site; npm test` | 13/13 pass (after fixing blank-env bug) |
 | 2026-11-30 | Database, both grant styles | `npm run db:test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 29/29 pass |
+| 2026-11-30 | App build, lint, typecheck | `cd app; npm run build; npm run lint` | pass |
+| 2026-11-30 | App manual browser test (localhost → staging) | signup validation, bad/good login, `next` redirect, onboarding, overview, team, mobile layout, logout, protected routes | pass |
 | 2026-11-30 | Staging Supabase smoke (real API, synthetic users, auto-cleanup) | `npm run db:smoke:staging` | 9/9 pass (after service_role grant fix) |
