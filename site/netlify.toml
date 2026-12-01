@@ -38,6 +38,11 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
     X-Frame-Options = "SAMEORIGIN"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Cross-Origin-Opener-Policy = "same-origin"
+    # Inline script hashes: the reduced-motion snippet in every page <head>, and onsubmit="return false" on the ROI form.
+    # Google Tag Manager/Analytics hosts are allowed only so analytics work if GA_MEASUREMENT_ID is set in site.js.
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-c7fr91V5OuBTaZLdOdvjYk9z+u+gPJw2xQw3BwBAUJw=' 'unsafe-hashes' 'sha256-GZIcz60Uwd6wT3vaYke/atSr53TehbYAPepOa3d03Vw=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-ancestors 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
 
 [[headers]]
   for = "/fonts/*"

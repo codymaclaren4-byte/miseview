@@ -1,0 +1,81 @@
+# MiseView — Development Plan
+
+Last updated: 2026-11-30 · Current phase: **1 — Foundation, auth, workspaces**
+Target: **functional private beta by 2026-12-07**.
+
+## Decisions (approved by founder, 2026-11-30)
+- Architecture from `docs/PHASE0_ASSESSMENT.md`: static marketing site kept; Next.js app; Supabase (Postgres, Auth, Storage, RLS); Netlify hosting; Anthropic for AI; Stripe (test mode first); Postmark for email.
+- Domains: marketing **miseview.com**, app **app.miseview.com**. All misenwell.com references replaced.
+- Pricing: one plan, **$179 / location / month**, stored in `public.plans` (configurable). No other tiers.
+- Deferred until the core works: advanced inventory, POS/supplier/accounting API integrations (CSV sales import is in scope).
+- Staging environment before production; no production deploys without founder approval.
+
+## Beta scope, in priority order
+| # | Feature | Status |
+|---|---|---|
+| 1 | Secure registration & authentication (verify email, reset password) | Migration written; app not started |
+| 2 | Restaurant workspaces (orgs, locations, roles, invitations) | Migration written (RLS); untested |
+| 3 | Persistent AI invoice scanning & storage | Not started |
+| 4 | AI recipe scanning & storage | Not started |
+| 5 | Automatic ingredient matching | Not started |
+| 6 | Automatic recipe & menu costing | Not started |
+| 7 | Historical ingredient pricing | Not started |
+| 8 | Menu profitability analysis | Not started |
+| 9 | Financial intelligence dashboard | Not started |
+| 10 | AI financial advisor | Not started |
+| 11 | CSV sales imports | Not started |
+| 12 | Stripe subscription infrastructure (test mode) | Plans table only |
+
+### Schedule to beta (realistic)
+| Day | Work |
+|---|---|
+| Dec 1 | Git + GitHub, baseline commit, Supabase staging linked, migrations applied, RLS tests, app scaffold, sign-up/login/verify/reset, onboarding (create restaurant), team invites |
+| Dec 2 | Invoice upload (multi-page), private storage, extraction worker, validators, duplicate detection, review & approve screen |
+| Dec 3 | Calculation engine (units, density, yields, costs) with tests; recipe scanning + recipe editor (sub-recipes) |
+| Dec 4 | Ingredient matching (remembered approvals), automatic recosting, price history |
+| Dec 5 | Menu items & profitability, CSV sales import, dashboard |
+| Dec 6 | AI advisor (read-only tools, cited numbers); Stripe test-mode checkout/portal/webhooks |
+| Dec 7 | End-to-end test pass on staging, fixes, beta invitations |
+
+Honest risk: items 10–12 are the most likely to slip. Beta accounts run on subscription status `beta` (free), so the beta does not depend on Stripe. Security and calculation accuracy will not be cut to make the date.
+
+## Completed
+- 2026-11-30 Phase 0 audit and plan (`docs/PHASE0_ASSESSMENT.md`).
+- 2026-11-30 Monorepo layout: `site/` (marketing), `supabase/`, docs.
+- 2026-11-30 Replaced misenwell.com with miseview.com across the marketing site (19 files).
+- 2026-11-30 Public scanner hardening (`site/netlify/server/index.mjs`, migration `..._public_scanner_limits.sql`):
+  persistent per-visitor limits (5/hour, 15/day), global daily scan cap (300) and dollar budget ($15/day, from real token usage),
+  fail-closed if limits can't be checked, kill switch, origin check, strict tool schema, stricter base64 validation,
+  GIF removed, prompt-injection instruction, optional Cloudflare Turnstile.
+- 2026-11-30 Marketing site security headers: CSP (hash-based), HSTS, COOP.
+- 2026-11-30 Foundation migration: profiles, organizations, locations, memberships (owner/manager/chef/employee),
+  invitations (hashed tokens), audit log (triggers), plans ($179/location), subscriptions; RLS on all tables;
+  `create_organization`, `accept_invitation` RPCs; last-owner protection.
+
+## In progress / next
+- [ ] Founder: install Git + Node.js, create GitHub repo, create Supabase staging project (`docs/SETUP_GUIDE.md`).
+- [ ] Baseline commit of the original site, then commit of today's changes; push to private GitHub repo.
+- [ ] Apply migrations to staging; run RLS/tenant-isolation tests.
+- [ ] Scaffold `app/` and `packages/core`; CI on GitHub Actions.
+
+## Not yet verified (must test before deploy)
+- Scanner changes have not been run yet (no Node.js on the dev machine). The strict tool schema must be tested against the live API on a deploy preview before merging.
+- CSP must be checked in a browser on a deploy preview (forms, scanner, calculators, analytics off).
+- Migrations have not been applied to a database yet.
+
+## Known limitations / bugs
+- Audit-log rows from a deleted organization are kept with `org_id = null`; the data-deletion procedure (Phase 8) must purge them.
+- Public scanner still uses floating-point display math (demo only; customer data will use the decimal engine).
+
+## External setup status
+| Service | Status | Notes |
+|---|---|---|
+| GitHub | Pending | Private repo `miseview` |
+| Supabase | Pending | Staging project `miseview-staging`, free tier |
+| Netlify | Existing | Need: base directory `site`, env vars for scanner; new site for app |
+| Anthropic | Existing via Netlify AI Gateway | Dedicated key + spend limit planned for the app |
+| Postmark | Pending (Dec 1–2) | Auth emails need custom SMTP before beta |
+| Stripe | Pending (Dec 6) | Test mode only |
+
+## Test results
+None yet. Will be recorded here per run.

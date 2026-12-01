@@ -3,4 +3,4 @@ Allow: /
 Disallow: /thanks
 Disallow: /api/
 
-Sitemap: https://misenwell.com/sitemap.xml
+Sitemap: https://miseview.com/sitemap.xml
