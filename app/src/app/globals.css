@@ -350,3 +350,7 @@ p { margin: 0; text-wrap: pretty; }
 .selected-row td { background: var(--blue-050); }
 .week-detail { display: grid; gap: 16px; }
 
+.ai-hint { margin-top: 6px; padding: 6px 10px; border-radius: var(--r); background: var(--blue-050); color: var(--ink); }
+.inline-edit.wrap { flex-wrap: wrap; margin-left: 0; }
+.questions { display: grid; gap: 10px; }
+

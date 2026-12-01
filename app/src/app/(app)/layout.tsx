@@ -40,6 +40,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
             ),
           )}
           <p className="group">Workspace</p>
+          <NavLink href="/setup">Setup assistant</NavLink>
           <NavLink href="/team">Team</NavLink>
         </nav>
         <div className="app-user">

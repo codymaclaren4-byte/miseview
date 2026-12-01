@@ -12,8 +12,9 @@ import { editorLists } from '../editor-data';
 
 export const metadata: Metadata = { title: 'Recipe' };
 
-export default async function RecipePage({ params }: { params: Promise<{ id: string }> }) {
+export default async function RecipePage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<Record<string, string | undefined>> }) {
   const { id } = await params;
+  const add = (await searchParams).add;
   if (!/^[0-9a-f-]{36}$/.test(id)) notFound();
   const ws = await requireWorkspace();
   if (ws.org.role === 'employee') redirect('/');
@@ -42,6 +43,10 @@ export default async function RecipePage({ params }: { params: Promise<{ id: str
       suggest: !l.ingredient_id && !l.sub_recipe_id && l.raw_text ? suggestFor(l.raw_text) : undefined,
     })),
   };
+  // From the setup assistant: open with a new line for this ingredient, ready for the amount.
+  if (add && /^[0-9a-f-]{36}$/.test(add) && lists.ingredients.some((i) => i.id === add) && !initial.lines.some((l) => l.ref === `i:${add}`)) {
+    initial.lines.push({ ref: `i:${add}`, quantity: '', unit: '', note: '', raw_text: '' });
+  }
   const name = (l: NonNullable<typeof lines>[number]) => l.ingredient_id ? costing.ctx.ingredients.get(l.ingredient_id)?.name : l.sub_recipe_id ? costing.ctx.recipes.get(l.sub_recipe_id)?.name : l.raw_text;
 
   return (
