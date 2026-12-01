@@ -1,24 +1,27 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { requireWorkspace, ROLE_LABELS } from '@/lib/workspace';
+import { requireWorkspace, ROLE_LABELS, type Role } from '@/lib/workspace';
 import { NavLink } from '@/components/NavLink';
 
-// Features appear here as links only once they are built and tested.
-const NAV: { href?: string; label: string }[] = [
-  { href: '/', label: 'Overview' },
-  { href: '/invoices', label: 'Invoices' },
-  { href: '/spending', label: 'Spending' },
-  { href: '/ingredients', label: 'Ingredients' },
-  { href: '/recipes', label: 'Recipes' },
-  { href: '/menu', label: 'Menu' },
-  { href: '/sales', label: 'Sales' },
-  { href: '/pnl', label: 'Weekly P&L' },
-  { href: '/advisor', label: 'Advisor' },
+// Navigation by role. Pages also check roles on the server; this only hides what people can't use.
+const KITCHEN: Role[] = ['owner', 'manager', 'chef'];
+const MANAGERS: Role[] = ['owner', 'manager'];
+const NAV: { href: string; label: string; roles: Role[] }[] = [
+  { href: '/', label: 'Overview', roles: ['owner', 'manager', 'chef', 'employee'] },
+  { href: '/invoices', label: 'Invoices', roles: KITCHEN },
+  { href: '/spending', label: 'Spending', roles: KITCHEN },
+  { href: '/ingredients', label: 'Ingredients', roles: KITCHEN },
+  { href: '/recipes', label: 'Recipes', roles: KITCHEN },
+  { href: '/menu', label: 'Menu', roles: KITCHEN },
+  { href: '/sales', label: 'Sales', roles: MANAGERS },
+  { href: '/pnl', label: 'Weekly P&L', roles: MANAGERS },
+  { href: '/advisor', label: 'Advisor', roles: MANAGERS },
 ];
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
   const ws = await requireWorkspace();
   const display = ws.user.fullName || ws.user.email || 'Account';
+  const role = ws.org.role;
   return (
     <div className="app-shell">
       <aside className="app-side" aria-label="Main navigation">
@@ -27,20 +30,12 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         </Link>
         <div className="org-chip" title={ws.org.name}>
           <span className="org-name">{ws.org.name}</span>
-          <span className="org-role">{ROLE_LABELS[ws.org.role]}</span>
+          <span className="org-role">{ROLE_LABELS[role]}</span>
         </div>
         <nav className="app-nav">
-          {NAV.map((n) =>
-            n.href ? (
-              <NavLink key={n.label} href={n.href}>{n.label}</NavLink>
-            ) : (
-              <span key={n.label} className="nav-item disabled" aria-disabled="true">
-                {n.label}<em>Soon</em>
-              </span>
-            ),
-          )}
+          {NAV.filter((n) => n.roles.includes(role)).map((n) => <NavLink key={n.href} href={n.href}>{n.label}</NavLink>)}
           <p className="group">Workspace</p>
-          <NavLink href="/setup">Setup assistant</NavLink>
+          {KITCHEN.includes(role) && <NavLink href="/setup">Setup assistant</NavLink>}
           <NavLink href="/team">Team</NavLink>
         </nav>
         <div className="app-user">

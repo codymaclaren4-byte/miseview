@@ -9,6 +9,12 @@ Founder has limited coding experience: explain external setup step by step, neve
 - `app/src/core/` — deterministic calculation engine (decimal parsing, units, invoice checks, costs). Pure TypeScript,
   no I/O, no AI, decimal.js only. Lives inside the app until a second consumer needs it (then move to `packages/core`).
 - `app/src/lib/invoices/` — upload rules, AI extraction (`extract.ts`, structured outputs), processing pipeline (`process.ts`).
+- `app/src/lib/costing/context.ts` — loads ingredients, recipes, menu and **prices as of a date** for the engine.
+- `app/src/lib/pnl/` — weekly P&L compute + freeze. **Finished weeks are frozen snapshots** (`pnl_weeks`); never
+  recompute them implicitly. Only `recalculateWeek` (explicit, audited) may overwrite one.
+- `app/src/lib/recipes/`, `app/src/lib/advisor/` — AI recipe import queue; advisor read-only tools.
+- Server-side writes with the service role must first verify access with the user's client (RLS) or role checks.
+  Any SQL function the server calls must be granted to `service_role` explicitly (no default grants).
 - `app/test/` — staging integration tests (`npm run test:staging`; live AI only with `RUN_LIVE_AI=1`).
 - `supabase/migrations/` — the only way the database schema changes. Never edit an applied migration; add a new one.
 - `supabase/tests/` — RLS / tenant isolation tests.

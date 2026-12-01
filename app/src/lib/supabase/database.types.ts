@@ -1440,6 +1440,17 @@ export type Database = {
         Args: { p_for_upload: boolean; p_name: string }
         Returns: boolean
       }
+      price_changes_since: {
+        Args: { p_org: string; p_since: string }
+        Returns: {
+          ingredient_id: string
+          latest: string
+          latest_date: string
+          previous: string
+          previous_date: string
+          supplier_name: string
+        }[]
+      }
       reopen_invoice: { Args: { p_invoice: string }; Returns: undefined }
       save_recipe: {
         Args: { p_header: Json; p_lines: Json; p_org: string; p_recipe: string }

@@ -90,25 +90,27 @@ export async function runTool(name: string, rawInput: unknown, t: ToolCtx): Prom
     case 'get_price_changes': {
       const { days } = z.object({ days: z.number().int() }).parse(rawInput);
       const d = Math.min(365, Math.max(7, days));
-      const then = addDays(today(), -d);
-      const [{ data: now }, { data: before }, { data: ings }] = await Promise.all([
-        t.supabase.rpc('ingredient_prices_as_of', { p_org: t.orgId, p_date: today() }),
-        t.supabase.rpc('ingredient_prices_as_of', { p_org: t.orgId, p_date: then }),
+      const since = addDays(today(), -d);
+      const [{ data: rows }, { data: ings }] = await Promise.all([
+        t.supabase.rpc('price_changes_since', { p_org: t.orgId, p_since: since }),
         t.supabase.from('ingredients').select('id, name, dimension').eq('org_id', t.orgId),
       ]);
-      const prev = new Map((before ?? []).map((p) => [p.ingredient_id, p]));
       const ingMap = new Map((ings ?? []).map((i) => [i.id, i]));
       const changes = [];
-      for (const p of now ?? []) {
-        const o = prev.get(p.ingredient_id);
+      for (const p of rows ?? []) {
         const ing = ingMap.get(p.ingredient_id);
-        const a = parseAmount(o?.cost_per_base); const b = parseAmount(p.cost_per_base);
-        if (!ing || !a || !b || a.equals(b)) continue;
+        const a = parseAmount(p.previous); const b = parseAmount(p.latest);
+        if (!ing || !a || !b || !a.greaterThan(0)) continue;
         const dim = ing.dimension as Dimension;
-        changes.push({ ingredient: ing.name, before: ingredientPrices(a, dim)[0]?.text, now: ingredientPrices(b, dim)[0]?.text,
-          change: `${b.minus(a).dividedBy(a).times(100).toFixed(1)}%`, latest_invoice: p.invoice_date, supplier: p.supplier_name });
+        const pctChange = b.minus(a).dividedBy(a).times(100);
+        changes.push({ ingredient: ing.name, previous: `${ingredientPrices(a, dim)[0]?.text} (${p.previous_date})`, latest: `${ingredientPrices(b, dim)[0]?.text} (${p.latest_date})`,
+          change: `${pctChange.greaterThan(0) ? '+' : ''}${pctChange.toFixed(1)}%`, abs: pctChange.abs(), supplier: p.supplier_name });
       }
-      return { compared: `${then} vs ${today()}`, changes: changes.sort((x, y) => Math.abs(parseFloat(y.change)) - Math.abs(parseFloat(x.change))).slice(0, 25) };
+      changes.sort((x, y) => y.abs.comparedTo(x.abs));
+      return {
+        purchases_since: since, note: 'Latest approved purchase vs the purchase before it.',
+        changes: changes.slice(0, 25).map((c) => ({ ingredient: c.ingredient, previous: c.previous, latest: c.latest, change: c.change, supplier: c.supplier })),
+      };
     }
     case 'get_spending': {
       const { months } = z.object({ months: z.number().int() }).parse(rawInput);

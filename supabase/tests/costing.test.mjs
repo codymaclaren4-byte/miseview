@@ -95,6 +95,11 @@ test('price as of a date: latest approved, dated purchase on or before it', asyn
   assert.deepEqual(leak, []);
   const hist = await as(db, chef, (tx) => rows(tx, 'select * from public.ingredient_price_history($1)', [butter]));
   assert.equal(hist.length, 3);
+  // Latest (Dec 20, 0.015) vs previous approved purchase (Nov 1, 0.012)
+  const ch = (await as(db, owner, (tx) => rows(tx, 'select * from public.price_changes_since($1, $2)', [org, '2026-12-01']))).find((r) => r.ingredient_id === butter);
+  assert.deepEqual([ch.latest, ch.previous], ['0.01500000', '0.01200000']);
+  assert.equal((await as(db, owner, (tx) => rows(tx, 'select * from public.price_changes_since($1, $2)', [org, '2026-12-25']))).length, 0);
+  assert.equal((await as(db, outsider, (tx) => rows(tx, 'select * from public.price_changes_since($1, $2)', [org, '2026-01-01']))).length, 0);
 });
 
 test('sales and P&L: owners/managers only; users cannot write snapshots or sales lines', async () => {
@@ -163,6 +168,31 @@ test('server (service_role) can save imported recipe drafts', async () => {
     [org, { name: 'Imported draft', name_key: 'imported draft', yield_qty: '1', yield_unit: 'portion', status: 'draft', source: 'import' }, JSON.stringify([{ raw_text: '2 cloves garlic' }])]))).id;
   const r = await one(db, 'select status, source from public.recipes where id = $1', [id]);
   assert.deepEqual(r, { status: 'draft', source: 'import' });
+});
+
+test('an owner can delete a fully loaded organization; in-use items still can’t be deleted one by one', async () => {
+  const u = await createUser(db, 'full@example.test');
+  const o = (await as(db, u, (tx) => one(tx, "select public.create_organization('Full Org', 'Main') as id"))).id;
+  const l = (await one(db, 'select id from public.locations where org_id = $1', [o])).id;
+  const ing = (await newIngredient(u, o, 'Thing')).id;
+  const prep = (await as(db, u, (tx) => one(tx, 'select public.save_recipe($1, null, $2, $3) as id', [o, { name: 'Prep', name_key: 'prep', yield_qty: '1', yield_unit: 'qt', is_prep: true }, JSON.stringify([{ ingredient_id: ing, quantity: '1', unit: 'ea' }])]))).id;
+  const dish = (await as(db, u, (tx) => one(tx, 'select public.save_recipe($1, null, $2, $3) as id', [o, { name: 'Dish', name_key: 'dish', yield_qty: '1', yield_unit: 'portion' }, JSON.stringify([{ sub_recipe_id: prep, quantity: '4', unit: 'fl oz' }])]))).id;
+  await as(db, u, (tx) => tx.query("insert into public.menu_items (org_id, name, name_key, price, recipe_id) values ($1, 'Dish', 'dish', 9, $2)", [o, dish]));
+  const inv = (await one(db, "insert into public.invoices (org_id, location_id, uploaded_by, status) values ($1, $2, $3, 'approved') returning id", [o, l, u])).id;
+  await db.query("insert into public.invoice_lines (org_id, invoice_id, position, kind, description, ingredient_id) values ($1, $2, 0, 'product', 'x', $3)", [o, inv, ing]);
+  const imp = (await one(db, "insert into public.sales_imports (org_id, location_id, file_name, file_sha256, period_start, period_end, row_count, net_sales) values ($1, $2, 'f', $3, '2026-11-02', '2026-11-08', 1, 1) returning id", [o, l, sha256('full')])).id;
+  await db.query("insert into public.sales_lines (org_id, import_id, location_id, sale_date, item_name, item_key, quantity, net_sales) values ($1, $2, $3, '2026-11-03', 'Dish', 'dish', 1, 9)", [o, imp, l]);
+
+  // One by one: refused while in use
+  await assert.rejects(as(db, u, (tx) => tx.query('delete from public.ingredients where id = $1', [ing])), /foreign key/);
+  await assert.rejects(as(db, u, (tx) => tx.query('delete from public.recipes where id = $1', [prep])), /foreign key/);
+  await assert.rejects(as(db, u, (tx) => tx.query('delete from public.locations where id = $1', [l])), /foreign key/);
+  // Whole organization: everything goes
+  const d = await as(db, u, (tx) => tx.query('delete from public.organizations where id = $1', [o]));
+  assert.equal(d.affectedRows, 1);
+  for (const t of ['recipes', 'recipe_lines', 'ingredients', 'invoices', 'invoice_lines', 'sales_lines', 'menu_items', 'locations']) {
+    assert.equal((await one(db, `select count(*)::int n from public.${t} where org_id = $1`, [o])).n, 0, t);
+  }
 });
 
 test('week start setting: owners/managers only', async () => {
