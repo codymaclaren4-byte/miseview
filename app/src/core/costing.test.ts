@@ -151,6 +151,18 @@ describe('menu costing', () => {
     expect(w.theoreticalFoodCostPct!.toFixed(2)).toBe('10.23'); // 131 / 1280
     expect(w.unmatchedSales).toEqual([{ itemName: 'Lemonade', netSales: d('80.00'), quantity: d(20) }]);
   });
+  it('non-food ongoing usage (gloves) is shown but not in theoretical food cost', () => {
+    const c = ctx([burger]);
+    c.ingredients.set('canola', { ...canola, notFood: true }); // pretend canola is gloves
+    const w = computeWeek({
+      sales: [{ menuItemId: 'm1', itemName: 'Burger', quantity: d(100), netSales: d('1200.00') }],
+      purchases: d('400.00'), menu: new Map([['m1', item]]),
+      ongoing: [{ ingredientId: 'canola', quantity: d(2), unit: 'gal' }], ctx: c,
+    });
+    expect(w.ongoingCost.toFixed(2)).toBe('0.00');
+    expect(w.ongoingNonFoodCost.toFixed(2)).toBe('26.00');
+    expect(w.theoreticalCost.toFixed(2)).toBe('105.00');
+  });
   it('no sales -> percentages are null, not zero or infinity', () => {
     const w = computeWeek({ sales: [], purchases: d(10), menu: new Map(), ongoing: [], ctx: ctx([]) });
     expect(w.actualFoodCostPct).toBeNull();

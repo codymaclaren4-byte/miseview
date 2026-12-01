@@ -124,9 +124,9 @@ export function Uploader({ locations }: { locations: Loc[] }) {
         <legend>What are you uploading?</legend>
         <div className="choice-row">
           <label className="choice"><input type="radio" name="mode" checked={mode === 'separate'} onChange={() => setMode('separate')} />
-            <span>Several invoices: one file per invoice</span></label>
+            <span>Several invoices or receipts: one file each</span></label>
           <label className="choice"><input type="radio" name="mode" checked={mode === 'pages'} onChange={() => setMode('pages')} />
-            <span>One invoice with several pages</span></label>
+            <span>One invoice with several pages, or a long receipt in several photos</span></label>
         </div>
       </fieldset>
 

@@ -19,7 +19,7 @@ export default async function MatchPage() {
   const [{ data: lines }, { data: ingredients }] = await Promise.all([
     supabase.from('invoice_lines')
       .select('id, description, item_code, kind, quantity, unit_price, line_total, pack_text, pack_count, pack_size, pack_unit, quantity_unit, catch_weight, confidence, category, invoices!inner(id, status, supplier_id, supplier_name, invoice_date)')
-      .eq('org_id', ws.org.id).eq('kind', 'product').is('ingredient_id', null)
+      .eq('org_id', ws.org.id).eq('kind', 'product').neq('category', 'equipment').is('ingredient_id', null)
       .in('invoices.status', ['needs_review', 'approved']).limit(2000),
     supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).eq('archived', false).order('name'),
   ]);

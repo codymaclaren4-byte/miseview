@@ -10,7 +10,12 @@ Everything below runs against **staging** (Supabase `miseview-staging`, localhos
 - Sold to many restaurants: **sales import must work with any POS** → generic CSV importer with column detection + per-restaurant confirmation (2026-12-01).
 - **Costing:** current costs use the **latest approved invoice price**. Weekly P&L uses the prices in effect **that week**; finished weeks are **frozen** and never rewritten by later price or recipe changes (explicit, audited recalculation only) (2026-12-01).
 - Recipes: bulk import from PDFs/photos with AI; manual entry with **unit dropdowns**; AI-assisted setup asks where purchased items go (recipe, ongoing usage like fryer oil, not food, resold) (2026-12-01).
-- Founder approved up to **$5** of AI test spend for the overnight build (≈ $0.35 used).
+- Founder approved up to **$5** of AI test spend for the overnight build (≈ $0.35 used; +≈ $0.03 receipt test 2026-12-01).
+- **Receipts** (restaurant supply store, warehouse club, grocery) go through the invoice scanner; **non-food items
+  (pots, pans, cleaning, packaging) are flagged and kept out of food cost** (founder request 2026-12-01).
+- **What counts as food cost** (Claude's default, 2026-12-01; founder may change): food categories + non-alcoholic
+  beverages. Alcohol (tracked separately as pour cost), equipment, cleaning, packaging, other, tax and fees are shown
+  on the P&L as "Not counted in food cost". Configured by `inFoodCost` in `app/src/core/categories.ts`.
 
 ## Status by feature
 | # | Feature | Status |
@@ -58,6 +63,20 @@ Setup assistant, new Overview dashboard.
 Preventive (not reproduced): FKs that were RESTRICT now NO ACTION so deleting a whole organization can't depend on
 cascade order.
 
+## 2026-12-01 (day) — receipts and non-food items
+- Migration `…0009`: `equipment` category (pots, pans, utensils, appliances) on invoice lines and ingredients.
+- **Bug fixed (financial accuracy):** the weekly P&L used whole invoice totals as "purchases", so cleaning supplies,
+  equipment, alcohol, tax and fees inflated actual food cost. Now only food lines count (`splitPurchases`), and the rest
+  is listed separately so every billed dollar is accounted for. Non-food ongoing usage (gloves) is likewise excluded
+  from theoretical cost. `WeekData.version` 2; weeks frozen before this keep version 1 and are labelled as such.
+- Invoice review: non-food lines highlighted with a "Not food · not in food cost" tag and a summary banner. Equipment
+  lines are not offered for ingredient matching.
+- Scanner: receipt rules (abbreviations, "#" = lb, "2 @ 38.99", instant savings as credits, bag/deposit fees), equipment
+  category, never transcribe card/auth/member numbers; long receipts can be uploaded as several photos of one receipt.
+- Tests: unit 102, DB 57/57 both modes, staging 14/14, live AI synthetic receipt pass, build/lint/typecheck pass;
+  browser check on a synthetic receipt: banner "3 non-food items ($105.22)", P&L food $118.48 / $500 = 23.7%
+  (was 51.2% with invoice totals), not-counted $105.22 + $24.00 + $8.53, billed $256.23.
+
 ## Next (in order) — to launch ~Dec 15
 - [ ] **Founder review** of the new tabs with real data (see morning report in chat).
 - [ ] Team invitations UI + invite emails (needs Postmark).
@@ -76,6 +95,7 @@ cascade order.
 - Sign-up email links on a phone (needs deployed URL + template change).
 - Real POS exports from Square/Toast/Clover (importer tested with synthetic CSVs shaped like typical exports).
 - Recipe import on real handwritten recipe cards (tested on a synthetic PDF only).
+- Real store receipt photos (faded thermal paper, curled, long receipts in several photos); tested on a synthetic receipt PDF.
 - Multi-location P&L filter (built; tested only with one location).
 
 ## Known limitations
@@ -91,7 +111,7 @@ cascade order.
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0008` |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0009` |
 | Anthropic | Working | Key in `app/.env.local`; Opus 5.5; invoice ≈ 3 ¢/page, recipe ≈ 3.5 ¢/page, advisor ≈ 2–6 ¢/question |
 | Netlify | Existing site only | App not deployed |
 | Postmark | Not set up | Needed for invites + customer sign-ups |

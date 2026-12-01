@@ -36,7 +36,7 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
     supabase.from('organizations').select('week_starts_on, target_food_cost_pct').eq('id', ws.org.id).single(),
     supabase.from('invoices').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).neq('status', 'uploading'),
     supabase.from('invoices').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('status', 'needs_review'),
-    supabase.from('invoice_lines').select('id, invoices!inner(status)', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('kind', 'product').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
+    supabase.from('invoice_lines').select('id, invoices!inner(status)', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('kind', 'product').neq('category', 'equipment').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
     supabase.from('recipes').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id),
     supabase.from('menu_items').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id),
     isManager ? supabase.from('sales_imports').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id) : Promise.resolve({ count: 0 }),
@@ -98,7 +98,7 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
           </div>
           <dl className="kpis">
             <div><dt>Net sales</dt><dd className="tnum">{formatMoney(week.data.netSales)}</dd></div>
-            <div><dt>Purchases</dt><dd className="tnum">{formatMoney(week.data.purchases)}</dd></div>
+            <div><dt>Food purchases</dt><dd className="tnum">{formatMoney(week.data.purchases)}</dd></div>
             <div><dt>Actual food cost</dt><dd className={`tnum ${pctClass(parseAmount(week.data.actualPct), target)}`}>{formatPct(week.data.actualPct)}</dd></div>
             <div><dt>Theoretical</dt><dd className={`tnum ${pctClass(parseAmount(week.data.theoreticalPct), target)}`}>{formatPct(week.data.theoreticalPct)}<small>target {formatPct(target)}</small></dd></div>
           </dl>

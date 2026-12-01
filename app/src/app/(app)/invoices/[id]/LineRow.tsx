@@ -2,7 +2,7 @@
 
 import { Fragment, useState, useTransition } from 'react';
 import { deleteLine, updateLine } from '../actions';
-import { categoryLabel, type CategoryId } from '@/core/categories';
+import { categoryLabel, countsInFoodCost, isNonFood, type CategoryId } from '@/core/categories';
 import { KIND_LABEL, LineFields, type LineDraft } from './LineFields';
 
 export type LineView = {
@@ -30,6 +30,8 @@ export function LineRow({ line, invoiceId, editable }: { line: LineView; invoice
   const flagged = line.flags.length > 0;
   const pack = line.pack_text || [trimZeros(line.pack_count), trimZeros(line.pack_size) && `${trimZeros(line.pack_size)} ${line.pack_unit ?? ''}`].filter(Boolean).join(' × ') || '—';
   const isGoods = line.kind === 'product' || line.kind === 'credit';
+  const notFood = isGoods && isNonFood(line.category);
+  const notCounted = isGoods && !countsInFoodCost(line.category);
 
   const save = () => start(async () => {
     setError(null);
@@ -46,12 +48,14 @@ export function LineRow({ line, invoiceId, editable }: { line: LineView; invoice
 
   return (
     <Fragment>
-      <tr className={`${flagged ? 'flagged' : ''} kind-${line.kind}`}>
+      <tr className={`${flagged ? 'flagged' : ''}${notFood ? ' non-food' : ''} kind-${line.kind}`}>
         <td>
           <div className="item-desc">{line.description}</div>
           <div className="item-meta">
             {isGoods ? <span className="tag">{categoryLabel(line.category)}</span> : <span className="tag">{KIND_LABEL[line.kind]}</span>}
             {line.item_code && <span className="mono">{line.item_code}</span>}
+            {notFood && <span className="tag tag-nonfood">Not food · not in food cost</span>}
+            {notCounted && !notFood && <span className="tag tag-nonfood">Not in food cost</span>}
             {line.catch_weight && <span className="tag">Catch weight</span>}
             {line.edited && <span className="tag tag-info">Edited</span>}
           </div>

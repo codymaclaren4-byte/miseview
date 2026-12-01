@@ -20,7 +20,7 @@ const num = (v: unknown) => parseAmount(v as string);
  */
 export async function loadCosting(supabase: SupabaseClient<Database>, orgId: string, asOf: string): Promise<LoadedCosting> {
   const [{ data: ings }, { data: recipes }, { data: lines }, { data: prices }, { data: menu }] = await Promise.all([
-    supabase.from('ingredients').select('id, name, dimension, density_g_per_ml, yield_pct').eq('org_id', orgId),
+    supabase.from('ingredients').select('id, name, dimension, density_g_per_ml, yield_pct, not_food').eq('org_id', orgId),
     supabase.from('recipes').select('id, name, yield_qty, yield_unit').eq('org_id', orgId),
     supabase.from('recipe_lines').select('id, recipe_id, position, ingredient_id, sub_recipe_id, raw_text, quantity, unit').eq('org_id', orgId).order('position'),
     supabase.rpc('ingredient_prices_as_of', { p_org: orgId, p_date: asOf }),
@@ -28,7 +28,7 @@ export async function loadCosting(supabase: SupabaseClient<Database>, orgId: str
   ]);
 
   const ingredients = new Map<string, IngredientInfo>((ings ?? []).map((i) => [i.id, {
-    id: i.id, name: i.name, dimension: i.dimension as Dimension, densityGPerMl: num(i.density_g_per_ml), yieldPct: num(i.yield_pct) ?? new Decimal(100),
+    id: i.id, name: i.name, dimension: i.dimension as Dimension, densityGPerMl: num(i.density_g_per_ml), yieldPct: num(i.yield_pct) ?? new Decimal(100), notFood: i.not_food,
   }]));
   const recipeMap = new Map<string, Recipe>((recipes ?? []).map((r) => [r.id, {
     id: r.id, name: r.name, yieldQty: num(r.yield_qty) ?? new Decimal(1), yieldUnit: r.yield_unit, lines: [],

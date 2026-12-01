@@ -67,6 +67,22 @@ describe('costing and weekly P&L on staging', () => {
     expect(costMenuItem(c.menu.get(menuItem)!, c.ctx).cost!.toFixed(4)).toBe('2.0000');
   });
 
+  it('a store receipt with a stock pot: only the food counts as food cost', async () => {
+    // Week of Mon 2026-10-12. Receipt: chicken $40.00 (poultry), 12qt stock pot $64.99 (equipment),
+    // tax $5.20 printed only in the footer. Total $110.19.
+    const db = await admin();
+    const { data: inv } = await db.from('invoices').insert({ org_id: org, location_id: loc, uploaded_by: owner.id, status: 'approved', invoice_date: '2026-10-14', supplier_name: 'Restaurant Supply Store (synthetic)', total: '110.19' as unknown as number, approved_at: new Date().toISOString() }).select('id').single();
+    await db.from('invoice_lines').insert([
+      { org_id: org, invoice_id: inv!.id, position: 0, kind: 'product', description: 'CHKN BRST BNLS 10#', line_total: '40.00' as unknown as number, category: 'poultry' },
+      { org_id: org, invoice_id: inv!.id, position: 1, kind: 'product', description: '12QT STOCK POT', line_total: '64.99' as unknown as number, category: 'equipment' },
+    ]);
+    const { computeWeekData } = await import('@/lib/pnl/week');
+    const d = await computeWeekData(owner.client as never, org, '2026-10-12', null);
+    expect(d.version).toBe(2);
+    expect(d.purchases).toBe('40');
+    expect(d.notInFoodCost).toEqual({ alcohol: '0', nonFood: '64.99', taxAndFees: '0', unitemized: '5.2', billed: '110.19' });
+  });
+
   it('a late invoice dated inside a frozen week is flagged as newer data', async () => {
     await purchase('2026-10-08', bun, 'BUN 60CT', '30.00', '60', 'EA', '0.50000000');
     const { getWeek } = await import('@/lib/pnl/freeze');

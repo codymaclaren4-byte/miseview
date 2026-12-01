@@ -7,6 +7,8 @@ import { formatDate, formatMoney, formatQty } from '@/core/format';
 import { unitCost, INVOICE_FLAG_TEXT, LINE_FLAG_TEXT, type InvoiceFlag, type LineFlag } from '@/core/invoice';
 import { toLineInput } from '@/lib/invoices/process';
 import { numStr } from '@/lib/supabase/numeric';
+import { isNonFood } from '@/core/categories';
+import { Decimal, parseAmount } from '@/core/decimal';
 import { StatusBadge } from '../status';
 import { QueuePoller } from '../QueuePoller';
 import { AddLineForm } from './AddLineForm';
@@ -51,6 +53,8 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
     };
   });
   const flaggedLines = lineViews.filter((l) => l.flags.length).length;
+  const nonFoodLines = (lines ?? []).filter((l) => (l.kind === 'product' || l.kind === 'credit') && isNonFood(l.category));
+  const nonFoodTotal = nonFoodLines.reduce((a, l) => a.plus(parseAmount(l.line_total) ?? 0), new Decimal(0));
   const invoiceFlags = (inv.flags as InvoiceFlag[]);
   const warningCount = invoiceFlags.length + flaggedLines;
   const dup = inv.duplicate as { id: string; supplier_name: string | null; invoice_number: string | null } | null;
@@ -79,7 +83,7 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
       )}
       {(inv.status === 'failed' || inv.status === 'rejected') && (
         <section className="empty-panel bad">
-          <h2 className="h4">{inv.status === 'rejected' ? 'This doesn’t look like a supplier invoice' : 'We couldn’t read this invoice'}</h2>
+          <h2 className="h4">{inv.status === 'rejected' ? 'This doesn’t look like an invoice or receipt' : 'We couldn’t read this invoice'}</h2>
           <p className="muted">{inv.error || 'Please try again with a clearer photo or the original PDF.'}</p>
         </section>
       )}
@@ -111,6 +115,13 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
               <h2 id="lines-h" className="h4">Line items <span className="muted">({lineViews.length})</span></h2>
               {flaggedLines > 0 && <span className="muted small">{flaggedLines} line{flaggedLines === 1 ? '' : 's'} to check</span>}
             </div>
+            {nonFoodLines.length > 0 && (
+              <p className="non-food-note">
+                <strong>{nonFoodLines.length} non-food item{nonFoodLines.length === 1 ? '' : 's'}</strong> ({formatMoney(nonFoodTotal, inv.currency)}), highlighted below:
+                {' '}{nonFoodLines.slice(0, 3).map((l) => l.description).join(', ')}{nonFoodLines.length > 3 ? ', …' : ''}.
+                {' '}These are kept out of your food cost. If one is actually food, {editable ? 'edit it and change its category' : 'reopen the invoice and change its category'}.
+              </p>
+            )}
             <div className="table-wrap">
               <table className="table lines-table">
                 <thead>

@@ -45,6 +45,20 @@ test('reviewers can add, categorize and delete lines only while under review', a
     "insert into public.invoice_lines (org_id, invoice_id, position, kind, description) values ($1, $2, 6, 'product', 'late')", [org, inv])), /row-level security/);
 });
 
+test('equipment (pots, pans) is a valid category for invoice lines and ingredients', async () => {
+  const inv = await invoice({ status: 'needs_review' });
+  const added = await as(db, chef, (tx) => one(tx,
+    "insert into public.invoice_lines (org_id, invoice_id, position, kind, description, line_total, category) values ($1, $2, 7, 'product', '12QT STOCK POT', 64.99, 'equipment') returning id, category", [org, inv]));
+  assert.equal(added.category, 'equipment');
+  await as(db, chef, (tx) => tx.query("update public.invoice_lines set category = 'dry_goods' where id = $1", [added.id]));
+  await as(db, chef, (tx) => tx.query("update public.invoice_lines set category = 'equipment' where id = $1", [added.id]));
+  const ing = await as(db, chef, (tx) => one(tx,
+    "insert into public.ingredients (org_id, name, name_key, dimension, category, not_food) values ($1, 'Sheet pan liners', 'sheet pan liners', 'count', 'equipment', true) returning category", [org]));
+  assert.equal(ing.category, 'equipment');
+  await assert.rejects(as(db, chef, (tx) => tx.query(
+    "insert into public.ingredients (org_id, name, name_key, dimension, category) values ($1, 'Bad', 'bad', 'count', 'pots')", [org])), /check constraint/);
+});
+
 test('lines cannot be added to another org\'s invoice', async () => {
   const inv = await invoice({ status: 'needs_review' });
   await assert.rejects(as(db, outsider, (tx) => tx.query(

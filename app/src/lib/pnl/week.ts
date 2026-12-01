@@ -3,17 +3,22 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import type { Database } from '@/lib/supabase/database.types';
 import { Decimal, parseAmount } from '@/core/decimal';
 import { addDays, computeWeek, costMenuItem, toIngredientBase, type RecipeCost } from '@/core/costing';
+import { splitPurchases } from '@/core/categories';
 import { loadCosting } from '@/lib/costing/context';
 
 /** Stored P&L for one week. All money as exact decimal strings. */
 export type WeekData = {
-  version: 1;
+  /** 1 = purchases were whole invoice totals (weeks frozen before 2026-12-01); 2 = food lines only. */
+  version: 1 | 2;
   weekStart: string;
   weekEnd: string;
   computedAt: string;
   pricesAsOf: string;
   netSales: string;
-  purchases: string;
+  purchases: string; // version 2: food and non-alcoholic beverage purchases only
+  /** Version 2: what was bought in the week but is not food cost. */
+  notInFoodCost?: { alcohol: string; nonFood: string; taxAndFees: string; unitemized: string; billed: string };
+  ongoingNonFoodCost?: string;
   menuCost: string;
   ongoingCost: string;
   theoreticalCost: string;
@@ -24,7 +29,7 @@ export type WeekData = {
   items: { menuItemId: string; name: string; quantity: string; netSales: string; unitCost: string | null; totalCost: string | null; complete: boolean }[];
   unmatched: { itemName: string; quantity: string; netSales: string }[];
   incomplete: string[];
-  ongoing: { ingredient: string; quantity: string; unit: string; cost: string | null }[];
+  ongoing: { ingredient: string; quantity: string; unit: string; cost: string | null; notFood?: boolean }[];
   purchasesBySupplier: { supplier: string; total: string; invoices: number }[];
 };
 
@@ -33,7 +38,7 @@ const s = (d: Decimal) => d.toFixed();
 export async function computeWeekData(supabase: SupabaseClient<Database>, orgId: string, weekStart: string, locationId: string | null): Promise<WeekData> {
   const weekEnd = addDays(weekStart, 6);
   let salesQ = supabase.from('sales_lines').select('menu_item_id, item_name, quantity, net_sales').eq('org_id', orgId).gte('sale_date', weekStart).lte('sale_date', weekEnd);
-  let invQ = supabase.from('invoices').select('id, total, supplier_name').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd);
+  let invQ = supabase.from('invoices').select('id, total, supplier_name, invoice_lines(kind, category, line_total)').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd);
   if (locationId) { salesQ = salesQ.eq('location_id', locationId); invQ = invQ.eq('location_id', locationId); }
   const [{ data: sales }, { data: invoices }, { data: ongoing }, costing] = await Promise.all([
     salesQ.limit(20000), invQ.limit(5000),
@@ -44,7 +49,12 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
   const soldItems = (sales ?? []).map((r) => ({
     menuItemId: r.menu_item_id, itemName: r.item_name, quantity: parseAmount(r.quantity) ?? new Decimal(0), netSales: parseAmount(r.net_sales) ?? new Decimal(0),
   }));
-  const purchases = (invoices ?? []).reduce((acc, i) => acc.plus(parseAmount(i.total) ?? 0), new Decimal(0));
+  // Only food (and non-alcoholic beverage) lines count as food cost. Everything else is shown separately.
+  const split = splitPurchases((invoices ?? []).map((i) => ({
+    total: i.total,
+    lines: (i.invoice_lines ?? []).map((l) => ({ kind: l.kind, category: l.category, lineTotal: l.line_total })),
+  })));
+  const purchases = split.food;
   const ongoingIn = (ongoing ?? []).map((o) => ({ ingredientId: o.ingredient_id, quantity: parseAmount(o.quantity)!, unit: o.unit }));
   const w = computeWeek({ sales: soldItems, purchases, menu: costing.menu, ongoing: ongoingIn, ctx: costing.ctx });
 
@@ -70,7 +80,7 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
     const price = costing.ctx.prices.get(o.ingredientId);
     const base = ing ? toIngredientBase(o.quantity, o.unit, ing) : null;
     const cost = ing && price && base?.ok ? base.value.times(price).dividedBy(ing.yieldPct.dividedBy(100)) : null;
-    return { ingredient: ing?.name ?? 'Unknown', quantity: s(o.quantity), unit: o.unit, cost: cost ? s(cost) : null };
+    return { ingredient: ing?.name ?? 'Unknown', quantity: s(o.quantity), unit: o.unit, cost: cost ? s(cost) : null, notFood: ing?.notFood ?? false };
   });
 
   const bySupplier = new Map<string, { total: Decimal; invoices: number }>();
@@ -82,8 +92,11 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
   }
 
   return {
-    version: 1, weekStart, weekEnd, computedAt: new Date().toISOString(), pricesAsOf: weekEnd,
-    netSales: s(w.netSales), purchases: s(w.purchases), menuCost: s(w.menuCost), ongoingCost: s(w.ongoingCost), theoreticalCost: s(w.theoreticalCost),
+    version: 2, weekStart, weekEnd, computedAt: new Date().toISOString(), pricesAsOf: weekEnd,
+    netSales: s(w.netSales), purchases: s(w.purchases),
+    notInFoodCost: { alcohol: s(split.alcohol), nonFood: s(split.nonFood), taxAndFees: s(split.taxAndFees), unitemized: s(split.unitemized), billed: s(split.billed) },
+    ongoingNonFoodCost: s(w.ongoingNonFoodCost),
+    menuCost: s(w.menuCost), ongoingCost: s(w.ongoingCost), theoreticalCost: s(w.theoreticalCost),
     actualPct: w.actualFoodCostPct ? s(w.actualFoodCostPct) : null, theoreticalPct: w.theoreticalFoodCostPct ? s(w.theoreticalFoodCostPct) : null,
     invoiceCount: invoices?.length ?? 0, salesRowCount: sales?.length ?? 0,
     items, unmatched: w.unmatchedSales.map((u) => ({ itemName: u.itemName, quantity: s(u.quantity), netSales: s(u.netSales) })),

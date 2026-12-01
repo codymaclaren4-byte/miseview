@@ -11,6 +11,47 @@ export const SYNTHETIC_LINES: SyntheticLine[] = [
   { code: '58800', desc: 'EGGS LARGE GRADE A', pack: '15 DZ', qty: '2', unit: 'CS', price: '41.10', total: '82.20' },
 ];
 
+/**
+ * A SYNTHETIC narrow store receipt (restaurant-supply-store style) with food, equipment, cleaning,
+ * alcohol, an instant saving, a bag fee and fake card details. Hand-checked: lines sum to 247.80,
+ * tax 8.43, total 256.23. Food = 77.98 - 5.00 + 45.50 = 118.48. Non-food = 64.99 + 21.98 + 18.25 = 105.22.
+ */
+export async function syntheticReceiptPdf() {
+  const doc = await PDFDocument.create();
+  const page = doc.addPage([240, 520]);
+  const font = await doc.embedFont(StandardFonts.Courier);
+  const bold = await doc.embedFont(StandardFonts.CourierBold);
+  let y = 495;
+  const row = (left: string, right = '', f = font) => {
+    page.drawText(left, { x: 12, y, size: 8, font: f, color: rgb(0, 0, 0) });
+    if (right) page.drawText(right, { x: 228 - f.widthOfTextAtSize(right, 8), y, size: 8, font: f, color: rgb(0, 0, 0) });
+    y -= 13;
+  };
+  row('SYNTHETIC SUPPLY DEPOT', '', bold);
+  row('(TEST DATA - NOT A REAL STORE)');
+  row('STORE 0000  EXAMPLEVILLE ST');
+  row('11/30/2026 14:22', 'TRANS# 4471-22');
+  y -= 6;
+  row('CLR FRY OIL 35#');
+  row('  2 @ 38.99', '77.98');
+  row('  INSTANT SAVINGS', '5.00-');
+  row('CHKN BRST BNLS 10#', '45.50');
+  row('12QT SS STOCK POT', '64.99');
+  row('HALF SHEET PAN 2PK', '21.98');
+  row('QUAT SANITIZER 1GAL', '18.25');
+  row('CABERNET SAUV 750ML', '24.00');
+  row('BAG FEE', '0.10');
+  y -= 6;
+  row('SUBTOTAL', '247.80', bold);
+  row('TAX', '8.43');
+  row('TOTAL', '256.23', bold);
+  y -= 6;
+  row('VISA ************4242', '256.23');
+  row('AUTH 778812   MEMBER# 99887766');
+  row('THANK YOU FOR SHOPPING');
+  return Buffer.from(await doc.save());
+}
+
 export async function syntheticInvoicePdf(opts: { invoiceNumber: string; lines?: SyntheticLine[]; fee?: string; total?: string }) {
   const lines = opts.lines ?? SYNTHETIC_LINES;
   const doc = await PDFDocument.create();

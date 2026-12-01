@@ -22,7 +22,7 @@ export const UNIT_LABELS: Record<YieldUnit, string> = {
   'fl oz': 'fl oz', cup: 'cup', pt: 'pint', qt: 'quart', gal: 'gallon', ea: 'each', dozen: 'dozen',
 };
 
-export type IngredientInfo = { id: string; name: string; dimension: Dimension; densityGPerMl: D | null; yieldPct: D };
+export type IngredientInfo = { id: string; name: string; dimension: Dimension; densityGPerMl: D | null; yieldPct: D; notFood?: boolean };
 
 export type CostIssue =
   | { kind: 'no_price'; ingredient: string }
@@ -208,10 +208,11 @@ export type OngoingUsage = { ingredientId: string; quantity: D; unit: string }; 
 
 export type WeekResult = {
   netSales: D;
-  purchases: D;                 // approved invoices dated in the week (what was bought)
-  theoreticalCost: D;           // what the sold items should have cost, plus ongoing usage
+  purchases: D;                 // food purchases on approved invoices dated in the week (non-food excluded by the caller)
+  theoreticalCost: D;           // what the sold items should have cost, plus ongoing food usage
   menuCost: D;
-  ongoingCost: D;
+  ongoingCost: D;               // ongoing usage of food ingredients (e.g. fryer oil)
+  ongoingNonFoodCost: D;        // ongoing usage of non-food items (e.g. gloves): shown, not in food cost
   actualFoodCostPct: D | null;  // purchases / sales
   theoreticalFoodCostPct: D | null;
   unmatchedSales: { itemName: string; netSales: D; quantity: D }[];
@@ -250,6 +251,7 @@ export function computeWeek(input: {
   }
 
   let ongoingCost = new Decimal(0);
+  let ongoingNonFoodCost = new Decimal(0);
   const ongoingIssues: CostIssue[] = [];
   for (const o of input.ongoing) {
     const ing = input.ctx.ingredients.get(o.ingredientId);
@@ -258,13 +260,15 @@ export function computeWeek(input: {
     const price = input.ctx.prices.get(ing.id);
     if (!base.ok) { ongoingIssues.push(base.issue === 'needs_density' ? { kind: 'needs_density', ingredient: ing.name } : { kind: 'unit_mismatch', item: ing.name, from: o.unit, to: BASE_UNIT[ing.dimension] }); continue; }
     if (!price) { ongoingIssues.push({ kind: 'no_price', ingredient: ing.name }); continue; }
-    ongoingCost = ongoingCost.plus(base.value.times(price).dividedBy(ing.yieldPct.dividedBy(100)));
+    const cost = base.value.times(price).dividedBy(ing.yieldPct.dividedBy(100));
+    if (ing.notFood) ongoingNonFoodCost = ongoingNonFoodCost.plus(cost);
+    else ongoingCost = ongoingCost.plus(cost);
   }
 
   const theoretical = menuCost.plus(ongoingCost);
   const pct = (x: D) => (netSales.greaterThan(0) ? x.dividedBy(netSales).times(100) : null);
   return {
-    netSales, purchases: input.purchases, theoreticalCost: theoretical, menuCost, ongoingCost,
+    netSales, purchases: input.purchases, theoreticalCost: theoretical, menuCost, ongoingCost, ongoingNonFoodCost,
     actualFoodCostPct: pct(input.purchases), theoreticalFoodCostPct: pct(theoretical),
     unmatchedSales: [...unmatched.values()].sort((a, b) => b.netSales.comparedTo(a.netSales)),
     incompleteItems: [...incomplete].sort(), ongoingIssues,

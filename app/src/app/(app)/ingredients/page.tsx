@@ -22,7 +22,7 @@ export default async function IngredientsPage({ searchParams }: { searchParams: 
     supabase.rpc('ingredient_prices_as_of', { p_org: ws.org.id, p_date: today }),
     supabase.from('recipe_lines').select('ingredient_id').eq('org_id', ws.org.id).not('ingredient_id', 'is', null),
     supabase.from('invoice_lines').select('id, invoices!inner(status)', { count: 'exact', head: true })
-      .eq('org_id', ws.org.id).eq('kind', 'product').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
+      .eq('org_id', ws.org.id).eq('kind', 'product').neq('category', 'equipment').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
   ]);
   const priceBy = new Map((prices ?? []).map((p) => [p.ingredient_id, p]));
   const useCount = new Map<string, number>();

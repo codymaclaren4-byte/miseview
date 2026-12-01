@@ -21,7 +21,7 @@ export type ToolCtx = { supabase: SupabaseClient<Database>; orgId: string; weekS
 export const TOOLS: Anthropic.Tool[] = [
   {
     name: 'get_weekly_pnl', strict: true,
-    description: 'Weekly food-cost P&L: net sales, purchases (approved invoices), actual and theoretical food cost %, top items, unmatched sales. Finished weeks are frozen snapshots.',
+    description: 'Weekly food-cost P&L: net sales, food purchases (approved invoices and receipts) and what was bought but is not food cost, actual and theoretical food cost %, top items, unmatched sales. Finished weeks are frozen snapshots.',
     input_schema: { type: 'object', additionalProperties: false, properties: { weeks: { type: 'integer', description: 'How many recent weeks (1-12).' } }, required: ['weeks'] },
   },
   {
@@ -65,14 +65,23 @@ export async function runTool(name: string, rawInput: unknown, t: ToolCtx): Prom
         const { data: d, frozen } = await weekRead(t, w);
         out.push({
           week: `${d.weekStart} to ${d.weekEnd}`, status: frozen ? 'frozen' : 'live (week not finished or no sales yet)',
-          net_sales: money(d.netSales), purchases: money(d.purchases), actual_food_cost: pct(d.actualPct), theoretical_food_cost: pct(d.theoreticalPct),
+          net_sales: money(d.netSales),
+          food_purchases: money(d.purchases),
+          ...(d.notInFoodCost ? {
+            not_in_food_cost: {
+              equipment_cleaning_packaging_other: money(d.notInFoodCost.nonFood), alcohol: money(d.notInFoodCost.alcohol),
+              tax_and_fees: money(parseAmount(d.notInFoodCost.taxAndFees)!.plus(parseAmount(d.notInFoodCost.unitemized)!).toFixed()),
+              total_billed: money(d.notInFoodCost.billed),
+            },
+          } : { purchases_note: 'This frozen week counted whole invoice totals as purchases (calculated before non-food items were separated).' }),
+          actual_food_cost: pct(d.actualPct), theoretical_food_cost: pct(d.theoreticalPct),
           sales_rows: d.salesRowCount, approved_invoices: d.invoiceCount,
           top_items: d.items.slice(0, 5).map((i) => ({ item: i.name, qty: i.quantity, net_sales: money(i.netSales), total_cost: money(i.totalCost), cost_complete: i.complete })),
           unmatched_sales: d.unmatched.slice(0, 5).map((u) => ({ item: u.itemName, net_sales: money(u.netSales) })),
           items_with_incomplete_cost: d.incomplete,
         });
       }
-      return { weeks: out, note: 'Actual = purchases ÷ net sales. Theoretical = recipe cost of items sold + ongoing usage ÷ net sales, at that week’s prices.' };
+      return { weeks: out, note: 'Actual = food purchases ÷ net sales (food and non-alcoholic beverage lines only; equipment, cleaning, packaging, alcohol, tax and fees are not food cost). Theoretical = recipe cost of items sold + ongoing food usage ÷ net sales, at that week’s prices.' };
     }
     case 'get_menu_margins': {
       const c = await loadCosting(t.supabase, t.orgId, today());

@@ -27,7 +27,7 @@ export default async function SetupPage() {
     supabase.from('recipes').select('id, name, status').eq('org_id', ws.org.id).order('name'),
     supabase.from('menu_items').select('id, recipe_id, active').eq('org_id', ws.org.id),
     loadCosting(supabase, ws.org.id, today()),
-    supabase.from('invoice_lines').select('id, invoices!inner(status)', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('kind', 'product').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
+    supabase.from('invoice_lines').select('id, invoices!inner(status)', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('kind', 'product').neq('category', 'equipment').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
     supabase.from('recipes').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('status', 'draft'),
     isManager ? supabase.from('sales_lines').select('item_key').eq('org_id', ws.org.id).is('menu_item_id', null).limit(5000) : Promise.resolve({ data: [] as { item_key: string }[] }),
   ]);

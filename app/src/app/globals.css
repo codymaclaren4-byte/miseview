@@ -207,6 +207,13 @@ p { margin: 0; text-wrap: pretty; }
 .lines-table .pack { color: var(--slate-600); font-size: 14px; white-space: nowrap; }
 .lines-table .actions { text-align: right; }
 .lines-table tr.flagged td { background: #fffaf0; }
+/* Non-food items (pots, pans, cleaning…): highlighted in slate, distinct from amber "check this" flags */
+.lines-table tr.non-food td { background: var(--mist); }
+.lines-table tr.non-food td:first-child { box-shadow: inset 3px 0 0 var(--slate-500); }
+.tag-nonfood { background: var(--charcoal); color: #fff; }
+.non-food-note { margin: 0 0 12px; padding: 10px 14px; border-radius: var(--r-lg); background: var(--mist); border-left: 3px solid var(--slate-500); font-size: 14px; color: var(--charcoal); }
+.not-food-box { margin: 0 0 16px; padding: 12px 16px; border-radius: var(--r-lg); background: var(--mist); }
+.not-food-box .label-head { margin-top: 0; }
 .lines-table tr.kind-fee td, .lines-table tr.kind-tax td { color: var(--slate-600); }
 .lines-table tr.kind-credit td.num { color: var(--green); }
 .line-flags { list-style: none; margin: 6px 0 0; padding: 0; color: var(--amber); font-size: 13px; display: grid; gap: 2px; }

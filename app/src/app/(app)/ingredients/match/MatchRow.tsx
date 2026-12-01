@@ -3,7 +3,7 @@
 import { useState, useTransition } from 'react';
 import { createAndLink, linkPurchases } from '../actions';
 import { IngredientFields, type IngredientDraft } from '../IngredientFields';
-import type { CategoryId } from '@/core/categories';
+import { isNonFood, type CategoryId } from '@/core/categories';
 
 export type MatchGroup = {
   key: string; description: string; supplier: string; lineIds: string[]; lastDate: string | null; lastPrice: string | null;
@@ -17,7 +17,7 @@ export function MatchRow({ group, ingredients }: { group: MatchGroup; ingredient
   const [picked, setPicked] = useState(group.suggestions[0]?.id ?? '');
   const [draft, setDraft] = useState<IngredientDraft>({
     name: group.suggestedName, category: group.suggestedCategory as CategoryId, dimension: group.suggestedDimension,
-    density: '', yield_pct: '100', not_food: ['packaging', 'supplies'].includes(group.suggestedCategory), notes: '',
+    density: '', yield_pct: '100', not_food: isNonFood(group.suggestedCategory), notes: '',
   });
   const [done, setDone] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
