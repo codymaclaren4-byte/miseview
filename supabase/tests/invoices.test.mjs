@@ -149,4 +149,9 @@ test('monthly allowance: plan pages x active locations, minus usage this month',
   const b = await as(db, 'service', async (tx) => one(tx, "select * from public.ai_allowance($1, 'invoice')", [org]));
   assert.equal(b.allowed, 1200);
   await assert.rejects(as(db, owner, (tx) => tx.query("select * from public.ai_allowance($1, 'invoice')", [org])), /permission denied/);
+  // Every AI feature has a non-zero allowance on the standard plan.
+  for (const f of ['recipe', 'advisor']) {
+    const x = await as(db, 'service', async (tx) => one(tx, 'select * from public.ai_allowance($1, $2)', [org, f]));
+    assert.ok(x.allowed > 0, `${f} allowance is ${x.allowed}`);
+  }
 });

@@ -13,7 +13,7 @@ const NAV: { href?: string; label: string }[] = [
   { href: '/menu', label: 'Menu' },
   { href: '/sales', label: 'Sales' },
   { href: '/pnl', label: 'Weekly P&L' },
-  { label: 'Advisor' },
+  { href: '/advisor', label: 'Advisor' },
 ];
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
