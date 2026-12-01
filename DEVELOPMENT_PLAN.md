@@ -61,8 +61,8 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
   limits would read 0); blank values now fall back to defaults.
 
 ## In progress / next
-- [ ] Founder: create GitHub repo, create Supabase staging project (`docs/SETUP_GUIDE.md` steps 2–3).
-- [ ] Push to private GitHub repo.
+- [x] 2026-11-30 Private GitHub repo `codymaclaren4-byte/miseview` created; `main` pushed (commits use the GitHub noreply address).
+- [ ] Founder: create Supabase staging project (`docs/SETUP_GUIDE.md` step 3).
 - [ ] Apply migrations to staging (`supabase db push`); re-run isolation checks against real Supabase.
 - [ ] Scaffold `app/` and `packages/core`; CI on GitHub Actions.
 
@@ -78,7 +78,7 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
 ## External setup status
 | Service | Status | Notes |
 |---|---|---|
-| GitHub | Pending | Private repo `miseview` |
+| GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
 | Supabase | Pending | Staging project `miseview-staging`, free tier |
 | Netlify | Existing | Need: base directory `site`, env vars for scanner; new site for app |
 | Anthropic | Existing via Netlify AI Gateway | Dedicated key + spend limit planned for the app |

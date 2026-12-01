@@ -20,7 +20,7 @@ winget install --id OpenJS.NodeJS.LTS -e --source winget
 
 ---
 
-## Step 2 — GitHub account and private repository (about 10 minutes, free)
+## Step 2 — GitHub account and private repository (about 10 minutes, free) — ✅ done 2026-11-30 (`codymaclaren4-byte/miseview`)
 
 1. Go to **https://github.com/signup**. Enter your email, create a strong password (save it in a password manager), choose a username (for example `miseview-cody`), and complete the email verification code.
 2. When asked about a plan, choose **Free**.
