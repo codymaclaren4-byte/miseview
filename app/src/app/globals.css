@@ -95,6 +95,11 @@ p { margin: 0; text-wrap: pretty; }
 .auth-card .h3 { margin-bottom: 8px; }
 .auth-sub { font-size: 15px; margin-bottom: 4px; }
 .auth-form { display: grid; gap: 18px; margin-top: 24px; }
+.oauth-form { margin-top: 24px; display: grid; gap: 8px; }
+.btn-google { --bg: #fff; --fg: var(--ink); --bd: var(--line-strong); gap: 10px; }
+.btn-google:hover { --bg: var(--mist); --bd: var(--slate-300); }
+.or-divider { display: flex; align-items: center; gap: 12px; color: var(--slate-600); font-size: 13.5px; margin: 20px 0 -8px; }
+.or-divider::before, .or-divider::after { content: ''; flex: 1; border-top: 1px solid var(--line-strong); }
 .auth-alt { margin-top: 24px; font-size: 14.5px; color: var(--slate-600); }
 .auth-legal { margin-top: 12px; }
 .auth-foot { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: center; padding: 20px 16px 28px; }
@@ -397,6 +402,8 @@ p { margin: 0; text-wrap: pretty; }
 .equip-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; margin-bottom: 14px; }
 .equip-card { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 16px; display: grid; gap: 8px; background: #fff; align-content: start; }
 .equip-card .h4 { margin: 0; }
+.pos-card { margin-bottom: 28px; }
+.equip-card > .link-btn { justify-self: start; }
 .oil-log { display: grid; gap: 6px; }
 .oil-btn .btn { min-height: 44px; }
 .oil-summary { margin: 0 0 12px; padding: 12px 16px; border-radius: var(--r-lg); background: var(--mist); display: grid; gap: 6px; }

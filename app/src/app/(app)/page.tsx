@@ -10,6 +10,7 @@ import { Decimal, parseAmount } from '@/core/decimal';
 import { ingredientPrices } from '@/core/display';
 import { formatDate, formatMoney, formatPct } from '@/core/format';
 import type { Dimension } from '@/core/units';
+import { autoSyncIfStale } from '@/lib/pos/auto';
 
 export const metadata: Metadata = { title: 'Overview' };
 
@@ -21,6 +22,7 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
   const isManager = ws.org.role === 'owner' || ws.org.role === 'manager';
   const canPurchase = ws.org.role !== 'employee';
   const supabase = await createClient();
+  await autoSyncIfStale(ws.org.id);
 
   if (!canPurchase) {
     return (

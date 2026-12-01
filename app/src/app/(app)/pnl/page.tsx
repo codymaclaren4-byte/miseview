@@ -11,6 +11,7 @@ import { RecalcButton } from './RecalcButton';
 import { InventoryCountForm, RemoveCount, type CountRow } from './InventoryCounts';
 import { countsForWeek, inventoryFoodCost } from '@/core/inventory';
 import { addDays } from '@/core/costing';
+import { autoSyncIfStale } from '@/lib/pos/auto';
 
 export const metadata: Metadata = { title: 'Weekly P&L' };
 
@@ -56,6 +57,7 @@ export default async function PnlPage({ searchParams }: { searchParams: Promise<
   if (ws.org.role !== 'owner' && ws.org.role !== 'manager') redirect('/');
   const sp = await searchParams;
   const supabase = await createClient();
+  await autoSyncIfStale(ws.org.id);
   const [{ data: org }, { data: locations }] = await Promise.all([
     supabase.from('organizations').select('week_starts_on, target_food_cost_pct, timezone').eq('id', ws.org.id).single(),
     supabase.from('locations').select('id, name, active').eq('org_id', ws.org.id).order('name'),

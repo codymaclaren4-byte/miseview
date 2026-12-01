@@ -459,6 +459,36 @@ export type Database = {
           },
         ]
       }
+      integration_requests: {
+        Row: {
+          created_at: string
+          org_id: string
+          provider: string
+          requested_by: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          org_id: string
+          provider: string
+          requested_by?: string | null
+        }
+        Update: {
+          created_at?: string
+          org_id?: string
+          provider?: string
+          requested_by?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "integration_requests_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       inventory_counts: {
         Row: {
           count_date: string
@@ -1260,6 +1290,146 @@ export type Database = {
           },
         ]
       }
+      pos_connections: {
+        Row: {
+          connected_by: string | null
+          created_at: string
+          id: string
+          last_error: string | null
+          last_sync_at: string | null
+          merchant_id: string
+          merchant_name: string | null
+          org_id: string
+          provider: string
+          status: string
+          sync_started_at: string | null
+          synced_through: string | null
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          connected_by?: string | null
+          created_at?: string
+          id?: string
+          last_error?: string | null
+          last_sync_at?: string | null
+          merchant_id: string
+          merchant_name?: string | null
+          org_id: string
+          provider: string
+          status?: string
+          sync_started_at?: string | null
+          synced_through?: string | null
+          updated_at?: string
+        }
+        Update: {
+          connected_by?: string | null
+          created_at?: string
+          id?: string
+          last_error?: string | null
+          last_sync_at?: string | null
+          merchant_id?: string
+          merchant_name?: string | null
+          org_id?: string
+          provider?: string
+          status?: string
+          sync_started_at?: string | null
+          synced_through?: string | null
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "pos_connections_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      pos_location_links: {
+        Row: {
+          connection_id: string
+          created_at: string
+          external_location_id: string
+          external_location_name: string | null
+          location_id: string
+          org_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          connection_id: string
+          created_at?: string
+          external_location_id: string
+          external_location_name?: string | null
+          location_id: string
+          org_id: string
+        }
+        Update: {
+          connection_id?: string
+          created_at?: string
+          external_location_id?: string
+          external_location_name?: string | null
+          location_id?: string
+          org_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "pos_location_links_connection_id_fkey"
+            columns: ["connection_id"]
+            isOneToOne: false
+            referencedRelation: "pos_connections"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "pos_location_links_location_id_fkey"
+            columns: ["location_id"]
+            isOneToOne: true
+            referencedRelation: "locations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "pos_location_links_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      pos_tokens: {
+        Row: {
+          access_token_enc: string
+          connection_id: string
+          expires_at: string | null
+          refresh_token_enc: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          access_token_enc: string
+          connection_id: string
+          expires_at?: string | null
+          refresh_token_enc: string
+          updated_at?: string
+        }
+        Update: {
+          access_token_enc?: string
+          connection_id?: string
+          expires_at?: string | null
+          refresh_token_enc?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "pos_tokens_connection_id_fkey"
+            columns: ["connection_id"]
+            isOneToOne: true
+            referencedRelation: "pos_connections"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       profiles: {
         Row: {
           created_at: string
@@ -1510,6 +1680,7 @@ export type Database = {
           period_end: string
           period_start: string
           row_count: number
+          source: string
         }
         ComputedFields: never
         Insert: {
@@ -1525,6 +1696,7 @@ export type Database = {
           period_end: string
           period_start: string
           row_count: number
+          source?: string
         }
         Update: {
           created_at?: string
@@ -1539,6 +1711,7 @@ export type Database = {
           period_end?: string
           period_start?: string
           row_count?: number
+          source?: string
         }
         Relationships: [
           {

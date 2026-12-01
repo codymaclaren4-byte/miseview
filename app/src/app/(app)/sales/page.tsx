@@ -8,6 +8,7 @@ import { formatDate, formatMoney, formatQty } from '@/core/format';
 import { Decimal, parseAmount } from '@/core/decimal';
 import { SalesImporter } from './SalesImporter';
 import { ItemMapper, DeleteImport, UnmarkItem } from './SalesControls';
+import { autoSyncIfStale } from '@/lib/pos/auto';
 
 export const metadata: Metadata = { title: 'Sales' };
 
@@ -16,14 +17,16 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
   if (ws.org.role !== 'owner' && ws.org.role !== 'manager') redirect('/');
   const sp = await searchParams;
   const supabase = await createClient();
+  await autoSyncIfStale(ws.org.id);
   const [{ data: imports }, { data: locations }, unmatched, menu, { data: org }] = await Promise.all([
-    supabase.from('sales_imports').select('id, file_name, period_start, period_end, row_count, net_sales, created_at, locations(name)').eq('org_id', ws.org.id).order('period_start', { ascending: false }).limit(200),
+    supabase.from('sales_imports').select('id, file_name, period_start, period_end, row_count, net_sales, created_at, locations(name)').eq('org_id', ws.org.id).eq('source', 'file').order('period_start', { ascending: false }).limit(200),
     supabase.from('locations').select('id, name').eq('org_id', ws.org.id).eq('active', true).order('name'),
     // Summed per POS item in the database, all pages (no 1,000-row cut-off).
     fetchAll((a, b) => supabase.rpc('sales_by_item', { p_org: ws.org.id, p_from: null as unknown as string, p_to: null as unknown as string, p_unmatched_only: true }).range(a, b)),
     fetchAll((a, b) => supabase.from('menu_items').select('id, name').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
     supabase.from('organizations').select('timezone').eq('id', ws.org.id).single(),
   ]);
+  const { data: pos } = await supabase.from('pos_connections').select('status, last_sync_at, synced_through, last_error').eq('org_id', ws.org.id).maybeSingle();
   // POS items already marked as bar drinks or not food sales aren't waiting to be matched.
   const marked = unmatched.filter((u) => u.sales_category === 'alcohol' || u.sales_category === 'not_sales');
   const groups = new Map<string, { key: string; name: string; qty: Decimal; net: Decimal }>();
@@ -41,10 +44,19 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
         <div>
           <p className="eyebrow">Sales</p>
           <h1 className="h3">Sales imports</h1>
-          <p className="muted small">Works with any POS that can export item sales as a CSV file. Sales feed the weekly P&amp;L.</p>
+          <p className="muted small">Connect Square, or upload an item sales export from any POS. Sales feed the weekly P&amp;L.</p>
         </div>
-        <Link className="btn btn-ghost" href="/pnl">Weekly P&amp;L</Link>
+        <div className="head-actions">
+          <Link className="btn btn-ghost" href="/sales/connect">{pos ? 'POS connection' : 'Connect your POS'}</Link>
+          <Link className="btn btn-ghost" href="/pnl">Weekly P&amp;L</Link>
+        </div>
       </header>
+      {pos && (
+        <p className={pos.status === 'active' && !pos.last_error ? 'notice ok' : 'notice'}>
+          {pos.status !== 'active' ? 'Square needs reconnecting, so new sales aren’t arriving. ' : pos.last_error ? `${pos.last_error} ` : `Square connected${pos.synced_through ? `: sales through ${formatDate(pos.synced_through)}` : ' (first sync pending)'}. `}
+          <Link className="inline-link" href="/sales/connect">Manage</Link>
+        </p>
+      )}
 
       <SalesImporter locations={locations ?? []} timeZone={org?.timezone ?? null} />
 
@@ -74,7 +86,7 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
       )}
 
       <section aria-labelledby="imp-h">
-        <h2 id="imp-h" className="h4">Imported files</h2>
+        <h2 id="imp-h" className="h4">Uploaded files</h2>
         {!imports?.length ? <p className="muted">No sales imported yet.</p> : (
           <div className="table-wrap">
             <table className="table compact">

@@ -164,7 +164,34 @@ commit f4ed743; part 2:
 - Tests: unit 170, DB 73/73 both modes, staging 16/16, build + lint pass. Browser (synthetic org): inventory
   $400 + $118.48 − $380 = $138.48 → 27.7%; marinade delete blocked ("Attached to ingredients: Chicken breast").
 
+## 2026-12-01 (late) — POS connections + Google sign-in
+- **Square connection** (migration 0015): owner/manager clicks *Connect Square* (Sales → Connect your POS), approves
+  read-only access at Square (OAuth code flow; scopes MERCHANT_PROFILE_READ, ORDERS_READ, ITEMS_READ), and MiseView
+  pulls item sales: first 8 weeks, then re-checks the last 3 days (Square offline orders arrive up to 72 h late).
+  Sync runs from *Sync now* and automatically (after the page is sent) when the dashboard, Sales or P&L page is opened
+  and the data is over 6 h old. Rows land in `sales_imports`/`sales_lines` (source `square`), one import per
+  location per day; unchanged days are left alone (no false "newer data" on frozen weeks); a day uploaded from a file
+  wins. Net sales = gross − discounts (tax/tips excluded); refunds subtracted on the refund day; gift-card lines are
+  auto-marked "not food sales". Square variations become "Burger (Double)" ("Regular" dropped).
+- Tokens: AES-256-GCM with `POS_TOKEN_KEY` in `pos_tokens` (RLS on, no policies, no grants to signed-in users).
+  Revoked/expired access → "Needs reconnecting". Disconnect revokes at Square and deletes tokens; imported sales stay.
+- **Other POS** (Toast, Clover, Lightspeed, SpotOn, Revel, TouchBistro, Heartland): listed honestly as *not connected
+  directly yet* with CSV export as the path; "I use this" records demand (`integration_requests`). Toast offers
+  self-serve read-only API credentials to restaurants (Toast Web → Integrations → Toast API access), but its Orders
+  API reference couldn't be read/verified, so it isn't built.
+- **Google sign-in**: "Continue with Google" / "Sign up with Google" (Supabase OAuth, PKCE via `/auth/callback`;
+  first-time Google users go to onboarding). Hidden until `NEXT_PUBLIC_GOOGLE_SIGN_IN=on`.
+- Tests: unit 177, DB 76/76 both modes (pos.test.mjs), staging 21/21 (pos.int.test.ts: fake Square on the real DB:
+  paging, matching, re-sync no-op, file wins, one sync at a time, revoked → reconnect). Browser: Connect button reaches
+  Square's sandbox authorize URL with the right scopes; cancel/forged returns handled; placeholder connection showed
+  location linking, *Sync now* → "Needs reconnecting", Disconnect; Google button reaches Supabase (provider not yet
+  enabled there).
+
 ## Next (in order) — to launch ~Dec 15
+- [ ] **Square developer app** (free): create it, put sandbox credentials in `.env.local`, add the redirect URL, test
+  with a Square sandbox seller; then production credentials in Netlify.
+- [ ] **Google sign-in**: Google Cloud OAuth client → Supabase (Authentication → Providers → Google), then
+  `NEXT_PUBLIC_GOOGLE_SIGN_IN=on`.
 - [ ] **Founder review** of the new tabs with real data (see morning report in chat).
 - [ ] Team invitations UI + invite emails (needs Postmark).
 - [ ] Postmark SMTP in Supabase (Supabase built-in email only reaches the founder's address, few/hour).
@@ -181,6 +208,8 @@ commit f4ed743; part 2:
 - Anything on Netlify (nothing deployed). Background processing after the response (`after()`) on serverless.
 - Sign-up email links on a phone (needs deployed URL + template change).
 - Real POS exports from Square/Toast/Clover (importer tested with synthetic CSVs shaped like typical exports).
+- Square connection against real Square (sandbox or live): only tested with a fake Square on the staging DB.
+- Google sign-in end to end (needs Google enabled in Supabase).
 - Recipe import on real handwritten recipe cards (tested on a synthetic PDF only).
 - Real store receipt photos (faded thermal paper, curled, long receipts in several photos); tested on a synthetic receipt PDF.
 - Multi-location P&L filter (built; tested only with one location).
@@ -200,7 +229,7 @@ commit f4ed743; part 2:
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0014` |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0015` |
 | Anthropic | Working | Key in `app/.env.local`; Opus 5.5; invoice ≈ 3 ¢/page, recipe ≈ 3.5 ¢/page, advisor ≈ 2–6 ¢/question |
 | Netlify | Existing site only | App not deployed |
 | Postmark | Not set up | Needed for invites + customer sign-ups |
@@ -209,9 +238,9 @@ commit f4ed743; part 2:
 ## Test results (latest run 2026-12-01, evening)
 | Suite | Command | Result |
 |---|---|---|
-| Unit: engine (decimal, units, invoice checks, costing, quantities, CSV), image prep | `cd app; npm test` | 170/170 pass |
-| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 73/73 pass (both) |
-| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 16/16 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
+| Unit: engine (decimal, units, invoice checks, costing, quantities, CSV, POS sync), image prep, token sealing | `cd app; npm test` | 177/177 pass |
+| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 76/76 pass (both) |
+| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 21/21 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
 | Live AI (synthetic invoice exact transcription; prompt injection ignored) | `RUN_LIVE_AI=1 …live-extraction` | 2/2 pass |
 | Public scanner (offline) | `cd site; npm test` | 13/13 pass |
 | Build / typecheck / lint | `cd app; npm run build; npm run typecheck; npm run lint` | pass |

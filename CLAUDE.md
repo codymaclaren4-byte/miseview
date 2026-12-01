@@ -26,6 +26,9 @@ Founder has limited coding experience: explain external setup step by step, neve
   adjust it on view (`core/inventory.ts`) and never rewrite frozen weeks.
 - Before deleting an ingredient/recipe, check `lib/costing/dependents.ts` (FK cascades would silently drop marinades,
   weekly usage and fryer oil). Recipe/menu amounts go through `normalizeAmount` (fractions allowed).
+- POS connections (`lib/pos/`): tokens only in `pos_tokens`, sealed with `POS_TOKEN_KEY` (`seal.ts`); never send them
+  to the browser or logs. Synced sales are `sales_imports.source = 'square'`, one per location per day; a file import
+  for the same day wins. Square shapes are pure-tested in `core/pos.ts`.
 - Server-side writes with the service role must first verify access with the user's client (RLS) or role checks.
   Any SQL function the server calls must be granted to `service_role` explicitly (no default grants).
 - `app/test/` — staging integration tests (`npm run test:staging`; live AI only with `RUN_LIVE_AI=1`).

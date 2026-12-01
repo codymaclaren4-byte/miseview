@@ -67,6 +67,21 @@ export async function signIn(_: FormState, fd: FormData): Promise<FormState> {
   redirect(safeNext(field(fd, 'next')));
 }
 
+/** Google sign-in (also creates the account on first use; Supabase links it to an existing account with the same email). */
+export async function signInWithGoogle(_: FormState, fd: FormData): Promise<FormState> {
+  if (!publicEnv.googleSignIn) return { error: 'Google sign-in isn’t available yet. Please use your email and password.' };
+  const supabase = await createClient();
+  const { data, error } = await supabase.auth.signInWithOAuth({
+    provider: 'google',
+    options: { redirectTo: callback(safeNext(field(fd, 'next'))), queryParams: { prompt: 'select_account' } },
+  });
+  if (error || !data?.url) {
+    console.error('google sign-in failed', error?.status, error?.code);
+    return { error: 'We couldn’t reach Google. Please try again, or use your email and password.' };
+  }
+  redirect(data.url);
+}
+
 export async function requestPasswordReset(_: FormState, fd: FormData): Promise<FormState> {
   const parsed = emailSchema.safeParse(field(fd, 'email'));
   const values = { email: field(fd, 'email') };
