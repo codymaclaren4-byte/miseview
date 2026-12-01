@@ -66,6 +66,11 @@ describe('unit cost', () => {
     expect(unitCost(l)).toEqual({ cost: d('4.89'), unit: 'lb' });
     expect(checkLine(l)).toEqual([]); // 11.38 x 4.89 = 55.6482 -> 55.65
   });
+  it('pack taken from the description ("BRIOCHE BUNS CASE OF 60", billed per case) -> $0.95/ea', () => {
+    const l = line({ quantity: d('4'), quantityUnit: null, unitPrice: d('57.0000'), lineTotal: d('228.00'), packSize: d('60'), packUnit: 'EA' });
+    expect(unitCost(l)).toEqual({ cost: d('0.95'), unit: 'ea' });
+    expect(checkLine(l)).toEqual([]);
+  });
   it('unknown pack -> no unit cost, flagged', () => {
     const l = line({ quantityUnit: 'CS', packSize: null, packUnit: null });
     expect(unitCost(l)).toBeNull();

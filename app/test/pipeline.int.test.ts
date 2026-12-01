@@ -29,6 +29,7 @@ const FAKE = {
 vi.mock('@/lib/invoices/extract', () => ({
   extractInvoice: vi.fn(async () => ({ invoice: FAKE, usage: { inputTokens: 3000, outputTokens: 900, costUsd: 0.03 }, model: 'mock' })),
   ExtractionError: class extends Error {},
+  NotConfiguredError: class extends Error {},
 }));
 
 let owner: { id: string; client: SupabaseClient };

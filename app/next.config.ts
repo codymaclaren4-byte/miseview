@@ -11,6 +11,8 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // The repo root has its own package-lock (Supabase CLI); the app is its own project.
+  turbopack: { root: __dirname },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];
   },

@@ -5,8 +5,9 @@ import { adminClient } from '@/lib/supabase/admin';
 import { parseAmount } from '@/core/decimal';
 import { dbNum } from '@/lib/supabase/numeric';
 import { checkInvoice, checkLine, type InvoiceFlag, type LineInput } from '@/core/invoice';
-import { extractInvoice, ExtractionError, type ExtractedInvoice } from './extract';
+import { extractInvoice, ExtractionError, NotConfiguredError, type ExtractedInvoice } from './extract';
 import { MAX_FILE_BYTES, MAX_FILES, MAX_PAGES, TYPE_BY_EXT, signatureMatches } from './files';
+import { prepareForReading } from './prepare';
 
 const BUCKET = 'invoices';
 const supplierKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().slice(0, 160);
@@ -98,13 +99,17 @@ export async function processInvoice(invoiceId: string) {
     for (const f of fileRows ?? []) {
       const { data: blob } = await db.storage.from(BUCKET).download(f.storage_path);
       if (!blob) return fail('We couldn’t read the uploaded files. Please upload them again.');
-      files.push({ contentType: f.content_type, data: Buffer.from(await blob.arrayBuffer()) });
+      files.push(await prepareForReading({ contentType: f.content_type, data: Buffer.from(await blob.arrayBuffer()) }));
     }
 
     let result;
     try {
       result = await extractInvoice(files);
     } catch (err) {
+      if (err instanceof NotConfiguredError) {
+        console.error('invoice extraction not configured', invoiceId, err.message);
+        return fail('Invoice reading isn’t switched on yet. Your file is saved. Press “Try reading again” once it is; nothing is wrong with your invoice.');
+      }
       const usage = err instanceof ExtractionError ? err.usage : undefined;
       if (usage) await recordUsage(orgId, invoiceId, claimed.page_count ?? 1, usage, null);
       console.error('invoice extraction failed', invoiceId, (err as Error)?.message);

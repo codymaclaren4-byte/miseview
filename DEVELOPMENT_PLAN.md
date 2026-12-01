@@ -80,6 +80,10 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
   rule) → decimal engine checks line math, subtotal/total, pack sizes, future dates, duplicate supplier+number →
   review screen (edit header/lines, flags recomputed, edits marked) → approval locks it.
   Calculation engine `app/src/core` (decimal.js): exact unit conversions, unit cost from pack size, invoice checks.
+- [x] 2026-12-01 Founder's first real invoice (bakery, torn + highlighted photo) "failed": cause was the missing API key,
+  not the photo; the message wrongly suggested a bad photo. Fixed: configuration errors now say reading isn't switched
+  on and the file is saved. Also: photos are auto-rotated (EXIF) and scaled to 1568 px before reading (sharp);
+  prompt now handles pack sizes written in descriptions ("CASE OF 60"), damaged/highlighted paper, marks next to numbers.
 - [ ] **Live AI extraction test** once `ANTHROPIC_API_KEY` is in `app/.env.local`
   (`RUN_LIVE_AI=1 npm run test:staging`), then a real-invoice photo test by the founder.
 - [ ] Processing runs via Next.js `after()`. Before deploying, confirm it completes on Netlify (or move it to a
