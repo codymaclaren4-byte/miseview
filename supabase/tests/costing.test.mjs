@@ -140,6 +140,24 @@ test('advisor log: readable only by its author (owner/manager)', async () => {
   await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.advisor_messages (org_id, user_id, role, content) values ($1, $2, 'assistant', 'forged')", [org, owner])), /permission denied/);
 });
 
+test('save_recipe: atomic; a bad line saves nothing; RLS applies', async () => {
+  const flour = (await newIngredient(owner, org, 'Flour 2')).id;
+  const header = { name: 'Atomic loaf', name_key: 'atomic loaf', yield_qty: '2', yield_unit: 'portion' };
+  const id = (await as(db, chef, (tx) => one(tx, 'select public.save_recipe($1, null, $2, $3) as id',
+    [org, header, JSON.stringify([{ ingredient_id: flour, quantity: '500', unit: 'g' }, { raw_text: 'pinch of salt' }])]))).id;
+  assert.equal((await one(db, 'select count(*)::int n from public.recipe_lines where recipe_id = $1', [id])).n, 2);
+  // Update with an invalid unit: whole save fails, old lines stay
+  await assert.rejects(as(db, chef, (tx) => tx.query('select public.save_recipe($1, $2, $3, $4)',
+    [org, id, header, JSON.stringify([{ ingredient_id: flour, quantity: '1', unit: 'bucket' }])])), /check constraint/);
+  assert.equal((await one(db, 'select count(*)::int n from public.recipe_lines where recipe_id = $1', [id])).n, 2);
+  // Exact decimals preserved
+  await as(db, chef, (tx) => tx.query('select public.save_recipe($1, $2, $3, $4)', [org, id, header, JSON.stringify([{ ingredient_id: flour, quantity: '0.3333', unit: 'cup' }])]));
+  assert.equal((await one(db, 'select quantity::text q from public.recipe_lines where recipe_id = $1', [id])).q, '0.3333');
+  // Outsider cannot overwrite it, and employees cannot create
+  await assert.rejects(as(db, outsider, (tx) => tx.query('select public.save_recipe($1, $2, $3, $4)', [org, id, header, '[]'])), /not found|row-level security/);
+  await assert.rejects(as(db, employee, (tx) => tx.query('select public.save_recipe($1, null, $2, $3)', [org, { ...header, name: 'E', name_key: 'e' }, '[]'])), /row-level security/);
+});
+
 test('week start setting: owners/managers only', async () => {
   await as(db, owner, (tx) => tx.query('update public.organizations set week_starts_on = 0 where id = $1', [org]));
   const r = await as(db, chef, (tx) => tx.query('update public.organizations set week_starts_on = 3 where id = $1', [org]));

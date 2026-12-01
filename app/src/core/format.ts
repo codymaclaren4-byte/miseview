@@ -13,6 +13,19 @@ export function formatMoney(value: unknown, currency: string | null = 'USD', pla
   return `${d.isNegative() && !d.isZero() ? '−' : ''}${sym}${group(i)}${f ? `.${f}` : ''}`;
 }
 
+/** Money with 4 decimals below $1 (unit costs like $0.0394), else 2. */
+export function formatUnitMoney(value: unknown, currency: string | null = 'USD'): string {
+  const d = value instanceof Decimal ? value : parseAmount(value as string);
+  if (!d) return '—';
+  return formatMoney(d, currency, d.abs().lessThan(1) ? 4 : 2);
+}
+
+/** Percentage with one decimal, e.g. 28.4%. */
+export function formatPct(value: unknown): string {
+  const d = value instanceof Decimal ? value : parseAmount(value as string);
+  return d ? `${d.toFixed(1, Decimal.ROUND_HALF_UP)}%` : '—';
+}
+
 /** Quantity without trailing zeros: "12.5000" -> "12.5". */
 export function formatQty(value: unknown): string {
   const d = value instanceof Decimal ? value : parseAmount(value as string);

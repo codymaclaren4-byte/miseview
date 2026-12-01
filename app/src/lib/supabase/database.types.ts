@@ -1441,6 +1441,10 @@ export type Database = {
         Returns: boolean
       }
       reopen_invoice: { Args: { p_invoice: string }; Returns: undefined }
+      save_recipe: {
+        Args: { p_header: Json; p_lines: Json; p_org: string; p_recipe: string }
+        Returns: string
+      }
       scanner_record_usage: {
         Args: {
           p_cost_usd: number

@@ -4,7 +4,9 @@ import { PDFDocument } from 'pdf-lib';
 import { adminClient } from '@/lib/supabase/admin';
 import { parseAmount } from '@/core/decimal';
 import { dbNum } from '@/lib/supabase/numeric';
-import { checkInvoice, checkLine, type InvoiceFlag, type LineInput } from '@/core/invoice';
+import { checkInvoice, checkLine, type InvoiceFlag } from '@/core/invoice';
+import { toLineInput } from './process-helpers';
+import { refreshInvoiceLinks } from '@/lib/ingredients/link';
 import { extractInvoice, ExtractionError, NotConfiguredError, type ExtractedInvoice } from './extract';
 import { MAX_FILE_BYTES, MAX_FILES, MAX_PAGES, TYPE_BY_EXT, signatureMatches } from './files';
 import { prepareForReading } from './prepare';
@@ -183,24 +185,7 @@ async function recordUsage(orgId: string, invoiceId: string, pages: number, u: {
   });
 }
 
-export function toLineInput(l: {
-  kind: string; quantity: unknown; unit_price: unknown; line_total: unknown; pack_count: unknown; pack_size: unknown;
-  pack_unit: string | null; quantity_unit: string | null; catch_weight: boolean; confidence: string;
-}): LineInput {
-  const pos = (v: unknown) => { const d = parseAmount(v); return d && d.greaterThan(0) ? d : null; };
-  return {
-    kind: (['product', 'fee', 'credit', 'tax', 'other'].includes(l.kind) ? l.kind : 'other') as LineInput['kind'],
-    quantity: parseAmount(l.quantity),
-    unitPrice: parseAmount(l.unit_price),
-    lineTotal: parseAmount(l.line_total),
-    packCount: pos(l.pack_count),
-    packSize: pos(l.pack_size),
-    packUnit: l.pack_unit,
-    quantityUnit: l.quantity_unit,
-    catchWeight: l.catch_weight,
-    confidence: (['high', 'medium', 'low'].includes(l.confidence) ? l.confidence : 'medium') as LineInput['confidence'],
-  };
-}
+export { toLineInput };
 
 async function saveExtraction(invoiceId: string, orgId: string, x: ExtractedInvoice, model: string, priorFlags: InvoiceFlag[]) {
   const db = adminClient();
@@ -264,6 +249,8 @@ async function saveExtraction(invoiceId: string, orgId: string, x: ExtractedInvo
     error: x.is_invoice ? null : clip(x.not_invoice_reason, 500),
   }).eq('id', invoiceId);
   if (upErr) throw new Error(`saving invoice failed: ${upErr.code}`);
+  // Items bought before link to their ingredients automatically (remembered matches).
+  await refreshInvoiceLinks(invoiceId);
 }
 
 /** Recompute line and invoice flags after a person edits values (keeps duplicate/not-invoice flags). */
@@ -281,4 +268,5 @@ export async function recheckInvoice(invoiceId: string) {
   const header = { subtotal: parseAmount(inv.subtotal), tax: parseAmount(inv.tax), total: parseAmount(inv.total), invoiceDate: inv.invoice_date };
   const flags = [...new Set([...keep, ...checkInvoice(header, inputs, new Date().toISOString().slice(0, 10))])];
   await db.from('invoices').update({ flags }).eq('id', invoiceId);
+  await refreshInvoiceLinks(invoiceId);
 }

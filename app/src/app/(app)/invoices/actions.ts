@@ -11,6 +11,7 @@ import { parseAmount } from '@/core/decimal';
 import { dbNum } from '@/lib/supabase/numeric';
 import { drainQueue, recheckInvoice, registerUploadedFiles } from '@/lib/invoices/process';
 import { CATEGORY_IDS } from '@/core/categories';
+import { refreshInvoiceLinks } from '@/lib/ingredients/link';
 
 type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
 const uuid = z.uuid();
@@ -204,6 +205,7 @@ export async function approveInvoice(invoiceId: string, acknowledgedWarnings: bo
   if (hasWarnings && !acknowledgedWarnings) return { ok: false, error: 'Please confirm you’ve checked the flagged items.' };
   const { error } = await supabase.rpc('approve_invoice', { p_invoice: invoiceId });
   if (error) return { ok: false, error: error.message.includes('waiting for review') ? 'Only invoices waiting for review can be approved.' : 'Could not approve this invoice.' };
+  await refreshInvoiceLinks(invoiceId);
   revalidatePath(`/invoices/${invoiceId}`);
   revalidatePath('/invoices');
   return { ok: true };
