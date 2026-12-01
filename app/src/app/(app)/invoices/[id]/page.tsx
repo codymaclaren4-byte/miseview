@@ -1,0 +1,157 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { requireWorkspace } from '@/lib/workspace';
+import { createClient } from '@/lib/supabase/server';
+import { formatDate, formatMoney, formatQty } from '@/core/format';
+import { unitCost, INVOICE_FLAG_TEXT, LINE_FLAG_TEXT, type InvoiceFlag, type LineFlag } from '@/core/invoice';
+import { toLineInput } from '@/lib/invoices/process';
+import { numStr } from '@/lib/supabase/numeric';
+import { StatusBadge } from '../status';
+import { StatusPoller } from './StatusPoller';
+import { HeaderForm } from './HeaderForm';
+import { LineRow, type LineView } from './LineRow';
+import { InvoiceActions } from './InvoiceActions';
+
+export const metadata: Metadata = { title: 'Invoice' };
+
+export default async function InvoicePage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  if (!/^[0-9a-f-]{36}$/.test(id)) notFound();
+  const ws = await requireWorkspace();
+  const supabase = await createClient();
+  const { data: inv } = await supabase.from('invoices')
+    .select('*, locations(name), duplicate:duplicate_of(id, supplier_name, invoice_number)')
+    .eq('id', id).maybeSingle();
+  if (!inv) notFound();
+
+  const [{ data: lines }, { data: files }] = await Promise.all([
+    supabase.from('invoice_lines').select('*').eq('invoice_id', id).order('position'),
+    supabase.from('invoice_files').select('storage_path, content_type, pages, position').eq('invoice_id', id).order('position'),
+  ]);
+  const { data: signed } = files?.length
+    ? await supabase.storage.from('invoices').createSignedUrls(files.map((f) => f.storage_path), 600)
+    : { data: [] };
+
+  const editable = inv.status === 'needs_review';
+  const working = inv.status === 'queued' || inv.status === 'processing';
+  const lineViews: LineView[] = (lines ?? []).map((l) => {
+    const uc = unitCost(toLineInput(l));
+    return {
+      id: l.id, kind: l.kind as LineView['kind'], description: l.description, item_code: l.item_code,
+      quantity: numStr(l.quantity), quantity_unit: l.quantity_unit, unit_price: numStr(l.unit_price), line_total: numStr(l.line_total),
+      pack_text: l.pack_text, pack_count: numStr(l.pack_count), pack_size: numStr(l.pack_size), pack_unit: l.pack_unit,
+      catch_weight: l.catch_weight, confidence: l.confidence, edited: l.edited,
+      flags: (l.flags as LineFlag[]).map((f) => LINE_FLAG_TEXT[f] ?? f),
+      unit_cost: uc ? `${formatMoney(uc.cost, inv.currency, uc.cost.abs().lessThan(1) ? 4 : 2)} / ${uc.unit}` : null,
+      display: {
+        quantity: formatQty(l.quantity), unit_price: formatMoney(l.unit_price, inv.currency, 2), line_total: formatMoney(l.line_total, inv.currency),
+      },
+    };
+  });
+  const flaggedLines = lineViews.filter((l) => l.flags.length).length;
+  const invoiceFlags = (inv.flags as InvoiceFlag[]);
+  const warningCount = invoiceFlags.length + flaggedLines;
+  const dup = inv.duplicate as { id: string; supplier_name: string | null; invoice_number: string | null } | null;
+
+  return (
+    <div className="page wide">
+      {working && <StatusPoller />}
+      <p className="crumbs"><Link href="/invoices" className="inline-link">Invoices</Link></p>
+      <header className="page-head row">
+        <div>
+          <p className="eyebrow">{inv.locations?.name ?? 'Invoice'}</p>
+          <h1 className="h3">{inv.supplier_name || 'Invoice'}{inv.invoice_number ? ` · #${inv.invoice_number}` : ''}</h1>
+          <p className="muted small">
+            Uploaded {formatDate(inv.created_at)} · {inv.page_count ?? 0} page{inv.page_count === 1 ? '' : 's'}
+            {inv.approved_at ? ` · Approved ${formatDate(inv.approved_at)}` : ''}
+          </p>
+        </div>
+        <StatusBadge status={inv.status} />
+      </header>
+
+      {working && (
+        <section className="empty-panel" aria-live="polite">
+          <h2 className="h4">Reading your invoice…</h2>
+          <p className="muted">This usually takes under a minute. You can leave this page; it will be waiting under Invoices.</p>
+        </section>
+      )}
+      {(inv.status === 'failed' || inv.status === 'rejected') && (
+        <section className="empty-panel bad">
+          <h2 className="h4">{inv.status === 'rejected' ? 'This doesn’t look like a supplier invoice' : 'We couldn’t read this invoice'}</h2>
+          <p className="muted">{inv.error || 'Please try again with a clearer photo or the original PDF.'}</p>
+        </section>
+      )}
+
+      {(editable || inv.status === 'approved') && (
+        <>
+          {invoiceFlags.length > 0 && (
+            <ul className="flag-list" aria-label="Things to check">
+              {invoiceFlags.map((f) => (
+                <li key={f}>
+                  {INVOICE_FLAG_TEXT[f] ?? f}
+                  {f === 'possible_duplicate' && dup ? <> (<Link className="inline-link" href={`/invoices/${dup.id}`}>see the other invoice</Link>)</> : null}
+                </li>
+              ))}
+            </ul>
+          )}
+          <HeaderForm
+            invoiceId={inv.id}
+            editable={editable}
+            values={{
+              supplier_name: inv.supplier_name ?? '', invoice_number: inv.invoice_number ?? '', invoice_date: inv.invoice_date ?? '',
+              subtotal: numStr(inv.subtotal) ?? '', tax: numStr(inv.tax) ?? '', total: numStr(inv.total) ?? '',
+            }}
+            display={{ invoice_date: formatDate(inv.invoice_date), subtotal: formatMoney(inv.subtotal, inv.currency), tax: formatMoney(inv.tax, inv.currency), total: formatMoney(inv.total, inv.currency) }}
+          />
+
+          <section aria-labelledby="lines-h" className="lines">
+            <div className="section-row">
+              <h2 id="lines-h" className="h4">Line items <span className="muted">({lineViews.length})</span></h2>
+              {flaggedLines > 0 && <span className="muted small">{flaggedLines} line{flaggedLines === 1 ? '' : 's'} to check</span>}
+            </div>
+            <div className="table-wrap">
+              <table className="table lines-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Item</th><th scope="col" className="num">Qty</th><th scope="col">Pack</th>
+                    <th scope="col" className="num">Price</th><th scope="col" className="num">Total</th><th scope="col" className="num">Unit cost</th><th scope="col"><span className="sr-only">Actions</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {lineViews.map((l) => <LineRow key={l.id} line={l} invoiceId={inv.id} editable={editable} />)}
+                </tbody>
+              </table>
+            </div>
+            <p className="fine">Unit cost is calculated by MiseView from the printed price and pack size, not by AI. Lines you change are marked “edited”.</p>
+          </section>
+        </>
+      )}
+
+      <InvoiceActions
+        invoiceId={inv.id}
+        status={inv.status}
+        warningCount={warningCount}
+        canDelete={ws.org.role === 'owner' || ws.org.role === 'manager'}
+      />
+
+      {signed && signed.length > 0 && (
+        <section aria-labelledby="files-h" className="files">
+          <h2 id="files-h" className="h4">Original {signed.length > 1 ? 'pages' : 'file'}</h2>
+          <div className="file-grid">
+            {signed.map((s, i) => s.signedUrl && (
+              files![i].content_type === 'application/pdf' ? (
+                <a key={i} className="file-tile pdf" href={s.signedUrl} target="_blank" rel="noopener noreferrer">PDF · {files![i].pages} page{files![i].pages === 1 ? '' : 's'} · Open</a>
+              ) : (
+                <a key={i} className="file-tile" href={s.signedUrl} target="_blank" rel="noopener noreferrer">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- short-lived signed URL from private storage */}
+                  <img src={s.signedUrl} alt={`Invoice page ${i + 1}`} loading="lazy" />
+                </a>
+              )
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  );
+}

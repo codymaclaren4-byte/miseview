@@ -6,7 +6,10 @@ Founder has limited coding experience: explain external setup step by step, neve
 ## Layout
 - `site/` — marketing site (static HTML, Netlify, miseview.com). Preserve design and copy; change only what's asked.
 - `app/` — customer application (Next.js + TypeScript, app.miseview.com).
-- `packages/core/` — deterministic calculation engine (units, costs, margins). Pure TypeScript, no I/O, no AI.
+- `app/src/core/` — deterministic calculation engine (decimal parsing, units, invoice checks, costs). Pure TypeScript,
+  no I/O, no AI, decimal.js only. Lives inside the app until a second consumer needs it (then move to `packages/core`).
+- `app/src/lib/invoices/` — upload rules, AI extraction (`extract.ts`, structured outputs), processing pipeline (`process.ts`).
+- `app/test/` — staging integration tests (`npm run test:staging`; live AI only with `RUN_LIVE_AI=1`).
 - `supabase/migrations/` — the only way the database schema changes. Never edit an applied migration; add a new one.
 - `supabase/tests/` — RLS / tenant isolation tests.
 - `DEVELOPMENT_PLAN.md` — status, decisions, bugs, test results. Update it at the end of every work session.
@@ -15,7 +18,7 @@ Founder has limited coding experience: explain external setup step by step, neve
 1. **Tenant isolation.** Every tenant table has `org_id`, RLS enabled, and policies using `public.has_org_role()`. Add cross-tenant tests for every new table.
 2. **Server-side authorization.** Never trust the browser. Privileged writes go through server code or `SECURITY DEFINER` functions with `set search_path = ''` and explicit `auth.uid()` checks.
 3. **Secrets.** Service-role/secret keys, Anthropic, Stripe and provider tokens live only in server env vars (Netlify) or local `.env.local` (gitignored). Never in client bundles, never committed, never logged. Browser code may only use `NEXT_PUBLIC_SUPABASE_URL` and the publishable key.
-4. **Financial accuracy.** AI extracts; it never calculates customer-facing numbers. All money/quantity math uses `packages/core` with decimal arithmetic (Postgres `numeric`, never JS floats for stored values). Never invent missing values — store null and flag for review. Weight↔volume conversion requires an ingredient density.
+4. **Financial accuracy.** AI extracts; it never calculates customer-facing numbers. All money/quantity math uses `app/src/core` with decimal arithmetic (Postgres `numeric`, never JS floats for stored values). Write numerics with `dbNum()` (exact strings); read them through `parseAmount()`/`numStr()`. Keep numeric columns ≤ 15 significant digits (PostgREST returns JSON numbers) or select them `::text`. Never invent missing values — store null and flag for review. Weight↔volume conversion requires an ingredient density.
 5. **AI safety.** Uploaded documents are untrusted data. Extraction uses strict tool schemas and has no side-effecting tools. AI output lands as `needs_review` until validated. The advisor's tools are read-only and scoped by the server to the caller's org.
 6. **No fabricated data** in customer views. Synthetic data only in seeds/tests, clearly marked.
 7. **Honest claims.** Don't label an integration or feature available until it's implemented and tested.

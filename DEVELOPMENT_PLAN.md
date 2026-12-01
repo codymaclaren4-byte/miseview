@@ -15,7 +15,7 @@ Target: **functional private beta by 2026-12-07**.
 |---|---|---|
 | 1 | Secure registration & authentication (verify email, reset password) | Built; login/logout/redirects tested in browser. Email links untested (need real inbox) |
 | 2 | Restaurant workspaces (orgs, locations, roles, invitations) | DB done + tested on staging; onboarding + team list built. Invite UI next |
-| 3 | Persistent AI invoice scanning & storage | Not started |
+| 3 | Persistent AI invoice scanning & storage | Built + tested on staging with mocked AI; **live AI run pending API key** |
 | 4 | AI recipe scanning & storage | Not started |
 | 5 | Automatic ingredient matching | Not started |
 | 6 | Automatic recipe & menu costing | Not started |
@@ -72,6 +72,18 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
   onboarding (create restaurant via RPC), app shell, Overview (no fabricated numbers), Team list.
   Security headers, open-redirect guard on `next`, POST-only logout, no keys in browser bundle (verified).
   Browser-tested on localhost against staging with a synthetic user (deleted after).
+- [x] 2026-12-01 Invoices (priority 3): migration `20261202000001_invoices.sql` (suppliers, invoices, invoice_files,
+  invoice_lines, ai_usage, private `invoices` storage bucket with path-scoped RLS, approve RPC, monthly allowance from
+  plan entitlements x active locations). Purchasing data visible to owner/manager/chef only.
+  Flow: browser uploads directly to private storage → server verifies files (signature, size, PDF page count, SHA-256
+  duplicate check) → background extraction with Claude (structured outputs; numbers as printed strings; prompt-injection
+  rule) → decimal engine checks line math, subtotal/total, pack sizes, future dates, duplicate supplier+number →
+  review screen (edit header/lines, flags recomputed, edits marked) → approval locks it.
+  Calculation engine `app/src/core` (decimal.js): exact unit conversions, unit cost from pack size, invoice checks.
+- [ ] **Live AI extraction test** once `ANTHROPIC_API_KEY` is in `app/.env.local`
+  (`RUN_LIVE_AI=1 npm run test:staging`), then a real-invoice photo test by the founder.
+- [ ] Processing runs via Next.js `after()`. Before deploying, confirm it completes on Netlify (or move it to a
+  Netlify background function + retry of stuck `queued`/`processing` invoices).
 - [ ] Team invitations UI + invite emails (needs Postmark; see below).
 - [ ] Postmark SMTP in Supabase. **Until then Supabase's built-in email only delivers to members of the
   Supabase organization (the founder's address) and a few per hour**, so other people can't sign up yet.
@@ -99,7 +111,7 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
 | Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations 1–3 applied |
 | Netlify | Existing | Need: base directory `site`, env vars for scanner; new site for app |
-| Anthropic | Existing via Netlify AI Gateway | Dedicated key + spend limit planned for the app |
+| Anthropic | Pending (founder creating key) | Key in `app/.env.local` as ANTHROPIC_API_KEY; monthly spend limit set in console. Model: claude-opus-5-5 (INVOICE_MODEL to change) |
 | Postmark | Pending (Dec 1–2) | Auth emails need custom SMTP before beta |
 | Stripe | Pending (Dec 6) | Test mode only |
 
@@ -109,6 +121,10 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
 | 2026-11-30 | Database (RLS, roles, invitations, scanner quotas) | `cd supabase/tests; npm test` | 27/27 pass |
 | 2026-11-30 | Public scanner (offline, mocked APIs) | `cd site; npm test` | 13/13 pass (after fixing blank-env bug) |
 | 2026-11-30 | Database, both grant styles | `npm run db:test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 29/29 pass |
+| 2026-12-01 | Database incl. invoices/storage RLS, both grant styles | `npm run db:test` | 39/39 pass |
+| 2026-12-01 | Calculation engine (decimal parsing, units, unit cost, invoice checks) | `cd app; npm test` | 35/35 pass |
+| 2026-12-01 | Invoice pipeline on staging, mocked AI (storage RLS, file checks, flags, edit/recheck, duplicate, approval lock) | `cd app; npm run test:staging` | 7/7 pass; live AI tests skipped (no key yet) |
+| 2026-12-01 | Invoice UI in browser (localhost → staging) | upload (drag-drop), failed-read screen, review with flags + unit costs, edit line, flags recomputed, acknowledge + approve, locked after approval | pass |
 | 2026-11-30 | App build, lint, typecheck | `cd app; npm run build; npm run lint` | pass |
 | 2026-11-30 | App manual browser test (localhost → staging) | signup validation, bad/good login, `next` redirect, onboarding, overview, team, mobile layout, logout, protected routes | pass |
 | 2026-11-30 | Staging Supabase smoke (real API, synthetic users, auto-cleanup) | `npm run db:smoke:staging` | 9/9 pass (after service_role grant fix) |

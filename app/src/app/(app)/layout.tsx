@@ -6,7 +6,7 @@ import { NavLink } from '@/components/NavLink';
 // Features appear here as links only once they are built and tested.
 const NAV: { href?: string; label: string }[] = [
   { href: '/', label: 'Overview' },
-  { label: 'Invoices' },
+  { href: '/invoices', label: 'Invoices' },
   { label: 'Recipes' },
   { label: 'Ingredients' },
   { label: 'Menu' },

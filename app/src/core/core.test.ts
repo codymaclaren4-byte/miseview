@@ -1,0 +1,113 @@
+import { describe, expect, it } from 'vitest';
+import { Decimal, parseAmount, toDb } from './decimal';
+import { convert, normalizeUnit } from './units';
+import { checkInvoice, checkLine, purchaseUnit, unitCost, type LineInput } from './invoice';
+
+const d = (s: string) => new Decimal(s);
+const line = (p: Partial<LineInput>): LineInput => ({
+  kind: 'product', quantity: d('1'), unitPrice: d('10'), lineTotal: d('10'),
+  packCount: null, packSize: null, packUnit: null, quantityUnit: 'ea', catchWeight: false, confidence: 'high', ...p,
+});
+
+describe('parseAmount', () => {
+  it.each([
+    ['12.50', '12.5'], ['1,234.56', '1234.56'], ['$7.10', '7.1'], ['-3.00', '-3'], ['(3.00)', '-3'],
+    ['3.00-', '-3'], ['4.25 CR', '-4.25'], ['.5', '0.5'], ['0', '0'], [42, '42'],
+  ])('parses %s', (input, out) => expect(parseAmount(input)!.toString()).toBe(out));
+
+  it.each([[''], ['abc'], ['1,23.4'], ['12.3.4'], ['1e5'], [null], [NaN], ['12 lb']] as [unknown][])(
+    'rejects %s', (input) => expect(parseAmount(input)).toBeNull());
+
+  it('never uses floating point: 0.1 + 0.2 is exactly 0.3', () => {
+    expect(parseAmount('0.1')!.plus(parseAmount('0.2')!).toString()).toBe('0.3');
+  });
+
+  it('rounds half up for storage', () => {
+    expect(toDb(d('2.345'), 2)).toBe('2.35');
+    expect(toDb(d('-2.345'), 2)).toBe('-2.35');
+    expect(toDb(null, 2)).toBeNull();
+  });
+});
+
+describe('units', () => {
+  it('normalizes printed units', () => {
+    expect(normalizeUnit('LBS')).toBe('lb');
+    expect(normalizeUnit('#')).toBe('lb');
+    expect(normalizeUnit('Gal.')).toBe('gal');
+    expect(normalizeUnit('FL OZ')).toBe('fl oz');
+    expect(normalizeUnit('CT')).toBe('ea');
+    expect(normalizeUnit('case')).toBeNull();
+    expect(normalizeUnit(null)).toBeNull();
+  });
+  it('converts exactly within a dimension', () => {
+    expect(convert(d('1'), 'lb', 'oz').toString()).toBe('16');
+    expect(convert(d('1'), 'gal', 'qt').toString()).toBe('4');
+    expect(convert(d('1'), 'kg', 'lb').toDecimalPlaces(6).toString()).toBe('2.204623');
+    expect(convert(d('3'), 'tsp', 'tbsp').toString()).toBe('1');
+    expect(convert(d('2'), 'dozen', 'ea').toString()).toBe('24');
+  });
+  it('refuses weight <-> volume without density', () => {
+    expect(() => convert(d('1'), 'lb', 'cup')).toThrow(/density/);
+  });
+});
+
+describe('unit cost', () => {
+  it('case of 4 x 1 gal at $52 -> $13/gal', () => {
+    const l = line({ quantityUnit: 'CS', unitPrice: d('52.00'), lineTotal: d('52.00'), packCount: d('4'), packSize: d('1'), packUnit: 'GAL' });
+    expect(purchaseUnit(l)).toEqual({ amount: d('4'), unit: 'gal' });
+    expect(unitCost(l)!.cost.toString()).toBe('13');
+  });
+  it('40 lb bag at $31.60 -> $0.79/lb', () => {
+    const l = line({ quantityUnit: 'BAG', unitPrice: d('31.60'), lineTotal: d('31.60'), packSize: d('40'), packUnit: 'LB' });
+    expect(unitCost(l)).toEqual({ cost: d('0.79'), unit: 'lb' });
+  });
+  it('catch weight billed per lb uses the printed price per lb', () => {
+    const l = line({ quantity: d('11.38'), quantityUnit: 'LB', unitPrice: d('4.89'), lineTotal: d('55.65'), catchWeight: true });
+    expect(unitCost(l)).toEqual({ cost: d('4.89'), unit: 'lb' });
+    expect(checkLine(l)).toEqual([]); // 11.38 x 4.89 = 55.6482 -> 55.65
+  });
+  it('unknown pack -> no unit cost, flagged', () => {
+    const l = line({ quantityUnit: 'CS', packSize: null, packUnit: null });
+    expect(unitCost(l)).toBeNull();
+    expect(checkLine(l)).toContain('unknown_pack');
+  });
+});
+
+describe('line checks', () => {
+  it('flags arithmetic that does not add up', () => {
+    expect(checkLine(line({ quantity: d('3'), unitPrice: d('10.00'), lineTotal: d('31.00') }))).toContain('math_mismatch');
+  });
+  it('accepts cent rounding', () => {
+    expect(checkLine(line({ quantity: d('3'), unitPrice: d('3.333'), lineTotal: d('10.00') }))).not.toContain('math_mismatch');
+  });
+  it('flags missing values instead of inventing them', () => {
+    const flags = checkLine(line({ quantity: null, unitPrice: null, lineTotal: null }));
+    expect(flags).toEqual(expect.arrayContaining(['missing_quantity', 'missing_price', 'missing_total']));
+  });
+  it('fees are not checked for pack size', () => {
+    expect(checkLine(line({ kind: 'fee', quantity: null, unitPrice: null, lineTotal: d('15'), quantityUnit: null }))).toEqual([]);
+  });
+});
+
+describe('invoice checks', () => {
+  const lines = [
+    line({ lineTotal: d('52.00'), unitPrice: d('52.00') }),
+    line({ lineTotal: d('31.60'), unitPrice: d('31.60') }),
+    line({ kind: 'credit', lineTotal: d('-5.00'), quantity: null, unitPrice: null }),
+    line({ kind: 'fee', lineTotal: d('12.00'), quantity: null, unitPrice: null }),
+  ];
+  it('consistent invoice has no flags (subtotal excludes fees)', () => {
+    expect(checkInvoice({ subtotal: d('78.60'), tax: d('0'), total: d('90.60'), invoiceDate: '2026-11-28' }, lines, '2026-12-01')).toEqual([]);
+  });
+  it('consistent invoice has no flags (subtotal includes fees, tax added)', () => {
+    expect(checkInvoice({ subtotal: d('90.60'), tax: d('7.25'), total: d('97.85'), invoiceDate: null }, lines, '2026-12-01')).toEqual([]);
+  });
+  it('flags subtotal and total mismatches', () => {
+    const f = checkInvoice({ subtotal: d('80.00'), tax: d('0'), total: d('99.00'), invoiceDate: null }, lines, '2026-12-01');
+    expect(f).toEqual(expect.arrayContaining(['subtotal_mismatch', 'total_mismatch']));
+  });
+  it('flags future dates, missing totals and empty invoices', () => {
+    expect(checkInvoice({ subtotal: null, tax: null, total: null, invoiceDate: '2027-01-05' }, [], '2026-12-01'))
+      .toEqual(expect.arrayContaining(['future_date', 'missing_total', 'no_lines']));
+  });
+});

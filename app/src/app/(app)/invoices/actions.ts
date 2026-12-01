@@ -1,0 +1,156 @@
+'use server';
+
+import { after } from 'next/server';
+import { revalidatePath } from 'next/cache';
+import { redirect } from 'next/navigation';
+import { z } from 'zod';
+import { createClient, getUserClaims } from '@/lib/supabase/server';
+import { adminClient } from '@/lib/supabase/admin';
+import { requireWorkspace } from '@/lib/workspace';
+import { parseAmount } from '@/core/decimal';
+import { dbNum } from '@/lib/supabase/numeric';
+import { processInvoice, recheckInvoice, registerUploadedFiles } from '@/lib/invoices/process';
+
+type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
+const uuid = z.uuid();
+
+/** Loads an invoice the signed-in user can access (row-level security decides). */
+async function visibleInvoice(id: string) {
+  if (!uuid.safeParse(id).success) return null;
+  const supabase = await createClient();
+  const { data } = await supabase.from('invoices').select('id, org_id, status, uploaded_by').eq('id', id).maybeSingle();
+  return data;
+}
+
+export async function startInvoice(locationId: string): Promise<Result<{ invoiceId: string; orgId: string }>> {
+  const ws = await requireWorkspace();
+  const user = await getUserClaims();
+  if (!user || !uuid.safeParse(locationId).success) return { ok: false, error: 'Choose a location.' };
+  const supabase = await createClient();
+  const { data, error } = await supabase.from('invoices')
+    .insert({ org_id: ws.org.id, location_id: locationId, uploaded_by: user.id, status: 'uploading' })
+    .select('id').single();
+  if (error || !data) {
+    return { ok: false, error: error?.code === '42501' ? 'You don’t have permission to upload invoices.' : 'Could not start the upload. Please try again.' };
+  }
+  return { ok: true, invoiceId: data.id, orgId: ws.org.id };
+}
+
+export async function submitInvoice(invoiceId: string): Promise<Result> {
+  const user = await getUserClaims();
+  const inv = await visibleInvoice(invoiceId);
+  if (!user || !inv || inv.uploaded_by !== user.id || inv.status !== 'uploading') {
+    return { ok: false, error: 'This upload can’t be submitted.' };
+  }
+  try {
+    await registerUploadedFiles(inv.id, inv.org_id);
+  } catch (err) {
+    await adminClient().from('invoices').update({ status: 'failed', error: (err as Error).message.slice(0, 500) }).eq('id', inv.id).eq('status', 'uploading');
+    return { ok: false, error: (err as Error).message };
+  }
+  after(() => processInvoice(inv.id));
+  revalidatePath('/invoices');
+  return { ok: true };
+}
+
+export async function retryInvoice(invoiceId: string): Promise<Result> {
+  const inv = await visibleInvoice(invoiceId);
+  if (!inv || inv.status !== 'failed') return { ok: false, error: 'Only failed invoices can be retried.' };
+  const { count } = await adminClient().from('invoice_files').select('id', { count: 'exact', head: true }).eq('invoice_id', inv.id);
+  if (!count) return { ok: false, error: 'The files for this invoice weren’t saved. Please upload it again.' };
+  const { data } = await adminClient().from('invoices').update({ status: 'queued', error: null })
+    .eq('id', inv.id).eq('status', 'failed').select('id');
+  if (!data?.length) return { ok: false, error: 'This invoice is already being processed.' };
+  after(() => processInvoice(inv.id));
+  revalidatePath(`/invoices/${inv.id}`);
+  return { ok: true };
+}
+
+const amountField = z.string().trim().max(20).transform((s, ctx) => {
+  if (s === '') return null;
+  const d = parseAmount(s);
+  if (!d) { ctx.addIssue({ code: 'custom', message: 'Enter a number, e.g. 12.50' }); return z.NEVER; }
+  return d;
+});
+const textField = (max: number) => z.string().trim().max(max).transform((s) => (s === '' ? null : s));
+
+const LineEdit = z.object({
+  kind: z.enum(['product', 'fee', 'credit', 'tax', 'other']),
+  description: z.string().trim().min(1, 'Enter a description.').max(300),
+  quantity: amountField, quantity_unit: textField(30), unit_price: amountField, line_total: amountField,
+  pack_count: amountField, pack_size: amountField, pack_unit: textField(12), catch_weight: z.boolean(),
+});
+export type LineEditInput = z.input<typeof LineEdit>;
+
+export async function updateLine(lineId: string, invoiceId: string, input: LineEditInput): Promise<Result> {
+  const parsed = LineEdit.safeParse(input);
+  if (!parsed.success) return { ok: false, error: parsed.error.issues[0]?.message ?? 'Check the values.' };
+  if (!uuid.safeParse(lineId).success) return { ok: false, error: 'Line not found.' };
+  const v = parsed.data;
+  for (const k of ['pack_count', 'pack_size'] as const) {
+    if (v[k] && !v[k].greaterThan(0)) return { ok: false, error: 'Pack numbers must be greater than zero.' };
+  }
+  const supabase = await createClient();
+  const { data, error } = await supabase.from('invoice_lines').update({
+    kind: v.kind, description: v.description, quantity: dbNum(v.quantity, 4), quantity_unit: v.quantity_unit,
+    unit_price: dbNum(v.unit_price, 4), line_total: dbNum(v.line_total, 2),
+    pack_count: dbNum(v.pack_count, 4), pack_size: dbNum(v.pack_size, 4), pack_unit: v.pack_unit, catch_weight: v.catch_weight,
+  }).eq('id', lineId).eq('invoice_id', invoiceId).select('id');
+  if (error || !data?.length) return { ok: false, error: 'This line can’t be edited (the invoice may already be approved).' };
+  await recheckInvoice(invoiceId);
+  revalidatePath(`/invoices/${invoiceId}`);
+  return { ok: true };
+}
+
+const HeaderEdit = z.object({
+  supplier_name: textField(160), invoice_number: textField(80),
+  invoice_date: z.string().trim().refine((s) => s === '' || /^\d{4}-\d{2}-\d{2}$/.test(s), 'Use a valid date.').transform((s) => (s === '' ? null : s)),
+  subtotal: amountField, tax: amountField, total: amountField,
+});
+export type HeaderEditInput = z.input<typeof HeaderEdit>;
+
+export async function updateHeader(invoiceId: string, input: HeaderEditInput): Promise<Result> {
+  const parsed = HeaderEdit.safeParse(input);
+  if (!parsed.success) return { ok: false, error: parsed.error.issues[0]?.message ?? 'Check the values.' };
+  const v = parsed.data;
+  const supabase = await createClient();
+  const { data, error } = await supabase.from('invoices').update({
+    supplier_name: v.supplier_name, invoice_number: v.invoice_number, invoice_date: v.invoice_date,
+    subtotal: dbNum(v.subtotal, 2), tax: dbNum(v.tax, 2), total: dbNum(v.total, 2),
+  }).eq('id', invoiceId).select('id');
+  if (error || !data?.length) return { ok: false, error: 'This invoice can’t be edited (it may already be approved).' };
+  await recheckInvoice(invoiceId);
+  revalidatePath(`/invoices/${invoiceId}`);
+  return { ok: true };
+}
+
+export async function approveInvoice(invoiceId: string, acknowledgedWarnings: boolean): Promise<Result> {
+  const inv = await visibleInvoice(invoiceId);
+  if (!inv) return { ok: false, error: 'Invoice not found.' };
+  const supabase = await createClient();
+  const [{ data: head }, { data: lineFlags }] = await Promise.all([
+    supabase.from('invoices').select('flags').eq('id', invoiceId).single(),
+    supabase.from('invoice_lines').select('flags').eq('invoice_id', invoiceId),
+  ]);
+  const hasWarnings = (head?.flags?.length ?? 0) > 0 || (lineFlags ?? []).some((l) => l.flags.length > 0);
+  if (hasWarnings && !acknowledgedWarnings) return { ok: false, error: 'Please confirm you’ve checked the flagged items.' };
+  const { error } = await supabase.rpc('approve_invoice', { p_invoice: invoiceId });
+  if (error) return { ok: false, error: error.message.includes('waiting for review') ? 'Only invoices waiting for review can be approved.' : 'Could not approve this invoice.' };
+  revalidatePath(`/invoices/${invoiceId}`);
+  revalidatePath('/invoices');
+  return { ok: true };
+}
+
+export async function deleteInvoice(invoiceId: string): Promise<Result> {
+  const ws = await requireWorkspace();
+  if (!['owner', 'manager'].includes(ws.org.role)) return { ok: false, error: 'Only owners and managers can delete invoices.' };
+  const inv = await visibleInvoice(invoiceId);
+  if (!inv) return { ok: false, error: 'Invoice not found.' };
+  const { data: files } = await adminClient().storage.from('invoices').list(`${inv.org_id}/${inv.id}`, { limit: 100 });
+  const supabase = await createClient();
+  const { data, error } = await supabase.from('invoices').delete().eq('id', inv.id).select('id');
+  if (error || !data?.length) return { ok: false, error: 'Could not delete this invoice.' };
+  if (files?.length) await adminClient().storage.from('invoices').remove(files.map((f) => `${inv.org_id}/${inv.id}/${f.name}`));
+  revalidatePath('/invoices');
+  redirect('/invoices?notice=deleted');
+}
