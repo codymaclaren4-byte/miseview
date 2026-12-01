@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
+import { fetchAllData } from '@/lib/supabase/paging';
 import { loadCosting, today } from '@/lib/costing/context';
 import { getWeek, recentWeeks } from '@/lib/pnl/freeze';
 import { addDays, costMenuItem, type RecipeCost } from '@/core/costing';
@@ -33,7 +34,7 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
   const monthAgo = addDays(today(), -30);
   const [{ data: org }, { count: invoiceCount }, { count: reviewCount }, { count: unmatched }, { count: recipeCount }, { count: menuCount },
     { count: salesCount }, costing, { data: changes }, { data: ings }] = await Promise.all([
-    supabase.from('organizations').select('week_starts_on, target_food_cost_pct').eq('id', ws.org.id).single(),
+    supabase.from('organizations').select('week_starts_on, target_food_cost_pct, timezone').eq('id', ws.org.id).single(),
     supabase.from('invoices').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).neq('status', 'uploading'),
     supabase.from('invoices').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('status', 'needs_review'),
     supabase.from('invoice_lines').select('id, invoices!inner(status)', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('kind', 'product').neq('category', 'equipment').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
@@ -42,12 +43,12 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
     isManager ? supabase.from('sales_imports').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id) : Promise.resolve({ count: 0 }),
     loadCosting(supabase, ws.org.id, today()),
     supabase.rpc('price_changes_since', { p_org: ws.org.id, p_since: monthAgo }),
-    supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id),
+    fetchAllData((a, b) => supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).order('id').range(a, b)),
   ]);
   const target = parseAmount(org?.target_food_cost_pct) ?? new Decimal(30);
 
   // Last finished week (owners/managers)
-  const lastWeek = isManager ? recentWeeks(2, org?.week_starts_on ?? 1)[1] : null;
+  const lastWeek = isManager ? recentWeeks(2, org?.week_starts_on ?? 1, org?.timezone)[1] : null;
   const week = lastWeek ? await getWeek(supabase, ws.org.id, lastWeek, null, ws.user.id) : null;
 
   // Menu items over target at today's prices

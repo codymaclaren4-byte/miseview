@@ -1,12 +1,14 @@
 import 'server-only';
 import { adminClient } from '@/lib/supabase/admin';
+import { fetchAllData } from '@/lib/supabase/paging';
 import { MAX_FILE_BYTES, TYPE_BY_EXT, signatureMatches } from '@/lib/invoices/files';
 import { countPdfPages } from '@/lib/invoices/process';
 import { prepareForReading } from '@/lib/invoices/prepare';
 import { ExtractionError, NotConfiguredError } from '@/lib/invoices/extract';
 import { keyOf } from '@/core/matching';
 import { parseQuantity } from '@/core/quantity';
-import { extractRecipes, type RecipeDoc } from './extract';
+import { extractRecipes, RECIPE_AI, type RecipeDoc } from './extract';
+import { reserveAi, settleAi } from '@/lib/ai/allowance';
 
 const BUCKET = 'imports';
 const MAX_CONCURRENT = 2;
@@ -40,9 +42,12 @@ export async function registerImportFile(importId: string, orgId: string) {
 
 export async function drainRecipeImports(orgId: string) {
   const db = adminClient();
-  const stale = new Date(Date.now() - 10 * 60_000).toISOString();
+  // Longer than the longest read (2 tries x 280 s); stuck imports give up after the maximum attempts.
+  const stale = new Date(Date.now() - 20 * 60_000).toISOString();
+  await db.from('recipe_imports').update({ status: 'failed', processing_started_at: null, error: 'Reading kept getting interrupted. Press “Try again”.' })
+    .eq('org_id', orgId).eq('status', 'processing').lt('processing_started_at', stale).gte('attempts', MAX_ATTEMPTS);
   await db.from('recipe_imports').update({ status: 'queued', processing_started_at: null })
-    .eq('org_id', orgId).eq('status', 'processing').lt('processing_started_at', stale);
+    .eq('org_id', orgId).eq('status', 'processing').lt('processing_started_at', stale).lt('attempts', MAX_ATTEMPTS);
   const now = new Date().toISOString();
   const { data: due } = await db.from('recipe_imports').select('id').eq('org_id', orgId).eq('status', 'queued')
     .or(`next_attempt_at.is.null,next_attempt_at.lte.${now}`).order('created_at').limit(30);
@@ -54,16 +59,17 @@ async function processImport(importId: string) {
   const { data: cur } = await db.from('recipe_imports').select('attempts').eq('id', importId).maybeSingle();
   if (!cur) return;
   const attempt = cur.attempts + 1;
+  const claimedAt = new Date().toISOString();
   const { data: imp } = await db.from('recipe_imports')
-    .update({ status: 'processing', attempts: attempt, processing_started_at: new Date().toISOString(), error: null, next_attempt_at: null })
+    .update({ status: 'processing', attempts: attempt, processing_started_at: claimedAt, error: null, next_attempt_at: null })
     .eq('id', importId).eq('status', 'queued').eq('attempts', cur.attempts).select('id, org_id, page_count, content_type, created_by').maybeSingle();
   if (!imp) return;
   const fail = (msg: string) => db.from('recipe_imports').update({ status: 'failed', error: msg.slice(0, 500), processing_started_at: null }).eq('id', importId);
 
   try {
-    const { data: allowance } = await db.rpc('ai_allowance', { p_org: imp.org_id, p_feature: 'recipe' }).single();
-    if (!allowance) return fail('We couldn’t check your allowance. Please try again.');
-    if (allowance.used + (imp.page_count ?? 1) > allowance.allowed) return fail(`You’ve reached this month’s limit of ${allowance.allowed} recipe pages.`);
+    // Reserve the pages before reading (atomic; parallel imports can't overshoot the monthly allowance).
+    const reservation = await reserveAi(imp.org_id, 'recipe', imp.page_count ?? 1);
+    if ('error' in reservation) return fail(reservation.error);
 
     const { data: objects } = await db.storage.from(BUCKET).list(`${imp.org_id}/${importId}`, { limit: 5 });
     const obj = (objects ?? []).find((o) => /^0\./.test(o.name));
@@ -75,10 +81,11 @@ async function processImport(importId: string) {
     try {
       result = await extractRecipes(file);
     } catch (err) {
-      if (err instanceof NotConfiguredError) return fail('Recipe reading isn’t switched on yet. Your file is saved; try again later.');
+      if (err instanceof NotConfiguredError) { await db.from('ai_usage').delete().eq('id', reservation.id); return fail('Recipe reading isn’t switched on yet. Your file is saved; try again later.'); }
       const usage = err instanceof ExtractionError ? err.usage : undefined;
-      if (usage) await recordUsage(imp.org_id, imp.page_count ?? 1, usage, null);
       const status = (err as { status?: number })?.status;
+      if (usage) await settleAi(reservation.id, { input_tokens: usage.inputTokens, output_tokens: usage.outputTokens }, RECIPE_AI.model, RECIPE_AI.inputUsdPerMTok, RECIPE_AI.outputUsdPerMTok);
+      else if (status === 429 || status === 529) await db.from('ai_usage').delete().eq('id', reservation.id); // refused before any work
       const transient = status === 429 || status === 529 || (typeof status === 'number' && status >= 500) || /timeout|ECONNRESET|fetch failed/i.test((err as Error)?.message ?? '');
       if (transient && attempt < MAX_ATTEMPTS) {
         const next = new Date(Date.now() + Math.min(600, 20 * 2 ** (attempt - 1)) * 1000).toISOString();
@@ -87,7 +94,10 @@ async function processImport(importId: string) {
       }
       return fail(err instanceof ExtractionError ? err.message : 'We couldn’t read this file. Try a clearer photo or the original PDF.');
     }
-    await recordUsage(imp.org_id, imp.page_count ?? 1, result.usage, result.model);
+    await settleAi(reservation.id, { input_tokens: result.usage.inputTokens, output_tokens: result.usage.outputTokens }, result.model, RECIPE_AI.inputUsdPerMTok, RECIPE_AI.outputUsdPerMTok);
+    // Save only if this read still owns the import (a stuck read may have been restarted meanwhile).
+    const { data: still } = await db.from('recipe_imports').select('status, processing_started_at').eq('id', importId).maybeSingle();
+    if (!still || still.status !== 'processing' || !still.processing_started_at || Date.parse(still.processing_started_at) !== Date.parse(claimedAt)) return;
     if (!result.doc.is_recipe_document || !result.doc.recipes.length) return fail('No recipes were found in this file.');
     const count = await saveDrafts(imp.org_id, importId, imp.created_by, result.doc);
     if (count === 0) return fail('Recipes were found but couldn’t be saved. Please try again or contact support.');
@@ -101,20 +111,19 @@ async function processImport(importId: string) {
   }
 }
 
-async function recordUsage(orgId: string, pages: number, u: { inputTokens: number; outputTokens: number; costUsd: number }, model: string | null) {
-  await adminClient().from('ai_usage').insert({ org_id: orgId, feature: 'recipe', pages, input_tokens: u.inputTokens, output_tokens: u.outputTokens, cost_usd: Number(u.costUsd.toFixed(6)), model });
-}
+
 
 /** Saves each recipe as a draft. Ingredient lines link only to an existing ingredient with the same name. */
 async function saveDrafts(orgId: string, importId: string, createdBy: string | null, doc: RecipeDoc) {
   const db = adminClient();
   const [{ data: ings }, { data: existing }] = await Promise.all([
-    db.from('ingredients').select('id, name_key').eq('org_id', orgId),
-    db.from('recipes').select('id, name_key').eq('org_id', orgId),
+    fetchAllData((a, b) => db.from('ingredients').select('id, name_key').eq('org_id', orgId).order('id').range(a, b)),
+    fetchAllData((a, b) => db.from('recipes').select('id, name_key, is_prep, is_plate').eq('org_id', orgId).order('id').range(a, b)),
   ]);
   const ingByKey = new Map((ings ?? []).map((i) => [i.name_key, i.id]));
   const taken = new Set((existing ?? []).map((r) => r.name_key));
-  const nameToId = new Map<string, string>();
+  // Sub-recipe lines link to prep recipes in this file, or ones the restaurant already has ("Burger sauce").
+  const nameToId = new Map<string, string>((existing ?? []).filter((r) => r.is_prep && !r.is_plate).map((r) => [r.name_key, r.id]));
   let saved = 0;
 
   // Prep recipes first so dishes can link to them.

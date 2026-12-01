@@ -8,6 +8,7 @@ import { computeFryerOil, OIL_TYPES, type FryerIn, type OilResult, type OilType 
 import { purchaseUnit } from '@/core/invoice';
 import { convert, dimensionOf, normalizeUnit } from '@/core/units';
 import { toLineInput } from '@/lib/invoices/process-helpers';
+import { fetchAll } from '@/lib/supabase/paging';
 
 export const OIL_WINDOW_DAYS = 56; // 8 weeks: smooths bulk oil buying
 
@@ -45,7 +46,7 @@ export async function loadFryerOil(
 ): Promise<FryerOil> {
   const out: FryerOil = { perOrder: new Map(), friedItems: new Set(), groups: [], unlinkedFryers: [] };
   const [{ data: fryers }, { data: items }] = await Promise.all([
-    supabase.from('equipment').select('id, name, capacity_qty, capacity_unit, oil_ingredient_id, oil_type, oil_density, tracking, change_every_days, created_at')
+    supabase.from('equipment').select('id, name, location_id, capacity_qty, capacity_unit, oil_ingredient_id, oil_type, oil_density, tracking, change_every_days, created_at')
       .eq('org_id', orgId).eq('kind', 'fryer').eq('active', true),
     supabase.from('equipment_menu_items').select('equipment_id, menu_item_id, fried_qty, fried_unit').eq('org_id', orgId),
   ]);
@@ -69,28 +70,30 @@ export async function loadFryerOil(
     const windowDays = Math.max(0, Math.round((Date.parse(`${asOf}T00:00:00Z`) - Date.parse(`${start}T00:00:00Z`)) / 86_400_000) + 1);
 
     const groupItems = items.filter((i) => group.some((f) => f.id === i.equipment_id));
-    const menuIds = [...new Set(groupItems.map((i) => i.menu_item_id))];
-    const [{ data: changes }, { data: lines }, { data: used }, { data: weekly }, sales] = await Promise.all([
+    const menuIds = new Set(groupItems.map((i) => i.menu_item_id));
+    // Oil is bought and used where the fryers are: count sales and oil purchases at those locations only.
+    const locs = [...new Set(group.map((f) => f.location_id))];
+    const [{ data: changes }, lines, { data: used }, { data: weekly }, ...salesByLoc] = await Promise.all([
       supabase.from('oil_changes').select('equipment_id').in('equipment_id', group.map((f) => f.id))
         .gte('changed_at', `${start}T00:00:00Z`).lte('changed_at', `${asOf}T23:59:59.999Z`),
-      supabase.from('invoice_lines').select('kind, quantity, unit_price, line_total, pack_count, pack_size, pack_unit, quantity_unit, catch_weight, confidence, invoices!inner(status, invoice_date)')
-        .eq('ingredient_id', oilId).eq('kind', 'product').eq('invoices.status', 'approved').gte('invoices.invoice_date', start).lte('invoices.invoice_date', asOf),
+      fetchAll((a, b) => supabase.from('invoice_lines').select('id, kind, quantity, unit_price, line_total, pack_count, pack_size, pack_unit, quantity_unit, catch_weight, confidence, invoices!inner(status, invoice_date, location_id)')
+        .eq('ingredient_id', oilId).eq('kind', 'product').eq('invoices.status', 'approved').gte('invoices.invoice_date', start).lte('invoices.invoice_date', asOf)
+        .in('invoices.location_id', locs).order('id').range(a, b)),
       supabase.from('recipe_lines').select('id').eq('ingredient_id', oilId).limit(1),
       supabase.from('ongoing_usage').select('id').eq('ingredient_id', oilId).eq('active', true).limit(1),
-      menuIds.length
-        ? adminClient().from('sales_lines').select('menu_item_id, quantity').eq('org_id', orgId).in('menu_item_id', menuIds).gte('sale_date', start).lte('sale_date', asOf).limit(50000)
-        : Promise.resolve({ data: [] as { menu_item_id: string | null; quantity: number }[] }),
+      // Sales are summed in the database (server client: chefs see oil per order, not the sales themselves).
+      ...locs.map((loc) => fetchAll((a, b) => adminClient().rpc('sales_by_item', { p_org: orgId, p_from: start, p_to: asOf, p_location: loc }).range(a, b))),
     ]);
 
     const changeCount = new Map<string, number>();
     for (const c of changes ?? []) changeCount.set(c.equipment_id, (changeCount.get(c.equipment_id) ?? 0) + 1);
     const soldQty = new Map<string, D>();
-    for (const s of sales.data ?? []) {
-      if (!s.menu_item_id) continue;
+    for (const s of salesByLoc.flat()) {
+      if (!s.menu_item_id || !menuIds.has(s.menu_item_id)) continue;
       soldQty.set(s.menu_item_id, (soldQty.get(s.menu_item_id) ?? new Decimal(0)).plus(parseAmount(s.quantity) ?? 0));
     }
     let boughtG = new Decimal(0);
-    for (const l of lines ?? []) {
+    for (const l of lines) {
       const input = toLineInput(l);
       const pu = purchaseUnit(input);
       if (!pu || !input.quantity) continue;

@@ -44,11 +44,11 @@ export default async function PnlPage({ searchParams }: { searchParams: Promise<
   const sp = await searchParams;
   const supabase = await createClient();
   const [{ data: org }, { data: locations }] = await Promise.all([
-    supabase.from('organizations').select('week_starts_on, target_food_cost_pct').eq('id', ws.org.id).single(),
+    supabase.from('organizations').select('week_starts_on, target_food_cost_pct, timezone').eq('id', ws.org.id).single(),
     supabase.from('locations').select('id, name').eq('org_id', ws.org.id).order('name'),
   ]);
   const target = parseAmount(org?.target_food_cost_pct) ?? new Decimal(30);
-  const weeks = recentWeeks(12, org?.week_starts_on ?? 1);
+  const weeks = recentWeeks(12, org?.week_starts_on ?? 1, org?.timezone);
   const locationId = locations && locations.length > 1 && sp.location && locations.some((l) => l.id === sp.location) ? sp.location : null;
   const selected = sp.week && weeks.includes(sp.week) ? sp.week : weeks[0];
   const userId = ws.user.id;

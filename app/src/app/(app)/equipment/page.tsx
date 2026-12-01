@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
+import { fetchAll } from '@/lib/supabase/paging';
 import { loadCosting, today } from '@/lib/costing/context';
 import { costMenuItem, toIngredientBase, type RecipeCost } from '@/core/costing';
 import { Decimal, parseAmount, type Decimal as D } from '@/core/decimal';
@@ -33,11 +34,11 @@ export default async function EquipmentPage() {
   // Kitchen roles: costs, fried items, forms.
   const kitchen = canEdit ? await (async () => {
     const [{ data: fried }, { data: menu }, { data: ings }, { data: usage }, { data: plates }, costing] = await Promise.all([
-      supabase.from('equipment_menu_items').select('equipment_id, menu_item_id, fried_qty, fried_unit').eq('org_id', ws.org.id),
-      supabase.from('menu_items').select('id, name, recipe_id').eq('org_id', ws.org.id).order('name'),
-      supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).eq('archived', false).order('name'),
-      supabase.from('ongoing_usage').select('id, equipment_id, ingredient_id, quantity, unit').eq('org_id', ws.org.id).not('equipment_id', 'is', null),
-      supabase.from('recipe_lines').select('recipe_id, ingredient_id, quantity, unit, recipes!recipe_lines_recipe_id_fkey!inner(is_plate)').eq('org_id', ws.org.id).eq('recipes.is_plate', true),
+      fetchAll((a, b) => supabase.from('equipment_menu_items').select('equipment_id, menu_item_id, fried_qty, fried_unit').eq('org_id', ws.org.id).order('id').range(a, b)).then((data) => ({ data })),
+      fetchAll((a, b) => supabase.from('menu_items').select('id, name, recipe_id').eq('org_id', ws.org.id).order('name').order('id').range(a, b)).then((data) => ({ data })),
+      fetchAll((a, b) => supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).eq('archived', false).order('name').order('id').range(a, b)).then((data) => ({ data })),
+      fetchAll((a, b) => supabase.from('ongoing_usage').select('id, equipment_id, ingredient_id, quantity, unit').eq('org_id', ws.org.id).not('equipment_id', 'is', null).order('id').range(a, b)).then((data) => ({ data })),
+      fetchAll((a, b) => supabase.from('recipe_lines').select('id, recipe_id, ingredient_id, quantity, unit, recipes!recipe_lines_recipe_id_fkey!inner(is_plate)').eq('org_id', ws.org.id).eq('recipes.is_plate', true).order('id').range(a, b)).then((data) => ({ data })),
       loadCosting(supabase, ws.org.id, today()),
     ]);
     // Suggested amount fried per order: the heaviest weighed part of the item (e.g. 5 oz chicken on the sandwich).

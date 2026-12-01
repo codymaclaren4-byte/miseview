@@ -5,6 +5,7 @@ import { revalidatePath } from 'next/cache';
 import { z } from 'zod';
 import { createClient, getUserClaims } from '@/lib/supabase/server';
 import { adminClient } from '@/lib/supabase/admin';
+import { fetchAllData } from '@/lib/supabase/paging';
 import { requireWorkspace } from '@/lib/workspace';
 import { Decimal } from '@/core/decimal';
 import { extractSales, itemKeyOf, parseCsv, parseSaleDate, type Mapping } from '@/core/csv';
@@ -74,7 +75,7 @@ export async function importSales(input: ImportInput): Promise<Result<{ importId
   const keys = [...new Set([...agg.values()].map((a) => a.key))];
   const [{ data: aliases }, { data: menu }] = await Promise.all([
     supabase.from('menu_item_aliases').select('alias_key, menu_item_id').eq('org_id', ws.org.id).in('alias_key', keys),
-    supabase.from('menu_items').select('id, name_key').eq('org_id', ws.org.id),
+    fetchAllData((a, b) => supabase.from('menu_items').select('id, name_key').eq('org_id', ws.org.id).order('id').range(a, b)),
   ]);
   const byAlias = new Map((aliases ?? []).map((a) => [a.alias_key, a.menu_item_id]));
   const byName = new Map((menu ?? []).map((m) => [m.name_key, m.id]));

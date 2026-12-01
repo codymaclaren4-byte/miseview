@@ -7,13 +7,38 @@ import { dbNum } from '@/lib/supabase/numeric';
 import { checkInvoice, checkLine, countPackFromName, type InvoiceFlag } from '@/core/invoice';
 import { toLineInput } from './process-helpers';
 import { refreshInvoiceLinks } from '@/lib/ingredients/link';
-import { extractInvoice, ExtractionError, NotConfiguredError, type ExtractedInvoice } from './extract';
+import { AI_CONFIG, extractInvoice, ExtractionError, NotConfiguredError, type ExtractedInvoice } from './extract';
+import { reserveAi, settleAi } from '@/lib/ai/allowance';
 import { MAX_FILE_BYTES, MAX_FILES, MAX_PAGES, TYPE_BY_EXT, signatureMatches } from './files';
 import { prepareForReading } from './prepare';
 import { CATEGORY_IDS } from '@/core/categories';
 
 const BUCKET = 'invoices';
-const supplierKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().slice(0, 160);
+/** Supplier name key: case, punctuation and legal endings ignored ("SYSCO BOSTON, LLC" = "Sysco Boston"). */
+export const supplierKey = (name: string) => name.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g, '')
+  .replace(/[^\p{L}\p{N}]+/gu, ' ').replace(/\b(llc|l l c|inc|incorporated|co|corp|corporation|company|ltd|limited|lp|llp|the)\b/g, ' ')
+  .replace(/\s+/g, ' ').trim().slice(0, 160);
+
+/** Finds the organization's supplier by name key, or creates it (the first spelling seen is kept). */
+export async function resolveSupplier(orgId: string, name: string | null): Promise<string | null> {
+  const key = name ? supplierKey(name) : '';
+  if (!name || !key) return null;
+  const db = adminClient();
+  const { data: found } = await db.from('suppliers').select('id').eq('org_id', orgId).eq('name_key', key).maybeSingle();
+  if (found) return found.id;
+  await db.from('suppliers').upsert({ org_id: orgId, name, name_key: key }, { onConflict: 'org_id,name_key', ignoreDuplicates: true });
+  const { data: again } = await db.from('suppliers').select('id').eq('org_id', orgId).eq('name_key', key).maybeSingle();
+  return again?.id ?? null;
+}
+
+/** Another invoice from the same supplier with the same number (not failed/rejected). */
+async function findDuplicateNumber(orgId: string, invoiceId: string, supplierId: string | null, invoiceNumber: string | null) {
+  if (!supplierId || !invoiceNumber) return null;
+  const { data: same } = await adminClient().from('invoices').select('id')
+    .eq('org_id', orgId).eq('supplier_id', supplierId).eq('invoice_number', invoiceNumber)
+    .neq('id', invoiceId).not('status', 'in', '(failed,rejected,uploading)').limit(1);
+  return same?.[0]?.id ?? null;
+}
 const isoDate = (s: string | null) => (s && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(`${s}T00:00:00Z`)) ? s : null);
 const clip = (s: string | null | undefined, n: number) => (typeof s === 'string' && s.trim() ? s.trim().slice(0, n) : null);
 
@@ -59,10 +84,12 @@ export async function registerUploadedFiles(invoiceId: string, orgId: string) {
     });
   }
   if (pages > MAX_PAGES) throw new Error(`An invoice can have at most ${MAX_PAGES} pages.`);
+  if (rows.reduce((n, r) => n + r.bytes, 0) > MAX_TOTAL_BYTES) throw new Error('These files are too large together (over 24 MB). Upload fewer pages at a time, or smaller photos.');
 
   // Same file already uploaded for another invoice in this organization?
-  const { data: dupes } = await db.from('invoice_files').select('invoice_id')
-    .eq('org_id', orgId).in('sha256', rows.map((r) => r.sha256)).neq('invoice_id', invoiceId).limit(1);
+  const { data: dupes } = await db.from('invoice_files').select('invoice_id, invoices!inner(status)')
+    .eq('org_id', orgId).in('sha256', rows.map((r) => r.sha256)).neq('invoice_id', invoiceId)
+    .in('invoices.status', ['queued', 'processing', 'needs_review', 'approved']).limit(1);
 
   const { error: insErr } = await db.from('invoice_files').insert(rows);
   if (insErr) throw new Error('Could not save the uploaded files.');
@@ -81,7 +108,8 @@ export async function registerUploadedFiles(invoiceId: string, orgId: string) {
 // with a growing delay instead of failing. The queue is "kicked" after uploads and
 // while someone is watching the invoices pages, so no separate scheduler is needed.
 // ---------------------------------------------------------------------------
-export const QUEUE = { maxConcurrent: 3, maxAttempts: 6, staleProcessingMinutes: 10, baseDelaySeconds: 20 };
+export const QUEUE = { maxConcurrent: 3, maxAttempts: 6, staleProcessingMinutes: 20, baseDelaySeconds: 20 };
+export const MAX_TOTAL_BYTES = 24 * 1024 * 1024;
 
 let running = 0;
 const waiters: (() => void)[] = [];
@@ -101,8 +129,11 @@ export const retryDelaySeconds = (attempt: number) => Math.min(600, QUEUE.baseDe
 export async function drainQueue(orgId: string, limit = 50) {
   const db = adminClient();
   const staleBefore = new Date(Date.now() - QUEUE.staleProcessingMinutes * 60_000).toISOString();
+  // Stuck reads: give up after the maximum attempts, otherwise put back in the queue.
+  await db.from('invoices').update({ status: 'failed', processing_started_at: null, error: 'Reading kept getting interrupted. Press “Try reading again”.' })
+    .eq('org_id', orgId).eq('status', 'processing').lt('processing_started_at', staleBefore).gte('attempts', QUEUE.maxAttempts);
   await db.from('invoices').update({ status: 'queued', processing_started_at: null })
-    .eq('org_id', orgId).eq('status', 'processing').lt('processing_started_at', staleBefore);
+    .eq('org_id', orgId).eq('status', 'processing').lt('processing_started_at', staleBefore).lt('attempts', QUEUE.maxAttempts);
   const now = new Date().toISOString();
   const { data: due } = await db.from('invoices').select('id')
     .eq('org_id', orgId).eq('status', 'queued')
@@ -120,10 +151,12 @@ export async function processInvoice(invoiceId: string) {
   const { data: current } = await db.from('invoices').select('attempts, next_attempt_at').eq('id', invoiceId).maybeSingle();
   if (!current || (current.next_attempt_at && new Date(current.next_attempt_at) > new Date())) return;
   const attempt = current.attempts + 1;
+  if (attempt > 20) return; // database limit; the stale path marks it failed
+  const claimedAt = new Date().toISOString();
   const { data: claimed } = await db.from('invoices')
-    .update({ status: 'processing', error: null, attempts: attempt, processing_started_at: new Date().toISOString(), next_attempt_at: null })
+    .update({ status: 'processing', error: null, attempts: attempt, processing_started_at: claimedAt, next_attempt_at: null })
     .eq('id', invoiceId).eq('status', 'queued').eq('attempts', current.attempts)
-    .select('id, org_id, page_count, flags, duplicate_of').maybeSingle();
+    .select('id, org_id, page_count, flags, duplicate_of, user_confirmed').maybeSingle();
   if (!claimed) return;
   const orgId = claimed.org_id;
 
@@ -137,11 +170,8 @@ export async function processInvoice(invoiceId: string) {
   };
 
   try {
-    const { data: allowance, error: aErr } = await db.rpc('ai_allowance', { p_org: orgId, p_feature: 'invoice' }).single();
-    if (aErr || !allowance) return fail('We couldn’t check your scanning allowance. Please try again.');
-    if (allowance.used + (claimed.page_count ?? 1) > allowance.allowed) {
-      return fail(`You’ve reached this month’s limit of ${allowance.allowed} invoice pages. Contact support if you need more.`);
-    }
+    const reservation = await reserveAi(orgId, 'invoice', claimed.page_count ?? 1, invoiceId);
+    if ('error' in reservation) return fail(reservation.error);
 
     const { data: fileRows } = await db.from('invoice_files').select('storage_path, content_type').eq('invoice_id', invoiceId).order('position');
     const files = [];
@@ -153,42 +183,47 @@ export async function processInvoice(invoiceId: string) {
 
     let result;
     try {
-      result = await extractInvoice(files);
+      result = await extractInvoice(files, { userConfirmed: claimed.user_confirmed });
     } catch (err) {
       if (err instanceof NotConfiguredError) {
+        await db.from('ai_usage').delete().eq('id', reservation.id);
         console.error('invoice extraction not configured', invoiceId, err.message);
         return fail('Invoice reading isn’t switched on yet. Your file is saved. Press “Try reading again” once it is; nothing is wrong with your invoice.');
       }
       const usage = err instanceof ExtractionError ? err.usage : undefined;
-      if (usage) await recordUsage(orgId, invoiceId, claimed.page_count ?? 1, usage, null);
-      console.error('invoice extraction failed', invoiceId, (err as Error)?.message);
       const status = (err as { status?: number })?.status;
+      if (usage) await settleAi(reservation.id, { input_tokens: usage.inputTokens, output_tokens: usage.outputTokens }, AI_CONFIG.model, AI_CONFIG.inputUsdPerMTok, AI_CONFIG.outputUsdPerMTok);
+      // Refused before any work (rate limit / overloaded): those pages weren't used.
+      else if (status === 429 || status === 529) await db.from('ai_usage').delete().eq('id', reservation.id);
+      console.error('invoice extraction failed', invoiceId, (err as Error)?.message);
       const transient = status === 429 || status === 529 || (typeof status === 'number' && status >= 500)
         || /timeout|ECONNRESET|fetch failed|network/i.test((err as Error)?.message ?? '');
+      if (status === 413) return fail('This upload is too large for the reader. Upload fewer pages at a time, or smaller photos.');
       if (transient) return requeueOrFail('The reading service was busy for too long. Press “Try reading again” in a few minutes.');
       return fail(err instanceof ExtractionError
         ? `${err.message} Please check the file and try again.`
         : 'Try again, or upload a clearer, well-lit photo or the original PDF. If it keeps happening, contact support.');
     }
-    await recordUsage(orgId, invoiceId, claimed.page_count ?? 1, result.usage, result.model);
-    await saveExtraction(invoiceId, orgId, result.invoice, result.model, claimed.flags as InvoiceFlag[]);
+    await settleAi(reservation.id, { input_tokens: result.usage.inputTokens, output_tokens: result.usage.outputTokens }, result.model, AI_CONFIG.inputUsdPerMTok, AI_CONFIG.outputUsdPerMTok);
+    // Only save if this read still owns the invoice (a stuck read may have been restarted meanwhile).
+    const { data: still } = await db.from('invoices').select('status, processing_started_at').eq('id', invoiceId).maybeSingle();
+    if (!still || still.status !== 'processing' || !still.processing_started_at || Date.parse(still.processing_started_at) !== Date.parse(claimedAt)) {
+      console.error('invoice read finished after losing its claim; result discarded', invoiceId);
+      return;
+    }
+    await saveExtraction(invoiceId, orgId, result.invoice, result.model, claimed.flags as InvoiceFlag[], claimed.user_confirmed);
   } catch (err) {
     console.error('invoice processing error', invoiceId, (err as Error)?.message);
     await fail('Something went wrong while reading this invoice. Please try again.');
   }
 }
 
-async function recordUsage(orgId: string, invoiceId: string, pages: number, u: { inputTokens: number; outputTokens: number; costUsd: number }, model: string | null) {
-  await adminClient().from('ai_usage').insert({
-    org_id: orgId, feature: 'invoice', pages, invoice_id: invoiceId,
-    input_tokens: u.inputTokens, output_tokens: u.outputTokens, cost_usd: Number(u.costUsd.toFixed(6)), model,
-  });
-}
 
 export { toLineInput };
 
-async function saveExtraction(invoiceId: string, orgId: string, x: ExtractedInvoice, model: string, priorFlags: InvoiceFlag[]) {
+async function saveExtraction(invoiceId: string, orgId: string, x: ExtractedInvoice, model: string, priorFlags: InvoiceFlag[], userConfirmed = false) {
   const db = adminClient();
+  const isInvoice = x.is_invoice || userConfirmed;
   const lines = x.lines.slice(0, 500).map((l, i) => {
     let input = toLineInput(l);
     let packText = l.pack_text;
@@ -220,25 +255,15 @@ async function saveExtraction(invoiceId: string, orgId: string, x: ExtractedInvo
   };
   const today = new Date().toISOString().slice(0, 10);
   const flags = new Set<InvoiceFlag>([...priorFlags.filter((f) => f === 'possible_duplicate'), ...checkInvoice(header, lines.map((l) => l.input), today)]);
-  if (!x.is_invoice) flags.add('not_an_invoice');
+  if (!isInvoice) flags.add('not_an_invoice');
+  if (x.lines.length > 500) flags.add('too_many_lines');
 
   // Supplier (created on first sight; reviewers can correct the name).
-  let supplierId: string | null = null;
   const supplierName = clip(x.supplier_name, 160);
-  if (supplierName && supplierKey(supplierName)) {
-    const { data: sup } = await db.from('suppliers')
-      .upsert({ org_id: orgId, name: supplierName, name_key: supplierKey(supplierName) }, { onConflict: 'org_id,name_key', ignoreDuplicates: false })
-      .select('id').single();
-    supplierId = sup?.id ?? null;
-  }
+  const supplierId = await resolveSupplier(orgId, supplierName);
   const invoiceNumber = clip(x.invoice_number, 80);
-  let duplicateOf: string | null = null;
-  if (supplierId && invoiceNumber) {
-    const { data: same } = await db.from('invoices').select('id')
-      .eq('org_id', orgId).eq('supplier_id', supplierId).eq('invoice_number', invoiceNumber)
-      .neq('id', invoiceId).not('status', 'in', '(failed,rejected)').limit(1);
-    if (same?.length) { flags.add('possible_duplicate'); duplicateOf = same[0].id; }
-  }
+  const duplicateOf = await findDuplicateNumber(orgId, invoiceId, supplierId, invoiceNumber);
+  if (duplicateOf) flags.add('possible_duplicate');
 
   await db.from('invoice_lines').delete().eq('invoice_id', invoiceId);
   if (lines.length) {
@@ -247,13 +272,13 @@ async function saveExtraction(invoiceId: string, orgId: string, x: ExtractedInvo
   }
   const currency = x.currency && /^[A-Z]{3}$/.test(x.currency.trim().toUpperCase()) ? x.currency.trim().toUpperCase() : null;
   const { error: upErr } = await db.from('invoices').update({
-    status: x.is_invoice ? 'needs_review' : 'rejected',
+    status: isInvoice ? 'needs_review' : 'rejected',
     supplier_id: supplierId, supplier_name: supplierName, invoice_number: invoiceNumber,
     invoice_date: header.invoiceDate, due_date: isoDate(x.due_date), currency,
     subtotal: dbNum(header.subtotal, 2), tax: dbNum(header.tax, 2), total: dbNum(header.total, 2),
     flags: [...flags], ...(duplicateOf ? { duplicate_of: duplicateOf } : {}),
     extraction: x as unknown as never, model,
-    error: x.is_invoice ? null : clip(x.not_invoice_reason, 500),
+    error: isInvoice ? null : clip(x.not_invoice_reason, 500),
   }).eq('id', invoiceId);
   if (upErr) throw new Error(`saving invoice failed: ${upErr.code}`);
   // Items bought before link to their ingredients automatically (remembered matches).
@@ -263,17 +288,25 @@ async function saveExtraction(invoiceId: string, orgId: string, x: ExtractedInvo
 /** Recompute line and invoice flags after a person edits values (keeps duplicate/not-invoice flags). */
 export async function recheckInvoice(invoiceId: string) {
   const db = adminClient();
-  const { data: inv } = await db.from('invoices').select('subtotal, tax, total, invoice_date, flags, status').eq('id', invoiceId).single();
+  const { data: inv } = await db.from('invoices').select('org_id, supplier_id, invoice_number, duplicate_of, subtotal, tax, total, invoice_date, flags, status').eq('id', invoiceId).single();
   if (!inv || inv.status !== 'needs_review') return;
+  // Duplicate: same supplier + number now, or the same file as an invoice that still exists.
+  const byNumber = await findDuplicateNumber(inv.org_id, invoiceId, inv.supplier_id, inv.invoice_number);
+  let dupOf: string | null = byNumber;
+  if (!dupOf && inv.duplicate_of) {
+    const { data: other } = await db.from('invoices').select('id, status').eq('id', inv.duplicate_of).maybeSingle();
+    if (other && !['failed', 'rejected', 'uploading'].includes(other.status)) dupOf = other.id;
+  }
   const { data: lines } = await db.from('invoice_lines').select('*').eq('invoice_id', invoiceId).order('position');
   const inputs = (lines ?? []).map((l) => toLineInput(l));
   for (const [i, l] of (lines ?? []).entries()) {
     const f = checkLine(inputs[i]);
     if (f.join() !== (l.flags ?? []).join()) await db.from('invoice_lines').update({ flags: f, edited: l.edited }).eq('id', l.id);
   }
-  const keep = (inv.flags as InvoiceFlag[]).filter((f) => f === 'possible_duplicate' || f === 'not_an_invoice');
+  const keep: InvoiceFlag[] = (inv.flags as InvoiceFlag[]).filter((f) => f === 'not_an_invoice' || f === 'too_many_lines');
+  if (dupOf) keep.push('possible_duplicate');
   const header = { subtotal: parseAmount(inv.subtotal), tax: parseAmount(inv.tax), total: parseAmount(inv.total), invoiceDate: inv.invoice_date };
   const flags = [...new Set([...keep, ...checkInvoice(header, inputs, new Date().toISOString().slice(0, 10))])];
-  await db.from('invoices').update({ flags }).eq('id', invoiceId);
+  await db.from('invoices').update({ flags, duplicate_of: dupOf }).eq('id', invoiceId);
   await refreshInvoiceLinks(invoiceId);
 }

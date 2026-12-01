@@ -25,7 +25,9 @@ export type LineFlag =
   | 'missing_price'
   | 'unknown_pack'       // can't work out how many usable units are in what was bought
   | 'low_confidence'
-  | 'negative_product';  // a product line with a negative amount (probably a credit)
+  | 'negative_product'   // a product line with a negative amount (probably a credit)
+  | 'zero_price'         // no charge: never used as an ingredient price
+  | 'broken_case';       // billed by the each out of a multi-pack case: priced as one inner unit
 
 export type InvoiceFlag =
   | 'subtotal_mismatch'  // lines don't add up to the printed subtotal
@@ -35,7 +37,8 @@ export type InvoiceFlag =
   | 'future_date'
   | 'missing_date'       // needed to place the invoice in the right month; never guessed
   | 'possible_duplicate'
-  | 'not_an_invoice';
+  | 'not_an_invoice'
+  | 'too_many_lines';    // more lines than one read can store: check the original for missing lines
 
 // A line total may differ from qty x price by rounding to the cent; allow one cent
 // (or half a cent per unit for large quantities priced to fractions of a cent).
@@ -54,26 +57,38 @@ export function checkLine(l: LineInput): LineFlag[] {
       if (expected.minus(l.lineTotal).abs().greaterThan(lineTolerance(l.quantity))) flags.push('math_mismatch');
     }
     if (l.lineTotal && l.lineTotal.isNegative()) flags.push('negative_product');
+    if (l.unitPrice && l.unitPrice.isZero()) flags.push('zero_price');
     if (purchaseUnit(l) === null) flags.push('unknown_pack');
+    else if (isBrokenCase(l)) flags.push('broken_case');
   }
   if (l.confidence === 'low') flags.push('low_confidence');
   return flags;
 }
 
+type PackFields = Pick<LineInput, 'catchWeight' | 'quantityUnit' | 'packCount' | 'packSize' | 'packUnit'>;
+
+/** Billed "each" from a case of several (e.g. 3 EA of "4/1 GAL"): one inner unit was bought per EA. */
+function isBrokenCase(l: PackFields): boolean {
+  return !l.catchWeight && normalizeUnit(l.quantityUnit) === 'ea' && !!l.packCount && l.packCount.greaterThan(1)
+    && !!normalizeUnit(l.packUnit) && !!l.packSize && l.packSize.greaterThan(0);
+}
+
 /**
  * What one billed unit contains, in a measurable unit.
- * - Catch weight (billed per lb/kg): the billed unit itself, e.g. 1 lb.
- * - Billed per measurable unit (qty unit "LB", "EA"): 1 of that unit.
- * - Billed per case/bag: pack_count x pack_size pack_unit, e.g. 4 x 1 gal = 4 gal.
+ * - Catch weight, or billed per a measure (qty unit LB, KG, GAL, QT, DZ…): 1 of that unit. The price is per that
+ *   unit, so the case size printed on the line (e.g. "4/10#") doesn't change it.
+ * - Billed per each from a multi-pack case ("3 EA" of "4/1 GAL"): one inner unit, 1 gal (flagged for a check).
+ * - Billed per case/bag/box (or "EA" of a single pack like "50 LB" or "12CT"): pack_count x pack_size pack_unit.
  */
-export function purchaseUnit(l: Pick<LineInput, 'catchWeight' | 'quantityUnit' | 'packCount' | 'packSize' | 'packUnit'>):
-  { amount: D; unit: UnitCode } | null {
+export function purchaseUnit(l: PackFields): { amount: D; unit: UnitCode } | null {
   const qtyUnit = normalizeUnit(l.quantityUnit);
   if (l.catchWeight) {
     return qtyUnit ? { amount: new Decimal(1), unit: qtyUnit } : null;
   }
+  if (qtyUnit && qtyUnit !== 'ea') return { amount: new Decimal(1), unit: qtyUnit };
   const packUnit = normalizeUnit(l.packUnit);
   if (packUnit && l.packSize && l.packSize.greaterThan(0)) {
+    if (isBrokenCase(l)) return { amount: l.packSize, unit: packUnit };
     const count = l.packCount && l.packCount.greaterThan(0) ? l.packCount : new Decimal(1);
     return { amount: count.times(l.packSize), unit: packUnit };
   }
@@ -155,6 +170,8 @@ export const LINE_FLAG_TEXT: Record<LineFlag, string> = {
   unknown_pack: 'Pack size unclear, so unit cost can’t be calculated',
   low_confidence: 'Hard to read; please check',
   negative_product: 'Negative amount on a product line',
+  zero_price: 'No charge ($0): not used as this item’s price',
+  broken_case: 'Billed by the each from a multi-pack case: priced as one inner unit. Check the price is for one',
 };
 
 export const INVOICE_FLAG_TEXT: Record<InvoiceFlag, string> = {
@@ -166,4 +183,5 @@ export const INVOICE_FLAG_TEXT: Record<InvoiceFlag, string> = {
   missing_date: 'No invoice date found. Add it so this invoice counts in the right month',
   possible_duplicate: 'This may be a duplicate of an invoice you already uploaded',
   not_an_invoice: 'This doesn’t look like a supplier invoice',
+  too_many_lines: 'This invoice has more than 500 lines; only the first 500 were saved. Check the original for the rest',
 };

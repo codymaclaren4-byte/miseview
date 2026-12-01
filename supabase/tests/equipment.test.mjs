@@ -65,6 +65,35 @@ test('oil changes can only be logged on fryers', async () => {
   await as(db, chef, (tx) => tx.query("insert into public.ongoing_usage (org_id, ingredient_id, quantity, unit, equipment_id) values ($1, $2, 2, 'lb', $3)", [org, butter, griddle]));
 });
 
+test('inventory counts: managers only; one count per location per day; no cross-org', async () => {
+  await as(db, owner, (tx) => tx.query("insert into public.inventory_counts (org_id, location_id, count_date, food_value) values ($1, $2, '2026-11-29', 4210.55)", [org, loc]));
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.inventory_counts (org_id, location_id, count_date, food_value) values ($1, $2, '2026-11-29', 1)", [org, loc])), /duplicate key/);
+  await assert.rejects(as(db, chef, (tx) => tx.query("insert into public.inventory_counts (org_id, location_id, count_date, food_value) values ($1, $2, '2026-11-22', 1)", [org, loc])), /row-level security/);
+  assert.equal((await as(db, employee, (tx) => one(tx, 'select count(*)::int n from public.inventory_counts where org_id = $1', [org]))).n, 0);
+  assert.equal((await as(db, outsider, (tx) => one(tx, 'select count(*)::int n from public.inventory_counts where org_id = $1', [org]))).n, 0);
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.inventory_counts (org_id, location_id, count_date, food_value) values ($1, $2, '2026-11-22', 1)", [org, otherLoc])), /row-level security/);
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.inventory_counts (org_id, location_id, count_date, food_value) values ($1, $2, '2026-11-15', -5)", [org, loc])), /check constraint/);
+});
+
+test('weight of one piece must be positive', async () => {
+  await as(db, chef, (tx) => tx.query("update public.ingredients set each_weight_g = 226.8 where id = $1", [oil]));
+  await assert.rejects(as(db, chef, (tx) => tx.query('update public.ingredients set each_weight_g = 0 where id = $1', [oil])), /check constraint/);
+});
+
+test('remembered matches and invoice locations cannot point into another organization; audit log survives', async () => {
+  const theirIng = (await as(db, outsider, (tx) => one(tx, "insert into public.ingredients (org_id, name, name_key, dimension) values ($1, 'Their flour', 'their flour', 'mass') returning id", [other]))).id;
+  await assert.rejects(as(db, chef, (tx) => tx.query("insert into public.supplier_items (org_id, item_key, ingredient_id) values ($1, 'x|y', $2)", [org, theirIng])), /row-level security/);
+  await as(db, chef, (tx) => tx.query("insert into public.supplier_items (org_id, item_key, ingredient_id) values ($1, 'x|y', $2)", [org, oil]));
+  const inv = (await one(db, "insert into public.invoices (org_id, location_id, uploaded_by, status) values ($1, $2, $3, 'needs_review') returning id", [org, loc, owner])).id;
+  await assert.rejects(as(db, chef, (tx) => tx.query('update public.invoices set location_id = $2 where id = $1', [inv, otherLoc])), /row-level security/);
+  // Deleting an organization keeps its audit rows.
+  const tmp = (await as(db, outsider, (tx) => one(tx, "select public.create_organization('Temp', 'Main') as id"))).id;
+  const n = (await one(db, 'select count(*)::int n from public.audit_log where org_id = $1', [tmp])).n;
+  assert.ok(n > 0);
+  await as(db, outsider, (tx) => tx.query('delete from public.organizations where id = $1', [tmp]));
+  assert.ok((await one(db, 'select count(*)::int n from public.audit_log where org_id = $1', [tmp])).n >= n);
+});
+
 test('no cross-org links', async () => {
   const theirOil = (await as(db, outsider, (tx) => one(tx, "insert into public.ingredients (org_id, name, name_key, dimension) values ($1, 'Their oil', 'their oil', 'volume') returning id", [other]))).id;
   await assert.rejects(newFryer(chef, org, otherLoc), /row-level security/);

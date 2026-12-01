@@ -18,9 +18,10 @@ export function InvoiceActions({ invoiceId, status, warningCount, canDelete, can
 
   const showApprove = status === 'needs_review';
   const showRetry = status === 'failed';
+  const showConfirm = status === 'rejected';
   const showDelete = canDelete && status !== 'queued' && status !== 'processing';
   const showReopen = canReopen && status === 'approved';
-  if (!showApprove && !showRetry && !showDelete && !showReopen) return null;
+  if (!showApprove && !showRetry && !showDelete && !showReopen && !showConfirm) return null;
 
   return (
     <section className="action-bar" aria-label="Invoice actions">
@@ -48,6 +49,7 @@ export function InvoiceActions({ invoiceId, status, warningCount, canDelete, can
           <p className="fine">Owners and managers can reopen approved invoices. Every change is recorded.</p>
         </div>
       )}
+      {showConfirm && <button type="button" className="btn" disabled={pending} onClick={() => run(() => retryInvoice(invoiceId, { confirmedInvoice: true }))}>This is an invoice: read it anyway</button>}
       {showRetry && <button type="button" className="btn" disabled={pending} onClick={() => run(() => retryInvoice(invoiceId))}>Try reading again</button>}
       {showDelete && (
         <button type="button" className="btn btn-ghost danger" disabled={pending}

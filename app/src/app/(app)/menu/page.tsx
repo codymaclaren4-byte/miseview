@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
+import { fetchAll } from '@/lib/supabase/paging';
 import { loadCosting, today } from '@/lib/costing/context';
 import { costMenuItem, ISSUE_TEXT, type RecipeCost, type YieldUnit } from '@/core/costing';
 import { Decimal, parseAmount } from '@/core/decimal';
@@ -24,17 +25,17 @@ export default async function MenuPage() {
   const ws = await requireWorkspace();
   if (ws.org.role === 'employee') redirect('/');
   const supabase = await createClient();
-  const [{ data: items }, { data: org }, { data: recipes }, { data: ings }, costing] = await Promise.all([
-    supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit, category, active').eq('org_id', ws.org.id).order('name'),
+  // Paged: the API returns at most 1,000 rows per request, and an incomplete parts list must never be edited and saved.
+  const [items, { data: org }, recipes, ings, plateLines, costing] = await Promise.all([
+    fetchAll((a, b) => supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit, category, active').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
     supabase.from('organizations').select('target_food_cost_pct').eq('id', ws.org.id).single(),
-    supabase.from('recipes').select('id, name, yield_unit, is_prep, is_plate').eq('org_id', ws.org.id).order('name'),
-    supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).eq('archived', false).order('name'),
+    fetchAll((a, b) => supabase.from('recipes').select('id, name, yield_unit, is_prep, is_plate').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
+    fetchAll((a, b) => supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).eq('archived', false).order('name').order('id').range(a, b)),
+    fetchAll((a, b) => supabase.from('recipe_lines').select('id, recipe_id, position, ingredient_id, sub_recipe_id, quantity, unit, note, recipes!recipe_lines_recipe_id_fkey!inner(is_plate)')
+      .eq('org_id', ws.org.id).eq('recipes.is_plate', true).order('recipe_id').order('position').order('id').range(a, b)),
     loadCosting(supabase, ws.org.id, today()),
   ]);
   const plateIds = (recipes ?? []).filter((r) => r.is_plate).map((r) => r.id);
-  const { data: plateLines } = plateIds.length
-    ? await supabase.from('recipe_lines').select('recipe_id, position, ingredient_id, sub_recipe_id, quantity, unit, note').in('recipe_id', plateIds).order('position')
-    : { data: [] };
   const linesByPlate = new Map<string, NonNullable<typeof plateLines>>();
   for (const l of plateLines ?? []) linesByPlate.set(l.recipe_id, [...(linesByPlate.get(l.recipe_id) ?? []), l]);
 

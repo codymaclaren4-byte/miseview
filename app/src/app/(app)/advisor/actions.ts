@@ -8,6 +8,7 @@ import { adminClient } from '@/lib/supabase/admin';
 import { requireWorkspace } from '@/lib/workspace';
 import { TOOLS, runTool } from '@/lib/advisor/tools';
 import { RECIPE_AI } from '@/lib/recipes/extract';
+import { reserveAi, settleAi } from '@/lib/ai/allowance';
 
 type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
 
@@ -31,15 +32,14 @@ export async function askAdvisor(message: string): Promise<Result<{ answer: stri
   if (!process.env.ANTHROPIC_API_KEY) return { ok: false, error: 'The advisor isn’t switched on yet.' };
 
   const db = adminClient();
-  const { data: allowance } = await db.rpc('ai_allowance', { p_org: ws.org.id, p_feature: 'advisor' }).single();
-  if (!allowance) return { ok: false, error: 'We couldn’t check your advisor allowance. Please try again.' };
-  if (allowance.allowed <= 0) return { ok: false, error: 'The advisor isn’t included in your plan. Contact support.' };
-  if (allowance.used >= allowance.allowed) return { ok: false, error: `You’ve used this month’s ${allowance.allowed} advisor questions. They reset on the 1st.` };
+  // Reserve one question of the monthly allowance before any AI call (atomic; failed calls still count).
+  const reservation = await reserveAi(ws.org.id, 'advisor', 1);
+  if ('error' in reservation) return { ok: false, error: reservation.error };
 
   const supabase = await createClient();
   const [{ data: history }, { data: org }] = await Promise.all([
     supabase.from('advisor_messages').select('role, content').eq('org_id', ws.org.id).eq('user_id', ws.user.id).order('created_at', { ascending: false }).limit(10),
-    supabase.from('organizations').select('week_starts_on, target_food_cost_pct').eq('id', ws.org.id).single(),
+    supabase.from('organizations').select('week_starts_on, target_food_cost_pct, timezone').eq('id', ws.org.id).single(),
   ]);
   const messages: Anthropic.MessageParam[] = [
     ...(history ?? []).reverse().map((m) => ({ role: m.role as 'user' | 'assistant', content: m.content })),
@@ -48,8 +48,8 @@ export async function askAdvisor(message: string): Promise<Result<{ answer: stri
   // History must start with a user turn and alternate.
   while (messages.length && messages[0].role !== 'user') messages.shift();
 
-  const client = new Anthropic({ timeout: 120_000, maxRetries: 2 });
-  const toolCtx = { supabase, orgId: ws.org.id, weekStartsOn: org?.week_starts_on ?? 1 };
+  const client = new Anthropic({ timeout: 120_000, maxRetries: 1 });
+  const toolCtx = { supabase, orgId: ws.org.id, weekStartsOn: org?.week_starts_on ?? 1, timeZone: org?.timezone };
   let inTok = 0, outTok = 0;
   let answer = '';
   try {
@@ -80,8 +80,7 @@ export async function askAdvisor(message: string): Promise<Result<{ answer: stri
     console.error('advisor failed', (err as Error)?.message);
     return { ok: false, error: 'The advisor is unavailable right now. Please try again shortly.' };
   } finally {
-    const cost = (inTok * RECIPE_AI.inputUsdPerMTok + outTok * RECIPE_AI.outputUsdPerMTok) / 1e6;
-    if (inTok || outTok) await db.from('ai_usage').insert({ org_id: ws.org.id, feature: 'advisor', pages: 1, input_tokens: inTok, output_tokens: outTok, cost_usd: Number(cost.toFixed(6)), model: RECIPE_AI.model });
+    await settleAi(reservation.id, { input_tokens: inTok, output_tokens: outTok }, RECIPE_AI.model, RECIPE_AI.inputUsdPerMTok, RECIPE_AI.outputUsdPerMTok);
   }
   if (!answer) answer = 'I couldn’t finish that analysis. Try a narrower question, e.g. “What was my food cost last week?”';
   await db.from('advisor_messages').insert([

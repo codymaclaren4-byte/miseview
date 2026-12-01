@@ -3,7 +3,7 @@ import type { Database } from '@/lib/supabase/database.types';
 export type InvoiceStatus = Database['public']['Enums']['invoice_status'];
 
 const LABELS: Record<InvoiceStatus, { text: string; tone: 'neutral' | 'info' | 'warn' | 'ok' | 'bad' }> = {
-  uploading: { text: 'Uploading', tone: 'neutral' },
+  uploading: { text: 'Upload didn’t finish', tone: 'warn' },
   queued: { text: 'Waiting to read', tone: 'info' },
   processing: { text: 'Reading…', tone: 'info' },
   needs_review: { text: 'Needs review', tone: 'warn' },

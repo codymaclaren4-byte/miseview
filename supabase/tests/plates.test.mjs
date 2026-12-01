@@ -84,6 +84,36 @@ test('attached costs: chefs manage them; employees and outsiders cannot; no cros
   assert.ok((await one(db, "select count(*)::int n from public.audit_log where entity_type = 'ingredient_addons'")).n >= 1);
 });
 
+test('chefs edit but only owners/managers delete menu items, recipes and ingredients; delete_menu_item removes the parts list', async () => {
+  const id = (await saveItem(chef, org, null, header('Delete me'), [{ ingredient_id: chicken, quantity: '2', unit: 'oz' }])).id;
+  const plate = (await one(db, 'select recipe_id from public.menu_items where id = $1', [id])).recipe_id;
+  await assert.rejects(as(db, chef, (tx) => tx.query('select public.delete_menu_item($1)', [id])), /not found/);
+  const r = (await as(db, chef, (tx) => one(tx, "insert into public.recipes (org_id, name, name_key) values ($1, 'Chef recipe', 'chef recipe') returning id", [org]))).id;
+  assert.equal((await as(db, chef, (tx) => tx.query('delete from public.recipes where id = $1', [r]))).affectedRows, 0);
+  const ing = (await as(db, chef, (tx) => one(tx, "insert into public.ingredients (org_id, name, name_key, dimension) values ($1, 'Chef ing', 'chef ing', 'mass') returning id", [org]))).id;
+  assert.equal((await as(db, chef, (tx) => tx.query('delete from public.ingredients where id = $1', [ing]))).affectedRows, 0);
+  await as(db, owner, (tx) => tx.query('select public.delete_menu_item($1)', [id]));
+  assert.equal((await one(db, 'select count(*)::int n from public.recipes where id = $1', [plate])).n, 0);
+  // A chef can still empty a parts list (which removes the hidden plate).
+  const id2 = (await saveItem(chef, org, null, header('Chef plate'), [{ ingredient_id: chicken, quantity: '2', unit: 'oz' }])).id;
+  await saveItem(chef, org, id2, header('Chef plate'), []);
+  assert.equal((await one(db, 'select recipe_id from public.menu_items where id = $1', [id2])).recipe_id, null);
+  // Very long names still save (the hidden plate key stays within its limit).
+  const long = 'L'.repeat(158);
+  assert.ok((await saveItem(chef, org, null, header(long), [{ ingredient_id: chicken, quantity: '1', unit: 'oz' }])).id);
+});
+
+test('fried items and weekly usage are replaced atomically (all or nothing)', async () => {
+  const loc = (await one(db, 'select id from public.locations where org_id = $1', [org])).id;
+  const fryer = (await as(db, chef, (tx) => one(tx, "insert into public.equipment (org_id, location_id, kind, name) values ($1, $2, 'fryer', 'F') returning id", [org, loc]))).id;
+  const item = (await saveItem(chef, org, null, header('Fries'), [])).id;
+  await as(db, chef, (tx) => tx.query('select public.replace_equipment_items($1, $2, $3::jsonb)', [org, fryer, JSON.stringify([{ menu_item_id: item, fried_qty: '6', fried_unit: 'oz' }])]));
+  // A bad second item (another org's menu item) rolls back the whole replace: the first list survives.
+  const theirItem = (await as(db, outsider, (tx) => one(tx, "insert into public.menu_items (org_id, name, name_key) values ($1, 'Theirs2', 'theirs2') returning id", [other]))).id;
+  await assert.rejects(as(db, chef, (tx) => tx.query('select public.replace_equipment_items($1, $2, $3::jsonb)', [org, fryer, JSON.stringify([{ menu_item_id: item, fried_qty: '5', fried_unit: 'oz' }, { menu_item_id: theirItem, fried_qty: '5', fried_unit: 'oz' }])])), /row-level security/);
+  assert.equal((await one(db, 'select fried_qty::text from public.equipment_menu_items where equipment_id = $1', [fryer])).fried_qty, '6.000');
+});
+
 test('employees and outsiders cannot save menu items; no cross-org parts', async () => {
   await assert.rejects(saveItem(employee, org, null, header('Nope'), [{ ingredient_id: chicken, quantity: '1', unit: 'oz' }]), /row-level security/);
   await assert.rejects(saveItem(outsider, org, null, header('Nope'), []), /row-level security/);

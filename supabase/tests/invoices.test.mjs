@@ -141,17 +141,34 @@ test('storage: upload only into your own uploading invoice folder', async () => 
   assert.ok((await seen(owner)) >= 1);
 });
 
-test('monthly allowance: plan pages x active locations, minus usage this month', async () => {
+test('monthly allowance: plan pages x billed locations (not locations a customer adds), minus usage this month', async () => {
   const a = await as(db, 'service', async (tx) => one(tx, "select * from public.ai_allowance($1, 'invoice')", [org]));
   assert.equal(a.allowed, 600);
   assert.ok(a.used >= 1);
+  // Adding locations doesn't raise the allowance; only the billed quantity (set by the server from Stripe) does.
   await as(db, owner, (tx) => tx.query("insert into public.locations (org_id, name) values ($1, 'Second')", [org]));
+  assert.equal((await as(db, 'service', async (tx) => one(tx, "select * from public.ai_allowance($1, 'invoice')", [org]))).allowed, 600);
+  await db.query('update public.subscriptions set quantity = 2 where org_id = $1', [org]);
   const b = await as(db, 'service', async (tx) => one(tx, "select * from public.ai_allowance($1, 'invoice')", [org]));
   assert.equal(b.allowed, 1200);
+  await assert.rejects(as(db, owner, (tx) => tx.query('update public.subscriptions set quantity = 50 where org_id = $1', [org])), /permission denied/);
   await assert.rejects(as(db, owner, (tx) => tx.query("select * from public.ai_allowance($1, 'invoice')", [org])), /permission denied/);
   // Every AI feature has a non-zero allowance on the standard plan.
   for (const f of ['recipe', 'advisor']) {
     const x = await as(db, 'service', async (tx) => one(tx, 'select * from public.ai_allowance($1, $2)', [org, f]));
     assert.ok(x.allowed > 0, `${f} allowance is ${x.allowed}`);
   }
+});
+
+test('AI usage is reserved before a call and can never overshoot the allowance', async () => {
+  const before = await as(db, 'service', async (tx) => one(tx, "select * from public.ai_allowance($1, 'advisor')", [org]));
+  const left = before.allowed - before.used;
+  // Reserve everything that's left, then one more is refused.
+  const id = (await as(db, 'service', async (tx) => one(tx, "select public.ai_reserve($1, 'advisor', $2) as id", [org, left]))).id;
+  assert.ok(id);
+  assert.equal((await as(db, 'service', async (tx) => one(tx, "select public.ai_reserve($1, 'advisor', 1) as id", [org]))).id, null);
+  await as(db, 'service', (tx) => tx.query("select public.ai_settle($1, 100, 50, 0.0123, 'test-model')", [id]));
+  assert.deepEqual(await one(db, 'select pages, input_tokens::int, cost_usd::text, model from public.ai_usage where id = $1', [id]), { pages: left, input_tokens: 100, cost_usd: '0.012300', model: 'test-model' });
+  await assert.rejects(as(db, owner, (tx) => tx.query("select public.ai_reserve($1, 'advisor', 1)", [org])), /permission denied/);
+  await db.query('delete from public.ai_usage where id = $1', [id]);
 });

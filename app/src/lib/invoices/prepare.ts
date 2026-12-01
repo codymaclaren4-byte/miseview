@@ -15,6 +15,7 @@ export async function prepareForReading(file: { contentType: string; data: Buffe
   const data = await sharp(file.data, { failOn: 'none' })
     .rotate()
     .resize({ width: MAX_IMAGE_EDGE, height: MAX_IMAGE_EDGE, fit: 'inside', withoutEnlargement: true })
+    .flatten({ background: '#ffffff' }) // transparent screenshots: white paper, not black
     .jpeg({ quality: 90, mozjpeg: true })
     .toBuffer();
   return { contentType: 'image/jpeg', data };

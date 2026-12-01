@@ -5,6 +5,7 @@ import type { CostContext, IngredientInfo, MenuItem, Recipe } from '@/core/costi
 import type { Dimension } from '@/core/units';
 import type { Database } from '@/lib/supabase/database.types';
 import { loadFryerOil, type FryerOil } from '@/lib/equipment/oil';
+import { fetchAll } from '@/lib/supabase/paging';
 
 export type LoadedCosting = {
   ctx: CostContext;
@@ -21,17 +22,18 @@ const num = (v: unknown) => parseAmount(v as string);
  * Uses the caller's client, so row-level security applies.
  */
 export async function loadCosting(supabase: SupabaseClient<Database>, orgId: string, asOf: string): Promise<LoadedCosting> {
-  const [{ data: ings }, { data: recipes }, { data: lines }, { data: prices }, { data: menu }, { data: addons }] = await Promise.all([
-    supabase.from('ingredients').select('id, name, dimension, density_g_per_ml, yield_pct, not_food').eq('org_id', orgId),
-    supabase.from('recipes').select('id, name, yield_qty, yield_unit').eq('org_id', orgId),
-    supabase.from('recipe_lines').select('id, recipe_id, position, ingredient_id, sub_recipe_id, raw_text, quantity, unit').eq('org_id', orgId).order('position'),
-    supabase.rpc('ingredient_prices_as_of', { p_org: orgId, p_date: asOf }),
-    supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit').eq('org_id', orgId),
-    supabase.from('ingredient_addons').select('ingredient_id, addon_recipe_id, batches, covers_qty, covers_unit').eq('org_id', orgId),
+  // Every list is paged: the API returns at most 1,000 rows per request, and a partial list would understate costs.
+  const [ings, recipes, lines, prices, menu, addons] = await Promise.all([
+    fetchAll((a, b) => supabase.from('ingredients').select('id, name, dimension, density_g_per_ml, yield_pct, not_food, each_weight_g').eq('org_id', orgId).order('id').range(a, b)),
+    fetchAll((a, b) => supabase.from('recipes').select('id, name, yield_qty, yield_unit').eq('org_id', orgId).order('id').range(a, b)),
+    fetchAll((a, b) => supabase.from('recipe_lines').select('id, recipe_id, position, ingredient_id, sub_recipe_id, raw_text, quantity, unit').eq('org_id', orgId).order('recipe_id').order('position').order('id').range(a, b)),
+    fetchAll((a, b) => supabase.rpc('ingredient_prices_as_of', { p_org: orgId, p_date: asOf }).order('ingredient_id').range(a, b)),
+    fetchAll((a, b) => supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit').eq('org_id', orgId).order('id').range(a, b)),
+    fetchAll((a, b) => supabase.from('ingredient_addons').select('ingredient_id, addon_recipe_id, batches, covers_qty, covers_unit').eq('org_id', orgId).order('id').range(a, b)),
   ]);
 
   const ingredients = new Map<string, IngredientInfo>((ings ?? []).map((i) => [i.id, {
-    id: i.id, name: i.name, dimension: i.dimension as Dimension, densityGPerMl: num(i.density_g_per_ml), yieldPct: num(i.yield_pct) ?? new Decimal(100), notFood: i.not_food,
+    id: i.id, name: i.name, dimension: i.dimension as Dimension, densityGPerMl: num(i.density_g_per_ml), yieldPct: num(i.yield_pct) ?? new Decimal(100), notFood: i.not_food, eachWeightG: num(i.each_weight_g),
   }]));
   for (const a of addons ?? []) {
     const ing = ingredients.get(a.ingredient_id);
@@ -51,7 +53,7 @@ export async function loadCosting(supabase: SupabaseClient<Database>, orgId: str
   const priceInfo = new Map<string, { invoiceDate: string | null; supplier: string | null }>();
   for (const p of prices ?? []) {
     const v = parseAmount(p.cost_per_base);
-    if (v) { priceMap.set(p.ingredient_id, v); priceInfo.set(p.ingredient_id, { invoiceDate: p.invoice_date, supplier: p.supplier_name }); }
+    if (v && v.greaterThan(0)) { priceMap.set(p.ingredient_id, v); priceInfo.set(p.ingredient_id, { invoiceDate: p.invoice_date, supplier: p.supplier_name }); }
   }
   // Fryer oil per fried order (8-week window ending asOf). Items in a fryer without a number yet are marked pending.
   const fryerOil = await loadFryerOil(supabase, orgId, asOf, ingredients, priceMap);

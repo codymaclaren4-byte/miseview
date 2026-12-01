@@ -1,4 +1,5 @@
 import 'server-only';
+import { fetchAllData } from '@/lib/supabase/paging';
 import type Anthropic from '@anthropic-ai/sdk';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { z } from 'zod';
@@ -16,7 +17,7 @@ import type { Dimension } from '@/core/units';
 // Read-only tools for the advisor. Every tool runs with the signed-in user's client
 // (row-level security) and is scoped by the server to their organization. Tools never write.
 
-export type ToolCtx = { supabase: SupabaseClient<Database>; orgId: string; weekStartsOn: number };
+export type ToolCtx = { supabase: SupabaseClient<Database>; orgId: string; weekStartsOn: number; timeZone?: string | null };
 
 export const TOOLS: Anthropic.Tool[] = [
   {
@@ -59,7 +60,7 @@ export async function runTool(name: string, rawInput: unknown, t: ToolCtx): Prom
   switch (name) {
     case 'get_weekly_pnl': {
       const { weeks } = z.object({ weeks: z.number().int() }).parse(rawInput);
-      const list = recentWeeks(Math.min(12, Math.max(1, weeks)), t.weekStartsOn);
+      const list = recentWeeks(Math.min(12, Math.max(1, weeks)), t.weekStartsOn, t.timeZone);
       const out = [];
       for (const w of list) {
         const { data: d, frozen } = await weekRead(t, w);
@@ -102,7 +103,7 @@ export async function runTool(name: string, rawInput: unknown, t: ToolCtx): Prom
       const since = addDays(today(), -d);
       const [{ data: rows }, { data: ings }] = await Promise.all([
         t.supabase.rpc('price_changes_since', { p_org: t.orgId, p_since: since }),
-        t.supabase.from('ingredients').select('id, name, dimension').eq('org_id', t.orgId),
+        fetchAllData((a, b) => t.supabase.from('ingredients').select('id, name, dimension').eq('org_id', t.orgId).order('id').range(a, b)),
       ]);
       const ingMap = new Map((ings ?? []).map((i) => [i.id, i]));
       const changes = [];

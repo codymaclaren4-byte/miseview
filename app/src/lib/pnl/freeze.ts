@@ -18,12 +18,13 @@ export async function getWeek(supabase: SupabaseClient<Database>, orgId: string,
   const { data: snap } = await supabase.from('pnl_weeks').select('data, frozen_at').eq('org_id', orgId).eq('location_key', locationKey).eq('week_start', weekStart).maybeSingle();
   if (snap) {
     const data = snap.data as unknown as WeekData;
-    const changed = await latestDataChange(supabase, orgId, weekStart);
+    const changed = await latestDataChange(supabase, orgId, weekStart, locationId);
     return { data, frozen: true, frozenAt: snap.frozen_at, newerData: !!changed && changed > data.computedAt };
   }
   const data = await computeWeekData(supabase, orgId, weekStart, locationId);
-  const today = new Date().toISOString().slice(0, 10);
-  const ended = addDays(weekStart, 6) < today;
+  // Freeze only once the week is over in the restaurant's own time zone, with a day's grace for late imports.
+  const { data: org } = await supabase.from('organizations').select('timezone').eq('id', orgId).maybeSingle();
+  const ended = addDays(weekStart, 7) < localToday(org?.timezone);
   if (ended && data.salesRowCount > 0) {
     await adminClient().from('pnl_weeks').upsert({
       org_id: orgId, location_key: locationKey, week_start: weekStart, data: data as unknown as never, frozen_by: userId, frozen_at: new Date().toISOString(),
@@ -36,13 +37,22 @@ export async function getWeek(supabase: SupabaseClient<Database>, orgId: string,
 /** Explicit recalculation of a frozen week (logged in the audit trail). */
 export async function recalculateWeek(supabase: SupabaseClient<Database>, orgId: string, weekStart: string, locationId: string | null, userId: string | null) {
   const data = await computeWeekData(supabase, orgId, weekStart, locationId);
-  await adminClient().from('pnl_weeks').upsert({
+  const db = adminClient();
+  await db.from('pnl_weeks').upsert({
     org_id: orgId, location_key: locationId ?? 'all', week_start: weekStart, data: data as unknown as never, frozen_by: userId, frozen_at: new Date().toISOString(),
   }, { onConflict: 'org_id,location_key,week_start' });
+  // Recorded with the person who asked for it (the server's write itself has no user attached).
+  await db.from('audit_log').insert({ org_id: orgId, actor_id: userId, action: 'recalculate', entity_type: 'pnl_weeks', entity_id: `${weekStart}|${locationId ?? 'all'}`, details: { purchases: data.purchases, netSales: data.netSales } });
 }
 
-export function recentWeeks(count: number, weekStartsOn: number): string[] {
-  const today = new Date().toISOString().slice(0, 10);
+/** Today's date (YYYY-MM-DD) in a time zone; falls back to US Eastern for an unknown zone. */
+export function localToday(timeZone?: string | null): string {
+  try { return new Intl.DateTimeFormat('en-CA', { timeZone: timeZone || 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); }
+  catch { return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); }
+}
+
+export function recentWeeks(count: number, weekStartsOn: number, timeZone?: string | null): string[] {
+  const today = localToday(timeZone);
   const current = weekStartOf(today, weekStartsOn);
   return Array.from({ length: count }, (_, i) => addDays(current, -7 * i));
 }

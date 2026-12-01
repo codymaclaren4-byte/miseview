@@ -5,13 +5,13 @@ import Anthropic from '@anthropic-ai/sdk';
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
 import { z } from 'zod';
 import { createClient, getUserClaims } from '@/lib/supabase/server';
-import { adminClient } from '@/lib/supabase/admin';
+import { fetchAllData } from '@/lib/supabase/paging';
 import { requireWorkspace } from '@/lib/workspace';
 import { parseAmount } from '@/core/decimal';
 import { RECIPE_UNITS } from '@/core/costing';
 import { dbNum } from '@/lib/supabase/numeric';
 import { RECIPE_AI } from '@/lib/recipes/extract';
-import { aiHelperBlocked } from '@/lib/ai/allowance';
+import { reserveHelper, settleAi } from '@/lib/ai/allowance';
 
 type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
 const uuid = z.uuid();
@@ -93,13 +93,11 @@ export type Suggestion = Omit<z.infer<typeof SuggestionSchema>['suggestions'][nu
 export async function suggestPlacements(): Promise<Result<{ suggestions: Suggestion[] }>> {
   const ws = await requireWorkspace();
   if (ws.org.role === 'employee') return { ok: false, error: 'Not allowed.' };
-  const blocked = await aiHelperBlocked(ws.org.id);
-  if (blocked) return { ok: false, error: blocked };
   const supabase = await createClient();
   const [{ data: ings }, { data: used }, { data: answers }, { data: recipes }] = await Promise.all([
-    supabase.from('ingredients').select('id, name, category').eq('org_id', ws.org.id).eq('archived', false),
-    supabase.from('recipe_lines').select('ingredient_id').eq('org_id', ws.org.id).not('ingredient_id', 'is', null),
-    supabase.from('ingredient_answers').select('ingredient_id').eq('org_id', ws.org.id),
+    fetchAllData((a, b) => supabase.from('ingredients').select('id, name, category').eq('org_id', ws.org.id).eq('archived', false).order('id').range(a, b)),
+    fetchAllData((a, b) => supabase.from('recipe_lines').select('id, ingredient_id').eq('org_id', ws.org.id).not('ingredient_id', 'is', null).order('id').range(a, b)),
+    fetchAllData((a, b) => supabase.from('ingredient_answers').select('ingredient_id').eq('org_id', ws.org.id).order('ingredient_id').range(a, b)),
     supabase.from('recipes').select('name').eq('org_id', ws.org.id).eq('is_plate', false).limit(300),
   ]);
   const usedSet = new Set((used ?? []).map((u) => u.ingredient_id));
@@ -107,7 +105,9 @@ export async function suggestPlacements(): Promise<Result<{ suggestions: Suggest
   const open = (ings ?? []).filter((i) => !usedSet.has(i.id) && !answered.has(i.id)).slice(0, 60);
   if (!open.length) return { ok: true, suggestions: [] };
 
-  const client = new Anthropic({ timeout: 120_000, maxRetries: 2 });
+  const reservation = await reserveHelper(ws.org.id);
+  if ('error' in reservation) return { ok: false, error: reservation.error };
+  const client = new Anthropic({ timeout: 120_000, maxRetries: 1 });
   const prompt = `A restaurant buys these items but no recipe uses them yet:\n${open.map((i, n) => `${n + 1}. ${i.name} (${i.category})`).join('\n')}\n\nTheir recipes:\n${(recipes ?? []).map((r) => `- ${r.name}`).join('\n') || '(none yet)'}\n\nFor each item, suggest where it most likely belongs: "recipe" (an ingredient of one of their recipes; name it), "ongoing" (used up over time and not portioned per dish, e.g. fryer oil, cooking spray, gloves, to-go containers used for every order), "not_food" (cleaning, paper goods not served to customers), "resold" (sold as is, e.g. canned drinks, bottled water), or "unsure". Do not suggest quantities.`;
   try {
     const res = await client.messages.parse({
@@ -116,9 +116,7 @@ export async function suggestPlacements(): Promise<Result<{ suggestions: Suggest
       messages: [{ role: 'user', content: prompt }],
       output_config: { format: zodOutputFormat(SuggestionSchema) },
     });
-    const u = res.usage;
-    const cost = ((u.input_tokens ?? 0) * RECIPE_AI.inputUsdPerMTok + (u.output_tokens ?? 0) * RECIPE_AI.outputUsdPerMTok) / 1e6;
-    await adminClient().from('ai_usage').insert({ org_id: ws.org.id, feature: 'advisor', pages: 1, input_tokens: u.input_tokens ?? 0, output_tokens: u.output_tokens ?? 0, cost_usd: Number(cost.toFixed(6)), model: res.model });
+    await settleAi(reservation.id, res.usage, res.model, RECIPE_AI.inputUsdPerMTok, RECIPE_AI.outputUsdPerMTok);
     if (!res.parsed_output) return { ok: false, error: 'The AI response could not be read. Please try again.' };
     const suggestions: Suggestion[] = [];
     for (const s of res.parsed_output.suggestions) {

@@ -29,6 +29,7 @@ const FAKE = {
 // Mock AI: fixed answer; tracks how many reads run at once; can simulate a busy service.
 const mockState = { inFlight: 0, maxInFlight: 0, busyTimes: 0 };
 vi.mock('@/lib/invoices/extract', () => ({
+  AI_CONFIG: { model: 'mock', inputUsdPerMTok: 4, outputUsdPerMTok: 20 },
   extractInvoice: vi.fn(async () => {
     mockState.inFlight++;
     mockState.maxInFlight = Math.max(mockState.maxInFlight, mockState.inFlight);

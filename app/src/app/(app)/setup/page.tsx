@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
+import { fetchAllData } from '@/lib/supabase/paging';
+import { fetchAll } from '@/lib/supabase/paging';
 import { loadCosting, today } from '@/lib/costing/context';
 import { costRecipe, toIngredientBase, type RecipeCost } from '@/core/costing';
 import { formatDate, formatMoney, formatQty } from '@/core/format';
@@ -20,16 +22,16 @@ export default async function SetupPage() {
   const isManager = ws.org.role === 'owner' || ws.org.role === 'manager';
   const [{ data: ings }, { data: used }, { data: answers }, { data: ongoing }, { data: recipes }, { data: menu }, costing,
     { count: unmatchedPurchases }, { count: drafts }, unmatchedSales] = await Promise.all([
-    supabase.from('ingredients').select('id, name, category, dimension, archived').eq('org_id', ws.org.id),
-    supabase.from('recipe_lines').select('ingredient_id, sub_recipe_id').eq('org_id', ws.org.id),
-    supabase.from('ingredient_answers').select('ingredient_id, answer').eq('org_id', ws.org.id),
-    supabase.from('ongoing_usage').select('id, ingredient_id, quantity, unit, active').eq('org_id', ws.org.id).order('created_at'),
-    supabase.from('recipes').select('id, name, status, is_prep, covers_qty, covers_unit, covers_note').eq('org_id', ws.org.id).eq('is_plate', false).order('name'),
-    supabase.from('menu_items').select('id, recipe_id, active').eq('org_id', ws.org.id),
+    fetchAllData((a, b) => supabase.from('ingredients').select('id, name, category, dimension, archived').eq('org_id', ws.org.id).order('id').range(a, b)),
+    fetchAllData((a, b) => supabase.from('recipe_lines').select('id, ingredient_id, sub_recipe_id').eq('org_id', ws.org.id).order('id').range(a, b)),
+    fetchAllData((a, b) => supabase.from('ingredient_answers').select('ingredient_id, answer').eq('org_id', ws.org.id).order('ingredient_id').range(a, b)),
+    fetchAllData((a, b) => supabase.from('ongoing_usage').select('id, ingredient_id, quantity, unit, active').eq('org_id', ws.org.id).order('created_at').order('id').range(a, b)),
+    fetchAllData((a, b) => supabase.from('recipes').select('id, name, status, is_prep, covers_qty, covers_unit, covers_note').eq('org_id', ws.org.id).eq('is_plate', false).order('name').order('id').range(a, b)),
+    fetchAllData((a, b) => supabase.from('menu_items').select('id, recipe_id, active').eq('org_id', ws.org.id).order('id').range(a, b)),
     loadCosting(supabase, ws.org.id, today()),
     supabase.from('invoice_lines').select('id, invoices!inner(status)', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('kind', 'product').neq('category', 'equipment').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
     supabase.from('recipes').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('status', 'draft'),
-    isManager ? supabase.from('sales_lines').select('item_key').eq('org_id', ws.org.id).is('menu_item_id', null).limit(5000) : Promise.resolve({ data: [] as { item_key: string }[] }),
+    isManager ? fetchAll((a, b) => supabase.rpc('sales_by_item', { p_org: ws.org.id, p_from: null as unknown as string, p_to: null as unknown as string, p_unmatched_only: true }).range(a, b)).then((data) => ({ data })) : Promise.resolve({ data: [] as { item_key: string }[] }),
   ]);
   const { data: addons } = await supabase.from('ingredient_addons').select('addon_recipe_id').eq('org_id', ws.org.id);
 

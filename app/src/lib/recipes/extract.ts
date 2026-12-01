@@ -62,7 +62,7 @@ Rules:
 let client: Anthropic | null = null;
 function anthropic() {
   if (!process.env.ANTHROPIC_API_KEY) throw new NotConfiguredError('ANTHROPIC_API_KEY is not set.');
-  client ??= new Anthropic({ timeout: 280_000, maxRetries: 2 });
+  client ??= new Anthropic({ timeout: 280_000, maxRetries: 1 });
   return client;
 }
 

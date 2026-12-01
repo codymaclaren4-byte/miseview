@@ -11,6 +11,29 @@ type Mode = 'separate' | 'pages';
 type Item = { file: File; state: 'ready' | 'uploading' | 'done' | 'error'; message?: string };
 
 const MAX_BULK = 100;
+const MAX_TOTAL_BYTES = 24 * 1024 * 1024; // per invoice (several pages of one invoice)
+const SHRINK_EDGE = 3000;
+
+/**
+ * Phone photos can be over 10 MB, and iPhones may hand over HEIC. Decode in the browser (with the photo's rotation),
+ * shrink to a size the reader needs anyway, and upload as JPEG. Returns null if this browser can't open the photo.
+ */
+async function shrinkPhoto(f: File): Promise<File | null> {
+  try {
+    const bmp = await createImageBitmap(f, { imageOrientation: 'from-image' });
+    const scale = Math.min(1, SHRINK_EDGE / Math.max(bmp.width, bmp.height));
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(bmp.width * scale); canvas.height = Math.round(bmp.height * scale);
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+    ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(bmp, 0, 0, canvas.width, canvas.height);
+    const blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, 'image/jpeg', 0.9));
+    if (!blob || blob.size > MAX_FILE_BYTES) return null;
+    return new File([blob], f.name.replace(/\.[^.]+$/, '') + '.jpg', { type: 'image/jpeg' });
+  } catch { return null; }
+}
+const isHeic = (f: File) => /image\/hei[cf]/i.test(f.type) || /\.(heic|heif)$/i.test(f.name);
 const PARALLEL_UPLOADS = 3;
 
 export function Uploader({ locations }: { locations: Loc[] }) {
@@ -28,7 +51,19 @@ export function Uploader({ locations }: { locations: Loc[] }) {
     if (!list) return;
     const next = [...items];
     const problems: string[] = [];
-    for (const f of Array.from(list)) {
+    for (const original of Array.from(list)) {
+      let f = original;
+      // Big phone photos and iPhone HEIC photos: shrink/convert here instead of refusing them.
+      if ((isHeic(f) || (f.type.startsWith('image/') && f.size > MAX_FILE_BYTES))) {
+        const shrunk = await shrinkPhoto(f);
+        if (!shrunk) {
+          problems.push(isHeic(f)
+            ? `“${f.name}” is an iPhone HEIC photo this browser can’t open. Take the photo from this page, or set iPhone Settings › Camera › Formats to “Most Compatible”.`
+            : `“${f.name}” is too large to upload. Try a smaller photo.`);
+          continue;
+        }
+        f = shrunk;
+      }
       if (!isAllowedType(f.type)) { problems.push(`“${f.name}” isn’t a photo (JPEG, PNG, WebP) or PDF.`); continue; }
       if (f.size > MAX_FILE_BYTES) { problems.push(`“${f.name}” is larger than 10 MB.`); continue; }
       const head = new Uint8Array(await f.slice(0, 12).arrayBuffer());
@@ -36,6 +71,7 @@ export function Uploader({ locations }: { locations: Loc[] }) {
       next.push({ file: f, state: 'ready' });
     }
     if (next.length > limit) problems.push(`Add at most ${limit} files at a time.`);
+    if (mode === 'pages' && next.slice(0, limit).reduce((n, it) => n + it.file.size, 0) > MAX_TOTAL_BYTES) problems.push('These pages are over 24 MB together. Use fewer or smaller photos for one invoice.');
     setItems(next.slice(0, limit));
     if (problems.length) setError(problems.slice(0, 3).join(' ') + (problems.length > 3 ? ` (+${problems.length - 3} more)` : ''));
     if (inputRef.current) inputRef.current.value = '';
@@ -142,7 +178,7 @@ export function Uploader({ locations }: { locations: Loc[] }) {
       <label className={`dropzone${busy ? ' disabled' : ''}`}
         onDragOver={(e) => e.preventDefault()}
         onDrop={(e) => { e.preventDefault(); if (!busy) void addFiles(e.dataTransfer.files); }}>
-        <input ref={inputRef} type="file" multiple accept="image/jpeg,image/png,image/webp,application/pdf"
+        <input ref={inputRef} type="file" multiple accept="image/jpeg,image/png,image/webp,image/heic,image/heif,application/pdf"
           onChange={(e) => void addFiles(e.target.files)} disabled={busy} className="sr-only" />
         <strong>Choose files or take photos</strong>
         <span className="muted">or drag them here · up to {limit} files, 10 MB each</span>

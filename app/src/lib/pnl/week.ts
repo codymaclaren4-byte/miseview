@@ -5,6 +5,7 @@ import { Decimal, parseAmount } from '@/core/decimal';
 import { addDays, computeWeek, costMenuItem, toIngredientBase, type RecipeCost } from '@/core/costing';
 import { splitPurchases } from '@/core/categories';
 import { loadCosting } from '@/lib/costing/context';
+import { fetchAll } from '@/lib/supabase/paging';
 
 /** Stored P&L for one week. All money as exact decimal strings. */
 export type WeekData = {
@@ -37,16 +38,23 @@ const s = (d: Decimal) => d.toFixed();
 
 export async function computeWeekData(supabase: SupabaseClient<Database>, orgId: string, weekStart: string, locationId: string | null): Promise<WeekData> {
   const weekEnd = addDays(weekStart, 6);
-  let salesQ = supabase.from('sales_lines').select('menu_item_id, item_name, quantity, net_sales').eq('org_id', orgId).gte('sale_date', weekStart).lte('sale_date', weekEnd);
-  let invQ = supabase.from('invoices').select('id, total, supplier_name, invoice_lines(kind, category, line_total)').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd);
-  if (locationId) { salesQ = salesQ.eq('location_id', locationId); invQ = invQ.eq('location_id', locationId); }
-  const [{ data: sales }, { data: invoices }, { data: ongoing }, costing] = await Promise.all([
-    salesQ.limit(20000), invQ.limit(5000),
-    supabase.from('ongoing_usage').select('ingredient_id, quantity, unit').eq('org_id', orgId).eq('active', true),
+  // Sales are summed per item in the database and every list is paged (the API returns at most 1,000 rows per request).
+  const [sales, invoices, ongoingAll, { count: locationCount }, costing] = await Promise.all([
+    fetchAll((a, b) => supabase.rpc('sales_by_item', { p_org: orgId, p_from: weekStart, p_to: weekEnd, p_location: (locationId ?? undefined) as string }).range(a, b)),
+    fetchAll((a, b) => {
+      let q = supabase.from('invoices').select('id, total, supplier_name, invoice_lines(kind, category, line_total)').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd);
+      if (locationId) q = q.eq('location_id', locationId);
+      return q.order('id').range(a, b);
+    }),
+    fetchAll((a, b) => supabase.from('ongoing_usage').select('ingredient_id, quantity, unit, location_id').eq('org_id', orgId).eq('active', true).order('id').range(a, b)),
+    supabase.from('locations').select('id', { count: 'exact', head: true }).eq('org_id', orgId).eq('active', true),
     loadCosting(supabase, orgId, weekEnd), // prices as they were at the end of this week
   ]);
+  // Weekly usage for one location: its own rows, plus unassigned rows only when there's a single location.
+  const ongoing = ongoingAll.filter((o) => !locationId || o.location_id === locationId || (!o.location_id && (locationCount ?? 1) <= 1));
+  const salesRowCount = sales.reduce((n, r) => n + r.row_count, 0);
 
-  const soldItems = (sales ?? []).map((r) => ({
+  const soldItems = sales.map((r) => ({
     menuItemId: r.menu_item_id, itemName: r.item_name, quantity: parseAmount(r.quantity) ?? new Decimal(0), netSales: parseAmount(r.net_sales) ?? new Decimal(0),
   }));
   // Only food (and non-alcoholic beverage) lines count as food cost. Everything else is shown separately.
@@ -98,21 +106,28 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
     ongoingNonFoodCost: s(w.ongoingNonFoodCost),
     menuCost: s(w.menuCost), ongoingCost: s(w.ongoingCost), theoreticalCost: s(w.theoreticalCost),
     actualPct: w.actualFoodCostPct ? s(w.actualFoodCostPct) : null, theoreticalPct: w.theoreticalFoodCostPct ? s(w.theoreticalFoodCostPct) : null,
-    invoiceCount: invoices?.length ?? 0, salesRowCount: sales?.length ?? 0,
+    invoiceCount: invoices.length, salesRowCount,
     items, unmatched: w.unmatchedSales.map((u) => ({ itemName: u.itemName, quantity: s(u.quantity), netSales: s(u.netSales) })),
     incomplete: w.incompleteItems, ongoing: ongoingDetail,
     purchasesBySupplier: [...bySupplier.entries()].map(([supplier, v]) => ({ supplier, total: s(v.total), invoices: v.invoices })).sort((a, b) => Number(b.total) - Number(a.total)),
   };
 }
 
-/** Latest time data for the week changed (sales imported, invoices approved). Used to tell people a frozen week has newer data. */
-export async function latestDataChange(supabase: SupabaseClient<Database>, orgId: string, weekStart: string): Promise<string | null> {
+/**
+ * Latest time data for the week changed: sales imported, invoices approved, or sold items matched to the menu.
+ * Used to tell people a frozen week has newer data. Scoped to the location when one is selected.
+ */
+export async function latestDataChange(supabase: SupabaseClient<Database>, orgId: string, weekStart: string, locationId: string | null = null): Promise<string | null> {
   const weekEnd = addDays(weekStart, 6);
-  const [{ data: imp }, { data: inv }] = await Promise.all([
-    supabase.from('sales_imports').select('created_at').eq('org_id', orgId).lte('period_start', weekEnd).gte('period_end', weekStart).order('created_at', { ascending: false }).limit(1),
-    supabase.from('invoices').select('approved_at').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd).order('approved_at', { ascending: false }).limit(1),
+  let impQ = supabase.from('sales_imports').select('created_at').eq('org_id', orgId).lte('period_start', weekEnd).gte('period_end', weekStart);
+  let invQ = supabase.from('invoices').select('approved_at').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd);
+  let matchQ = supabase.from('sales_lines').select('matched_at').eq('org_id', orgId).gte('sale_date', weekStart).lte('sale_date', weekEnd).not('matched_at', 'is', null);
+  if (locationId) { impQ = impQ.eq('location_id', locationId); invQ = invQ.eq('location_id', locationId); matchQ = matchQ.eq('location_id', locationId); }
+  const [{ data: imp }, { data: inv }, { data: matched }] = await Promise.all([
+    impQ.order('created_at', { ascending: false }).limit(1),
+    invQ.order('approved_at', { ascending: false }).limit(1),
+    matchQ.order('matched_at', { ascending: false }).limit(1),
   ]);
-  const a = imp?.[0]?.created_at ?? null;
-  const b = inv?.[0]?.approved_at ?? null;
-  return a && b ? (a > b ? a : b) : a ?? b;
+  const times = [imp?.[0]?.created_at, inv?.[0]?.approved_at, matched?.[0]?.matched_at].filter((t): t is string => !!t);
+  return times.length ? times.sort().at(-1)! : null;
 }

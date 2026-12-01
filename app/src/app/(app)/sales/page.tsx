@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
+import { fetchAll } from '@/lib/supabase/paging';
 import { formatDate, formatMoney, formatQty } from '@/core/format';
 import { Decimal, parseAmount } from '@/core/decimal';
 import { SalesImporter } from './SalesImporter';
@@ -15,14 +16,15 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
   if (ws.org.role !== 'owner' && ws.org.role !== 'manager') redirect('/');
   const sp = await searchParams;
   const supabase = await createClient();
-  const [{ data: imports }, { data: locations }, { data: unmatched }, { data: menu }] = await Promise.all([
+  const [{ data: imports }, { data: locations }, unmatched, menu] = await Promise.all([
     supabase.from('sales_imports').select('id, file_name, period_start, period_end, row_count, net_sales, created_at, locations(name)').eq('org_id', ws.org.id).order('period_start', { ascending: false }).limit(200),
     supabase.from('locations').select('id, name').eq('org_id', ws.org.id).eq('active', true).order('name'),
-    supabase.from('sales_lines').select('item_key, item_name, quantity, net_sales').eq('org_id', ws.org.id).is('menu_item_id', null).limit(5000),
-    supabase.from('menu_items').select('id, name').eq('org_id', ws.org.id).order('name'),
+    // Summed per POS item in the database, all pages (no 1,000-row cut-off).
+    fetchAll((a, b) => supabase.rpc('sales_by_item', { p_org: ws.org.id, p_from: null as unknown as string, p_to: null as unknown as string, p_unmatched_only: true }).range(a, b)),
+    fetchAll((a, b) => supabase.from('menu_items').select('id, name').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
   ]);
   const groups = new Map<string, { key: string; name: string; qty: Decimal; net: Decimal }>();
-  for (const u of unmatched ?? []) {
+  for (const u of unmatched) {
     const g = groups.get(u.item_key) ?? { key: u.item_key, name: u.item_name, qty: new Decimal(0), net: new Decimal(0) };
     g.qty = g.qty.plus(parseAmount(u.quantity) ?? 0); g.net = g.net.plus(parseAmount(u.net_sales) ?? 0);
     groups.set(u.item_key, g);

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
+import { fetchAllData } from '@/lib/supabase/paging';
 import { loadCosting, today } from '@/lib/costing/context';
 import { costRecipe, UNIT_LABELS, type RecipeCost, type YieldUnit } from '@/core/costing';
 import { formatMoney, formatQty } from '@/core/format';
@@ -36,7 +37,7 @@ export default async function RecipesPage({ searchParams }: { searchParams: Prom
   const sp = await searchParams;
   const supabase = await createClient();
   const [{ data: recipes }, costing, { count: pendingImports }] = await Promise.all([
-    supabase.from('recipes').select('id, name, is_prep, yield_qty, yield_unit, category, status, source').eq('org_id', ws.org.id).eq('is_plate', false).order('name'),
+    fetchAllData((a, b) => supabase.from('recipes').select('id, name, is_prep, yield_qty, yield_unit, category, status, source').eq('org_id', ws.org.id).eq('is_plate', false).order('name').order('id').range(a, b)),
     loadCosting(supabase, ws.org.id, today()),
     supabase.from('recipe_imports').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).in('status', ['queued', 'processing']),
   ]);

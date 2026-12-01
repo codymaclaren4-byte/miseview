@@ -13,7 +13,8 @@ const STATUS_FILTERS: { id: string; label: string; statuses: InvoiceStatus[] }[]
   { id: 'review', label: 'Needs review', statuses: ['needs_review'] },
   { id: 'reading', label: 'Reading', statuses: ['queued', 'processing'] },
   { id: 'approved', label: 'Approved', statuses: ['approved'] },
-  { id: 'problems', label: 'Problems', statuses: ['failed', 'rejected'] },
+  // Includes uploads that never finished (e.g. a phone lost signal), so they can be seen and deleted.
+  { id: 'problems', label: 'Problems', statuses: ['failed', 'rejected', 'uploading'] },
 ];
 
 function monthOptions(count = 24) {
@@ -27,6 +28,7 @@ function monthOptions(count = 24) {
   }
   return out;
 }
+const isOlderThanHour = (iso: string) => Date.now() - Date.parse(iso) > 3_600_000;
 const monthRange = (ym: string) => {
   const [y, m] = ym.split('-').map(Number);
   const last = new Date(Date.UTC(y, m, 0)).getUTCDate();
@@ -51,8 +53,10 @@ export default async function InvoicesPage({ searchParams }: { searchParams: Pro
   if (month === 'undated') q = q.is('invoice_date', null);
   else if (month !== 'all') { const [from, to] = monthRange(month); q = q.gte('invoice_date', from).lte('invoice_date', to); }
   if (batch) q = q.eq('batch_id', batch);
-  const { data: invoices } = await q
+  const { data: fetched } = await q
     .order('invoice_date', { ascending: false, nullsFirst: true }).order('created_at', { ascending: false }).limit(500);
+  // Uploads still in progress (under an hour old) aren't problems yet.
+  const invoices = (fetched ?? []).filter((i) => i.status !== 'uploading' || isOlderThanHour(i.created_at));
 
   const [{ count: busyCount }, batchRows] = await Promise.all([
     supabase.from('invoices').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).in('status', ['queued', 'processing']),

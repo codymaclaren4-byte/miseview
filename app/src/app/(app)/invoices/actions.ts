@@ -9,7 +9,7 @@ import { adminClient } from '@/lib/supabase/admin';
 import { requireWorkspace } from '@/lib/workspace';
 import { parseAmount } from '@/core/decimal';
 import { dbNum } from '@/lib/supabase/numeric';
-import { drainQueue, recheckInvoice, registerUploadedFiles } from '@/lib/invoices/process';
+import { drainQueue, recheckInvoice, registerUploadedFiles, resolveSupplier } from '@/lib/invoices/process';
 import { CATEGORY_IDS } from '@/core/categories';
 import { countPackFromName } from '@/core/invoice';
 import { refreshInvoiceLinks } from '@/lib/ingredients/link';
@@ -68,13 +68,15 @@ export async function submitInvoice(invoiceId: string, opts: { startReading?: bo
   return { ok: true };
 }
 
-export async function retryInvoice(invoiceId: string): Promise<Result> {
+/** Read a failed invoice again; or, for one wrongly rejected as “not an invoice”, read it again as a confirmed purchase document. */
+export async function retryInvoice(invoiceId: string, opts: { confirmedInvoice?: boolean } = {}): Promise<Result> {
   const inv = await visibleInvoice(invoiceId);
-  if (!inv || inv.status !== 'failed') return { ok: false, error: 'Only failed invoices can be retried.' };
+  const from = opts.confirmedInvoice ? 'rejected' : 'failed';
+  if (!inv || inv.status !== from) return { ok: false, error: opts.confirmedInvoice ? 'Only documents marked “not an invoice” can be sent back.' : 'Only failed invoices can be retried.' };
   const { count } = await adminClient().from('invoice_files').select('id', { count: 'exact', head: true }).eq('invoice_id', inv.id);
   if (!count) return { ok: false, error: 'The files for this invoice weren’t saved. Please upload it again.' };
-  const { data } = await adminClient().from('invoices').update({ status: 'queued', error: null, attempts: 0, next_attempt_at: null })
-    .eq('id', inv.id).eq('status', 'failed').select('id');
+  const { data } = await adminClient().from('invoices').update({ status: 'queued', error: null, attempts: 0, next_attempt_at: null, ...(opts.confirmedInvoice ? { user_confirmed: true } : {}) })
+    .eq('id', inv.id).eq('status', from).select('id');
   if (!data?.length) return { ok: false, error: 'This invoice is already being processed.' };
   after(() => drainQueue(inv.org_id));
   revalidatePath(`/invoices/${inv.id}`);
@@ -124,7 +126,8 @@ export async function updateLine(lineId: string, invoiceId: string, input: LineE
   const p = parseLine(input);
   if ('error' in p) return { ok: false, error: p.error! };
   const supabase = await createClient();
-  const { data, error } = await supabase.from('invoice_lines').update(lineRow(p.value))
+  // pack_text is the AI's printed pack; after a person edits the line, the Pack column shows the corrected fields.
+  const { data, error } = await supabase.from('invoice_lines').update({ ...lineRow(p.value), pack_text: null })
     .eq('id', lineId).eq('invoice_id', invoiceId).select('id');
   if (error || !data?.length) return { ok: false, error: 'This line can’t be edited (the invoice may already be approved).' };
   await recheckInvoice(invoiceId);
@@ -198,6 +201,9 @@ export async function updateHeader(invoiceId: string, input: HeaderEditInput): P
     subtotal: dbNum(v.subtotal, 2), tax: dbNum(v.tax, 2), total: dbNum(v.total, 2),
   }).eq('id', invoiceId).select('id');
   if (error || !data?.length) return { ok: false, error: 'This invoice can’t be edited (it may already be approved).' };
+  // A corrected supplier name points the invoice at the right supplier (spending report, remembered matches, duplicates).
+  const inv = await visibleInvoice(invoiceId);
+  if (inv) await adminClient().from('invoices').update({ supplier_id: await resolveSupplier(inv.org_id, v.supplier_name) }).eq('id', invoiceId).eq('status', 'needs_review');
   await recheckInvoice(invoiceId);
   revalidatePath(`/invoices/${invoiceId}`);
   return { ok: true };

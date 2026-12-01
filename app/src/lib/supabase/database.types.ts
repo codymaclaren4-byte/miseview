@@ -162,15 +162,7 @@ export type Database = {
           id?: never
           org_id?: string | null
         }
-        Relationships: [
-          {
-            foreignKeyName: "audit_log_org_id_fkey"
-            columns: ["org_id"]
-            isOneToOne: false
-            referencedRelation: "organizations"
-            referencedColumns: ["id"]
-          },
-        ]
+        Relationships: []
       }
       equipment: {
         Row: {
@@ -414,6 +406,7 @@ export type Database = {
           created_at: string
           density_g_per_ml: number | null
           dimension: string
+          each_weight_g: number | null
           id: string
           name: string
           name_key: string
@@ -430,6 +423,7 @@ export type Database = {
           created_at?: string
           density_g_per_ml?: number | null
           dimension: string
+          each_weight_g?: number | null
           id?: string
           name: string
           name_key: string
@@ -445,6 +439,7 @@ export type Database = {
           created_at?: string
           density_g_per_ml?: number | null
           dimension?: string
+          each_weight_g?: number | null
           id?: string
           name?: string
           name_key?: string
@@ -457,6 +452,58 @@ export type Database = {
         Relationships: [
           {
             foreignKeyName: "ingredients_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      inventory_counts: {
+        Row: {
+          count_date: string
+          counted_by: string | null
+          created_at: string
+          food_value: number
+          id: string
+          location_id: string
+          note: string | null
+          org_id: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          count_date: string
+          counted_by?: string | null
+          created_at?: string
+          food_value: number
+          id?: string
+          location_id: string
+          note?: string | null
+          org_id: string
+          updated_at?: string
+        }
+        Update: {
+          count_date?: string
+          counted_by?: string | null
+          created_at?: string
+          food_value?: number
+          id?: string
+          location_id?: string
+          note?: string | null
+          org_id?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "inventory_counts_location_id_fkey"
+            columns: ["location_id"]
+            isOneToOne: false
+            referencedRelation: "locations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "inventory_counts_org_id_fkey"
             columns: ["org_id"]
             isOneToOne: false
             referencedRelation: "organizations"
@@ -707,6 +754,7 @@ export type Database = {
           total: number | null
           updated_at: string
           uploaded_by: string | null
+          user_confirmed: boolean
         }
         ComputedFields: never
         Insert: {
@@ -738,6 +786,7 @@ export type Database = {
           total?: number | null
           updated_at?: string
           uploaded_by?: string | null
+          user_confirmed?: boolean
         }
         Update: {
           approved_at?: string | null
@@ -768,6 +817,7 @@ export type Database = {
           total?: number | null
           updated_at?: string
           uploaded_by?: string | null
+          user_confirmed?: boolean
         }
         Relationships: [
           {
@@ -1026,6 +1076,7 @@ export type Database = {
           equipment_id: string | null
           id: string
           ingredient_id: string
+          location_id: string | null
           note: string | null
           org_id: string
           quantity: number
@@ -1039,6 +1090,7 @@ export type Database = {
           equipment_id?: string | null
           id?: string
           ingredient_id: string
+          location_id?: string | null
           note?: string | null
           org_id: string
           quantity: number
@@ -1051,6 +1103,7 @@ export type Database = {
           equipment_id?: string | null
           id?: string
           ingredient_id?: string
+          location_id?: string | null
           note?: string | null
           org_id?: string
           quantity?: number
@@ -1070,6 +1123,13 @@ export type Database = {
             columns: ["ingredient_id"]
             isOneToOne: false
             referencedRelation: "ingredients"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "ongoing_usage_location_id_fkey"
+            columns: ["location_id"]
+            isOneToOne: false
+            referencedRelation: "locations"
             referencedColumns: ["id"]
           },
           {
@@ -1501,6 +1561,7 @@ export type Database = {
           item_key: string
           item_name: string
           location_id: string
+          matched_at: string | null
           menu_item_id: string | null
           net_sales: number
           org_id: string
@@ -1514,6 +1575,7 @@ export type Database = {
           item_key: string
           item_name: string
           location_id: string
+          matched_at?: string | null
           menu_item_id?: string | null
           net_sales: number
           org_id: string
@@ -1526,6 +1588,7 @@ export type Database = {
           item_key?: string
           item_name?: string
           location_id?: string
+          matched_at?: string | null
           menu_item_id?: string | null
           net_sales?: number
           org_id?: string
@@ -1710,6 +1773,25 @@ export type Database = {
           used: number
         }[]
       }
+      ai_reserve: {
+        Args: {
+          p_feature: string
+          p_invoice?: string
+          p_org: string
+          p_pages: number
+        }
+        Returns: number
+      }
+      ai_settle: {
+        Args: {
+          p_cost: number
+          p_id: number
+          p_input: number
+          p_model: string
+          p_output: number
+        }
+        Returns: undefined
+      }
       approve_invoice: { Args: { p_invoice: string }; Returns: undefined }
       can_manage: { Args: { p_org: string }; Returns: boolean }
       can_purchase: { Args: { p_org: string }; Returns: boolean }
@@ -1717,6 +1799,7 @@ export type Database = {
         Args: { p_location_name: string; p_name: string; p_timezone?: string }
         Returns: string
       }
+      delete_menu_item: { Args: { p_item: string }; Returns: undefined }
       has_org_role: {
         Args: {
           p_org: string
@@ -1766,6 +1849,37 @@ export type Database = {
         }[]
       }
       reopen_invoice: { Args: { p_invoice: string }; Returns: undefined }
+      replace_equipment_items: {
+        Args: { p_equipment: string; p_items: Json; p_org: string }
+        Returns: undefined
+      }
+      replace_equipment_usage: {
+        Args: {
+          p_equipment: string
+          p_items: Json
+          p_location: string
+          p_note: string
+          p_org: string
+        }
+        Returns: undefined
+      }
+      sales_by_item: {
+        Args: {
+          p_from: string
+          p_location?: string
+          p_org: string
+          p_to: string
+          p_unmatched_only?: boolean
+        }
+        Returns: {
+          item_key: string
+          item_name: string
+          menu_item_id: string
+          net_sales: string
+          quantity: string
+          row_count: number
+        }[]
+      }
       save_menu_item: {
         Args: { p_header: Json; p_item: string; p_lines: Json; p_org: string }
         Returns: string

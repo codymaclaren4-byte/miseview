@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
+import { fetchAllData } from '@/lib/supabase/paging';
 import { categoryLabel } from '@/core/categories';
 import { ingredientPrices, DIMENSION_LABEL } from '@/core/display';
 import { formatDate } from '@/core/format';
@@ -18,9 +19,9 @@ export default async function IngredientsPage({ searchParams }: { searchParams: 
   const supabase = await createClient();
   const today = new Date().toISOString().slice(0, 10);
   const [{ data: ingredients }, { data: prices }, { data: uses }, { count: unmatched }] = await Promise.all([
-    supabase.from('ingredients').select('id, name, category, dimension, yield_pct, not_food, archived').eq('org_id', ws.org.id).order('name'),
+    fetchAllData((a, b) => supabase.from('ingredients').select('id, name, category, dimension, yield_pct, not_food, archived').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
     supabase.rpc('ingredient_prices_as_of', { p_org: ws.org.id, p_date: today }),
-    supabase.from('recipe_lines').select('ingredient_id').eq('org_id', ws.org.id).not('ingredient_id', 'is', null),
+    fetchAllData((a, b) => supabase.from('recipe_lines').select('id, ingredient_id').eq('org_id', ws.org.id).not('ingredient_id', 'is', null).order('id').range(a, b)),
     supabase.from('invoice_lines').select('id, invoices!inner(status)', { count: 'exact', head: true })
       .eq('org_id', ws.org.id).eq('kind', 'product').neq('category', 'equipment').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
   ]);

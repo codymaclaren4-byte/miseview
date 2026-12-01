@@ -9,6 +9,18 @@ import type { Dimension } from '@/core/units';
 import type { CategoryId } from '@/core/categories';
 import { EditIngredient } from './EditIngredient';
 import { UnlinkButton } from './UnlinkButton';
+import { parseAmount } from '@/core/decimal';
+import { convert } from '@/core/units';
+
+/** Shows a stored piece weight in oz when it's a round oz value (8 oz), otherwise in grams exactly as stored. */
+function eachWeightDraft(g: unknown): { each_weight: string; each_unit: 'oz' | 'g' } {
+  const grams = parseAmount(g);
+  if (!grams) return { each_weight: '', each_unit: 'oz' };
+  const oz = convert(grams, 'g', 'oz');
+  return oz.toDecimalPlaces(2).minus(oz).abs().lessThan('0.0005')
+    ? { each_weight: oz.toDecimalPlaces(2).toString(), each_unit: 'oz' }
+    : { each_weight: grams.toString(), each_unit: 'g' };
+}
 
 export const metadata: Metadata = { title: 'Ingredient' };
 
@@ -50,6 +62,7 @@ export default async function IngredientPage({ params }: { params: Promise<{ id:
       <EditIngredient id={ing.id} initial={{
         name: ing.name, category: ing.category as CategoryId, dimension: dim, density: ing.density_g_per_ml === null ? '' : String(ing.density_g_per_ml),
         yield_pct: String(ing.yield_pct), not_food: ing.not_food, notes: ing.notes ?? '',
+        ...eachWeightDraft(ing.each_weight_g),
       }} canDelete={ws.org.role === 'owner' || ws.org.role === 'manager'} />
 
       <section aria-labelledby="hist-h">

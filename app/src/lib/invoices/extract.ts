@@ -86,11 +86,11 @@ export class NotConfiguredError extends Error {}
 let client: Anthropic | null = null;
 function anthropic() {
   if (!process.env.ANTHROPIC_API_KEY) throw new NotConfiguredError('ANTHROPIC_API_KEY is not set.');
-  client ??= new Anthropic({ timeout: 280_000, maxRetries: 2 });
+  client ??= new Anthropic({ timeout: 280_000, maxRetries: 1 }); // 2 tries x 280 s stays inside the 20-minute stale window
   return client;
 }
 
-export async function extractInvoice(files: FileInput[]): Promise<ExtractionResult> {
+export async function extractInvoice(files: FileInput[], opts: { userConfirmed?: boolean } = {}): Promise<ExtractionResult> {
   const content: Anthropic.ContentBlockParam[] = files.map((f) =>
     f.contentType === 'application/pdf'
       ? { type: 'document' as const, source: { type: 'base64' as const, media_type: 'application/pdf' as const, data: f.data.toString('base64') } }
@@ -102,6 +102,8 @@ export async function extractInvoice(files: FileInput[]): Promise<ExtractionResu
       ? `These ${files.length} files are pages (or photographed sections of a long receipt) of one supplier invoice or receipt, in order. Transcribe it once; if sections overlap, do not repeat the overlapping lines.`
       : 'Transcribe this supplier invoice or receipt.',
   });
+  // The restaurant said a rejected document really is a purchase document (e.g. a credit memo or statement-style invoice).
+  if (opts.userConfirmed) content.push({ type: 'text', text: 'The restaurant has confirmed this is a purchase document (invoice, receipt, credit memo or delivery ticket). Set is_invoice to true and transcribe it.' });
 
   const response = await anthropic().messages.parse({
     model: AI_CONFIG.model,

@@ -27,11 +27,16 @@ export const UNIT_LABELS: Record<YieldUnit, string> = {
  * e.g. 1 batch of Chicken marinade per 40 lb of chicken breast. Charged on the raw (as-purchased) amount used.
  */
 export type IngredientAddon = { recipeId: string; batches: D; coversQty: D; coversUnit: string };
-export type IngredientInfo = { id: string; name: string; dimension: Dimension; densityGPerMl: D | null; yieldPct: D; notFood?: boolean; addons?: IngredientAddon[] };
+export type IngredientInfo = {
+  id: string; name: string; dimension: Dimension; densityGPerMl: D | null; yieldPct: D; notFood?: boolean; addons?: IngredientAddon[];
+  /** Average weight of one piece in grams (1 onion ~ 225 g). Lets pieces and weight convert. */
+  eachWeightG?: D | null;
+};
 
 export type CostIssue =
   | { kind: 'no_price'; ingredient: string }
   | { kind: 'needs_density'; ingredient: string }
+  | { kind: 'needs_each_weight'; ingredient: string }
   | { kind: 'unit_mismatch'; item: string; from: string; to: string }
   | { kind: 'missing_quantity'; item: string }
   | { kind: 'unlinked_line'; text: string }
@@ -39,32 +44,48 @@ export type CostIssue =
   | { kind: 'no_recipe'; item: string }
   | { kind: 'fryer_oil_pending'; item: string };
 
-export type Conversion = { ok: true; value: D } | { ok: false; issue: 'needs_density' | 'unit_mismatch' };
+export type Conversion = { ok: true; value: D } | { ok: false; issue: 'needs_density' | 'needs_each_weight' | 'unit_mismatch' };
+type Convertible = Pick<IngredientInfo, 'dimension' | 'densityGPerMl'> & { eachWeightG?: D | null };
 
-/** Converts an amount in `unit` to the ingredient's base unit (g / ml / ea). */
-export function toIngredientBase(amount: D, unit: string, ing: Pick<IngredientInfo, 'dimension' | 'densityGPerMl'>): Conversion {
+/**
+ * Converts an amount in `unit` to the ingredient's base unit (g / ml / ea).
+ * Weight <-> volume needs the density; pieces <-> weight needs the weight of one piece;
+ * pieces <-> volume needs both. Nothing is assumed when they're missing.
+ */
+export function toIngredientBase(amount: D, unit: string, ing: Convertible): Conversion {
   const u = normalizeUnit(unit);
   if (!u) return { ok: false, issue: 'unit_mismatch' };
   const dim = dimensionOf(u);
   const base = BASE_UNIT[ing.dimension];
   if (dim === ing.dimension) return { ok: true, value: convert(amount, u, base) };
-  if ((dim === 'mass' && ing.dimension === 'volume') || (dim === 'volume' && ing.dimension === 'mass')) {
-    if (!ing.densityGPerMl || !ing.densityGPerMl.greaterThan(0)) return { ok: false, issue: 'needs_density' };
-    if (dim === 'mass') {
-      const grams = convert(amount, u, 'g');
-      return { ok: true, value: grams.dividedBy(ing.densityGPerMl) }; // -> ml
-    }
-    const ml = convert(amount, u, 'ml');
-    return { ok: true, value: ml.times(ing.densityGPerMl) }; // -> g
-  }
-  return { ok: false, issue: 'unit_mismatch' }; // count <-> weight/volume needs a per-each weight (not supported)
+  const density = ing.densityGPerMl && ing.densityGPerMl.greaterThan(0) ? ing.densityGPerMl : null;
+  const each = ing.eachWeightG && ing.eachWeightG.greaterThan(0) ? ing.eachWeightG : null;
+
+  // Step 1: the amount in grams (if it can be known).
+  let grams: D | null = null;
+  if (dim === 'mass') grams = convert(amount, u, 'g');
+  else if (dim === 'volume') { if (!density) return { ok: false, issue: 'needs_density' }; grams = convert(amount, u, 'ml').times(density); }
+  else { if (!each) return { ok: false, issue: 'needs_each_weight' }; grams = convert(amount, u, 'ea').times(each); }
+
+  // Step 2: grams into the ingredient's base unit.
+  if (ing.dimension === 'mass') return { ok: true, value: grams };
+  if (ing.dimension === 'volume') { if (!density) return { ok: false, issue: 'needs_density' }; return { ok: true, value: grams.dividedBy(density) }; }
+  if (!each) return { ok: false, issue: 'needs_each_weight' };
+  return { ok: true, value: grams.dividedBy(each) };
+}
+
+/** The issue to show when an amount can't be converted for an ingredient. */
+export function conversionIssue(issue: 'needs_density' | 'needs_each_weight' | 'unit_mismatch', ing: Pick<IngredientInfo, 'name' | 'dimension'>, from: string): CostIssue {
+  if (issue === 'needs_density') return { kind: 'needs_density', ingredient: ing.name };
+  if (issue === 'needs_each_weight') return { kind: 'needs_each_weight', ingredient: ing.name };
+  return { kind: 'unit_mismatch', item: ing.name, from, to: BASE_UNIT[ing.dimension] };
 }
 
 /**
  * Price per ingredient base unit from a purchase: `costPerPurchaseUnit` is the cost of one
  * `purchaseUnit` (e.g. $13 per gal). Returns e.g. dollars per ml.
  */
-export function costPerBase(costPerPurchaseUnit: D, purchaseUnit: string, ing: Pick<IngredientInfo, 'dimension' | 'densityGPerMl'>): Conversion {
+export function costPerBase(costPerPurchaseUnit: D, purchaseUnit: string, ing: Convertible): Conversion {
   const amount = toIngredientBase(new Decimal(1), purchaseUnit, ing);
   if (!amount.ok) return amount;
   if (amount.value.isZero()) return { ok: false, issue: 'unit_mismatch' };
@@ -140,12 +161,7 @@ export function costRecipe(recipeId: string, ctx: CostContext, stack: string[] =
       if (!ing) { push(null, { kind: 'unlinked_line', text: l.rawText ?? '' }); continue; }
       const price = ctx.prices.get(ing.id);
       const base = toIngredientBase(l.quantity, l.unit, ing);
-      if (!base.ok) {
-        push(null, base.issue === 'needs_density'
-          ? { kind: 'needs_density', ingredient: ing.name }
-          : { kind: 'unit_mismatch', item: ing.name, from: l.unit, to: BASE_UNIT[ing.dimension] });
-        continue;
-      }
+      if (!base.ok) { push(null, conversionIssue(base.issue, ing, l.unit)); continue; }
       if (!price) { push(null, { kind: 'no_price', ingredient: ing.name }); continue; }
       const usable = ing.yieldPct.dividedBy(100);
       const raw = base.value.dividedBy(usable); // as-purchased amount, in base units
@@ -298,7 +314,7 @@ export function computeWeek(input: {
     if (!ing) continue;
     const base = toIngredientBase(o.quantity, o.unit, ing);
     const price = input.ctx.prices.get(ing.id);
-    if (!base.ok) { ongoingIssues.push(base.issue === 'needs_density' ? { kind: 'needs_density', ingredient: ing.name } : { kind: 'unit_mismatch', item: ing.name, from: o.unit, to: BASE_UNIT[ing.dimension] }); continue; }
+    if (!base.ok) { ongoingIssues.push(conversionIssue(base.issue, ing, o.unit)); continue; }
     if (!price) { ongoingIssues.push({ kind: 'no_price', ingredient: ing.name }); continue; }
     const cost = base.value.times(price).dividedBy(ing.yieldPct.dividedBy(100));
     if (ing.notFood) ongoingNonFoodCost = ongoingNonFoodCost.plus(cost);
@@ -332,6 +348,7 @@ export const ISSUE_TEXT = (i: CostIssue): string => {
   switch (i.kind) {
     case 'no_price': return `No price yet for ${i.ingredient}. Match it to an invoice line.`;
     case 'needs_density': return `${i.ingredient} is measured by weight and volume. Add its density to convert.`;
+    case 'needs_each_weight': return `${i.ingredient} is counted in pieces in one place and weighed in another. Add the weight of one piece on the ingredient (e.g. 1 onion ≈ 8 oz).`;
     case 'unit_mismatch': return `${i.item}: can’t convert ${i.from} to ${i.to}.`;
     case 'missing_quantity': return `${i.item}: amount missing.`;
     case 'unlinked_line': return `“${i.text}” isn’t linked to an ingredient yet.`;

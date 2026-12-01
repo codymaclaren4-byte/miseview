@@ -78,6 +78,35 @@ describe('unit cost', () => {
   });
 });
 
+describe('unit cost: what the price is per (review findings)', () => {
+  const L = (o: Partial<LineInput>): LineInput => ({ kind: 'product', quantity: null, unitPrice: null, lineTotal: null, packCount: null, packSize: null, packUnit: null, quantityUnit: null, catchWeight: false, confidence: 'high', ...o });
+  it('billed per LB with a case size printed ("4/10#"): the price is per lb, not divided by 40', () => {
+    const l = L({ quantity: new Decimal('78.4'), quantityUnit: 'LB', unitPrice: new Decimal('2.19'), lineTotal: new Decimal('171.70'), packCount: new Decimal(4), packSize: new Decimal(10), packUnit: 'LB' });
+    expect(unitCost(l)).toEqual({ cost: new Decimal('2.19'), unit: 'lb' });
+    expect(checkLine(l)).toEqual([]);
+  });
+  it('broken case: 3 EA of "4/1 GAL" at $15 each is $15 per gallon, flagged for a check', () => {
+    const l = L({ quantity: new Decimal(3), quantityUnit: 'EA', unitPrice: new Decimal(15), lineTotal: new Decimal(45), packCount: new Decimal(4), packSize: new Decimal(1), packUnit: 'GAL' });
+    expect(unitCost(l)!.cost.toString()).toBe('15');
+    expect(unitCost(l)!.unit).toBe('gal');
+    expect(checkLine(l)).toEqual(['broken_case']);
+  });
+  it('billed per case: pack applies as before (2 CS of 4/1 GAL at $52 = $13/gal)', () => {
+    const l = L({ quantity: new Decimal(2), quantityUnit: 'CS', unitPrice: new Decimal(52), lineTotal: new Decimal(104), packCount: new Decimal(4), packSize: new Decimal(1), packUnit: 'GAL' });
+    expect(unitCost(l)!.cost.toString()).toBe('13');
+  });
+  it('1 EA of a single pack ("12CT" bag, "50 LB" sack) is the whole pack', () => {
+    expect(unitCost(L({ quantity: new Decimal(1), quantityUnit: 'EA', unitPrice: new Decimal('6.50'), packSize: new Decimal(12), packUnit: 'EA' }))!.cost.toFixed(4)).toBe('0.5417');
+    expect(unitCost(L({ quantity: new Decimal(1), quantityUnit: 'EA', unitPrice: new Decimal('31.60'), packSize: new Decimal(50), packUnit: 'LB' }))!.cost.toFixed(3)).toBe('0.632');
+  });
+  it('eggs billed per dozen with a "15 DZ" case: the price is per dozen', () => {
+    expect(unitCost(L({ quantity: new Decimal(30), quantityUnit: 'DZ', unitPrice: new Decimal('2.74'), packSize: new Decimal(15), packUnit: 'DZ' }))).toEqual({ cost: new Decimal('2.74'), unit: 'dozen' });
+  });
+  it('a $0 line (no charge) is flagged', () => {
+    expect(checkLine(L({ quantity: new Decimal(1), quantityUnit: 'CS', unitPrice: new Decimal(0), lineTotal: new Decimal(0), packSize: new Decimal(10), packUnit: 'LB' }))).toEqual(['zero_price']);
+  });
+});
+
 describe('count pack from the item name ("12CT" = pack of 12)', () => {
   const p = (s: string) => { const r = countPackFromName(s); return r ? `${r.packSize.toString()} ${r.packUnit}` : null; };
   it('reads a number followed by CT / PK / PCS / COUNT, or CASE OF n', () => {

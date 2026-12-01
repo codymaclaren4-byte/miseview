@@ -49,9 +49,28 @@ describe('unit conversion to ingredient base', () => {
     const r = toIngredientBase(d(1), 'cup', honey);
     expect(r.ok && r.value.toFixed(8)).toBe('335.95529583'); // 236.5882365 ml x 1.42 g/ml
   });
-  it('count <-> weight is refused', () => {
-    expect(toIngredientBase(d(1), 'lb', bun)).toEqual({ ok: false, issue: 'unit_mismatch' });
+  it('count <-> weight needs the weight of one piece (never assumed)', () => {
+    expect(toIngredientBase(d(1), 'lb', bun)).toEqual({ ok: false, issue: 'needs_each_weight' });
+    expect(toIngredientBase(d(2), 'ea', flour)).toEqual({ ok: false, issue: 'needs_each_weight' });
     expect(toIngredientBase(d(1), 'handful', flour)).toEqual({ ok: false, issue: 'unit_mismatch' });
+  });
+  it('with the weight of one piece: 2 onions (8 oz each) = 1 lb; a 50 lb bag = 100 onions', () => {
+    const onionByWeight = ing('onionW', 'mass', { eachWeightG: d('226.796185') });   // 8 oz
+    const onionByCount = ing('onionC', 'count', { eachWeightG: d('226.796185') });
+    const two = toIngredientBase(d(2), 'ea', onionByWeight);
+    expect(two.ok && two.value.toFixed(5)).toBe('453.59237');                           // grams = 1 lb
+    const bag = toIngredientBase(d(50), 'lb', onionByCount);
+    expect(bag.ok && bag.value.toFixed(6)).toBe('100.000000');                         // pieces
+    // Price: a 50 lb bag at $31.60 = $0.632/lb; 2 onions per lb -> $0.316 per onion when the ingredient is counted
+    const per = costPerBase(d('0.632'), 'lb', onionByCount);
+    expect(per.ok && per.value.toFixed(4)).toBe('0.3160');
+  });
+  it('pieces <-> volume needs both density and the weight of one piece', () => {
+    const lemon = ing('lemon', 'volume', { eachWeightG: d(100) });
+    expect(toIngredientBase(d(1), 'ea', lemon)).toEqual({ ok: false, issue: 'needs_density' });
+    const lemonD = ing('lemon', 'volume', { eachWeightG: d(100), densityGPerMl: d('1.0') });
+    const r = toIngredientBase(d(3), 'ea', lemonD);
+    expect(r.ok && r.value.toFixed(2)).toBe('300.00'); // ml
   });
 });
 

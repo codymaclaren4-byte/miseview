@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
+import { fetchAllData } from '@/lib/supabase/paging';
+import { fetchAll } from '@/lib/supabase/paging';
 import { bestMatches, suggestDimension, suggestName } from '@/core/matching';
 import { unitCost } from '@/core/invoice';
 import { formatMoney, formatDate } from '@/core/format';
@@ -16,16 +18,16 @@ export default async function MatchPage() {
   const ws = await requireWorkspace();
   if (ws.org.role === 'employee') redirect('/');
   const supabase = await createClient();
-  const [{ data: lines }, { data: ingredients }] = await Promise.all([
-    supabase.from('invoice_lines')
+  const [lines, { data: ingredients }] = await Promise.all([
+    fetchAll((a, b) => supabase.from('invoice_lines')
       .select('id, description, item_code, kind, quantity, unit_price, line_total, pack_text, pack_count, pack_size, pack_unit, quantity_unit, catch_weight, confidence, category, invoices!inner(id, status, supplier_id, supplier_name, invoice_date)')
       .eq('org_id', ws.org.id).eq('kind', 'product').neq('category', 'equipment').is('ingredient_id', null)
-      .in('invoices.status', ['needs_review', 'approved']).limit(2000),
-    supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).eq('archived', false).order('name'),
+      .in('invoices.status', ['needs_review', 'approved']).order('id').range(a, b)),
+    fetchAllData((a, b) => supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).eq('archived', false).order('name').order('id').range(a, b)),
   ]);
 
   const groups = new Map<string, MatchGroup>();
-  for (const l of lines ?? []) {
+  for (const l of lines) {
     const inv = l.invoices as unknown as { id: string; status: string; supplier_id: string | null; supplier_name: string | null; invoice_date: string | null };
     const key = itemKey({ id: inv.supplier_id, name: inv.supplier_name }, l);
     const uc = unitCost(toLineInput(l));
