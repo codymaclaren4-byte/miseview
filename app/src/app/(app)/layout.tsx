@@ -49,6 +49,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
           {NAV.filter((n) => n.roles.includes(role)).map((n) => <NavLink key={n.href} href={n.href}>{n.label}</NavLink>)}
           <p className="group">Workspace</p>
           {KITCHEN.includes(role) && <NavLink href="/setup">Setup assistant</NavLink>}
+          {MANAGERS.includes(role) && <NavLink href="/locations">Locations</NavLink>}
           <NavLink href="/team">Team</NavLink>
           {MANAGERS.includes(role) && <NavLink href="/billing">Billing</NavLink>}
         </nav>

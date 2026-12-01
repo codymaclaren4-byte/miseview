@@ -93,6 +93,19 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     expect(await access()).toBe(true);
   });
 
+  it('adding and closing a location changes the billed quantity in Stripe', async () => {
+    const db = await admin();
+    const { syncQuantity } = await import('@/lib/billing/stripe');
+    const { data: loc2 } = await db.from('locations').insert({ org_id: org, name: 'Second (synthetic)' }).select('id').single();
+    await syncQuantity(stripe, org);
+    const s1 = await stripe.subscriptions.retrieve((await sub()).stripe_subscription_id!);
+    expect(s1.items.data[0].quantity).toBe(2);
+    expect((await sub()).quantity).toBe(2);
+    await db.from('locations').update({ active: false }).eq('id', loc2!.id);
+    await syncQuantity(stripe, org);
+    expect((await stripe.subscriptions.retrieve(s1.id)).items.data[0].quantity).toBe(1);
+  });
+
   it('rejects webhooks without a valid Stripe signature, and handles a repeated event once', async () => {
     const { POST } = await import('@/app/api/stripe/webhook/route');
     const bad = await POST(new Request('http://localhost/api/stripe/webhook', { method: 'POST', body: '{"id":"evt_x","type":"customer.subscription.deleted"}', headers: { 'stripe-signature': 't=1,v1=forged' } }) as never);
