@@ -16,6 +16,9 @@ Founder has limited coding experience: explain external setup step by step, neve
 - Menu items are built from parts: each owns a hidden recipe with `is_plate = true` (saved only via `save_menu_item`).
   Plates never appear in recipe lists/pickers and can't be sub-recipes. Marinades/breading are `ingredient_addons`
   (batches of a prep recipe per X of an ingredient), charged by the engine wherever that ingredient is used.
+- Fryer oil: `core/fryer.ts` (pure math + flags) and `lib/equipment/oil.ts` (data for an 8-week window), wired into
+  `loadCosting` so menu/P&L costs include oil per fried order. PostgREST joins from `recipe_lines` to `recipes` must
+  name the FK (`recipes!recipe_lines_recipe_id_fkey`): there are two, and an ambiguous join silently returns nothing.
 - `app/src/lib/ai/allowance.ts` — fail-closed allowance check for small AI helpers (suggest buttons).
 - Server-side writes with the service role must first verify access with the user's client (RLS) or role checks.
   Any SQL function the server calls must be granted to `service_role` explicitly (no default grants).

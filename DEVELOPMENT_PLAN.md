@@ -113,6 +113,32 @@ Founder decisions: build menu items directly from parts; attach marinade-type co
 - Not verified: the coverage suggestion on real recipes (one synthetic run: estimated 32 lb vs 40 lb written, low
   confidence — which is why it is never used automatically).
 
+## 2026-12-01 (afternoon) — Equipment tab: fryer oil per order; AI check for forgotten parts
+Founder decisions: option C (oil per fried order from real data); fixed schedule OR log each change; split shared
+oil by weight fried; anyone with a login can tap "Oil changed"; AI check automatic on new items + button; new
+Equipment tab (fryers + other equipment); oil weight/volume from the oil type; flag anything that doesn't add up.
+- Migration `…0011`: `equipment` (fryer size, oil ingredient, oil type/density, schedule or log), `equipment_menu_items`
+  (what's fried + weight per order), `oil_changes` (any member, as themselves; kitchen roles delete), `ongoing_usage.equipment_id`.
+- Engine `core/fryer.ts`: dumps (changes x size) + top-off (bought - dumped) split by weight fried; per-order oil cost;
+  flags: no price, no sales, bought less than dumped, bought >2x what changes explain, no changes logged, <14 days of
+  logs, no size. Hand-checked; invariant: every lb bought assigned to sold food exactly once.
+- `lib/equipment/oil.ts`: 8-week window (or since every logging fryer has logs), grouped per oil ingredient; plate cost
+  includes oil ("incl. $x fryer oil"); fried items without a number are "+" with "Fryer oil not included yet".
+  Weekly P&L theoretical includes it automatically (menu cost). Flags oil also used in recipes / also weekly usage.
+- Saving a fryer sets the oil ingredient's density from the oil type when missing and re-prices its purchases
+  (35 lb jugs vs volume ingredient). "Create Fryer oil" makes a weight-measured ingredient.
+- Other equipment (griddle, grill, smoker, soda, oven): weekly usage rows → weekly P&L.
+- Menu: AI "commonly forgotten parts" check (auto after first save of a new item + button); suggestions only, prefers
+  their list, offers to create missing ingredients, typical amounts only when the unit converts; respects attached
+  marinades and fryer oil. Allowance-checked.
+- Bug fixed (from overnight build): ingredient page "Used in recipes" query was ambiguous (two FKs to recipes) and
+  silently showed nothing; same pattern avoided in the new code.
+- Tests: DB 66/66 both modes (equipment.test.mjs), unit 122 (fryer.test.ts), staging 16 (fryer oil on real DB $0.375).
+  Browser (synthetic org): AI check suggested dredge/pickles/sauce (not marinade/oil); fryer $0.2785/order
+  (490 lb dumped + 110 top-off / 750 lb fried, $1.114/lb via canola density) → menu $2.58; log fryer short-history +
+  oil-in-recipes flags; flat-top $3.25/wk; employee sees only equipment + Oil changed, logging works.
+- Not verified: real fryer data; AI check quality beyond one dish (~1–2¢ per check).
+
 ## Next (in order) — to launch ~Dec 15
 - [ ] **Founder review** of the new tabs with real data (see morning report in chat).
 - [ ] Team invitations UI + invite emails (needs Postmark).

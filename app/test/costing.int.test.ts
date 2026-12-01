@@ -108,6 +108,35 @@ describe('costing and weekly P&L on staging', () => {
     expect(mc.foodCostPct!.toFixed(1)).toBe('23.1'); // 2.08125 / 9.00
   });
 
+  it('fryer oil per order from oil changes, oil bought and fries sold', async () => {
+    // Window: 56 days ending 2026-11-29. 35 lb fryer changed every 4 days -> 14 changes = 490 lb dumped.
+    // Bought 600 lb at $1.00/lb -> top-off 110 lb. 1,600 fries x 6 oz = 600 lb fried -> 1 lb oil per lb fried
+    // -> 6/16 lb oil per order = $0.375.
+    const fryerOil = (await owner.client.from('ingredients').insert({ org_id: org, name: 'Fryer oil', name_key: 'fryer oil', dimension: 'mass' }).select('id').single()).data!.id;
+    await purchase('2026-11-02', fryerOil, 'FRYER OIL 600LB', '600.00', '600', 'LB', '0.00220462');
+    const { data: fries } = await owner.client.rpc('save_menu_item', { p_org: org, p_item: null as unknown as string,
+      p_header: { name: 'Int fries', name_key: 'int fries', price: '4.00', category: '', active: true },
+      p_lines: [{ ingredient_id: bun, quantity: '1', unit: 'ea' }] });
+    const { data: fryer, error: fErr } = await owner.client.from('equipment').insert({ org_id: org, location_id: loc, kind: 'fryer', name: 'Int fryer',
+      capacity_qty: 35, capacity_unit: 'lb', oil_ingredient_id: fryerOil, oil_type: 'canola', oil_density: 0.915, tracking: 'schedule', change_every_days: 4 }).select('id').single();
+    expect(fErr).toBeNull();
+    await owner.client.from('equipment_menu_items').insert({ org_id: org, equipment_id: fryer!.id, menu_item_id: fries!, fried_qty: 6, fried_unit: 'oz' });
+    const db = await admin();
+    const { data: imp } = await db.from('sales_imports').insert({ org_id: org, location_id: loc, file_name: 'fries.csv', file_sha256: 'b'.repeat(64), period_start: '2026-11-02', period_end: '2026-11-08', row_count: 1, net_sales: 6400 }).select('id').single();
+    await db.from('sales_lines').insert({ org_id: org, import_id: imp!.id, location_id: loc, sale_date: '2026-11-05', item_name: 'Int fries', item_key: 'int fries', menu_item_id: fries, quantity: 1600, net_sales: 6400 });
+
+    const { loadCosting } = await import('@/lib/costing/context');
+    const { costMenuItem } = await import('@/core/costing');
+    const c = await loadCosting(owner.client as never, org, '2026-11-29');
+    const g = c.fryerOil.groups[0];
+    expect(g.result.flags).toEqual([]);
+    expect(g.result.dumpedG.dividedBy('453.59237').toFixed(3)).toBe('490.000');
+    expect(g.result.boughtG.dividedBy('453.59237').toFixed(3)).toBe('600.000');
+    const mc = costMenuItem(c.menu.get(fries!)!, c.ctx);
+    expect(mc.oil!.toFixed(3)).toBe('0.375');
+    expect(mc.complete).toBe(true);
+  });
+
   it('a late invoice dated inside a frozen week is flagged as newer data', async () => {
     await purchase('2026-10-08', bun, 'BUN 60CT', '30.00', '60', 'EA', '0.50000000');
     const { getWeek } = await import('@/lib/pnl/freeze');

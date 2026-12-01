@@ -36,7 +36,8 @@ export type CostIssue =
   | { kind: 'missing_quantity'; item: string }
   | { kind: 'unlinked_line'; text: string }
   | { kind: 'cycle'; recipe: string }
-  | { kind: 'no_recipe'; item: string };
+  | { kind: 'no_recipe'; item: string }
+  | { kind: 'fryer_oil_pending'; item: string };
 
 export type Conversion = { ok: true; value: D } | { ok: false; issue: 'needs_density' | 'unit_mismatch' };
 
@@ -203,9 +204,14 @@ export function wouldCreateCycle(recipeId: string, subRecipeId: string, recipes:
 // ---------------------------------------------------------------------------
 // Menu items
 // ---------------------------------------------------------------------------
-export type MenuItem = { id: string; name: string; price: D | null; recipeId: string | null; servingQty: D; servingUnit: string };
+export type MenuItem = {
+  id: string; name: string; price: D | null; recipeId: string | null; servingQty: D; servingUnit: string;
+  /** Fried in a fryer: oil cost per order from the fryer calculation, or null when it can't be worked out yet. */
+  fryerOil?: { perOrder: D | null };
+};
 export type MenuCost = {
   cost: D | null; complete: boolean; issues: CostIssue[];
+  oil?: D | null;            // fryer oil included in cost (per order)
   margin: D | null;          // price - cost
   foodCostPct: D | null;     // cost / price x 100
 };
@@ -220,10 +226,18 @@ export function costMenuItem(item: MenuItem, ctx: CostContext, memo = new Map<st
     const issue: CostIssue = { kind: 'unit_mismatch', item: item.name, from: item.servingUnit, to: rc.yieldUnit };
     return { cost: null, complete: false, issues: [issue], margin: null, foodCostPct: null };
   }
-  const cost = rc.perYieldUnit.times(qty);
+  let cost = rc.perYieldUnit.times(qty);
+  let complete = rc.complete;
+  const issues = [...rc.issues];
+  let oil: D | null | undefined;
+  if (item.fryerOil) {
+    oil = item.fryerOil.perOrder;
+    if (oil) cost = cost.plus(oil);
+    else { complete = false; issues.push({ kind: 'fryer_oil_pending', item: item.name }); }
+  }
   const margin = item.price ? item.price.minus(cost) : null;
   const pct = item.price && item.price.greaterThan(0) ? cost.dividedBy(item.price).times(100) : null;
-  return { cost, complete: rc.complete, issues: rc.issues, margin, foodCostPct: pct };
+  return { cost, complete, issues, margin, foodCostPct: pct, oil };
 }
 
 // ---------------------------------------------------------------------------
@@ -322,6 +336,7 @@ export const ISSUE_TEXT = (i: CostIssue): string => {
     case 'missing_quantity': return `${i.item}: amount missing.`;
     case 'unlinked_line': return `“${i.text}” isn’t linked to an ingredient yet.`;
     case 'cycle': return `${i.recipe} uses itself (directly or through another recipe).`;
-    case 'no_recipe': return `${i.item} has no recipe linked.`;
+    case 'no_recipe': return `${i.item} has nothing added yet.`;
+    case 'fryer_oil_pending': return `Fryer oil not included yet for ${i.item} (see Equipment).`;
   }
 };

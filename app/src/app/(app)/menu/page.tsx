@@ -6,7 +6,7 @@ import { createClient } from '@/lib/supabase/server';
 import { loadCosting, today } from '@/lib/costing/context';
 import { costMenuItem, ISSUE_TEXT, type RecipeCost, type YieldUnit } from '@/core/costing';
 import { Decimal, parseAmount } from '@/core/decimal';
-import { formatMoney, formatPct, formatQty } from '@/core/format';
+import { formatMoney, formatPct, formatQty, formatUnitMoney } from '@/core/format';
 import { MenuItemForm, type MenuDraft, type Part, type PartIngredient, type PartRecipe } from './MenuItemForm';
 import { TargetForm } from './TargetForm';
 
@@ -109,7 +109,7 @@ export default async function MenuPage() {
                     {!c.complete && c.issues.length > 0 && <ul className="line-flags">{[...new Set(c.issues.map(ISSUE_TEXT))].slice(0, 2).map((t) => <li key={t}>{t}</li>)}</ul>}
                   </td>
                   <td className="num tnum">{formatMoney(m.price)}</td>
-                  <td className="num tnum">{c.cost ? <>{formatMoney(c.cost)}{!c.complete && '+'}</> : '—'}</td>
+                  <td className="num tnum">{c.cost ? <>{formatMoney(c.cost)}{!c.complete && '+'}</> : '—'}{c.oil && <span className="addon-note">incl. {formatUnitMoney(c.oil)} fryer oil</span>}</td>
                   <td className="num tnum">{c.margin ? formatMoney(c.margin) : '—'}</td>
                   <td className={`num tnum ${pctClass(c.foodCostPct, target)}`}>{c.foodCostPct ? <>{formatPct(c.foodCostPct)}{!c.complete && '+'}</> : '—'}</td>
                   <td className="small">{s ? <Link className="inline-link" href={`/recipes/${m.recipe_id}`}>{s}</Link> : <span className="muted">Nothing added yet</span>}</td>

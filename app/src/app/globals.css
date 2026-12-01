@@ -386,3 +386,15 @@ p { margin: 0; text-wrap: pretty; }
   .part-row { grid-template-columns: 1fr 1fr; }
   .part-row .ing { grid-column: 1 / -1; }
 }
+
+/* Equipment */
+.equip-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; margin-bottom: 14px; }
+.equip-card { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 16px; display: grid; gap: 8px; background: #fff; align-content: start; }
+.equip-card .h4 { margin: 0; }
+.oil-log { display: grid; gap: 6px; }
+.oil-btn .btn { min-height: 44px; }
+.oil-summary { margin: 0 0 12px; padding: 12px 16px; border-radius: var(--r-lg); background: var(--mist); display: grid; gap: 6px; }
+.oil-summary .label-head { margin: 0; }
+.inline-num { width: 64px; min-height: 32px; display: inline-block; margin: 0 4px; }
+.ai-check { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 12px 14px; display: grid; gap: 8px; background: var(--mist); }
+.ai-check ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }

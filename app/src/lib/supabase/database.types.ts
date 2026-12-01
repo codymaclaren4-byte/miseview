@@ -172,6 +172,136 @@ export type Database = {
           },
         ]
       }
+      equipment: {
+        Row: {
+          active: boolean
+          capacity_qty: number | null
+          capacity_unit: string | null
+          change_every_days: number | null
+          created_at: string
+          id: string
+          kind: string
+          location_id: string
+          name: string
+          notes: string | null
+          oil_density: number | null
+          oil_ingredient_id: string | null
+          oil_type: string | null
+          org_id: string
+          tracking: string | null
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          active?: boolean
+          capacity_qty?: number | null
+          capacity_unit?: string | null
+          change_every_days?: number | null
+          created_at?: string
+          id?: string
+          kind: string
+          location_id: string
+          name: string
+          notes?: string | null
+          oil_density?: number | null
+          oil_ingredient_id?: string | null
+          oil_type?: string | null
+          org_id: string
+          tracking?: string | null
+          updated_at?: string
+        }
+        Update: {
+          active?: boolean
+          capacity_qty?: number | null
+          capacity_unit?: string | null
+          change_every_days?: number | null
+          created_at?: string
+          id?: string
+          kind?: string
+          location_id?: string
+          name?: string
+          notes?: string | null
+          oil_density?: number | null
+          oil_ingredient_id?: string | null
+          oil_type?: string | null
+          org_id?: string
+          tracking?: string | null
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "equipment_location_id_fkey"
+            columns: ["location_id"]
+            isOneToOne: false
+            referencedRelation: "locations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "equipment_oil_ingredient_id_fkey"
+            columns: ["oil_ingredient_id"]
+            isOneToOne: false
+            referencedRelation: "ingredients"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "equipment_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      equipment_menu_items: {
+        Row: {
+          equipment_id: string
+          fried_qty: number
+          fried_unit: string
+          id: string
+          menu_item_id: string
+          org_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          equipment_id: string
+          fried_qty: number
+          fried_unit: string
+          id?: string
+          menu_item_id: string
+          org_id: string
+        }
+        Update: {
+          equipment_id?: string
+          fried_qty?: number
+          fried_unit?: string
+          id?: string
+          menu_item_id?: string
+          org_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "equipment_menu_items_equipment_id_fkey"
+            columns: ["equipment_id"]
+            isOneToOne: false
+            referencedRelation: "equipment"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "equipment_menu_items_menu_item_id_fkey"
+            columns: ["menu_item_id"]
+            isOneToOne: false
+            referencedRelation: "menu_items"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "equipment_menu_items_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       ingredient_addons: {
         Row: {
           addon_recipe_id: string
@@ -843,10 +973,57 @@ export type Database = {
           },
         ]
       }
+      oil_changes: {
+        Row: {
+          changed_at: string
+          created_at: string
+          equipment_id: string
+          id: string
+          logged_by: string | null
+          note: string | null
+          org_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          changed_at?: string
+          created_at?: string
+          equipment_id: string
+          id?: string
+          logged_by?: string | null
+          note?: string | null
+          org_id: string
+        }
+        Update: {
+          changed_at?: string
+          created_at?: string
+          equipment_id?: string
+          id?: string
+          logged_by?: string | null
+          note?: string | null
+          org_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "oil_changes_equipment_id_fkey"
+            columns: ["equipment_id"]
+            isOneToOne: false
+            referencedRelation: "equipment"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "oil_changes_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       ongoing_usage: {
         Row: {
           active: boolean
           created_at: string
+          equipment_id: string | null
           id: string
           ingredient_id: string
           note: string | null
@@ -859,6 +1036,7 @@ export type Database = {
         Insert: {
           active?: boolean
           created_at?: string
+          equipment_id?: string | null
           id?: string
           ingredient_id: string
           note?: string | null
@@ -870,6 +1048,7 @@ export type Database = {
         Update: {
           active?: boolean
           created_at?: string
+          equipment_id?: string | null
           id?: string
           ingredient_id?: string
           note?: string | null
@@ -879,6 +1058,13 @@ export type Database = {
           updated_at?: string
         }
         Relationships: [
+          {
+            foreignKeyName: "ongoing_usage_equipment_id_fkey"
+            columns: ["equipment_id"]
+            isOneToOne: false
+            referencedRelation: "equipment"
+            referencedColumns: ["id"]
+          },
           {
             foreignKeyName: "ongoing_usage_ingredient_id_fkey"
             columns: ["ingredient_id"]

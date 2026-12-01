@@ -22,7 +22,7 @@ export default async function IngredientPage({ params }: { params: Promise<{ id:
   if (!ing) notFound();
   const [{ data: history }, { data: usedIn }, { data: linked }, { data: attached }] = await Promise.all([
     supabase.rpc('ingredient_price_history', { p_ingredient: id }),
-    supabase.from('recipe_lines').select('recipe_id, quantity, unit, recipes(name, is_plate)').eq('ingredient_id', id),
+    supabase.from('recipe_lines').select('recipe_id, quantity, unit, recipes!recipe_lines_recipe_id_fkey(name, is_plate)').eq('ingredient_id', id),
     supabase.from('invoice_lines').select('id, description, cost_per_base, pack_text, unit_price, quantity_unit, invoices(id, invoice_date, supplier_name, status)').eq('ingredient_id', id).limit(300),
     supabase.from('ingredient_addons').select('addon_recipe_id, batches, covers_qty, covers_unit, recipes(name)').eq('ingredient_id', id),
   ]);

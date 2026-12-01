@@ -4,11 +4,13 @@ import { Decimal, parseAmount } from '@/core/decimal';
 import type { CostContext, IngredientInfo, MenuItem, Recipe } from '@/core/costing';
 import type { Dimension } from '@/core/units';
 import type { Database } from '@/lib/supabase/database.types';
+import { loadFryerOil, type FryerOil } from '@/lib/equipment/oil';
 
 export type LoadedCosting = {
   ctx: CostContext;
   menu: Map<string, MenuItem>;
   priceInfo: Map<string, { invoiceDate: string | null; supplier: string | null }>;
+  fryerOil: FryerOil;
 };
 
 const num = (v: unknown) => parseAmount(v as string);
@@ -51,10 +53,13 @@ export async function loadCosting(supabase: SupabaseClient<Database>, orgId: str
     const v = parseAmount(p.cost_per_base);
     if (v) { priceMap.set(p.ingredient_id, v); priceInfo.set(p.ingredient_id, { invoiceDate: p.invoice_date, supplier: p.supplier_name }); }
   }
+  // Fryer oil per fried order (8-week window ending asOf). Items in a fryer without a number yet are marked pending.
+  const fryerOil = await loadFryerOil(supabase, orgId, asOf, ingredients, priceMap);
   const menuMap = new Map<string, MenuItem>((menu ?? []).map((m) => [m.id, {
     id: m.id, name: m.name, price: num(m.price), recipeId: m.recipe_id, servingQty: num(m.serving_qty) ?? new Decimal(1), servingUnit: m.serving_unit,
+    fryerOil: fryerOil.friedItems.has(m.id) ? { perOrder: fryerOil.perOrder.get(m.id) ?? null } : undefined,
   }]));
-  return { ctx: { recipes: recipeMap, ingredients, prices: priceMap }, menu: menuMap, priceInfo };
+  return { ctx: { recipes: recipeMap, ingredients, prices: priceMap }, menu: menuMap, priceInfo, fryerOil };
 }
 
 export const today = () => new Date().toISOString().slice(0, 10);

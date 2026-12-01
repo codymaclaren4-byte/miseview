@@ -3,6 +3,7 @@
 import { useState, useTransition } from 'react';
 import { deleteMenuItem, saveMenuItem } from './actions';
 import { createIngredient } from '../ingredients/actions';
+import { checkMissingParts, type MissingSuggestion } from './check-actions';
 import { UNIT_LABELS, type YieldUnit } from '@/core/costing';
 
 export type PartIngredient = { id: string; name: string; dimension: 'mass' | 'volume' | 'count' };
@@ -34,8 +35,26 @@ export function MenuItemForm({ id, initial, ingredients: initialIngredients, rec
   const [newIng, setNewIng] = useState<{ part: number; name: string; dimension: PartIngredient['dimension'] } | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [pending, start] = useTransition();
+  const [savedId, setSavedId] = useState<string | null>(null);   // a new item after its first save
+  const [check, setCheck] = useState<{ suggestions: MissingSuggestion[] | null; error: string | null; running: boolean; added: Set<number> }>({ suggestions: null, error: null, running: false, added: new Set() });
+  const itemId = id ?? savedId;
 
-  if (!open) return <button type="button" className={id ? 'link-btn' : 'btn'} onClick={() => { setV(start0); setError(null); setOpen(true); }}>{label}</button>;
+  if (!open) return <button type="button" className={id ? 'link-btn' : 'btn'} onClick={() => { setV(start0); setError(null); setSavedId(null); setCheck({ suggestions: null, error: null, running: false, added: new Set() }); setOpen(true); }}>{label}</button>;
+
+  const runCheck = (menuId: string | null, draft: MenuDraft) => {
+    setCheck({ suggestions: null, error: null, running: true, added: new Set() });
+    start(async () => {
+      const r = await checkMissingParts({ menu_item_id: menuId ?? '', name: draft.name, parts: draft.parts.map((p) => ({ ref: p.ref, quantity: p.quantity, unit: p.unit })) });
+      setCheck({ suggestions: r.ok ? r.suggestions : null, error: r.ok ? null : r.error, running: false, added: new Set() });
+    });
+  };
+  const addSuggestion = (k: number, s: MissingSuggestion, withTypical: boolean) => {
+    const part: Part = { ref: s.ref ?? '', quantity: withTypical && s.typical ? s.typical.amount : '', unit: (withTypical && s.typical ? s.typical.unit : '') as YieldUnit | '', note: '' };
+    const parts = [...v.parts.filter((p) => p.ref || p.quantity), part];
+    setV({ ...v, parts });
+    setCheck({ ...check, added: new Set(check.added).add(k) });
+    if (!s.ref) setNewIng({ part: parts.length - 1, name: s.what.replace(/\s*\(.*\)\s*$/, ''), dimension: 'mass' });
+  };
 
   const setPart = (i: number, patch: Partial<Part>) => setV({ ...v, parts: v.parts.map((p, k) => (k === i ? { ...p, ...patch } : p)) });
   const pick = (i: number, ref: string) => {
@@ -46,14 +65,17 @@ export function MenuItemForm({ id, initial, ingredients: initialIngredients, rec
   const used = v.parts.filter((p) => p.ref || p.quantity);
   const save = () => start(async () => {
     setError(null);
-    const r = await saveMenuItem(id, {
+    const r = await saveMenuItem(itemId, {
       name: v.name, price: v.price, category: v.category, active: v.active,
       parts: used.map((p) => ({
         ingredient_id: p.ref.startsWith('i:') ? p.ref.slice(2) : '', sub_recipe_id: p.ref.startsWith('r:') ? p.ref.slice(2) : '',
         quantity: p.quantity, unit: p.unit as YieldUnit, note: p.note,
       })),
     });
-    if (!r.ok) setError(r.error); else setOpen(false);
+    if (!r.ok) { setError(r.error); return; }
+    // A brand-new item: stay open once and check for commonly forgotten parts.
+    if (!id && !savedId) { setSavedId(r.id); runCheck(r.id, v); return; }
+    setOpen(false);
   });
   const createIng = () => newIng && start(async () => {
     const res = await createIngredient({ name: newIng.name, category: 'other', dimension: newIng.dimension });
@@ -109,10 +131,37 @@ export function MenuItemForm({ id, initial, ingredients: initialIngredients, rec
           <button type="button" className="link-btn add-line" onClick={() => setV({ ...v, parts: [...v.parts, { ...EMPTY_PART }] })}>+ Add a part</button>
         </div>
 
+        {(check.running || check.suggestions || check.error) && (
+          <div className="ai-check" aria-live="polite">
+            {savedId && !id && <p className="small"><strong>Saved.</strong> Add anything below that applies, then Save again, or press Done.</p>}
+            {check.running && <p className="small muted">Looking for commonly forgotten parts…</p>}
+            {check.error && <p className="small warn-text">{check.error}</p>}
+            {check.suggestions && (check.suggestions.length === 0 ? <p className="small">Nothing obvious is missing.</p> : (
+              <>
+                <p className="small"><strong>Commonly part of this dish but not added:</strong> (suggestions only; add what applies)</p>
+                <ul>{check.suggestions.map((s, k) => (
+                  <li key={k} className="small">
+                    <strong>{s.what}</strong>{!s.ref && <span className="muted"> · not in your ingredients yet</span>} <span className="muted">· {s.why}</span>{' '}
+                    {check.added.has(k) ? <span className="muted">Added</span> : s.attach && s.ref?.startsWith('r:') ? (
+                      <a className="inline-link" href={`/recipes/${s.ref.slice(2)}#attach-h`}>Attach it to an ingredient</a>
+                    ) : (
+                      <>
+                        <button type="button" className="link-btn" onClick={() => addSuggestion(k, s, false)}>Add</button>
+                        {s.typical && <> · <button type="button" className="link-btn" onClick={() => addSuggestion(k, s, true)}>Add with typical {s.typical.amount} {s.typical.unit} (estimate)</button></>}
+                      </>
+                    )}
+                  </li>
+                ))}</ul>
+              </>
+            ))}
+          </div>
+        )}
+
         {error && <p className="form-status err" role="alert">{error}</p>}
         <div className="form-actions">
-          <button type="button" className="btn btn-sm" onClick={save} disabled={pending}>{pending ? 'Saving…' : 'Save'}</button>
-          <button type="button" className="btn btn-sm btn-ghost" onClick={() => setOpen(false)} disabled={pending}>Cancel</button>
+          <button type="button" className="btn btn-sm" onClick={save} disabled={pending}>{pending && !check.running ? 'Saving…' : 'Save'}</button>
+          <button type="button" className="btn btn-sm btn-ghost" onClick={() => setOpen(false)} disabled={pending}>{savedId ? 'Done' : 'Cancel'}</button>
+          <button type="button" className="btn btn-sm btn-ghost" onClick={() => runCheck(itemId, v)} disabled={pending || !v.name.trim()}>Check for missing items</button>
           {id && canDelete && <button type="button" className="link-btn danger push-right" disabled={pending}
             onClick={() => { if (confirm('Remove this menu item? Past P&L weeks keep their numbers.')) start(async () => { const r = await deleteMenuItem(id); if (!r.ok) setError(r.error); else setOpen(false); }); }}>Delete</button>}
         </div>
