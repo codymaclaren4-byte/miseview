@@ -2,6 +2,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { requireWorkspace, ROLE_LABELS, type Role } from '@/lib/workspace';
 import { NavLink } from '@/components/NavLink';
+import { AccessGate } from '@/components/AccessGate';
+import { createClient } from '@/lib/supabase/server';
+import { daysUntil } from '@/lib/billing/days';
 
 // Navigation by role. Pages also check roles on the server; this only hides what people can't use.
 const KITCHEN: Role[] = ['owner', 'manager', 'chef'];
@@ -23,6 +26,13 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const ws = await requireWorkspace();
   const display = ws.user.fullName || ws.user.email || 'Account';
   const role = ws.org.role;
+  // Runs alongside the page's own data loading (layout and page render together), so it adds no wait.
+  const supabase = await createClient();
+  const [{ data: hasAccess }, { data: sub }] = await Promise.all([
+    supabase.rpc('org_has_access', { p_org: ws.org.id }),
+    role === 'owner' ? supabase.from('subscriptions').select('status, trial_ends_at, stripe_subscription_id').eq('org_id', ws.org.id).maybeSingle() : Promise.resolve({ data: null }),
+  ]);
+  const trialDays = sub?.status === 'trialing' && !sub.stripe_subscription_id && sub.trial_ends_at ? daysUntil(sub.trial_ends_at) : null;
   return (
     <div className="app-shell">
       <aside className="app-side" aria-label="Main navigation">
@@ -38,6 +48,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
           <p className="group">Workspace</p>
           {KITCHEN.includes(role) && <NavLink href="/setup">Setup assistant</NavLink>}
           <NavLink href="/team">Team</NavLink>
+          {MANAGERS.includes(role) && <NavLink href="/billing">Billing</NavLink>}
         </nav>
         <div className="app-user">
           <span className="avatar" aria-hidden="true">{display.split(/[\s@.]+/).filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase()).join('')}</span>
@@ -47,7 +58,12 @@ export default async function AppLayout({ children }: { children: React.ReactNod
           </form>
         </div>
       </aside>
-      <main id="main" className="app-main">{children}</main>
+      <main id="main" className="app-main">
+        {trialDays !== null && trialDays > 0 && (
+          <p className="trial-bar">Free trial: <strong>{trialDays} day{trialDays === 1 ? '' : 's'} left</strong>. <a className="inline-link" href="/billing">Add a card</a> (no charge until the trial ends).</p>
+        )}
+        <AccessGate blocked={hasAccess === false} isOwner={role === 'owner'}>{children}</AccessGate>
+      </main>
     </div>
   );
 }

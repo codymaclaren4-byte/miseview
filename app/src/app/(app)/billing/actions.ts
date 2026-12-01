@@ -1,0 +1,45 @@
+'use server';
+
+import { redirect } from 'next/navigation';
+import { requireWorkspace } from '@/lib/workspace';
+import { adminClient } from '@/lib/supabase/admin';
+import { publicEnv } from '@/lib/env';
+import { checkoutUrl, stripeClient } from '@/lib/billing/stripe';
+import { auditPos as audit } from '@/lib/pos/audit';
+
+type Result = { ok: false; error: string } | undefined;
+
+/** Owner only: open Stripe Checkout to subscribe. */
+export async function startCheckout(): Promise<Result> {
+  const ws = await requireWorkspace();
+  if (ws.org.role !== 'owner') return { ok: false, error: 'Only the owner can set up billing.' };
+  const stripe = stripeClient();
+  if (!stripe) return { ok: false, error: 'Billing isn’t set up on this MiseView server yet.' };
+  const { data: sub } = await adminClient().from('subscriptions').select('status, stripe_subscription_id').eq('org_id', ws.org.id).single();
+  if (sub?.stripe_subscription_id && ['active', 'trialing', 'past_due', 'unpaid', 'paused'].includes(sub.status)) {
+    return { ok: false, error: 'You already have a subscription. Use Manage billing to change it.' };
+  }
+  let url: string;
+  try { url = await checkoutUrl(stripe, ws.org, ws.user.email); } catch (e) {
+    console.error('checkout failed', e instanceof Error ? e.message : '');
+    return { ok: false, error: 'Couldn’t open checkout. Please try again.' };
+  }
+  await audit(ws.org.id, ws.user.id, 'billing.checkout_started');
+  redirect(url);
+}
+
+/** Owner only: Stripe's own page to change the card, see invoices, or cancel. */
+export async function openPortal(): Promise<Result> {
+  const ws = await requireWorkspace();
+  if (ws.org.role !== 'owner') return { ok: false, error: 'Only the owner can manage billing.' };
+  const stripe = stripeClient();
+  if (!stripe) return { ok: false, error: 'Billing isn’t set up on this MiseView server yet.' };
+  const { data: sub } = await adminClient().from('subscriptions').select('stripe_customer_id').eq('org_id', ws.org.id).single();
+  if (!sub?.stripe_customer_id) return { ok: false, error: 'Subscribe first.' };
+  let url: string;
+  try { url = (await stripe.billingPortal.sessions.create({ customer: sub.stripe_customer_id, return_url: `${publicEnv.appUrl}/billing` })).url; } catch (e) {
+    console.error('portal failed', e instanceof Error ? e.message : '');
+    return { ok: false, error: 'Couldn’t open billing. In Stripe, the customer portal may need to be switched on (Settings → Billing → Customer portal).' };
+  }
+  redirect(url);
+}

@@ -32,8 +32,8 @@ test('create_organization makes owner, first location and a beta subscription', 
     assert.equal(m[0].role, 'owner');
     const l = await rows(tx, 'select name, timezone from public.locations where org_id = $1', [orgA]);
     assert.deepEqual(l, [{ name: 'Main St', timezone: 'America/Chicago' }]);
-    const s = await rows(tx, 'select plan_code, status, quantity from public.subscriptions where org_id = $1', [orgA]);
-    assert.deepEqual(s, [{ plan_code: 'standard', status: 'beta', quantity: 1 }]);
+    const s = await rows(tx, "select plan_code, status, quantity, trial_ends_at > now() + interval '13 days' and trial_ends_at < now() + interval '15 days' as two_weeks from public.subscriptions where org_id = $1", [orgA]);
+    assert.deepEqual(s, [{ plan_code: 'standard', status: 'trialing', quantity: 1, two_weeks: true }]); // 14-day free trial, no card
   });
 });
 

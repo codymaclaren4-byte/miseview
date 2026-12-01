@@ -645,3 +645,8 @@ p { margin: 0; text-wrap: pretty; }
 .pm-fill.pct-good { background: var(--green-500); } .pm-fill.pct-warn { background: #d7a24a; } .pm-fill.pct-bad { background: #d4604a; }
 .pm-target { position: absolute; top: -3px; bottom: -3px; width: 2px; border-radius: 1px; background: var(--ink); opacity: .5; }
 @media (max-width: 640px) { .pm-track { display: none; } .trend-tip { min-width: 170px; } }
+
+/* ---- Billing ---- */
+.trial-bar { margin: 0; padding: 9px clamp(16px, 4vw, 48px); font-size: 13.5px; background: linear-gradient(90deg, var(--blue-050), #fff); border-bottom: 1px solid var(--blue-100); color: var(--ink); }
+.billing-card { gap: 14px; padding: 22px; }
+.billing-card .facts { box-shadow: none; }

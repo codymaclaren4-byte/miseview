@@ -1892,42 +1892,70 @@ export type Database = {
           },
         ]
       }
+      stripe_events: {
+        Row: {
+          id: string
+          received_at: string
+          type: string
+        }
+        ComputedFields: never
+        Insert: {
+          id: string
+          received_at?: string
+          type: string
+        }
+        Update: {
+          id?: string
+          received_at?: string
+          type?: string
+        }
+        Relationships: []
+      }
       subscriptions: {
         Row: {
           cancel_at: string | null
+          cancel_at_period_end: boolean
           created_at: string
           current_period_end: string | null
+          last_payment_error: string | null
           org_id: string
           plan_code: string
           quantity: number | null
           status: string
           stripe_customer_id: string | null
           stripe_subscription_id: string | null
+          trial_ends_at: string | null
           updated_at: string
         }
         ComputedFields: never
         Insert: {
           cancel_at?: string | null
+          cancel_at_period_end?: boolean
           created_at?: string
           current_period_end?: string | null
+          last_payment_error?: string | null
           org_id: string
           plan_code: string
           quantity?: number | null
           status?: string
           stripe_customer_id?: string | null
           stripe_subscription_id?: string | null
+          trial_ends_at?: string | null
           updated_at?: string
         }
         Update: {
           cancel_at?: string | null
+          cancel_at_period_end?: boolean
           created_at?: string
           current_period_end?: string | null
+          last_payment_error?: string | null
           org_id?: string
           plan_code?: string
           quantity?: number | null
           status?: string
           stripe_customer_id?: string | null
           stripe_subscription_id?: string | null
+          trial_ends_at?: string | null
           updated_at?: string
         }
         Relationships: [
@@ -2113,6 +2141,7 @@ export type Database = {
         Returns: boolean
       }
       match_sales_to_menu: { Args: { p_org: string }; Returns: number }
+      org_has_access: { Args: { p_org: string }; Returns: boolean }
       price_changes_since: {
         Args: { p_org: string; p_since: string }
         Returns: {

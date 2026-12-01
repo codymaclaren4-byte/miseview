@@ -65,11 +65,11 @@ try {
   const orgB = (await call('/rest/v1/rpc/create_organization', { token: b.token, method: 'POST', body: { p_name: 'Smoke Diner (synthetic)', p_location_name: 'Main' } })).data;
   orgs.push(orgB);
 
-  await check('owner sees own org, location, beta subscription', async () => {
+  await check('owner sees own org, location, trial subscription', async () => {
     const o = await call(`/rest/v1/organizations?select=name&id=eq.${orgA}`, { token: a.token });
     assert.equal(o.data.length, 1);
     const s = await call(`/rest/v1/subscriptions?select=status,plan_code&org_id=eq.${orgA}`, { token: a.token });
-    assert.deepEqual(s.data, [{ status: 'beta', plan_code: 'standard' }]);
+    assert.deepEqual(s.data, [{ status: 'trialing', plan_code: 'standard' }]);
   });
 
   await check('other restaurant sees nothing of org A', async () => {
