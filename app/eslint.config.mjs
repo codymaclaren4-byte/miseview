@@ -9,6 +9,8 @@ const eslintConfig = defineConfig([
   globalIgnores([
     // Default ignores of eslint-config-next:
     ".next/**",
+    // Generated at build time (scripts/build-worker.mjs).
+    "netlify/functions/ai-queue-background.mjs",
     "out/**",
     "build/**",
     "next-env.d.ts",

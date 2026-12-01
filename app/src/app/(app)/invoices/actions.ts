@@ -1,6 +1,6 @@
 'use server';
 
-import { after } from 'next/server';
+import { kickQueue as startReading } from '@/lib/queue/kick';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { z } from 'zod';
@@ -47,7 +47,7 @@ export async function kickQueue(): Promise<void> {
   const supabase = await createClient();
   const { count } = await supabase.from('invoices').select('id', { count: 'exact', head: true })
     .eq('org_id', ws.org.id).in('status', ['queued', 'processing']);
-  if (count) after(() => drainQueue(ws.org.id));
+  if (count) startReading(() => drainQueue(ws.org.id));
 }
 
 export async function submitInvoice(invoiceId: string, opts: { startReading?: boolean } = {}): Promise<Result> {
@@ -63,7 +63,7 @@ export async function submitInvoice(invoiceId: string, opts: { startReading?: bo
     return { ok: false, error: (err as Error).message };
   }
   // Bulk uploads submit many invoices and start the queue once at the end.
-  if (opts.startReading !== false) after(() => drainQueue(inv.org_id));
+  if (opts.startReading !== false) startReading(() => drainQueue(inv.org_id));
   revalidatePath('/invoices');
   return { ok: true };
 }
@@ -78,7 +78,7 @@ export async function retryInvoice(invoiceId: string, opts: { confirmedInvoice?:
   const { data } = await adminClient().from('invoices').update({ status: 'queued', error: null, attempts: 0, next_attempt_at: null, ...(opts.confirmedInvoice ? { user_confirmed: true } : {}) })
     .eq('id', inv.id).eq('status', from).select('id');
   if (!data?.length) return { ok: false, error: 'This invoice is already being processed.' };
-  after(() => drainQueue(inv.org_id));
+  startReading(() => drainQueue(inv.org_id));
   revalidatePath(`/invoices/${inv.id}`);
   return { ok: true };
 }

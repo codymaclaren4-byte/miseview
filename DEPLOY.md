@@ -26,7 +26,11 @@ Nothing here has been done yet. Each step that costs money or goes live needs th
    | STRIPE_WEBHOOK_SECRET | from step 4 (secret) |
    | STRIPE_LIVE_APPROVED | `yes` only when going live with real payments |
    | SQUARE_APPLICATION_ID / SQUARE_APPLICATION_SECRET / SQUARE_ENVIRONMENT | when Square is set up |
-3. Domain: add `app.miseview.com` (DNS: CNAME `app` → the Netlify site address). HTTPS is automatic.
+3. Functions region: set it to the same region as the Supabase project (Site configuration → Functions; Next.js
+   functions can only be set in the UI). AI reading runs in the background function `ai-queue-background` (15-minute
+   limit; app requests are limited to ~60 s), started after each upload and every 5 minutes by `queue-sweep`.
+   Both need CRON_SECRET. Build command is `npm run build:netlify` (bundles the worker, then Next.js).
+4. Domain: add `app.miseview.com` (DNS: CNAME `app` → the Netlify site address). HTTPS is automatic.
 
 ## 3. Email (Postmark)
 Sender e.g. `support@miseview.com`; verify the domain (DNS records Postmark gives); put the SMTP details in

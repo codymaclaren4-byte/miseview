@@ -41,3 +41,6 @@ yarn-error.log*
 next-env.d.ts
 
 !.env.example
+
+# generated at build time (scripts/build-worker.mjs)
+/netlify/functions/ai-queue-background.mjs

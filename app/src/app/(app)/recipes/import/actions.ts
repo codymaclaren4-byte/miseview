@@ -1,6 +1,6 @@
 'use server';
 
-import { after } from 'next/server';
+import { kickQueue as startReading } from '@/lib/queue/kick';
 import { revalidatePath } from 'next/cache';
 import { z } from 'zod';
 import { createClient, getUserClaims } from '@/lib/supabase/server';
@@ -42,7 +42,7 @@ export async function submitImport(importId: string): Promise<Result> {
 export async function kickRecipeImports(): Promise<void> {
   const ws = await requireWorkspace();
   if (ws.org.role === 'employee') return;
-  after(() => drainRecipeImports(ws.org.id));
+  startReading(() => drainRecipeImports(ws.org.id));
   revalidatePath('/recipes/import');
 }
 
@@ -54,7 +54,7 @@ export async function retryImport(importId: string): Promise<Result> {
   const { data: files } = await adminClient().storage.from('imports').list(`${imp.org_id}/${imp.id}`, { limit: 5 });
   if (!files?.length) return { ok: false, error: 'The file wasn’t saved. Please upload it again.' };
   await adminClient().from('recipe_imports').update({ status: 'queued', attempts: 0, error: null, next_attempt_at: null }).eq('id', imp.id).eq('status', 'failed');
-  after(() => drainRecipeImports(imp.org_id));
+  startReading(() => drainRecipeImports(imp.org_id));
   revalidatePath('/recipes/import');
   return { ok: true };
 }

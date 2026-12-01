@@ -272,6 +272,9 @@ commit f4ed743; part 2:
 - [ ] Team invitations UI + invite emails (needs Postmark).
 - [ ] Postmark SMTP in Supabase (Supabase built-in email only reaches the founder's address, few/hour).
 - [ ] Email templates → `/auth/confirm?token_hash=…` links (works across devices).
+- [x] Reading on Netlify: app requests (and after()) are capped at ~60 s on Netlify (docs), so AI reading runs in a
+  background function (15 min; scripts/build-worker.mjs bundles src/lib/queue/run.ts) started after uploads and by a
+  5-minute sweep; locally it still runs via after(). Untested on Netlify itself (nothing deployed).
 - [ ] Netlify: `app/netlify.toml` + `DEPLOY.md` checklist ready (founder said yes to preparing hosting). App site
   (app.miseview.com) on staging first; confirm background reading via `after()` completes on
   Netlify, or move queue processing to a Netlify background/scheduled function.
