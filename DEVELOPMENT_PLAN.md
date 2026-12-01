@@ -265,8 +265,9 @@ commit f4ed743; part 2:
   with a Square sandbox seller; then production credentials in Netlify.
 - [ ] Netlify env: `CRON_SECRET` (random, ≥32 chars), `POS_TOKEN_KEY`, Square keys; confirm the hourly
   scheduled function runs (untested: nothing deployed).
-- [ ] **Google sign-in**: Google Cloud OAuth client → Supabase (Authentication → Providers → Google), then
-  `NEXT_PUBLIC_GOOGLE_SIGN_IN=on`.
+- [x] **Google sign-in**: enabled in Supabase staging 2026-12-01; button appears automatically; founder signed in with
+  Google (landed on onboarding: different email from the original account). Before launch: add the live URL in Google
+  Cloud + Supabase redirect URLs, publish the Google app (out of Testing), delete the secret posted in chat.
 - [ ] **Founder review** of the new tabs with real data (see morning report in chat).
 - [ ] Team invitations UI + invite emails (needs Postmark).
 - [ ] Postmark SMTP in Supabase (Supabase built-in email only reaches the founder's address, few/hour).
