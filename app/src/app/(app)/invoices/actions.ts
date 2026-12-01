@@ -1,5 +1,6 @@
 'use server';
 
+import { changedSince, CONFLICT } from '@/lib/concurrency';
 import { kickQueue as startReading } from '@/lib/queue/kick';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
@@ -121,11 +122,12 @@ function parseLine(input: LineEditInput) {
   return { value: parsed.data } as const;
 }
 
-export async function updateLine(lineId: string, invoiceId: string, input: LineEditInput): Promise<Result> {
+export async function updateLine(lineId: string, invoiceId: string, input: LineEditInput, loadedAt?: string | null): Promise<Result> {
   if (!uuid.safeParse(lineId).success) return { ok: false, error: 'Line not found.' };
   const p = parseLine(input);
   if ('error' in p) return { ok: false, error: p.error! };
   const supabase = await createClient();
+  if (await changedSince(supabase as never, 'invoice_lines', lineId, loadedAt)) return { ok: false, error: CONFLICT };
   // pack_text is the AI's printed pack; after a person edits the line, the Pack column shows the corrected fields.
   const { data, error } = await supabase.from('invoice_lines').update({ ...lineRow(p.value), pack_text: null })
     .eq('id', lineId).eq('invoice_id', invoiceId).select('id');

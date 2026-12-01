@@ -316,7 +316,8 @@ commit f4ed743; part 2:
 ## Known limitations
 - Count ↔ weight (e.g. "1 onion" vs onions bought by the lb) needs the ingredient's "weight of one piece";
   without it the line shows "can't convert".
-- Two people editing the same recipe or invoice at once: the last save wins (no edit locking yet).
+- Two people editing the same recipe, menu item or invoice line: a save from an older copy is refused with a clear
+  message (nothing overwritten); the person reloads and redoes their change (lib/concurrency.ts).
 - The P&L page computes live weeks on view (~3 s on staging); may need caching for restaurants with years of data.
 - Recipe import links ingredients only on an exact name match; otherwise the line is a draft with a one-click suggestion.
 - Theoretical cost excludes sold items not matched to the menu (shown as a warning with the $ amount).

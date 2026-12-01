@@ -9,7 +9,7 @@ export type LineView = {
   id: string; kind: LineDraft['kind']; description: string; item_code: string | null;
   quantity: string | null; quantity_unit: string | null; unit_price: string | null; line_total: string | null;
   pack_text: string | null; pack_count: string | null; pack_size: string | null; pack_unit: string | null;
-  catch_weight: boolean; confidence: string; edited: boolean; flags: string[]; unit_cost: string | null; looksLikeFood: boolean;
+  catch_weight: boolean; confidence: string; edited: boolean; flags: string[]; unit_cost: string | null; looksLikeFood: boolean; updated_at?: string | null;
   category: string;
   display: { quantity: string; unit_price: string; line_total: string };
 };
@@ -36,7 +36,7 @@ export function LineRow({ line, invoiceId, editable }: { line: LineView; invoice
 
   const save = () => start(async () => {
     setError(null);
-    const r = await updateLine(line.id, invoiceId, v);
+    const r = await updateLine(line.id, invoiceId, v, line.updated_at ?? null);
     if (!r.ok) setError(r.error); else setEditing(false);
   });
   const remove = () => {

@@ -41,7 +41,7 @@ export default async function RecipePage({ params, searchParams }: { params: Pro
   const suggestFor = (text: string) => { const m = bestMatches(text, ingList, 1, 0.5)[0]; return m ? { ref: `i:${m.ingredient.id}`, name: m.ingredient.name } : undefined; };
   const initial: EditorInitial = {
     name: recipe.name, is_prep: recipe.is_prep, yield_qty: qtyStr(recipe.yield_qty), yield_unit: recipe.yield_unit as YieldUnit,
-    category: recipe.category ?? '', notes: recipe.notes ?? '', status: recipe.status as 'draft' | 'active',
+    category: recipe.category ?? '', notes: recipe.notes ?? '', status: recipe.status as 'draft' | 'active', updated_at: recipe.updated_at,
     lines: (lines ?? []).map((l) => ({
       ref: l.ingredient_id ? `i:${l.ingredient_id}` : l.sub_recipe_id ? `r:${l.sub_recipe_id}` : '',
       quantity: l.quantity === null ? '' : qtyStr(l.quantity), unit: (l.unit ?? '') as YieldUnit | '', note: l.note ?? '', raw_text: l.raw_text ?? '',

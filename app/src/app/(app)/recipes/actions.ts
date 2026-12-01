@@ -1,5 +1,6 @@
 'use server';
 
+import { changedSince, CONFLICT, updatedAt } from '@/lib/concurrency';
 import { recipeDependents } from '@/lib/costing/dependents';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
@@ -40,7 +41,7 @@ const RecipeSchema = z.object({
 });
 export type RecipeInput = z.input<typeof RecipeSchema>;
 
-export async function saveRecipe(id: string | null, input: RecipeInput): Promise<Result<{ id: string }>> {
+export async function saveRecipe(id: string | null, input: RecipeInput, loadedAt?: string | null): Promise<Result<{ id: string; updatedAt?: string | null }>> {
   const ws = await requireWorkspace();
   if (id !== null && !uuid.safeParse(id).success) return { ok: false, error: 'Recipe not found.' };
   const p = RecipeSchema.safeParse(input);
@@ -50,6 +51,7 @@ export async function saveRecipe(id: string | null, input: RecipeInput): Promise
   if (id) {
     const { data: existing } = await supabase.from('recipes').select('is_plate').eq('id', id).maybeSingle();
     if (existing?.is_plate) return { ok: false, error: 'This is a menu item’s parts list. Edit it on the Menu page.' };
+    if (await changedSince(supabase as never, 'recipes', id, loadedAt)) return { ok: false, error: CONFLICT };
   }
 
   // A recipe can't include itself, directly or through another recipe.
@@ -78,7 +80,7 @@ export async function saveRecipe(id: string | null, input: RecipeInput): Promise
   revalidatePath('/recipes');
   revalidatePath(`/recipes/${data}`);
   revalidatePath('/menu');
-  return { ok: true, id: data };
+  return { ok: true, id: data, updatedAt: await updatedAt(supabase as never, 'recipes', data) };
 }
 
 export async function deleteRecipe(id: string): Promise<Result> {

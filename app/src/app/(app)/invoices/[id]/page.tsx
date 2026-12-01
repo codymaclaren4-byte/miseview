@@ -65,7 +65,7 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
   const lineViews: LineView[] = (lines ?? []).map((l) => {
     const uc = unitCost(toLineInput(l));
     return {
-      id: l.id, kind: l.kind as LineView['kind'], description: l.description, item_code: l.item_code,
+      id: l.id, updated_at: l.updated_at, kind: l.kind as LineView['kind'], description: l.description, item_code: l.item_code,
       quantity: numStr(l.quantity), quantity_unit: l.quantity_unit, unit_price: numStr(l.unit_price), line_total: numStr(l.line_total),
       pack_text: l.pack_text, pack_count: numStr(l.pack_count), pack_size: numStr(l.pack_size), pack_unit: l.pack_unit,
       catch_weight: l.catch_weight, confidence: l.confidence, edited: l.edited, category: l.category,

@@ -10,7 +10,7 @@ export type PartIngredient = { id: string; name: string; dimension: 'mass' | 'vo
 export type PartRecipe = { id: string; name: string; yieldUnit: string; isPrep: boolean };
 /** ref: "i:<ingredient id>" or "r:<recipe id>" */
 export type Part = { ref: string; quantity: string; unit: YieldUnit | ''; note: string };
-export type MenuDraft = { name: string; price: string; category: string; active: boolean; sales_category?: 'food' | 'alcohol'; parts: Part[] };
+export type MenuDraft = { name: string; price: string; category: string; active: boolean; sales_category?: 'food' | 'alcohol'; parts: Part[]; updated_at?: string | null };
 
 const GROUPS: { label: string; units: YieldUnit[] }[] = [
   { label: 'Weight', units: ['g', 'kg', 'oz', 'lb'] },
@@ -29,6 +29,7 @@ export function MenuItemForm({ id, initial, ingredients: initialIngredients, rec
   id: string | null; initial?: MenuDraft; ingredients: PartIngredient[]; recipes: PartRecipe[]; label?: string; canDelete?: boolean;
 }) {
   const start0: MenuDraft = initial ?? { name: '', price: '', category: '', active: true, parts: [{ ...EMPTY_PART }] };
+  const [loadedAt, setLoadedAt] = useState(initial?.updated_at ?? null);
   const [open, setOpen] = useState(false);
   const [v, setV] = useState<MenuDraft>(start0);
   const [ingredients, setIngredients] = useState(initialIngredients);
@@ -71,8 +72,9 @@ export function MenuItemForm({ id, initial, ingredients: initialIngredients, rec
         ingredient_id: p.ref.startsWith('i:') ? p.ref.slice(2) : '', sub_recipe_id: p.ref.startsWith('r:') ? p.ref.slice(2) : '',
         quantity: p.quantity, unit: p.unit as YieldUnit, note: p.note,
       })),
-    });
+    }, loadedAt);
     if (!r.ok) { setError(r.error); return; }
+    setLoadedAt(r.updatedAt ?? null);
     // A brand-new item: stay open once and check for commonly forgotten parts.
     if (!id && !savedId) { setSavedId(r.id); runCheck(r.id, v); return; }
     setOpen(false);

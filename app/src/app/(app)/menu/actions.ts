@@ -1,5 +1,6 @@
 'use server';
 
+import { changedSince, CONFLICT, updatedAt } from '@/lib/concurrency';
 import { revalidatePath } from 'next/cache';
 import { z } from 'zod';
 import { createClient } from '@/lib/supabase/server';
@@ -34,7 +35,7 @@ const MenuSchema = z.object({
 });
 export type MenuInput = z.input<typeof MenuSchema>;
 
-export async function saveMenuItem(id: string | null, input: MenuInput): Promise<Result<{ id: string }>> {
+export async function saveMenuItem(id: string | null, input: MenuInput, loadedAt?: string | null): Promise<Result<{ id: string; updatedAt?: string | null }>> {
   const ws = await requireWorkspace();
   if (id !== null && !uuid.safeParse(id).success) return { ok: false, error: 'Menu item not found.' };
   const p = MenuSchema.safeParse(input);
@@ -42,6 +43,7 @@ export async function saveMenuItem(id: string | null, input: MenuInput): Promise
   const v = p.data;
   const price = v.price ? parseAmount(v.price.replace(/^\$/, '')) : null;
   const supabase = await createClient();
+  if (id && await changedSince(supabase as never, 'menu_items', id, loadedAt)) return { ok: false, error: CONFLICT };
   const { data, error } = await supabase.rpc('save_menu_item', {
     p_org: ws.org.id,
     p_item: id as unknown as string,
@@ -58,7 +60,7 @@ export async function saveMenuItem(id: string | null, input: MenuInput): Promise
   await supabase.from('menu_items').update({ sales_category: v.sales_category }).eq('id', data);
   revalidatePath('/menu');
   revalidatePath('/pnl');
-  return { ok: true, id: data };
+  return { ok: true, id: data, updatedAt: await updatedAt(supabase as never, 'menu_items', data) };
 }
 
 export async function deleteMenuItem(id: string): Promise<Result> {

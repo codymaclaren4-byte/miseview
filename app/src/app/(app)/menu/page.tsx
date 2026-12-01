@@ -29,7 +29,7 @@ export default async function MenuPage() {
   const { data: posList } = await supabase.from('pos_connections').select('provider, menu_new_items, menu_prices_updated, menu_synced_at, auto_menu_prices').eq('org_id', ws.org.id).order('provider');
   // Paged: the API returns at most 1,000 rows per request, and an incomplete parts list must never be edited and saved.
   const [items, { data: org }, recipes, ings, plateLines, costing] = await Promise.all([
-    fetchAll((a, b) => supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit, category, active, sales_category, source, auto_added_at').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
+    fetchAll((a, b) => supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit, category, active, sales_category, source, auto_added_at, updated_at').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
     supabase.from('organizations').select('target_food_cost_pct').eq('id', ws.org.id).single(),
     fetchAll((a, b) => supabase.from('recipes').select('id, name, yield_unit, is_prep, is_plate').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
     fetchAll((a, b) => supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).eq('archived', false).order('name').order('id').range(a, b)),
@@ -73,7 +73,7 @@ export default async function MenuPage() {
     return [{ ref: '', quantity: '', unit: '', note: '' }];
   };
   const draftOf = (m: NonNullable<typeof items>[number]): MenuDraft => ({
-    name: m.name, price: parseAmount(m.price)?.toFixed(2) ?? '', category: m.category ?? '', active: m.active, sales_category: m.sales_category as 'food' | 'alcohol', parts: partsOf(m),
+    name: m.name, price: parseAmount(m.price)?.toFixed(2) ?? '', category: m.category ?? '', active: m.active, sales_category: m.sales_category as 'food' | 'alcohol', parts: partsOf(m), updated_at: m.updated_at,
   });
   const summary = (m: NonNullable<typeof items>[number]) => {
     if (!m.recipe_id) return null;

@@ -13,6 +13,7 @@ type Line = { ref: string; quantity: string; unit: YieldUnit | ''; note: string;
 export type EditorInitial = {
   name: string; is_prep: boolean; yield_qty: string; yield_unit: YieldUnit; category: string; notes: string; status: 'draft' | 'active';
   lines: Line[];
+  updated_at?: string | null; // when this copy was loaded (to catch someone else's newer save)
 };
 
 const UNIT_GROUPS: { label: string; units: YieldUnit[] }[] = [
@@ -38,6 +39,7 @@ export function RecipeEditor({ id, initial, ingredients: initialIngredients, rec
 }) {
   const router = useRouter();
   const [r, setR] = useState(initial);
+  const [loadedAt, setLoadedAt] = useState(initial.updated_at ?? null);
   const [ingredients, setIngredients] = useState(initialIngredients);
   const [error, setError] = useState<string | null>(null);
   const [saved, setSaved] = useState(false);
@@ -67,8 +69,9 @@ export function RecipeEditor({ id, initial, ingredients: initialIngredients, rec
 
   const save = (status: 'draft' | 'active' = r.status) => start(async () => {
     setError(null);
-    const res = await saveRecipe(id, { ...toInput(), status });
+    const res = await saveRecipe(id, { ...toInput(), status }, loadedAt);
     if (!res.ok) { setError(res.error); return; }
+    setLoadedAt(res.updatedAt ?? null);
     setSaved(true);
     if (!id) router.push(`/recipes/${res.id}`); else router.refresh();
   });
