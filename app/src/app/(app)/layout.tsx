@@ -4,7 +4,7 @@ import { requireWorkspace, ROLE_LABELS, type Role } from '@/lib/workspace';
 import { NavLink } from '@/components/NavLink';
 import { AccessGate } from '@/components/AccessGate';
 import { createClient } from '@/lib/supabase/server';
-import { daysUntil } from '@/lib/billing/days';
+import { daysUntil, isFuture } from '@/lib/billing/days';
 
 // Navigation by role. Pages also check roles on the server; this only hides what people can't use.
 const KITCHEN: Role[] = ['owner', 'manager', 'chef'];
@@ -32,7 +32,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
     supabase.rpc('org_has_access', { p_org: ws.org.id }),
     role === 'owner' ? supabase.from('subscriptions').select('status, trial_ends_at, stripe_subscription_id').eq('org_id', ws.org.id).maybeSingle() : Promise.resolve({ data: null }),
   ]);
-  const trialDays = sub?.status === 'trialing' && !sub.stripe_subscription_id && sub.trial_ends_at ? daysUntil(sub.trial_ends_at) : null;
+  const trialDays = sub?.status === 'trialing' && !sub.stripe_subscription_id && sub.trial_ends_at && isFuture(sub.trial_ends_at) ? daysUntil(sub.trial_ends_at) : null;
   return (
     <div className="app-shell">
       <aside className="app-side" aria-label="Main navigation">
@@ -59,8 +59,8 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         </div>
       </aside>
       <main id="main" className="app-main">
-        {trialDays !== null && trialDays > 0 && (
-          <p className="trial-bar">Free trial: <strong>{trialDays} day{trialDays === 1 ? '' : 's'} left</strong>. <a className="inline-link" href="/billing">Add a card</a> (no charge until the trial ends).</p>
+        {trialDays !== null && (
+          <p className="trial-bar">Free trial: <strong>{trialDays === 0 ? 'last day' : `${trialDays} day${trialDays === 1 ? '' : 's'} left`}</strong>. <a className="inline-link" href="/billing">Add a card</a> (no charge until the trial ends).</p>
         )}
         <AccessGate blocked={hasAccess === false} isOwner={role === 'owner'}>{children}</AccessGate>
       </main>

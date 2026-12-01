@@ -6,6 +6,8 @@ import { adminClient } from '@/lib/supabase/admin';
 import { publicEnv } from '@/lib/env';
 
 const LOOKUP_KEY = 'miseview_standard_monthly';
+// Stripe tax category: software as a service, business use (needed for Stripe Tax / Managed Payments).
+const TAX_CODE = 'txcd_10103001';
 
 /**
  * Stripe client, or null when billing isn't set up. A LIVE key (real money) is refused unless going live was
@@ -26,13 +28,20 @@ export async function planPriceId(stripe: Stripe): Promise<string> {
   if (!plan) throw new Error('plan missing');
   const fits = (p: Stripe.Price) => p.active && p.unit_amount === plan.price_cents_per_location && p.currency === plan.currency.toLowerCase() && p.recurring?.interval === plan.billing_interval;
   if (plan.stripe_price_id) {
-    try { const p = await stripe.prices.retrieve(plan.stripe_price_id); if (fits(p)) return p.id; } catch { /* deleted or other account: find/create below */ }
+    try {
+      const p = await stripe.prices.retrieve(plan.stripe_price_id, { expand: ['product'] });
+      if (fits(p) && typeof p.product === 'object' && !('deleted' in p.product && p.product.deleted) && (p.product as Stripe.Product).tax_code) return p.id;
+    } catch { /* deleted or other account: find/create below */ }
   }
   const found = (await stripe.prices.list({ lookup_keys: [LOOKUP_KEY], active: true, limit: 1 })).data[0];
   const price = found && fits(found) ? found : await stripe.prices.create({
     currency: plan.currency.toLowerCase(), unit_amount: plan.price_cents_per_location, recurring: { interval: plan.billing_interval as 'month' | 'year' },
-    lookup_key: LOOKUP_KEY, transfer_lookup_key: true, product_data: { name: `${plan.name} (per location)` },
+    lookup_key: LOOKUP_KEY, transfer_lookup_key: true, product_data: { name: `${plan.name} (per location)`, tax_code: TAX_CODE },
   });
+  // A product made before the tax category was set gets it now.
+  const productId = typeof price.product === 'string' ? price.product : price.product.id;
+  const product = await stripe.products.retrieve(productId);
+  if (!product.tax_code) await stripe.products.update(productId, { tax_code: TAX_CODE });
   await db.from('plans').update({ stripe_price_id: price.id }).eq('code', 'standard');
   return price.id;
 }

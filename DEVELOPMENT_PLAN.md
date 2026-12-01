@@ -275,7 +275,15 @@ commit f4ed743; part 2:
 - [ ] Netlify: app site (app.miseview.com) on staging first; confirm background reading via `after()` completes on
   Netlify, or move queue processing to a Netlify background/scheduled function.
 - [ ] Production Supabase project (Pro plan, ~$25/mo, needs founder approval), backups, separate keys.
-- [ ] Stripe (test mode → live): $179/location/month checkout, portal, webhooks.
+- [x] Stripe billing built and tested in the founder's Stripe sandbox (migration 0022): 14-day free trial (no card),
+  Checkout at $179 × active locations (trial stays free), customer portal, signed webhooks, access pauses when a
+  trial/subscription ends (data kept, AI off), founder orgs stay 'beta'. Product tax code txcd_10103001 (Stripe's
+  Managed Payments is on by default in this account). Tests: billing.int.test.ts 6/6 against the sandbox.
+- [ ] Stripe before launch: business details + bank account; activate the Customer portal (Settings → Billing →
+  Customer portal); decide Managed Payments vs Stripe Tax; add the webhook endpoint
+  (https://app.miseview.com/api/stripe/webhook, events customer.subscription.*, checkout.session.completed,
+  invoice.paid, invoice.payment_failed) and put its signing secret in Netlify as STRIPE_WEBHOOK_SECRET; live key only
+  with STRIPE_LIVE_APPROVED=yes after the founder's go-ahead.
 - [ ] Account/org deletion + data export; legal pages review; app CSP with nonces.
 - [ ] Cleanup of stale `uploading` invoices/imports; CI on GitHub Actions.
 - [ ] **Rotate the staging Supabase secret key** (it was pasted in chat on 2026-11-30).
@@ -307,18 +315,18 @@ commit f4ed743; part 2:
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0021` |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0022` |
 | Anthropic | Working | Key in `app/.env.local`; Opus 5.5; invoice ≈ 3 ¢/page, recipe ≈ 3.5 ¢/page, advisor ≈ 2–6 ¢/question |
 | Netlify | Existing site only | App not deployed |
 | Postmark | Not set up | Needed for invites + customer sign-ups |
-| Stripe | Not set up | |
+| Stripe | Sandbox connected | Test key in `app/.env.local`; billing tested end to end in the sandbox |
 
 ## Test results (latest run 2026-12-01, evening)
 | Suite | Command | Result |
 |---|---|---|
 | Unit: engine (decimal, units, invoice checks, costing, quantities, CSV, POS sync), image prep, token sealing | `cd app; npm test` | 187/187 pass |
-| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 80/80 pass (both) |
-| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 29/29 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
+| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 84/84 pass (both) |
+| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 35/35 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
 | Live AI (synthetic invoice exact transcription; prompt injection ignored) | `RUN_LIVE_AI=1 …live-extraction` | 2/2 pass |
 | Public scanner (offline) | `cd site; npm test` | 13/13 pass |
 | Build / typecheck / lint | `cd app; npm run build; npm run typecheck; npm run lint` | pass |

@@ -1,4 +1,9 @@
-/** Whole days from now until an ISO time (rounded up; 0 if past). */
+/** Whole days left until an ISO time, rounded DOWN like Stripe's checkout ("9 days free"); 0 on the last day or after. */
 export function daysUntil(iso: string): number {
-  return Math.max(0, Math.ceil((new Date(iso).getTime() - Date.now()) / 86_400_000));
+  return Math.max(0, Math.floor((new Date(iso).getTime() - Date.now()) / 86_400_000));
+}
+
+/** True while the time is still in the future. */
+export function isFuture(iso: string): boolean {
+  return new Date(iso).getTime() > Date.now();
 }

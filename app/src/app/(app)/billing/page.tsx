@@ -6,7 +6,7 @@ import { formatDate, formatMoney } from '@/core/format';
 import { Decimal } from '@/core/decimal';
 import { finishCheckout, stripeClient, stripeIsTest, syncQuantity } from '@/lib/billing/stripe';
 import { PortalButton, SubscribeButton } from './BillingButtons';
-import { daysUntil } from '@/lib/billing/days';
+import { daysUntil, isFuture } from '@/lib/billing/days';
 
 export const metadata: Metadata = { title: 'Billing' };
 
@@ -39,6 +39,7 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
   const n = Math.max(1, locations ?? 1);
   const st = STATUS[sub?.status ?? ''] ?? { label: sub?.status ?? 'Unknown', cls: 'badge-neutral' };
   const daysLeft = sub?.trial_ends_at ? daysUntil(sub.trial_ends_at) : null;
+  const trialOn = !!sub?.trial_ends_at && isFuture(sub.trial_ends_at);
   const hasStripeSub = !!sub?.stripe_subscription_id && sub.status !== 'canceled' && sub.status !== 'incomplete_expired';
 
   return (
@@ -63,7 +64,7 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
           {sub?.status === 'beta' && 'You’re on the founding beta: free, nothing to do.'}
           {sub?.status === 'trialing' && daysLeft !== null && (hasStripeSub
             ? `Free trial: ${daysLeft} day${daysLeft === 1 ? '' : 's'} left. Your card is saved; the first charge is on ${formatDate(sub.trial_ends_at)}.`
-            : daysLeft > 0 ? `Free trial: ${daysLeft} day${daysLeft === 1 ? '' : 's'} left (until ${formatDate(sub.trial_ends_at)}). Add a card any time; you won’t be charged until the trial ends.` : 'Your free trial has ended. Subscribe to keep using MiseView; your data is kept.')}
+            : trialOn ? `Free trial: ${daysLeft ? `${daysLeft} day${daysLeft === 1 ? '' : 's'} left` : 'last day'} (until ${formatDate(sub.trial_ends_at)}). Add a card any time; you won’t be charged until the trial ends.` : 'Your free trial has ended. Subscribe to keep using MiseView; your data is kept.')}
           {sub?.status === 'active' && sub.current_period_end && (sub.cancel_at_period_end || sub.cancel_at
             ? `Cancelled: MiseView stays on until ${formatDate(sub.cancel_at ?? sub.current_period_end)}. You can undo this in Manage billing.`
             : `Next charge on ${formatDate(sub.current_period_end)}.`)}
@@ -72,7 +73,7 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
         </p>
         {!stripe ? <p className="muted small">Billing isn’t set up on this MiseView server yet.</p> : !isOwner ? <p className="muted small">Only the owner can change billing.</p> : sub?.status === 'beta' ? null : (
           <div className="form-actions">
-            {!hasStripeSub && <SubscribeButton label={sub?.status === 'trialing' && (daysLeft ?? 0) > 0 ? 'Add a card (no charge until the trial ends)' : 'Subscribe'} />}
+            {!hasStripeSub && <SubscribeButton label={sub?.status === 'trialing' && trialOn ? 'Add a card (no charge until the trial ends)' : 'Subscribe'} />}
             {(hasStripeSub || sub?.status === 'canceled') && <PortalButton />}
           </div>
         )}
