@@ -8,7 +8,7 @@ import { googleEnabled } from '@/lib/auth/providers';
 export const metadata: Metadata = { title: 'Log in' };
 
 const NOTICES: Record<string, string> = {
-  'link-expired': 'That link has expired or was already used. Please log in, or request a new link.',
+  'link-expired': 'That sign-in didn’t finish (the link expired, was already used, or was opened in a different browser). Please try again.',
   'signed-out': 'You’ve been logged out.',
   'google-cancelled': 'Google sign-in was cancelled or didn’t finish. Please try again, or use your email and password.',
   'confirm-failed': 'We couldn’t confirm that link. Please try again, or request a new one.',
