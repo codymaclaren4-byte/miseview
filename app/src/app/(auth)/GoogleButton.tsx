@@ -3,12 +3,11 @@
 import { useActionState } from 'react';
 import { signInWithGoogle } from './actions';
 import { FormError } from '@/components/Field';
-import { publicEnv } from '@/lib/env';
 
-/** "Continue with Google". Hidden until Google is turned on (NEXT_PUBLIC_GOOGLE_SIGN_IN=on). */
-export function GoogleButton({ next, label }: { next: string; label: string }) {
+/** "Continue with Google". The page passes enabled = Google is switched on in Supabase. */
+export function GoogleButton({ next, label, enabled }: { next: string; label: string; enabled: boolean }) {
   const [state, action, pending] = useActionState(signInWithGoogle, undefined);
-  if (!publicEnv.googleSignIn) return null;
+  if (!enabled) return null;
   return (
     <>
       <form action={action} className="oauth-form">

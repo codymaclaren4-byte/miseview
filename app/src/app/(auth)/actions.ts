@@ -5,6 +5,7 @@ import { z } from 'zod';
 import { createClient } from '@/lib/supabase/server';
 import { publicEnv } from '@/lib/env';
 import { emailSchema, nameSchema, passwordSchema, safeNext } from '@/lib/auth/validation';
+import { googleEnabled } from '@/lib/auth/providers';
 
 export type FormState = {
   error?: string;
@@ -69,7 +70,7 @@ export async function signIn(_: FormState, fd: FormData): Promise<FormState> {
 
 /** Google sign-in (also creates the account on first use; Supabase links it to an existing account with the same email). */
 export async function signInWithGoogle(_: FormState, fd: FormData): Promise<FormState> {
-  if (!publicEnv.googleSignIn) return { error: 'Google sign-in isn’t available yet. Please use your email and password.' };
+  if (!(await googleEnabled())) return { error: 'Google sign-in isn’t available yet. Please use your email and password.' };
   const supabase = await createClient();
   const { data, error } = await supabase.auth.signInWithOAuth({
     provider: 'google',

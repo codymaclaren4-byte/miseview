@@ -11,8 +11,6 @@ export const publicEnv = {
   supabaseUrl: required('NEXT_PUBLIC_SUPABASE_URL', process.env.NEXT_PUBLIC_SUPABASE_URL),
   supabaseKey: required('NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY', process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY),
   appUrl: required('NEXT_PUBLIC_APP_URL', process.env.NEXT_PUBLIC_APP_URL).replace(/\/+$/, ''),
-  // "Continue with Google" shows only once Google is turned on in Supabase (Authentication -> Providers -> Google).
-  googleSignIn: process.env.NEXT_PUBLIC_GOOGLE_SIGN_IN === 'on',
 };
 
 if (publicEnv.supabaseKey.startsWith('sb_secret_')) {
