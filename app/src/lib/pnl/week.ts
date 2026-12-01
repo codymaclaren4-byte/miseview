@@ -1,0 +1,105 @@
+import 'server-only';
+import type { SupabaseClient } from '@supabase/supabase-js';
+import type { Database } from '@/lib/supabase/database.types';
+import { Decimal, parseAmount } from '@/core/decimal';
+import { addDays, computeWeek, costMenuItem, toIngredientBase, type RecipeCost } from '@/core/costing';
+import { loadCosting } from '@/lib/costing/context';
+
+/** Stored P&L for one week. All money as exact decimal strings. */
+export type WeekData = {
+  version: 1;
+  weekStart: string;
+  weekEnd: string;
+  computedAt: string;
+  pricesAsOf: string;
+  netSales: string;
+  purchases: string;
+  menuCost: string;
+  ongoingCost: string;
+  theoreticalCost: string;
+  actualPct: string | null;
+  theoreticalPct: string | null;
+  invoiceCount: number;
+  salesRowCount: number;
+  items: { menuItemId: string; name: string; quantity: string; netSales: string; unitCost: string | null; totalCost: string | null; complete: boolean }[];
+  unmatched: { itemName: string; quantity: string; netSales: string }[];
+  incomplete: string[];
+  ongoing: { ingredient: string; quantity: string; unit: string; cost: string | null }[];
+  purchasesBySupplier: { supplier: string; total: string; invoices: number }[];
+};
+
+const s = (d: Decimal) => d.toFixed();
+
+export async function computeWeekData(supabase: SupabaseClient<Database>, orgId: string, weekStart: string, locationId: string | null): Promise<WeekData> {
+  const weekEnd = addDays(weekStart, 6);
+  let salesQ = supabase.from('sales_lines').select('menu_item_id, item_name, quantity, net_sales').eq('org_id', orgId).gte('sale_date', weekStart).lte('sale_date', weekEnd);
+  let invQ = supabase.from('invoices').select('id, total, supplier_name').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd);
+  if (locationId) { salesQ = salesQ.eq('location_id', locationId); invQ = invQ.eq('location_id', locationId); }
+  const [{ data: sales }, { data: invoices }, { data: ongoing }, costing] = await Promise.all([
+    salesQ.limit(20000), invQ.limit(5000),
+    supabase.from('ongoing_usage').select('ingredient_id, quantity, unit').eq('org_id', orgId).eq('active', true),
+    loadCosting(supabase, orgId, weekEnd), // prices as they were at the end of this week
+  ]);
+
+  const soldItems = (sales ?? []).map((r) => ({
+    menuItemId: r.menu_item_id, itemName: r.item_name, quantity: parseAmount(r.quantity) ?? new Decimal(0), netSales: parseAmount(r.net_sales) ?? new Decimal(0),
+  }));
+  const purchases = (invoices ?? []).reduce((acc, i) => acc.plus(parseAmount(i.total) ?? 0), new Decimal(0));
+  const ongoingIn = (ongoing ?? []).map((o) => ({ ingredientId: o.ingredient_id, quantity: parseAmount(o.quantity)!, unit: o.unit }));
+  const w = computeWeek({ sales: soldItems, purchases, menu: costing.menu, ongoing: ongoingIn, ctx: costing.ctx });
+
+  // Per-item detail
+  const memo = new Map<string, RecipeCost>();
+  const byItem = new Map<string, { name: string; qty: Decimal; net: Decimal }>();
+  for (const r of soldItems) {
+    if (!r.menuItemId || !costing.menu.has(r.menuItemId)) continue;
+    const it = byItem.get(r.menuItemId) ?? { name: costing.menu.get(r.menuItemId)!.name, qty: new Decimal(0), net: new Decimal(0) };
+    it.qty = it.qty.plus(r.quantity); it.net = it.net.plus(r.netSales);
+    byItem.set(r.menuItemId, it);
+  }
+  const items = [...byItem.entries()].map(([id, it]) => {
+    const mc = costMenuItem(costing.menu.get(id)!, costing.ctx, memo);
+    return {
+      menuItemId: id, name: it.name, quantity: s(it.qty), netSales: s(it.net),
+      unitCost: mc.cost ? mc.cost.toFixed(4) : null, totalCost: mc.cost ? s(mc.cost.times(it.qty)) : null, complete: mc.complete,
+    };
+  }).sort((a, b) => Number(b.netSales) - Number(a.netSales));
+
+  const ongoingDetail = ongoingIn.map((o) => {
+    const ing = costing.ctx.ingredients.get(o.ingredientId);
+    const price = costing.ctx.prices.get(o.ingredientId);
+    const base = ing ? toIngredientBase(o.quantity, o.unit, ing) : null;
+    const cost = ing && price && base?.ok ? base.value.times(price).dividedBy(ing.yieldPct.dividedBy(100)) : null;
+    return { ingredient: ing?.name ?? 'Unknown', quantity: s(o.quantity), unit: o.unit, cost: cost ? s(cost) : null };
+  });
+
+  const bySupplier = new Map<string, { total: Decimal; invoices: number }>();
+  for (const i of invoices ?? []) {
+    const k = i.supplier_name ?? 'Unknown supplier';
+    const v = bySupplier.get(k) ?? { total: new Decimal(0), invoices: 0 };
+    v.total = v.total.plus(parseAmount(i.total) ?? 0); v.invoices++;
+    bySupplier.set(k, v);
+  }
+
+  return {
+    version: 1, weekStart, weekEnd, computedAt: new Date().toISOString(), pricesAsOf: weekEnd,
+    netSales: s(w.netSales), purchases: s(w.purchases), menuCost: s(w.menuCost), ongoingCost: s(w.ongoingCost), theoreticalCost: s(w.theoreticalCost),
+    actualPct: w.actualFoodCostPct ? s(w.actualFoodCostPct) : null, theoreticalPct: w.theoreticalFoodCostPct ? s(w.theoreticalFoodCostPct) : null,
+    invoiceCount: invoices?.length ?? 0, salesRowCount: sales?.length ?? 0,
+    items, unmatched: w.unmatchedSales.map((u) => ({ itemName: u.itemName, quantity: s(u.quantity), netSales: s(u.netSales) })),
+    incomplete: w.incompleteItems, ongoing: ongoingDetail,
+    purchasesBySupplier: [...bySupplier.entries()].map(([supplier, v]) => ({ supplier, total: s(v.total), invoices: v.invoices })).sort((a, b) => Number(b.total) - Number(a.total)),
+  };
+}
+
+/** Latest time data for the week changed (sales imported, invoices approved). Used to tell people a frozen week has newer data. */
+export async function latestDataChange(supabase: SupabaseClient<Database>, orgId: string, weekStart: string): Promise<string | null> {
+  const weekEnd = addDays(weekStart, 6);
+  const [{ data: imp }, { data: inv }] = await Promise.all([
+    supabase.from('sales_imports').select('created_at').eq('org_id', orgId).lte('period_start', weekEnd).gte('period_end', weekStart).order('created_at', { ascending: false }).limit(1),
+    supabase.from('invoices').select('approved_at').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd).order('approved_at', { ascending: false }).limit(1),
+  ]);
+  const a = imp?.[0]?.created_at ?? null;
+  const b = inv?.[0]?.approved_at ?? null;
+  return a && b ? (a > b ? a : b) : a ?? b;
+}

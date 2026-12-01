@@ -1,0 +1,84 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { redirect } from 'next/navigation';
+import { requireWorkspace } from '@/lib/workspace';
+import { createClient } from '@/lib/supabase/server';
+import { formatDate, formatMoney, formatQty } from '@/core/format';
+import { Decimal, parseAmount } from '@/core/decimal';
+import { SalesImporter } from './SalesImporter';
+import { ItemMapper, DeleteImport } from './SalesControls';
+
+export const metadata: Metadata = { title: 'Sales' };
+
+export default async function SalesPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
+  const ws = await requireWorkspace();
+  if (ws.org.role !== 'owner' && ws.org.role !== 'manager') redirect('/');
+  const sp = await searchParams;
+  const supabase = await createClient();
+  const [{ data: imports }, { data: locations }, { data: unmatched }, { data: menu }] = await Promise.all([
+    supabase.from('sales_imports').select('id, file_name, period_start, period_end, row_count, net_sales, created_at, locations(name)').eq('org_id', ws.org.id).order('period_start', { ascending: false }).limit(200),
+    supabase.from('locations').select('id, name').eq('org_id', ws.org.id).eq('active', true).order('name'),
+    supabase.from('sales_lines').select('item_key, item_name, quantity, net_sales').eq('org_id', ws.org.id).is('menu_item_id', null).limit(5000),
+    supabase.from('menu_items').select('id, name').eq('org_id', ws.org.id).order('name'),
+  ]);
+  const groups = new Map<string, { key: string; name: string; qty: Decimal; net: Decimal }>();
+  for (const u of unmatched ?? []) {
+    const g = groups.get(u.item_key) ?? { key: u.item_key, name: u.item_name, qty: new Decimal(0), net: new Decimal(0) };
+    g.qty = g.qty.plus(parseAmount(u.quantity) ?? 0); g.net = g.net.plus(parseAmount(u.net_sales) ?? 0);
+    groups.set(u.item_key, g);
+  }
+  const unmatchedList = [...groups.values()].sort((a, b) => b.net.comparedTo(a.net));
+
+  return (
+    <div className="page wide">
+      {sp.imported && <p className="notice ok">Imported {sp.imported} rows.{Number(sp.skipped) > 0 ? ` ${sp.skipped} row${sp.skipped === '1' ? ' was' : 's were'} skipped (totals or unreadable).` : ''}</p>}
+      <header className="page-head row">
+        <div>
+          <p className="eyebrow">Sales</p>
+          <h1 className="h3">Sales imports</h1>
+          <p className="muted small">Works with any POS that can export item sales as a CSV file. Sales feed the weekly P&amp;L.</p>
+        </div>
+        <Link className="btn btn-ghost" href="/pnl">Weekly P&amp;L</Link>
+      </header>
+
+      <SalesImporter locations={locations ?? []} />
+
+      {unmatchedList.length > 0 && (
+        <section aria-labelledby="map-h">
+          <h2 id="map-h" className="h4">Match sold items to your menu ({unmatchedList.length})</h2>
+          <p className="muted small">Items that aren’t matched can’t be costed in the P&amp;L. MiseView remembers each match for future imports.</p>
+          <div className="table-wrap">
+            <table className="table compact">
+              <thead><tr><th scope="col">Item in your POS</th><th scope="col" className="num">Qty</th><th scope="col" className="num">Net sales</th><th scope="col">Menu item</th></tr></thead>
+              <tbody>{unmatchedList.map((g) => (
+                <tr key={g.key}><td>{g.name}</td><td className="num tnum">{formatQty(g.qty)}</td><td className="num tnum">{formatMoney(g.net)}</td>
+                  <td><ItemMapper itemKey={g.key} menu={menu ?? []} /></td></tr>
+              ))}</tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      <section aria-labelledby="imp-h">
+        <h2 id="imp-h" className="h4">Imported files</h2>
+        {!imports?.length ? <p className="muted">No sales imported yet.</p> : (
+          <div className="table-wrap">
+            <table className="table compact">
+              <thead><tr><th scope="col">Period</th><th scope="col">File</th><th scope="col">Location</th><th scope="col" className="num">Rows</th><th scope="col" className="num">Net sales</th><th scope="col"><span className="sr-only">Actions</span></th></tr></thead>
+              <tbody>{imports.map((i) => (
+                <tr key={i.id}>
+                  <td className="tnum">{formatDate(i.period_start)}{i.period_end !== i.period_start ? ` – ${formatDate(i.period_end)}` : ''}</td>
+                  <td>{i.file_name}<div className="muted small">imported {formatDate(i.created_at)}</div></td>
+                  <td>{(i.locations as unknown as { name: string } | null)?.name ?? '—'}</td>
+                  <td className="num tnum">{i.row_count}</td>
+                  <td className="num tnum">{formatMoney(i.net_sales)}</td>
+                  <td className="actions"><DeleteImport id={i.id} /></td>
+                </tr>
+              ))}</tbody>
+            </table>
+          </div>
+        )}
+      </section>
+    </div>
+  );
+}

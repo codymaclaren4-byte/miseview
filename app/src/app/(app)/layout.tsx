@@ -11,7 +11,8 @@ const NAV: { href?: string; label: string }[] = [
   { href: '/ingredients', label: 'Ingredients' },
   { href: '/recipes', label: 'Recipes' },
   { href: '/menu', label: 'Menu' },
-  { label: 'Sales' },
+  { href: '/sales', label: 'Sales' },
+  { href: '/pnl', label: 'Weekly P&L' },
   { label: 'Advisor' },
 ];
 

@@ -347,3 +347,6 @@ p { margin: 0; text-wrap: pretty; }
   .facts div:first-child { border-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+.selected-row td { background: var(--blue-050); }
+.week-detail { display: grid; gap: 16px; }
+
