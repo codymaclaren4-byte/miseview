@@ -62,16 +62,23 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
 
 ## In progress / next
 - [x] 2026-11-30 Private GitHub repo `codymaclaren4-byte/miseview` created; `main` pushed (commits use the GitHub noreply address).
-- [ ] Founder: create Supabase staging project (`docs/SETUP_GUIDE.md` step 3).
-- [ ] Apply migrations to staging (`supabase db push`); re-run isolation checks against real Supabase.
+- [x] 2026-11-30 Supabase staging project `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`) linked; migrations 1–3 applied;
+  staging smoke test passes (isolation, RPCs, anon refused, scanner RPC server-only).
+  **Bug found on real Supabase:** new projects don't grant table privileges to `service_role` by default
+  (local harness had assumed they did). Fixed by migration `..._service_role_grants.sql`; local tests now
+  run under both grant styles.
+- [ ] **Rotate the staging secret key before beta** (it was pasted in chat on 2026-11-30): Supabase → API Keys →
+  create a new secret key, put it in `app/.env.local` and Netlify, delete the old one.
 - [ ] Scaffold `app/` and `packages/core`; CI on GitHub Actions.
 
 ## Not yet verified (must test before deploy)
 - Scanner against the live Claude API (strict schema accepted, real invoice extraction) on a deploy preview.
 - CSP must be checked in a browser on a deploy preview (forms, scanner, calculators, analytics off).
-- Migrations have only run on local Postgres (PGlite with a Supabase stand-in), not on Supabase itself.
+- Invitations and audit-log reads have local tests only; the staging smoke test covers isolation, RPCs and grants.
 
 ## Known limitations / bugs
+- A user who is the sole owner of an organization cannot delete their account until the organization is deleted
+  or ownership is transferred (by design). The account-deletion flow (Phase 8) must handle this.
 - Audit-log rows from a deleted organization are kept with `org_id = null`; the data-deletion procedure (Phase 8) must purge them.
 - Public scanner still uses floating-point display math (demo only; customer data will use the decimal engine).
 
@@ -79,7 +86,7 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Pending | Staging project `miseview-staging`, free tier |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations 1–3 applied |
 | Netlify | Existing | Need: base directory `site`, env vars for scanner; new site for app |
 | Anthropic | Existing via Netlify AI Gateway | Dedicated key + spend limit planned for the app |
 | Postmark | Pending (Dec 1–2) | Auth emails need custom SMTP before beta |
@@ -90,3 +97,5 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
 |---|---|---|---|
 | 2026-11-30 | Database (RLS, roles, invitations, scanner quotas) | `cd supabase/tests; npm test` | 27/27 pass |
 | 2026-11-30 | Public scanner (offline, mocked APIs) | `cd site; npm test` | 13/13 pass (after fixing blank-env bug) |
+| 2026-11-30 | Database, both grant styles | `npm run db:test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 29/29 pass |
+| 2026-11-30 | Staging Supabase smoke (real API, synthetic users, auto-cleanup) | `npm run db:smoke:staging` | 9/9 pass (after service_role grant fix) |

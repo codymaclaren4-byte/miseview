@@ -43,7 +43,7 @@ The first time Claude pushes code, a "Git Credential Manager" window will open. 
 
 ---
 
-## Step 3 — Supabase staging project (about 10 minutes, free)
+## Step 3 — Supabase staging project (about 10 minutes, free) — ✅ done 2026-11-30
 
 1. Go to **https://supabase.com** → **Start your project** → **Continue with GitHub** (uses the account you just made) → **Authorize**.
 2. Create an organization: Name `MiseView`, Type **Company**, Plan **Free** → **Create organization**.

@@ -1,0 +1,14 @@
+{
+  "name": "miseview-monorepo",
+  "private": true,
+  "description": "MiseView monorepo tooling (Supabase CLI). See CLAUDE.md for layout.",
+  "scripts": {
+    "db:push": "supabase db push",
+    "db:test": "npm --prefix supabase/tests test",
+    "db:smoke:staging": "node supabase/tests/staging-smoke.mjs",
+    "site:test": "npm --prefix site test"
+  },
+  "devDependencies": {
+    "supabase": "^2"
+  }
+}

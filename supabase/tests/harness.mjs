@@ -30,10 +30,13 @@ create function auth.uid() returns uuid language sql stable as $$
 $$;
 grant usage on schema auth, extensions, public to anon, authenticated, service_role;
 grant execute on function auth.uid() to anon, authenticated, service_role;
--- Supabase grants everything in public to these roles by default; migrations must revoke.
+-- Older Supabase projects grant everything in public to anon/authenticated by default
+-- (migrations must revoke); newer ones grant nothing (migrations must grant).
+-- MISEVIEW_DB_DEFAULTS=legacy simulates the old behaviour; the default simulates the new.
+${process.env.MISEVIEW_DB_DEFAULTS === 'legacy' ? `
 alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
 alter default privileges in schema public grant all on sequences to anon, authenticated, service_role;
-alter default privileges in schema public grant execute on functions to anon, authenticated, service_role;
+alter default privileges in schema public grant execute on functions to anon, authenticated, service_role;` : ''}
 `;
 
 export async function freshDb() {

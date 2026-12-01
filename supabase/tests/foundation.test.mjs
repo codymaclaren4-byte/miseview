@@ -227,6 +227,22 @@ test('owner can delete the organization; everything cascades', async () => {
   }
 });
 
+test('the server (service_role) can manage all tenant tables', async () => {
+  await as(db, 'service', async (tx) => {
+    for (const t of ['profiles', 'organizations', 'locations', 'memberships', 'invitations', 'audit_log', 'plans', 'subscriptions']) {
+      await tx.query(`select count(*) from public.${t}`);
+    }
+    const u = await tx.query("update public.subscriptions set status = 'beta' where org_id = $1", [orgA]);
+    assert.equal(u.affectedRows, 1);
+  });
+});
+
+test('a sole owner cannot delete their account while the organization exists', async () => {
+  const hal = await createUser(db, 'hal@example.test');
+  await as(db, hal, (tx) => tx.query("select public.create_organization('Hal Cafe', 'Loc')"));
+  await rejects(db.query('delete from auth.users where id = $1', [hal]), /at least one owner/);
+});
+
 test('non-owners cannot delete the organization', async () => {
   const d = await as(db, bob, (tx) => tx.query('delete from public.organizations where id = $1', [orgA]));
   assert.equal(d.affectedRows, 0);
