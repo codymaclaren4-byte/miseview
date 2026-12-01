@@ -1,11 +1,11 @@
 'use client';
 
 import { useState, useTransition } from 'react';
-import { approveInvoice, deleteInvoice, retryInvoice } from '../actions';
+import { approveInvoice, deleteInvoice, reopenInvoice, retryInvoice } from '../actions';
 import type { InvoiceStatus } from '../status';
 
-export function InvoiceActions({ invoiceId, status, warningCount, canDelete }: {
-  invoiceId: string; status: InvoiceStatus; warningCount: number; canDelete: boolean;
+export function InvoiceActions({ invoiceId, status, warningCount, canDelete, canReopen }: {
+  invoiceId: string; status: InvoiceStatus; warningCount: number; canDelete: boolean; canReopen: boolean;
 }) {
   const [ack, setAck] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -19,7 +19,8 @@ export function InvoiceActions({ invoiceId, status, warningCount, canDelete }: {
   const showApprove = status === 'needs_review';
   const showRetry = status === 'failed';
   const showDelete = canDelete && status !== 'queued' && status !== 'processing';
-  if (!showApprove && !showRetry && !showDelete) return null;
+  const showReopen = canReopen && status === 'approved';
+  if (!showApprove && !showRetry && !showDelete && !showReopen) return null;
 
   return (
     <section className="action-bar" aria-label="Invoice actions">
@@ -36,6 +37,15 @@ export function InvoiceActions({ invoiceId, status, warningCount, canDelete }: {
             {pending ? 'Working…' : 'Approve invoice'}
           </button>
           <p className="fine">Approved prices are used for ingredient costs. Approved invoices can’t be edited.</p>
+        </div>
+      )}
+      {showReopen && (
+        <div className="approve">
+          <button type="button" className="btn btn-ghost" disabled={pending}
+            onClick={() => { if (confirm('Reopen this invoice to correct it? It will stop counting in spending until it’s approved again. The change is recorded in the audit log.')) run(() => reopenInvoice(invoiceId)); }}>
+            Reopen to correct
+          </button>
+          <p className="fine">Owners and managers can reopen approved invoices. Every change is recorded.</p>
         </div>
       )}
       {showRetry && <button type="button" className="btn" disabled={pending} onClick={() => run(() => retryInvoice(invoiceId))}>Try reading again</button>}

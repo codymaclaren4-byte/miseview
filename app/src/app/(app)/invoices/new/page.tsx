@@ -4,7 +4,7 @@ import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
 import { Uploader } from './Uploader';
 
-export const metadata: Metadata = { title: 'Upload invoice' };
+export const metadata: Metadata = { title: 'Upload invoices' };
 
 export default async function NewInvoicePage() {
   const ws = await requireWorkspace();
@@ -15,8 +15,8 @@ export default async function NewInvoicePage() {
     <div className="page narrow">
       <header className="page-head">
         <p className="eyebrow">Purchasing</p>
-        <h1 className="h3">Upload an invoice</h1>
-        <p className="muted">Photos (JPEG, PNG, WebP) or a PDF, up to 10 MB each. For a multi-page invoice, add every page in order. Files are stored privately and only people in {ws.org.name} with purchasing access can see them.</p>
+        <h1 className="h3">Upload invoices</h1>
+        <p className="muted">Photos (JPEG, PNG, WebP) or PDFs, up to 10 MB each. Upload one invoice or a whole stack at once. Files are stored privately; only people in {ws.org.name} with purchasing access can see them.</p>
       </header>
       <Uploader locations={locations ?? []} />
     </div>

@@ -26,8 +26,18 @@ const FAKE = {
   ],
 };
 
+// Mock AI: fixed answer; tracks how many reads run at once; can simulate a busy service.
+const mockState = { inFlight: 0, maxInFlight: 0, busyTimes: 0 };
 vi.mock('@/lib/invoices/extract', () => ({
-  extractInvoice: vi.fn(async () => ({ invoice: FAKE, usage: { inputTokens: 3000, outputTokens: 900, costUsd: 0.03 }, model: 'mock' })),
+  extractInvoice: vi.fn(async () => {
+    mockState.inFlight++;
+    mockState.maxInFlight = Math.max(mockState.maxInFlight, mockState.inFlight);
+    try {
+      await new Promise((r) => setTimeout(r, 150));
+      if (mockState.busyTimes > 0) { mockState.busyTimes--; throw Object.assign(new Error('overloaded'), { status: 529 }); }
+      return { invoice: FAKE, usage: { inputTokens: 3000, outputTokens: 900, costUsd: 0.03 }, model: 'mock' };
+    } finally { mockState.inFlight--; }
+  }),
   ExtractionError: class extends Error {},
   NotConfiguredError: class extends Error {},
 }));
@@ -127,6 +137,54 @@ describe('invoice pipeline (staging, mocked AI)', () => {
     expect(error).toBeNull();
     const { data: upd } = await owner.client.from('invoices').update({ total: 1 }).eq('id', invId).select('id');
     expect(upd).toEqual([]);
+  });
+
+  it('busy AI service: invoice goes back to the queue with a delay, then succeeds', async () => {
+    const { registerUploadedFiles, processInvoice, drainQueue } = await import('@/lib/invoices/process');
+    const other = await syntheticInvoicePdf({ invoiceNumber: 'T-BUSY' });
+    const id = await newUploadedInvoice(owner.client, owner.id, other);
+    await registerUploadedFiles(id, org);
+    mockState.busyTimes = 1;
+    await processInvoice(id);
+    let { data } = await owner.client.from('invoices').select('status, attempts, next_attempt_at').eq('id', id).single();
+    expect(data!.status).toBe('queued');
+    expect(data!.attempts).toBe(1);
+    expect(new Date(data!.next_attempt_at!).getTime()).toBeGreaterThan(Date.now());
+    await drainQueue(org); // not due yet: must not run
+    ({ data } = await owner.client.from('invoices').select('status, attempts, next_attempt_at').eq('id', id).single());
+    expect(data!.status).toBe('queued');
+    const { adminClient } = await import('@/lib/supabase/admin');
+    await adminClient().from('invoices').update({ next_attempt_at: new Date(Date.now() - 1000).toISOString() }).eq('id', id);
+    await drainQueue(org);
+    ({ data } = await owner.client.from('invoices').select('status, attempts').eq('id', id).single());
+    expect(data).toEqual({ status: 'needs_review', attempts: 2 });
+  });
+
+  it('bulk: 7 invoices are read with at most 3 at a time', async () => {
+    const { registerUploadedFiles, drainQueue, QUEUE } = await import('@/lib/invoices/process');
+    const ids: string[] = [];
+    for (let i = 0; i < 7; i++) {
+      const id = await newUploadedInvoice(owner.client, owner.id, await syntheticInvoicePdf({ invoiceNumber: `BULK-${i}` }));
+      await registerUploadedFiles(id, org);
+      ids.push(id);
+    }
+    mockState.maxInFlight = 0;
+    await drainQueue(org);
+    const { data } = await owner.client.from('invoices').select('status').in('id', ids);
+    expect(data!.every((r) => r.status === 'needs_review')).toBe(true);
+    expect(mockState.maxInFlight).toBeLessThanOrEqual(QUEUE.maxConcurrent);
+    expect(mockState.maxInFlight).toBeGreaterThan(1);
+  });
+
+  it('spending summary on real Supabase: approved, dated invoices only, exact amounts', async () => {
+    const { data: rows } = await owner.client.rpc('spending_by_month', { p_org: org, p_from: '2026-11-01', p_to: '2026-11-30' });
+    const total = rows!.find((r: { group_kind: string }) => r.group_kind === 'total');
+    // Only the first invoice (T-1001) was approved, total 400.20 dated 2026-11-28
+    expect(total).toMatchObject({ amount: '400.20', invoice_count: 1 });
+    const { data: ex } = await owner.client.rpc('spending_exclusions', { p_org: org });
+    expect(ex!.find((e: { reason: string }) => e.reason === 'needs_review')!.invoice_count).toBeGreaterThanOrEqual(8);
+    const { data: leak } = await outsider.client.rpc('spending_by_month', { p_org: org, p_from: '2026-01-01', p_to: '2026-12-31' });
+    expect(leak).toEqual([]);
   });
 
   it('rejects a file whose content is not what its name says', async () => {

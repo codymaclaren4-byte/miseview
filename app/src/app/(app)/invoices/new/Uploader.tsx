@@ -4,66 +4,132 @@ import { useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { browserClient } from '@/lib/supabase/client';
 import { EXT_BY_TYPE, MAX_FILE_BYTES, MAX_FILES, isAllowedType, signatureMatches } from '@/lib/invoices/files';
-import { startInvoice, submitInvoice } from '../actions';
+import { kickQueue, startInvoice, submitInvoice } from '../actions';
 
 type Loc = { id: string; name: string };
+type Mode = 'separate' | 'pages';
+type Item = { file: File; state: 'ready' | 'uploading' | 'done' | 'error'; message?: string };
+
+const MAX_BULK = 100;
+const PARALLEL_UPLOADS = 3;
 
 export function Uploader({ locations }: { locations: Loc[] }) {
   const router = useRouter();
-  const [files, setFiles] = useState<File[]>([]);
+  const [items, setItems] = useState<Item[]>([]);
+  const [mode, setMode] = useState<Mode>('separate');
   const [locationId, setLocationId] = useState(locations[0]?.id ?? '');
   const [error, setError] = useState<string | null>(null);
-  const [progress, setProgress] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
-  const busy = progress !== null;
+  const limit = mode === 'pages' ? MAX_FILES : MAX_BULK;
 
   async function addFiles(list: FileList | null) {
     setError(null);
     if (!list) return;
-    const next = [...files];
+    const next = [...items];
+    const problems: string[] = [];
     for (const f of Array.from(list)) {
-      if (!isAllowedType(f.type)) { setError(`“${f.name}” isn’t a photo (JPEG, PNG, WebP) or PDF.`); continue; }
-      if (f.size > MAX_FILE_BYTES) { setError(`“${f.name}” is larger than 10 MB.`); continue; }
+      if (!isAllowedType(f.type)) { problems.push(`“${f.name}” isn’t a photo (JPEG, PNG, WebP) or PDF.`); continue; }
+      if (f.size > MAX_FILE_BYTES) { problems.push(`“${f.name}” is larger than 10 MB.`); continue; }
       const head = new Uint8Array(await f.slice(0, 12).arrayBuffer());
-      if (!signatureMatches(f.type, head)) { setError(`“${f.name}” doesn’t look like a valid ${f.type === 'application/pdf' ? 'PDF' : 'image'}.`); continue; }
-      next.push(f);
+      if (!signatureMatches(f.type, head)) { problems.push(`“${f.name}” doesn’t look like a valid ${f.type === 'application/pdf' ? 'PDF' : 'image'}.`); continue; }
+      next.push({ file: f, state: 'ready' });
     }
-    if (next.length > MAX_FILES) { setError(`Add at most ${MAX_FILES} files per invoice.`); }
-    setFiles(next.slice(0, MAX_FILES));
+    if (next.length > limit) problems.push(`Add at most ${limit} files at a time.`);
+    setItems(next.slice(0, limit));
+    if (problems.length) setError(problems.slice(0, 3).join(' ') + (problems.length > 3 ? ` (+${problems.length - 3} more)` : ''));
     if (inputRef.current) inputRef.current.value = '';
   }
 
+  const update = (i: number, patch: Partial<Item>) => setItems((cur) => cur.map((it, k) => (k === i ? { ...it, ...patch } : it)));
   const move = (i: number, dir: -1 | 1) => {
     const j = i + dir;
-    if (j < 0 || j >= files.length) return;
-    const next = [...files];
+    if (j < 0 || j >= items.length) return;
+    const next = [...items];
     [next[i], next[j]] = [next[j], next[i]];
-    setFiles(next);
+    setItems(next);
   };
 
-  async function upload() {
-    setError(null);
-    if (!files.length) { setError('Add at least one page.'); return; }
-    if (!locationId) { setError('Choose a location.'); return; }
-    setProgress('Preparing…');
-    const start = await startInvoice(locationId);
-    if (!start.ok) { setError(start.error); setProgress(null); return; }
+  async function uploadFiles(invoice: { invoiceId: string; orgId: string }, files: File[]) {
     const supabase = browserClient();
     for (const [i, f] of files.entries()) {
-      setProgress(`Uploading page ${i + 1} of ${files.length}…`);
       const ext = EXT_BY_TYPE[f.type as keyof typeof EXT_BY_TYPE];
       const { error: upErr } = await supabase.storage.from('invoices')
-        .upload(`${start.orgId}/${start.invoiceId}/${i}.${ext}`, f, { contentType: f.type, upsert: false });
-      if (upErr) { setError('Upload failed. Please check your connection and try again.'); setProgress(null); return; }
+        .upload(`${invoice.orgId}/${invoice.invoiceId}/${i}.${ext}`, f, { contentType: f.type, upsert: false });
+      if (upErr) throw new Error('Upload failed. Check your connection and try again.');
     }
-    setProgress('Checking files…');
+  }
+
+  async function uploadAsOneInvoice() {
+    const start = await startInvoice(locationId);
+    if (!start.ok) throw new Error(start.error);
+    setItems((cur) => cur.map((it) => ({ ...it, state: 'uploading' })));
+    await uploadFiles(start, items.map((it) => it.file));
     const sub = await submitInvoice(start.invoiceId);
-    if (!sub.ok) { setError(sub.error); setProgress(null); return; }
+    if (!sub.ok) throw new Error(sub.error);
     router.push(`/invoices/${start.invoiceId}`);
   }
 
+  async function uploadSeparately() {
+    const batchId = crypto.randomUUID();
+    let next = 0;
+    let ok = 0;
+    const worker = async () => {
+      while (next < items.length) {
+        const i = next++;
+        if (items[i].state === 'done') { ok++; continue; }
+        update(i, { state: 'uploading', message: undefined });
+        try {
+          const start = await startInvoice(locationId, batchId);
+          if (!start.ok) throw new Error(start.error);
+          await uploadFiles(start, [items[i].file]);
+          const sub = await submitInvoice(start.invoiceId, { startReading: false });
+          if (!sub.ok) throw new Error(sub.error);
+          update(i, { state: 'done' });
+          ok++;
+        } catch (e) {
+          update(i, { state: 'error', message: (e as Error).message });
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: Math.min(PARALLEL_UPLOADS, items.length) }, worker));
+    await kickQueue();
+    if (ok === items.length) router.push(`/invoices?batch=${batchId}`);
+    else setError(`${ok} of ${items.length} uploaded. Fix or remove the ones marked below, then upload again.`);
+  }
+
+  async function upload() {
+    setError(null);
+    if (!items.length) { setError('Add at least one file.'); return; }
+    if (!locationId) { setError('Choose a location.'); return; }
+    setBusy(true);
+    try {
+      if (mode === 'pages') await uploadAsOneInvoice();
+      else await uploadSeparately();
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  const pending = items.filter((it) => it.state !== 'done').length;
+  const label = items.length === 0 ? 'Upload invoices' : mode === 'pages'
+    ? `Upload ${items.length > 1 ? `${items.length} pages as one invoice` : 'invoice'}`
+    : `Upload ${pending || items.length} invoice${(pending || items.length) === 1 ? '' : 's'}`;
+
   return (
     <div className="uploader">
+      <fieldset className="f mode" disabled={busy}>
+        <legend>What are you uploading?</legend>
+        <div className="choice-row">
+          <label className="choice"><input type="radio" name="mode" checked={mode === 'separate'} onChange={() => setMode('separate')} />
+            <span>Several invoices: one file per invoice</span></label>
+          <label className="choice"><input type="radio" name="mode" checked={mode === 'pages'} onChange={() => setMode('pages')} />
+            <span>One invoice with several pages</span></label>
+        </div>
+      </fieldset>
+
       {locations.length > 1 && (
         <label className="f" htmlFor="loc">
           <span>Location</span>
@@ -79,31 +145,40 @@ export function Uploader({ locations }: { locations: Loc[] }) {
         <input ref={inputRef} type="file" multiple accept="image/jpeg,image/png,image/webp,application/pdf"
           onChange={(e) => void addFiles(e.target.files)} disabled={busy} className="sr-only" />
         <strong>Choose files or take photos</strong>
-        <span className="muted">or drag them here</span>
+        <span className="muted">or drag them here · up to {limit} files, 10 MB each</span>
       </label>
 
-      {files.length > 0 && (
+      {items.length > 0 && (
         <ol className="file-list">
-          {files.map((f, i) => (
-            <li key={`${f.name}-${i}`}>
-              <span className="file-name">Page {i + 1}: {f.name}</span>
-              <span className="file-size tnum">{(f.size / 1024 / 1024).toFixed(1)} MB</span>
-              <span className="file-actions">
-                <button type="button" className="link-btn" onClick={() => move(i, -1)} disabled={busy || i === 0} aria-label={`Move page ${i + 1} up`}>Up</button>
-                <button type="button" className="link-btn" onClick={() => move(i, 1)} disabled={busy || i === files.length - 1} aria-label={`Move page ${i + 1} down`}>Down</button>
-                <button type="button" className="link-btn" onClick={() => setFiles(files.filter((_, k) => k !== i))} disabled={busy}>Remove</button>
+          {items.map((it, i) => (
+            <li key={`${it.file.name}-${i}`} className={`state-${it.state}`}>
+              <span className="file-name">{mode === 'pages' ? `Page ${i + 1}: ` : ''}{it.file.name}</span>
+              <span className="file-size tnum">{(it.file.size / 1024 / 1024).toFixed(1)} MB</span>
+              <span className="file-state">
+                {it.state === 'uploading' && 'Uploading…'}
+                {it.state === 'done' && 'Uploaded'}
+                {it.state === 'error' && <span className="err-msg">{it.message}</span>}
               </span>
+              {!busy && it.state !== 'done' && (
+                <span className="file-actions">
+                  {mode === 'pages' && <>
+                    <button type="button" className="link-btn" onClick={() => move(i, -1)} disabled={i === 0} aria-label={`Move page ${i + 1} up`}>Up</button>
+                    <button type="button" className="link-btn" onClick={() => move(i, 1)} disabled={i === items.length - 1} aria-label={`Move page ${i + 1} down`}>Down</button>
+                  </>}
+                  <button type="button" className="link-btn" onClick={() => setItems(items.filter((_, k) => k !== i))}>Remove</button>
+                </span>
+              )}
             </li>
           ))}
         </ol>
       )}
 
       {error && <p className="form-status err" role="alert">{error}</p>}
-      {progress && <p className="form-status" role="status">{progress}</p>}
       <div className="form-actions">
-        <button type="button" className="btn" onClick={upload} disabled={busy || files.length === 0}>
-          {busy ? 'Uploading…' : `Upload ${files.length > 1 ? `${files.length} pages` : 'invoice'}`}
+        <button type="button" className="btn" onClick={upload} disabled={busy || items.length === 0 || pending === 0}>
+          {busy ? 'Uploading…' : label}
         </button>
+        {mode === 'separate' && items.length > 1 && <span className="muted small">They’ll be read a few at a time. You can leave this page once they’re uploaded.</span>}
       </div>
     </div>
   );

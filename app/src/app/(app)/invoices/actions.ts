@@ -9,7 +9,8 @@ import { adminClient } from '@/lib/supabase/admin';
 import { requireWorkspace } from '@/lib/workspace';
 import { parseAmount } from '@/core/decimal';
 import { dbNum } from '@/lib/supabase/numeric';
-import { processInvoice, recheckInvoice, registerUploadedFiles } from '@/lib/invoices/process';
+import { drainQueue, recheckInvoice, registerUploadedFiles } from '@/lib/invoices/process';
+import { CATEGORY_IDS } from '@/core/categories';
 
 type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
 const uuid = z.uuid();
@@ -22,13 +23,14 @@ async function visibleInvoice(id: string) {
   return data;
 }
 
-export async function startInvoice(locationId: string): Promise<Result<{ invoiceId: string; orgId: string }>> {
+export async function startInvoice(locationId: string, batchId?: string): Promise<Result<{ invoiceId: string; orgId: string }>> {
   const ws = await requireWorkspace();
   const user = await getUserClaims();
   if (!user || !uuid.safeParse(locationId).success) return { ok: false, error: 'Choose a location.' };
+  if (batchId !== undefined && !uuid.safeParse(batchId).success) return { ok: false, error: 'Invalid upload batch.' };
   const supabase = await createClient();
   const { data, error } = await supabase.from('invoices')
-    .insert({ org_id: ws.org.id, location_id: locationId, uploaded_by: user.id, status: 'uploading' })
+    .insert({ org_id: ws.org.id, location_id: locationId, uploaded_by: user.id, status: 'uploading', batch_id: batchId ?? null })
     .select('id').single();
   if (error || !data) {
     return { ok: false, error: error?.code === '42501' ? 'You don’t have permission to upload invoices.' : 'Could not start the upload. Please try again.' };
@@ -36,7 +38,17 @@ export async function startInvoice(locationId: string): Promise<Result<{ invoice
   return { ok: true, invoiceId: data.id, orgId: ws.org.id };
 }
 
-export async function submitInvoice(invoiceId: string): Promise<Result> {
+/** Starts reading anything waiting in this organization's queue (called while someone is watching). */
+export async function kickQueue(): Promise<void> {
+  const ws = await requireWorkspace();
+  if (ws.org.role === 'employee') return;
+  const supabase = await createClient();
+  const { count } = await supabase.from('invoices').select('id', { count: 'exact', head: true })
+    .eq('org_id', ws.org.id).in('status', ['queued', 'processing']);
+  if (count) after(() => drainQueue(ws.org.id));
+}
+
+export async function submitInvoice(invoiceId: string, opts: { startReading?: boolean } = {}): Promise<Result> {
   const user = await getUserClaims();
   const inv = await visibleInvoice(invoiceId);
   if (!user || !inv || inv.uploaded_by !== user.id || inv.status !== 'uploading') {
@@ -48,7 +60,8 @@ export async function submitInvoice(invoiceId: string): Promise<Result> {
     await adminClient().from('invoices').update({ status: 'failed', error: (err as Error).message.slice(0, 500) }).eq('id', inv.id).eq('status', 'uploading');
     return { ok: false, error: (err as Error).message };
   }
-  after(() => processInvoice(inv.id));
+  // Bulk uploads submit many invoices and start the queue once at the end.
+  if (opts.startReading !== false) after(() => drainQueue(inv.org_id));
   revalidatePath('/invoices');
   return { ok: true };
 }
@@ -58,10 +71,10 @@ export async function retryInvoice(invoiceId: string): Promise<Result> {
   if (!inv || inv.status !== 'failed') return { ok: false, error: 'Only failed invoices can be retried.' };
   const { count } = await adminClient().from('invoice_files').select('id', { count: 'exact', head: true }).eq('invoice_id', inv.id);
   if (!count) return { ok: false, error: 'The files for this invoice weren’t saved. Please upload it again.' };
-  const { data } = await adminClient().from('invoices').update({ status: 'queued', error: null })
+  const { data } = await adminClient().from('invoices').update({ status: 'queued', error: null, attempts: 0, next_attempt_at: null })
     .eq('id', inv.id).eq('status', 'failed').select('id');
   if (!data?.length) return { ok: false, error: 'This invoice is already being processed.' };
-  after(() => processInvoice(inv.id));
+  after(() => drainQueue(inv.org_id));
   revalidatePath(`/invoices/${inv.id}`);
   return { ok: true };
 }
@@ -79,32 +92,87 @@ const LineEdit = z.object({
   description: z.string().trim().min(1, 'Enter a description.').max(300),
   quantity: amountField, quantity_unit: textField(30), unit_price: amountField, line_total: amountField,
   pack_count: amountField, pack_size: amountField, pack_unit: textField(12), catch_weight: z.boolean(),
+  category: z.enum(CATEGORY_IDS),
 });
 export type LineEditInput = z.input<typeof LineEdit>;
 
-export async function updateLine(lineId: string, invoiceId: string, input: LineEditInput): Promise<Result> {
-  const parsed = LineEdit.safeParse(input);
-  if (!parsed.success) return { ok: false, error: parsed.error.issues[0]?.message ?? 'Check the values.' };
-  if (!uuid.safeParse(lineId).success) return { ok: false, error: 'Line not found.' };
-  const v = parsed.data;
-  for (const k of ['pack_count', 'pack_size'] as const) {
-    if (v[k] && !v[k].greaterThan(0)) return { ok: false, error: 'Pack numbers must be greater than zero.' };
-  }
-  const supabase = await createClient();
-  const { data, error } = await supabase.from('invoice_lines').update({
+function lineRow(v: z.output<typeof LineEdit>) {
+  return {
     kind: v.kind, description: v.description, quantity: dbNum(v.quantity, 4), quantity_unit: v.quantity_unit,
     unit_price: dbNum(v.unit_price, 4), line_total: dbNum(v.line_total, 2),
-    pack_count: dbNum(v.pack_count, 4), pack_size: dbNum(v.pack_size, 4), pack_unit: v.pack_unit, catch_weight: v.catch_weight,
-  }).eq('id', lineId).eq('invoice_id', invoiceId).select('id');
+    pack_count: dbNum(v.pack_count, 4), pack_size: dbNum(v.pack_size, 4), pack_unit: v.pack_unit,
+    catch_weight: v.catch_weight, category: v.category,
+  };
+}
+function parseLine(input: LineEditInput) {
+  const parsed = LineEdit.safeParse(input);
+  if (!parsed.success) return { error: parsed.error.issues[0]?.message ?? 'Check the values.' } as const;
+  for (const k of ['pack_count', 'pack_size'] as const) {
+    const d = parsed.data[k];
+    if (d && !d.greaterThan(0)) return { error: 'Pack numbers must be greater than zero.' } as const;
+  }
+  return { value: parsed.data } as const;
+}
+
+export async function updateLine(lineId: string, invoiceId: string, input: LineEditInput): Promise<Result> {
+  if (!uuid.safeParse(lineId).success) return { ok: false, error: 'Line not found.' };
+  const p = parseLine(input);
+  if ('error' in p) return { ok: false, error: p.error! };
+  const supabase = await createClient();
+  const { data, error } = await supabase.from('invoice_lines').update(lineRow(p.value))
+    .eq('id', lineId).eq('invoice_id', invoiceId).select('id');
   if (error || !data?.length) return { ok: false, error: 'This line can’t be edited (the invoice may already be approved).' };
   await recheckInvoice(invoiceId);
   revalidatePath(`/invoices/${invoiceId}`);
   return { ok: true };
 }
 
+/** Adds a line the AI missed (or for invoices typed in by hand). */
+export async function addLine(invoiceId: string, input: LineEditInput): Promise<Result> {
+  const inv = await visibleInvoice(invoiceId);
+  if (!inv || inv.status !== 'needs_review') return { ok: false, error: 'Lines can only be added while an invoice is under review.' };
+  const p = parseLine(input);
+  if ('error' in p) return { ok: false, error: p.error! };
+  const supabase = await createClient();
+  const { data: last } = await supabase.from('invoice_lines').select('position').eq('invoice_id', invoiceId)
+    .order('position', { ascending: false }).limit(1).maybeSingle();
+  const { error } = await supabase.from('invoice_lines').insert({
+    org_id: inv.org_id, invoice_id: invoiceId, position: (last?.position ?? -1) + 1, ...lineRow(p.value),
+  });
+  if (error) return { ok: false, error: 'Could not add the line.' };
+  await recheckInvoice(invoiceId);
+  revalidatePath(`/invoices/${invoiceId}`);
+  return { ok: true };
+}
+
+export async function deleteLine(lineId: string, invoiceId: string): Promise<Result> {
+  if (!uuid.safeParse(lineId).success) return { ok: false, error: 'Line not found.' };
+  const supabase = await createClient();
+  const { data, error } = await supabase.from('invoice_lines').delete().eq('id', lineId).eq('invoice_id', invoiceId).select('id');
+  if (error || !data?.length) return { ok: false, error: 'This line can’t be removed (the invoice may already be approved).' };
+  await recheckInvoice(invoiceId);
+  revalidatePath(`/invoices/${invoiceId}`);
+  return { ok: true };
+}
+
+/** Owners/managers: reopen an approved invoice to correct it. The change is in the audit log. */
+export async function reopenInvoice(invoiceId: string): Promise<Result> {
+  if (!uuid.safeParse(invoiceId).success) return { ok: false, error: 'Invoice not found.' };
+  const supabase = await createClient();
+  const { error } = await supabase.rpc('reopen_invoice', { p_invoice: invoiceId });
+  if (error) return { ok: false, error: error.message.includes('Only approved') ? 'Only approved invoices can be reopened.' : 'Only owners and managers can reopen invoices.' };
+  await recheckInvoice(invoiceId);
+  revalidatePath(`/invoices/${invoiceId}`);
+  revalidatePath('/invoices');
+  return { ok: true };
+}
+
 const HeaderEdit = z.object({
   supplier_name: textField(160), invoice_number: textField(80),
-  invoice_date: z.string().trim().refine((s) => s === '' || /^\d{4}-\d{2}-\d{2}$/.test(s), 'Use a valid date.').transform((s) => (s === '' ? null : s)),
+  invoice_date: z.string().trim()
+    .refine((s) => s === '' || (/^\d{4}-\d{2}-\d{2}$/.test(s) && new Date(`${s}T00:00:00Z`).toISOString().slice(0, 10) === s), 'Use a valid date.')
+    .refine((s) => s === '' || (s >= '2000-01-01' && s <= '2100-12-31'), 'Use a valid date.')
+    .transform((s) => (s === '' ? null : s)),
   subtotal: amountField, tax: amountField, total: amountField,
 });
 export type HeaderEditInput = z.input<typeof HeaderEdit>;

@@ -79,7 +79,8 @@ test('isolation: outsiders and employees see no invoices, lines, files or usage'
 test('users cannot write extraction results, files or usage directly', async () => {
   const inv = await newInvoice(owner, org, loc);
   await assert.rejects(as(db, owner, (tx) => tx.query(
-    "insert into public.invoice_lines (org_id, invoice_id, position, kind, description) values ($1, $2, 0, 'product', 'x')", [org, inv])), /permission denied/);
+    "insert into public.invoice_lines (org_id, invoice_id, position, kind, description) values ($1, $2, 0, 'product', 'x')", [org, inv])),
+    /permission denied|row-level security/, 'no lines before the invoice is under review');
   await assert.rejects(as(db, owner, (tx) => tx.query(
     "insert into public.ai_usage (org_id, feature, pages) values ($1, 'invoice', -100)", [org])), /permission denied/);
   await assert.rejects(as(db, owner, (tx) => tx.query(

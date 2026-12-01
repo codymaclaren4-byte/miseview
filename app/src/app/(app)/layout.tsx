@@ -7,6 +7,7 @@ import { NavLink } from '@/components/NavLink';
 const NAV: { href?: string; label: string }[] = [
   { href: '/', label: 'Overview' },
   { href: '/invoices', label: 'Invoices' },
+  { href: '/spending', label: 'Spending' },
   { label: 'Recipes' },
   { label: 'Ingredients' },
   { label: 'Menu' },

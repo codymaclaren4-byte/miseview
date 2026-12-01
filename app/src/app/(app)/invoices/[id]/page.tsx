@@ -8,7 +8,8 @@ import { unitCost, INVOICE_FLAG_TEXT, LINE_FLAG_TEXT, type InvoiceFlag, type Lin
 import { toLineInput } from '@/lib/invoices/process';
 import { numStr } from '@/lib/supabase/numeric';
 import { StatusBadge } from '../status';
-import { StatusPoller } from './StatusPoller';
+import { QueuePoller } from '../QueuePoller';
+import { AddLineForm } from './AddLineForm';
 import { HeaderForm } from './HeaderForm';
 import { LineRow, type LineView } from './LineRow';
 import { InvoiceActions } from './InvoiceActions';
@@ -41,7 +42,7 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
       id: l.id, kind: l.kind as LineView['kind'], description: l.description, item_code: l.item_code,
       quantity: numStr(l.quantity), quantity_unit: l.quantity_unit, unit_price: numStr(l.unit_price), line_total: numStr(l.line_total),
       pack_text: l.pack_text, pack_count: numStr(l.pack_count), pack_size: numStr(l.pack_size), pack_unit: l.pack_unit,
-      catch_weight: l.catch_weight, confidence: l.confidence, edited: l.edited,
+      catch_weight: l.catch_weight, confidence: l.confidence, edited: l.edited, category: l.category,
       flags: (l.flags as LineFlag[]).map((f) => LINE_FLAG_TEXT[f] ?? f),
       unit_cost: uc ? `${formatMoney(uc.cost, inv.currency, uc.cost.abs().lessThan(1) ? 4 : 2)} / ${uc.unit}` : null,
       display: {
@@ -56,7 +57,7 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
 
   return (
     <div className="page wide">
-      {working && <StatusPoller />}
+      {working && <QueuePoller intervalMs={3000} />}
       <p className="crumbs"><Link href="/invoices" className="inline-link">Invoices</Link></p>
       <header className="page-head row">
         <div>
@@ -73,7 +74,7 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
       {working && (
         <section className="empty-panel" aria-live="polite">
           <h2 className="h4">Reading your invoice…</h2>
-          <p className="muted">This usually takes under a minute. You can leave this page; it will be waiting under Invoices.</p>
+          <p className="muted">{inv.attempts > 0 && inv.status === 'queued' ? 'The reading service was busy, so MiseView will try again automatically in a moment.' : 'This usually takes under a minute. You can leave this page; it will be waiting under Invoices.'}</p>
         </section>
       )}
       {(inv.status === 'failed' || inv.status === 'rejected') && (
@@ -123,6 +124,7 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
                 </tbody>
               </table>
             </div>
+            {editable && <AddLineForm invoiceId={inv.id} />}
             <p className="fine">Unit cost is calculated by MiseView from the printed price and pack size, not by AI. Lines you change are marked “edited”.</p>
           </section>
         </>
@@ -133,6 +135,7 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
         status={inv.status}
         warningCount={warningCount}
         canDelete={ws.org.role === 'owner' || ws.org.role === 'manager'}
+        canReopen={ws.org.role === 'owner' || ws.org.role === 'manager'}
       />
 
       {signed && signed.length > 0 && (

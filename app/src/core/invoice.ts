@@ -33,6 +33,7 @@ export type InvoiceFlag =
   | 'missing_total'
   | 'no_lines'
   | 'future_date'
+  | 'missing_date'       // needed to place the invoice in the right month; never guessed
   | 'possible_duplicate'
   | 'not_an_invoice';
 
@@ -124,6 +125,7 @@ export function checkInvoice(h: HeaderInput, lines: LineInput[], today: string):
     if (!candidates.some((c) => toMoney(c).minus(h.total!).abs().lessThanOrEqualTo(cent))) flags.push('total_mismatch');
   }
   if (h.invoiceDate && h.invoiceDate > today) flags.push('future_date');
+  if (!h.invoiceDate) flags.push('missing_date');
   return flags;
 }
 
@@ -143,6 +145,7 @@ export const INVOICE_FLAG_TEXT: Record<InvoiceFlag, string> = {
   missing_total: 'Invoice total missing',
   no_lines: 'No line items found',
   future_date: 'Invoice date is in the future',
+  missing_date: 'No invoice date found. Add it so this invoice counts in the right month',
   possible_duplicate: 'This may be a duplicate of an invoice you already uploaded',
   not_an_invoice: 'This doesn’t look like a supplier invoice',
 };

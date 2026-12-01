@@ -84,8 +84,19 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
   not the photo; the message wrongly suggested a bad photo. Fixed: configuration errors now say reading isn't switched
   on and the file is saved. Also: photos are auto-rotated (EXIF) and scaled to 1568 px before reading (sharp);
   prompt now handles pack sizes written in descriptions ("CASE OF 60"), damaged/highlighted paper, marks next to numbers.
-- [ ] **Live AI extraction test** once `ANTHROPIC_API_KEY` is in `app/.env.local`
-  (`RUN_LIVE_AI=1 npm run test:staging`), then a real-invoice photo test by the founder.
+- [x] 2026-12-01 Live AI verified: synthetic invoice transcribed exactly (5 products + fee, no flags) and prompt-injection
+  line ignored (`RUN_LIVE_AI=1`); founder's real torn/highlighted bakery photo read correctly (supplier, #, date,
+  both lines, totals; pack from description -> $0.85/ea and $0.95/ea; dot not read as a digit). ~3 cents/page on Opus 5.5.
+  Note: the env var had been typed in lowercase; Windows tolerated it, Linux (Netlify) would not. Fixed.
+- [x] 2026-12-01 Invoice history (migration `20261202000002_invoice_history.sql`): line categories (AI-suggested,
+  editable), reading queue (max 3 concurrent per instance, retry with back-off on busy/timeouts, stale recovery,
+  kicked after upload and while pages are open), bulk upload (one file per invoice, up to 100, or pages of one invoice),
+  invoice list by invoice date with month/undated/status filters and batch progress, missing-date flag (never guessed),
+  add/delete lines, reopen approved invoices (owner/manager, audited), people's line changes audited.
+  Spending history page: monthly totals from approved, dated invoices (invoice totals; un-itemized tax kept visible as
+  its own row so categories add up), by category and supplier; unreviewed/undated/failed shown as "not included yet".
+- [ ] P&L: add sales (CSV import, priority 11) to show food/beverage cost % per month. Labor/overheads not in scope yet.
+- [ ] Bulk uploads that fail mid-way leave invoices in 'uploading' (hidden). Add cleanup of stale 'uploading' rows/files.
 - [ ] Processing runs via Next.js `after()`. Before deploying, confirm it completes on Netlify (or move it to a
   Netlify background function + retry of stuck `queued`/`processing` invoices).
 - [ ] Team invitations UI + invite emails (needs Postmark; see below).
@@ -115,7 +126,7 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
 | Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations 1–3 applied |
 | Netlify | Existing | Need: base directory `site`, env vars for scanner; new site for app |
-| Anthropic | Pending (founder creating key) | Key in `app/.env.local` as ANTHROPIC_API_KEY; monthly spend limit set in console. Model: claude-opus-5-5 (INVOICE_MODEL to change) |
+| Anthropic | Key in `app/.env.local` (verified working) | Key in `app/.env.local` as ANTHROPIC_API_KEY; monthly spend limit set in console. Model: claude-opus-5-5 (INVOICE_MODEL to change) |
 | Postmark | Pending (Dec 1–2) | Auth emails need custom SMTP before beta |
 | Stripe | Pending (Dec 6) | Test mode only |
 
@@ -125,6 +136,10 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
 | 2026-11-30 | Database (RLS, roles, invitations, scanner quotas) | `cd supabase/tests; npm test` | 27/27 pass |
 | 2026-11-30 | Public scanner (offline, mocked APIs) | `cd site; npm test` | 13/13 pass (after fixing blank-env bug) |
 | 2026-11-30 | Database, both grant styles | `npm run db:test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 29/29 pass |
+| 2026-12-01 | Database incl. history (line add/delete, reopen, audit, spending math), both grant styles | `npm run db:test` | 44/44 pass |
+| 2026-12-01 | Staging pipeline incl. busy-retry, bulk concurrency ≤3, spending RPC isolation | `cd app; npm run test:staging` | 10/10 pass |
+| 2026-12-01 | Live AI on synthetic invoices (exact lines, injection ignored) | `RUN_LIVE_AI=1 npx vitest run --config vitest.staging.config.mts test/live-extraction.int.test.ts` | 2/2 pass |
+| 2026-12-01 | Browser: spending page (11 months synthetic, Nov hand-checked = $2,612), filters, bulk upload of 3 → read by AI | manual | pass |
 | 2026-12-01 | Database incl. invoices/storage RLS, both grant styles | `npm run db:test` | 39/39 pass |
 | 2026-12-01 | Calculation engine (decimal parsing, units, unit cost, invoice checks) | `cd app; npm test` | 35/35 pass |
 | 2026-12-01 | Invoice pipeline on staging, mocked AI (storage RLS, file checks, flags, edit/recheck, duplicate, approval lock) | `cd app; npm run test:staging` | 7/7 pass; live AI tests skipped (no key yet) |

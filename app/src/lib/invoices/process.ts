@@ -8,6 +8,7 @@ import { checkInvoice, checkLine, type InvoiceFlag, type LineInput } from '@/cor
 import { extractInvoice, ExtractionError, NotConfiguredError, type ExtractedInvoice } from './extract';
 import { MAX_FILE_BYTES, MAX_FILES, MAX_PAGES, TYPE_BY_EXT, signatureMatches } from './files';
 import { prepareForReading } from './prepare';
+import { CATEGORY_IDS } from '@/core/categories';
 
 const BUCKET = 'invoices';
 const supplierKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().slice(0, 160);
@@ -72,19 +73,65 @@ export async function registerUploadedFiles(invoiceId: string, orgId: string) {
   if (!queued?.length) throw new Error('This invoice was already submitted.');
 }
 
+// ---------------------------------------------------------------------------
+// Reading queue. Invoices wait in 'queued'; at most MAX_CONCURRENT are read at a time
+// per server instance. When the AI service is busy, the invoice goes back to the queue
+// with a growing delay instead of failing. The queue is "kicked" after uploads and
+// while someone is watching the invoices pages, so no separate scheduler is needed.
+// ---------------------------------------------------------------------------
+export const QUEUE = { maxConcurrent: 3, maxAttempts: 6, staleProcessingMinutes: 10, baseDelaySeconds: 20 };
+
+let running = 0;
+const waiters: (() => void)[] = [];
+async function withSlot<T>(fn: () => Promise<T>): Promise<T> {
+  if (running >= QUEUE.maxConcurrent) await new Promise<void>((r) => waiters.push(r));
+  running++;
+  try { return await fn(); } finally { running--; waiters.shift()?.(); }
+}
+
+/** Delay before retry number `attempt` (1-based): 20s, 40s, 80s ... capped at 10 minutes. */
+export const retryDelaySeconds = (attempt: number) => Math.min(600, QUEUE.baseDelaySeconds * 2 ** Math.max(0, attempt - 1));
+
+/**
+ * Reads every invoice of the organization that is due, a few at a time.
+ * Also puts back invoices stuck in 'processing' (e.g. the server restarted mid-read).
+ */
+export async function drainQueue(orgId: string, limit = 50) {
+  const db = adminClient();
+  const staleBefore = new Date(Date.now() - QUEUE.staleProcessingMinutes * 60_000).toISOString();
+  await db.from('invoices').update({ status: 'queued', processing_started_at: null })
+    .eq('org_id', orgId).eq('status', 'processing').lt('processing_started_at', staleBefore);
+  const now = new Date().toISOString();
+  const { data: due } = await db.from('invoices').select('id')
+    .eq('org_id', orgId).eq('status', 'queued')
+    .or(`next_attempt_at.is.null,next_attempt_at.lte.${now}`)
+    .order('created_at').limit(limit);
+  await Promise.all((due ?? []).map((d) => withSlot(() => processInvoice(d.id))));
+}
+
 /**
  * Step 2 (background): read the invoice with AI, check the numbers, store results for review.
- * Safe to call twice: only an invoice in 'queued' is claimed.
+ * Safe to call twice: only a due invoice in 'queued' is claimed.
  */
 export async function processInvoice(invoiceId: string) {
   const db = adminClient();
-  const { data: claimed } = await db.from('invoices').update({ status: 'processing', error: null })
-    .eq('id', invoiceId).eq('status', 'queued').select('id, org_id, page_count, flags, duplicate_of').maybeSingle();
+  const { data: current } = await db.from('invoices').select('attempts, next_attempt_at').eq('id', invoiceId).maybeSingle();
+  if (!current || (current.next_attempt_at && new Date(current.next_attempt_at) > new Date())) return;
+  const attempt = current.attempts + 1;
+  const { data: claimed } = await db.from('invoices')
+    .update({ status: 'processing', error: null, attempts: attempt, processing_started_at: new Date().toISOString(), next_attempt_at: null })
+    .eq('id', invoiceId).eq('status', 'queued').eq('attempts', current.attempts)
+    .select('id, org_id, page_count, flags, duplicate_of').maybeSingle();
   if (!claimed) return;
   const orgId = claimed.org_id;
 
   const fail = async (message: string) => {
-    await db.from('invoices').update({ status: 'failed', error: message.slice(0, 500) }).eq('id', invoiceId);
+    await db.from('invoices').update({ status: 'failed', error: message.slice(0, 500), processing_started_at: null }).eq('id', invoiceId);
+  };
+  const requeueOrFail = async (message: string) => {
+    if (attempt >= QUEUE.maxAttempts) return fail(message);
+    const next = new Date(Date.now() + retryDelaySeconds(attempt) * 1000).toISOString();
+    await db.from('invoices').update({ status: 'queued', next_attempt_at: next, processing_started_at: null }).eq('id', invoiceId);
   };
 
   try {
@@ -114,9 +161,12 @@ export async function processInvoice(invoiceId: string) {
       if (usage) await recordUsage(orgId, invoiceId, claimed.page_count ?? 1, usage, null);
       console.error('invoice extraction failed', invoiceId, (err as Error)?.message);
       const status = (err as { status?: number })?.status;
-      return fail(status === 429 || status === 529
-        ? 'The reading service is busy. Please try again in a few minutes.'
-        : err instanceof ExtractionError ? `${err.message} Please check the file and try again.` : 'Try again, or upload a clearer, well-lit photo or the original PDF. If it keeps happening, contact support.');
+      const transient = status === 429 || status === 529 || (typeof status === 'number' && status >= 500)
+        || /timeout|ECONNRESET|fetch failed|network/i.test((err as Error)?.message ?? '');
+      if (transient) return requeueOrFail('The reading service was busy for too long. Press “Try reading again” in a few minutes.');
+      return fail(err instanceof ExtractionError
+        ? `${err.message} Please check the file and try again.`
+        : 'Try again, or upload a clearer, well-lit photo or the original PDF. If it keeps happening, contact support.');
     }
     await recordUsage(orgId, invoiceId, claimed.page_count ?? 1, result.usage, result.model);
     await saveExtraction(invoiceId, orgId, result.invoice, result.model, claimed.flags as InvoiceFlag[]);
@@ -165,6 +215,7 @@ async function saveExtraction(invoiceId: string, orgId: string, x: ExtractedInvo
         unit_price: dbNum(input.unitPrice, 4), line_total: dbNum(input.lineTotal, 2),
         pack_text: clip(l.pack_text, 60), pack_count: dbNum(input.packCount, 4), pack_size: dbNum(input.packSize, 4),
         pack_unit: clip(l.pack_unit, 12), catch_weight: input.catchWeight, confidence: input.confidence,
+        category: (CATEGORY_IDS as readonly string[]).includes(l.category) ? l.category : 'other',
         flags: checkLine(input), edited: false,
       },
       input,

@@ -216,6 +216,7 @@ export type Database = {
       invoice_lines: {
         Row: {
           catch_weight: boolean
+          category: string
           confidence: string
           created_at: string
           description: string
@@ -239,6 +240,7 @@ export type Database = {
         }
         Insert: {
           catch_weight?: boolean
+          category?: string
           confidence?: string
           created_at?: string
           description: string
@@ -262,6 +264,7 @@ export type Database = {
         }
         Update: {
           catch_weight?: boolean
+          category?: string
           confidence?: string
           created_at?: string
           description?: string
@@ -303,6 +306,8 @@ export type Database = {
       invoices: {
         Row: {
           approved_at: string | null
+          attempts: number
+          batch_id: string | null
           created_at: string
           currency: string | null
           due_date: string | null
@@ -315,8 +320,10 @@ export type Database = {
           invoice_number: string | null
           location_id: string
           model: string | null
+          next_attempt_at: string | null
           org_id: string
           page_count: number | null
+          processing_started_at: string | null
           reviewed_by: string | null
           status: Database["public"]["Enums"]["invoice_status"]
           subtotal: number | null
@@ -329,6 +336,8 @@ export type Database = {
         }
         Insert: {
           approved_at?: string | null
+          attempts?: number
+          batch_id?: string | null
           created_at?: string
           currency?: string | null
           due_date?: string | null
@@ -341,8 +350,10 @@ export type Database = {
           invoice_number?: string | null
           location_id: string
           model?: string | null
+          next_attempt_at?: string | null
           org_id: string
           page_count?: number | null
+          processing_started_at?: string | null
           reviewed_by?: string | null
           status?: Database["public"]["Enums"]["invoice_status"]
           subtotal?: number | null
@@ -355,6 +366,8 @@ export type Database = {
         }
         Update: {
           approved_at?: string | null
+          attempts?: number
+          batch_id?: string | null
           created_at?: string
           currency?: string | null
           due_date?: string | null
@@ -367,8 +380,10 @@ export type Database = {
           invoice_number?: string | null
           location_id?: string
           model?: string | null
+          next_attempt_at?: string | null
           org_id?: string
           page_count?: number | null
+          processing_started_at?: string | null
           reviewed_by?: string | null
           status?: Database["public"]["Enums"]["invoice_status"]
           subtotal?: number | null
@@ -695,6 +710,7 @@ export type Database = {
         Args: { p_for_upload: boolean; p_name: string }
         Returns: boolean
       }
+      reopen_invoice: { Args: { p_invoice: string }; Returns: undefined }
       scanner_record_usage: {
         Args: {
           p_cost_usd: number
@@ -714,6 +730,25 @@ export type Database = {
         Returns: string
       }
       shares_org_with: { Args: { p_user: string }; Returns: boolean }
+      spending_by_month: {
+        Args: { p_from: string; p_org: string; p_to: string }
+        Returns: {
+          amount: string
+          group_key: string
+          group_kind: string
+          group_label: string
+          invoice_count: number
+          month: string
+        }[]
+      }
+      spending_exclusions: {
+        Args: { p_org: string }
+        Returns: {
+          amount: string
+          invoice_count: number
+          reason: string
+        }[]
+      }
     }
     Enums: {
       invoice_status:

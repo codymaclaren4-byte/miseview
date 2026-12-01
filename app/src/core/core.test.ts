@@ -105,14 +105,17 @@ describe('invoice checks', () => {
     expect(checkInvoice({ subtotal: d('78.60'), tax: d('0'), total: d('90.60'), invoiceDate: '2026-11-28' }, lines, '2026-12-01')).toEqual([]);
   });
   it('consistent invoice has no flags (subtotal includes fees, tax added)', () => {
-    expect(checkInvoice({ subtotal: d('90.60'), tax: d('7.25'), total: d('97.85'), invoiceDate: null }, lines, '2026-12-01')).toEqual([]);
+    expect(checkInvoice({ subtotal: d('90.60'), tax: d('7.25'), total: d('97.85'), invoiceDate: '2026-11-30' }, lines, '2026-12-01')).toEqual([]);
   });
   it('flags subtotal and total mismatches', () => {
-    const f = checkInvoice({ subtotal: d('80.00'), tax: d('0'), total: d('99.00'), invoiceDate: null }, lines, '2026-12-01');
+    const f = checkInvoice({ subtotal: d('80.00'), tax: d('0'), total: d('99.00'), invoiceDate: '2026-11-30' }, lines, '2026-12-01');
     expect(f).toEqual(expect.arrayContaining(['subtotal_mismatch', 'total_mismatch']));
   });
   it('flags future dates, missing totals and empty invoices', () => {
     expect(checkInvoice({ subtotal: null, tax: null, total: null, invoiceDate: '2027-01-05' }, [], '2026-12-01'))
       .toEqual(expect.arrayContaining(['future_date', 'missing_total', 'no_lines']));
+  });
+  it('flags a missing date instead of guessing one', () => {
+    expect(checkInvoice({ subtotal: d('78.60'), tax: d('0'), total: d('90.60'), invoiceDate: null }, lines, '2026-12-01')).toEqual(['missing_date']);
   });
 });
