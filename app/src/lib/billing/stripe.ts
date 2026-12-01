@@ -19,6 +19,8 @@ const PLAN: Record<Interval, { code: string; lookup: string; product: string }> 
  */
 export const BETA_CODE = 'BETA300';
 const BETA_COUPON = 'miseview-beta-annual-100-yearly';
+/** BETA300 can be used by at most this many restaurants (founder, 2026-12-01). */
+export const BETA_MAX_USES = 20;
 
 /**
  * Stripe client, or null when billing isn't set up. A LIVE key (real money) is refused unless going live was
@@ -72,15 +74,15 @@ export async function ensureBetaCode(stripe: Stripe): Promise<string> {
   try { await stripe.coupons.retrieve(BETA_COUPON); } catch {
     await stripe.coupons.create({ id: BETA_COUPON, name: 'Beta: extra $100 off annual, every year', amount_off: 10000, currency: 'usd', duration: 'forever', applies_to: { products: [annualProduct] } });
   }
-  // An existing BETA300 that points at an older discount is switched off and replaced.
+  // An existing BETA300 with an older discount or use limit is switched off and replaced.
   const existing = (await stripe.promotionCodes.list({ code: BETA_CODE, active: true, limit: 10, expand: ['data.promotion.coupon'] })).data;
   for (const pc of existing) {
     const coupon = (pc.promotion as unknown as { coupon?: { id?: string } | string }).coupon;
     const couponId = typeof coupon === 'string' ? coupon : coupon?.id;
-    if (couponId === BETA_COUPON) return pc.id;
+    if (couponId === BETA_COUPON && pc.max_redemptions === BETA_MAX_USES) return pc.id;
     await stripe.promotionCodes.update(pc.id, { active: false });
   }
-  return (await stripe.promotionCodes.create({ promotion: { type: 'coupon', coupon: BETA_COUPON }, code: BETA_CODE, restrictions: { first_time_transaction: false } })).id;
+  return (await stripe.promotionCodes.create({ promotion: { type: 'coupon', coupon: BETA_COUPON }, code: BETA_CODE, max_redemptions: BETA_MAX_USES, restrictions: { first_time_transaction: false } })).id;
 }
 
 const ts = (s: number | null | undefined) => (s ? new Date(s * 1000).toISOString() : null);

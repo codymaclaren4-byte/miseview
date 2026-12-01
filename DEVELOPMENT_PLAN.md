@@ -286,7 +286,8 @@ commit f4ed743; part 2:
   monthly. Pricing (founder, 2026-12-01, migration 0024): monthly $179/location; annual $1,948/location
   (12 × $179 − $200 per location); beta restaurants: promotion code BETA300 = a further $100 off the annual invoice per
   restaurant, EVERY year (coupon miseview-beta-annual-100-yearly, forever, annual product only) → $1,848/yr for one
-  location (saves $300 in total). Founder's own orgs stay 'beta' (complimentary). Sandbox tests 7/7.
+  location (saves $300 in total); BETA300 limited to 20 uses (founder). Founder's own orgs stay 'beta' (complimentary).
+  Sandbox tests 7/7.
 - [ ] Stripe before launch: business details + bank account; activate the Customer portal (Settings → Billing →
   Customer portal); Managed Payments chosen (founder, 2026-12-01: Stripe handles sales tax; checkout requests it
   explicitly); add the webhook endpoint

@@ -53,6 +53,7 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     expect([m.unit_amount, m.recurring?.interval, y.unit_amount, y.recurring?.interval]).toEqual([17900, 'month', 194800, 'year']);
     const promo = await stripe.promotionCodes.retrieve(await ensureBetaCode(stripe), { expand: ['promotion.coupon.applies_to'] });
     expect(promo.code).toBe('BETA300');
+    expect(promo.max_redemptions).toBe(20); // at most 20 beta restaurants
     const coupon = (promo.promotion as unknown as { coupon: Stripe.Coupon }).coupon;
     expect([coupon.amount_off, coupon.duration, coupon.applies_to?.products]).toEqual([10000, 'forever', [typeof y.product === 'string' ? y.product : y.product.id]]);
     // The old $2,148 annual price is no longer offered.
