@@ -14,10 +14,20 @@ before(async () => {
   org = (await as(db, owner, (tx) => tx.query("select public.create_organization('Bill Cafe', 'Main') as id"))).rows[0].id;
 });
 
-test('a new restaurant can use MiseView during its free trial, and not after it ends', async () => {
+test('a new restaurant has no access until it starts the trial (card required); then until the trial ends', async () => {
+  assert.equal(await access(), false);
+  await set("status = 'trialing', trial_ends_at = now() + interval '14 days'");
   assert.equal(await access(), true);
   await set("trial_ends_at = now() - interval '1 minute'");
   assert.equal(await access(), false);
+});
+
+test('monthly and annual plans: annual is exactly 12 × monthly', async () => {
+  const r = (await db.query("select code, price_cents_per_location, billing_interval, trial_days from public.plans order by code")).rows;
+  assert.deepEqual(r, [
+    { code: 'standard', price_cents_per_location: 17900, billing_interval: 'month', trial_days: 14 },
+    { code: 'standard_annual', price_cents_per_location: 214800, billing_interval: 'year', trial_days: 14 },
+  ]);
 });
 
 test('access by status: beta and active yes; past_due for a 7-day grace; canceled/unpaid/incomplete no', async () => {

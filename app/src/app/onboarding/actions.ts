@@ -36,5 +36,6 @@ export async function createRestaurant(_: FormState, fd: FormData): Promise<Form
     return { error: limit ? 'You’ve reached the limit of 5 restaurants. Contact support to add more.' : 'We couldn’t create your restaurant. Please try again.', values: raw };
   }
   (await cookies()).set(ORG_COOKIE, orgId, { httpOnly: true, sameSite: 'lax', secure: process.env.NODE_ENV === 'production', path: '/', maxAge: 60 * 60 * 24 * 365 });
-  redirect('/');
+  // Next: start the 14-day free trial (card required) on the Billing page.
+  redirect('/billing');
 }

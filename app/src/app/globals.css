@@ -650,3 +650,8 @@ p { margin: 0; text-wrap: pretty; }
 .trial-bar { margin: 0; padding: 9px clamp(16px, 4vw, 48px); font-size: 13.5px; background: linear-gradient(90deg, var(--blue-050), #fff); border-bottom: 1px solid var(--blue-100); color: var(--ink); }
 .billing-card { gap: 14px; padding: 22px; }
 .billing-card .facts { box-shadow: none; }
+.plan-choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.plan-choice { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 18px; display: grid; gap: 8px; align-content: start; background: linear-gradient(180deg, #fff, var(--mist)); }
+.plan-choice:first-child { border-color: var(--blue-100); box-shadow: inset 0 2px 0 var(--blue); }
+.plan-price { font-size: 1.6rem; font-weight: 600; letter-spacing: -.03em; margin: 0; }
+.plan-price small { font-size: 13px; font-weight: 400; color: var(--slate-500); letter-spacing: 0; }

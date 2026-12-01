@@ -30,6 +30,8 @@ before(async () => {
   outsider = await createUser(db, 'out@example.test');
   org = await as(db, owner, async (tx) => (await one(tx, "select public.create_organization('Inv Bistro', 'Main') as id")).id);
   otherOrg = await as(db, outsider, async (tx) => (await one(tx, "select public.create_organization('Other', 'Main') as id")).id);
+  // A paying restaurant (new ones start without access until the card-required trial begins in Stripe).
+  await db.query("update public.subscriptions set status = 'active' where org_id = $1", [org]);
   loc = (await one(db, 'select id from public.locations where org_id = $1', [org])).id;
   otherLoc = (await one(db, 'select id from public.locations where org_id = $1', [otherOrg])).id;
   await invite(db, owner, org, 'chef@example.test', 'chef', chef);

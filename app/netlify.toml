@@ -1,0 +1,12 @@
+# Netlify settings for the MiseView app (app.miseview.com). In the Netlify site, set Base directory = "app".
+# Netlify detects Next.js and adds its Next.js runtime automatically. Nothing deploys without the founder's approval.
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Hourly POS sync (netlify/functions/pos-sync.mts calls /api/cron/pos-sync with CRON_SECRET).
+[functions]
+  directory = "netlify/functions"

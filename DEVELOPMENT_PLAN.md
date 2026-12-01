@@ -272,13 +272,19 @@ commit f4ed743; part 2:
 - [ ] Team invitations UI + invite emails (needs Postmark).
 - [ ] Postmark SMTP in Supabase (Supabase built-in email only reaches the founder's address, few/hour).
 - [ ] Email templates → `/auth/confirm?token_hash=…` links (works across devices).
-- [ ] Netlify: app site (app.miseview.com) on staging first; confirm background reading via `after()` completes on
+- [ ] Netlify: `app/netlify.toml` + `DEPLOY.md` checklist ready (founder said yes to preparing hosting). App site
+  (app.miseview.com) on staging first; confirm background reading via `after()` completes on
   Netlify, or move queue processing to a Netlify background/scheduled function.
 - [ ] Production Supabase project (Pro plan, ~$25/mo, needs founder approval), backups, separate keys.
 - [x] Stripe billing built and tested in the founder's Stripe sandbox (migration 0022): 14-day free trial (no card),
   Checkout at $179 × active locations (trial stays free), customer portal, signed webhooks, access pauses when a
   trial/subscription ends (data kept, AI off), founder orgs stay 'beta'. Product tax code txcd_10103001 (Stripe's
   Managed Payments is on by default in this account). Tests: billing.int.test.ts 6/6 against the sandbox.
+- [x] Founder decisions 2026-12-01 (migration 0023): 14-day trial WITH a card (Stripe Checkout,
+  payment_method_collection always; one trial per restaurant); new restaurants have no access until they start it
+  (onboarding → Billing); monthly $179/location or annual $2,148/location (12×); beta restaurants pay the same
+  monthly and get $300 off annual with promotion code BETA300 (coupon miseview-beta-annual-300, once, annual product
+  only; exists in the sandbox). Founder's own orgs stay 'beta' (complimentary). Sandbox tests 7/7.
 - [ ] Stripe before launch: business details + bank account; activate the Customer portal (Settings → Billing →
   Customer portal); Managed Payments chosen (founder, 2026-12-01: Stripe handles sales tax; checkout requests it
   explicitly); add the webhook endpoint
@@ -316,7 +322,7 @@ commit f4ed743; part 2:
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0022` |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0023` |
 | Anthropic | Working | Key in `app/.env.local`; Opus 5.5; invoice ≈ 3 ¢/page, recipe ≈ 3.5 ¢/page, advisor ≈ 2–6 ¢/question |
 | Netlify | Existing site only | App not deployed |
 | Postmark | Not set up | Needed for invites + customer sign-ups |
@@ -326,8 +332,8 @@ commit f4ed743; part 2:
 | Suite | Command | Result |
 |---|---|---|
 | Unit: engine (decimal, units, invoice checks, costing, quantities, CSV, POS sync), image prep, token sealing | `cd app; npm test` | 187/187 pass |
-| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 84/84 pass (both) |
-| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 35/35 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
+| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 85/85 pass (both) |
+| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 36/36 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
 | Live AI (synthetic invoice exact transcription; prompt injection ignored) | `RUN_LIVE_AI=1 …live-extraction` | 2/2 pass |
 | Public scanner (offline) | `cd site; npm test` | 13/13 pass |
 | Build / typecheck / lint | `cd app; npm run build; npm run typecheck; npm run lint` | pass |

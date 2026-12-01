@@ -4,13 +4,14 @@ import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { adminClient } from '@/lib/supabase/admin';
 import { publicEnv } from '@/lib/env';
-import { checkoutUrl, stripeClient } from '@/lib/billing/stripe';
+import { checkoutUrl, stripeClient, type Interval } from '@/lib/billing/stripe';
 import { auditPos as audit } from '@/lib/pos/audit';
 
 type Result = { ok: false; error: string } | undefined;
 
-/** Owner only: open Stripe Checkout to subscribe. */
-export async function startCheckout(): Promise<Result> {
+/** Owner only: open Stripe Checkout to subscribe, monthly or annual. */
+export async function startCheckout(interval: Interval = 'month'): Promise<Result> {
+  if (interval !== 'month' && interval !== 'year') return { ok: false, error: 'Choose monthly or annual.' };
   const ws = await requireWorkspace();
   if (ws.org.role !== 'owner') return { ok: false, error: 'Only the owner can set up billing.' };
   const stripe = stripeClient();
@@ -20,11 +21,11 @@ export async function startCheckout(): Promise<Result> {
     return { ok: false, error: 'You already have a subscription. Use Manage billing to change it.' };
   }
   let url: string;
-  try { url = await checkoutUrl(stripe, ws.org, ws.user.email); } catch (e) {
+  try { url = await checkoutUrl(stripe, ws.org, ws.user.email, interval); } catch (e) {
     console.error('checkout failed', e instanceof Error ? e.message : '');
     return { ok: false, error: 'Couldn’t open checkout. Please try again.' };
   }
-  await audit(ws.org.id, ws.user.id, 'billing.checkout_started');
+  await audit(ws.org.id, ws.user.id, 'billing.checkout_started', { interval });
   redirect(url);
 }
 

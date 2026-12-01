@@ -61,6 +61,8 @@ beforeAll(async () => {
   outsider = await makeUser('outsider');
   org = (await owner.client.rpc('create_organization', { p_name: 'Pipeline Test (synthetic)', p_location_name: 'Main' })).data;
   otherOrg = (await outsider.client.rpc('create_organization', { p_name: 'Outsider (synthetic)', p_location_name: 'Main' })).data;
+  // A paying restaurant: new ones have no access (and no AI reading) until the card-required trial starts.
+  { const { adminClient } = await import('@/lib/supabase/admin'); await adminClient().from('subscriptions').update({ status: 'active' }).eq('org_id', org); }
   loc = (await owner.client.from('locations').select('id').eq('org_id', org).single()).data!.id;
 });
 afterAll(async () => { await cleanup([org, otherOrg].filter(Boolean), [owner?.id, outsider?.id].filter(Boolean)); });

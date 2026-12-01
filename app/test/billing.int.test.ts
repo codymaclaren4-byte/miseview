@@ -42,13 +42,22 @@ afterAll(async () => {
 });
 
 describe.skipIf(!run)('Stripe billing (sandbox)', () => {
-  it('a new restaurant starts a 14-day free trial with access', async () => {
-    const s = await sub();
-    expect(s.status).toBe('trialing');
-    expect(await access()).toBe(true);
+  it('a new restaurant has no access until it starts the trial with a card', async () => {
+    expect((await sub()).status).toBe('incomplete');
+    expect(await access()).toBe(false);
   });
 
-  it('opens a Stripe Checkout page at $179 × locations, keeping the rest of the trial free', async () => {
+  it('annual price is 12 × monthly, and BETA300 takes $300 off the annual plan only', async () => {
+    const { planPriceId, ensureBetaCode } = await import('@/lib/billing/stripe');
+    const [m, y] = await Promise.all([stripe.prices.retrieve(await planPriceId(stripe, 'month')), stripe.prices.retrieve(await planPriceId(stripe, 'year'))]);
+    expect([m.unit_amount, m.recurring?.interval, y.unit_amount, y.recurring?.interval]).toEqual([17900, 'month', 214800, 'year']);
+    const promo = await stripe.promotionCodes.retrieve(await ensureBetaCode(stripe), { expand: ['promotion.coupon.applies_to'] });
+    expect(promo.code).toBe('BETA300');
+    const coupon = (promo.promotion as unknown as { coupon: Stripe.Coupon }).coupon;
+    expect([coupon.amount_off, coupon.duration, coupon.applies_to?.products]).toEqual([30000, 'once', [typeof y.product === 'string' ? y.product : y.product.id]]);
+  });
+
+  it('opens Stripe Checkout at $179 × locations with a 14-day trial and a card required', async () => {
     const { checkoutUrl } = await import('@/lib/billing/stripe');
     const url = await checkoutUrl(stripe, { id: org, name: 'Billing Int (synthetic)' }, null);
     expect(url).toMatch(/^https:\/\/checkout\.stripe\.com\//);
@@ -61,6 +70,7 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     expect(s.line_items!.data[0].amount_total).toBe(0); // nothing due today: the trial stays free
     expect(s.client_reference_id).toBe(org);
     expect(s.managed_payments?.enabled).toBe(true); // Stripe handles sales tax
+    expect(s.payment_method_collection).toBe('always'); // card required to start the trial
   });
 
   it('a paid subscription (test card) shows as active via the webhook', async () => {
