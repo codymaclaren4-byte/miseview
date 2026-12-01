@@ -4,7 +4,7 @@ import { PDFDocument } from 'pdf-lib';
 import { adminClient } from '@/lib/supabase/admin';
 import { parseAmount } from '@/core/decimal';
 import { dbNum } from '@/lib/supabase/numeric';
-import { checkInvoice, checkLine, type InvoiceFlag } from '@/core/invoice';
+import { checkInvoice, checkLine, countPackFromName, type InvoiceFlag } from '@/core/invoice';
 import { toLineInput } from './process-helpers';
 import { refreshInvoiceLinks } from '@/lib/ingredients/link';
 import { extractInvoice, ExtractionError, NotConfiguredError, type ExtractedInvoice } from './extract';
@@ -190,7 +190,14 @@ export { toLineInput };
 async function saveExtraction(invoiceId: string, orgId: string, x: ExtractedInvoice, model: string, priorFlags: InvoiceFlag[]) {
   const db = adminClient();
   const lines = x.lines.slice(0, 500).map((l, i) => {
-    const input = toLineInput(l);
+    let input = toLineInput(l);
+    let packText = l.pack_text;
+    // The AI left the pack blank but the name says e.g. "12CT": read it deterministically.
+    const namePack = input.kind === 'product' && !input.packSize && !l.pack_unit && !input.catchWeight ? countPackFromName(l.description) : null;
+    if (namePack) {
+      input = { ...input, packSize: namePack.packSize, packUnit: namePack.packUnit };
+      packText = packText ?? namePack.packText;
+    }
     return {
       row: {
         org_id: orgId, invoice_id: invoiceId, position: i, kind: input.kind,
@@ -198,8 +205,8 @@ async function saveExtraction(invoiceId: string, orgId: string, x: ExtractedInvo
         item_code: clip(l.item_code, 60),
         quantity: dbNum(input.quantity, 4), quantity_unit: clip(l.quantity_unit, 30),
         unit_price: dbNum(input.unitPrice, 4), line_total: dbNum(input.lineTotal, 2),
-        pack_text: clip(l.pack_text, 60), pack_count: dbNum(input.packCount, 4), pack_size: dbNum(input.packSize, 4),
-        pack_unit: clip(l.pack_unit, 12), catch_weight: input.catchWeight, confidence: input.confidence,
+        pack_text: clip(packText, 60), pack_count: dbNum(input.packCount, 4), pack_size: dbNum(input.packSize, 4),
+        pack_unit: clip(input.packUnit, 12), catch_weight: input.catchWeight, confidence: input.confidence,
         category: (CATEGORY_IDS as readonly string[]).includes(l.category) ? l.category : 'other',
         flags: checkLine(input), edited: false,
       },

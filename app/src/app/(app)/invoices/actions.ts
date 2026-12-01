@@ -11,6 +11,7 @@ import { parseAmount } from '@/core/decimal';
 import { dbNum } from '@/lib/supabase/numeric';
 import { drainQueue, recheckInvoice, registerUploadedFiles } from '@/lib/invoices/process';
 import { CATEGORY_IDS } from '@/core/categories';
+import { countPackFromName } from '@/core/invoice';
 import { refreshInvoiceLinks } from '@/lib/ingredients/link';
 
 type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
@@ -140,8 +141,14 @@ export async function addLine(invoiceId: string, input: LineEditInput): Promise<
   const supabase = await createClient();
   const { data: last } = await supabase.from('invoice_lines').select('position').eq('invoice_id', invoiceId)
     .order('position', { ascending: false }).limit(1).maybeSingle();
+  // Pack left blank but the name says e.g. "12CT": use it (shown in the Pack column, editable).
+  const v = p.value;
+  const namePack = v.kind === 'product' && !v.pack_size && !v.pack_unit && !v.catch_weight ? countPackFromName(v.description) : null;
+  const row = namePack
+    ? { ...lineRow({ ...v, pack_size: namePack.packSize, pack_unit: namePack.packUnit }), pack_text: namePack.packText }
+    : lineRow(v);
   const { error } = await supabase.from('invoice_lines').insert({
-    org_id: inv.org_id, invoice_id: invoiceId, position: (last?.position ?? -1) + 1, ...lineRow(p.value),
+    org_id: inv.org_id, invoice_id: invoiceId, position: (last?.position ?? -1) + 1, ...row,
   });
   if (error) return { ok: false, error: 'Could not add the line.' };
   await recheckInvoice(invoiceId);

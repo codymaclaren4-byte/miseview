@@ -81,6 +81,24 @@ export function purchaseUnit(l: Pick<LineInput, 'catchWeight' | 'quantityUnit' |
   return null;
 }
 
+/**
+ * Count pack printed in the item name: a number followed by CT / PK / PC / PCS / COUNT (e.g. "BRIOCHE BUNS 12CT",
+ * "CLUB 60 PCS", "SHEET PAN 2PK"), or "CASE OF 60". Returns the pack as N each. Returns null when there is no such
+ * pack or when the name has two different counts (ambiguous, e.g. "4/12CT"); then the reviewer fills it in.
+ * Deterministic reading of printed text, never a guess.
+ */
+export function countPackFromName(description: string): { packSize: D; packUnit: 'EA'; packText: string } | null {
+  const found = new Map<string, string>();
+  const re = /(?<![\d./])(\d{1,4})\s*-?\s*(CT|CNT|COUNT|PK|PACK|PC|PCS|PIECES?)(?![A-Z])/gi;
+  for (const m of description.matchAll(re)) found.set(m[1], m[0].trim());
+  for (const m of description.matchAll(/\bCASE\s+OF\s+(\d{1,4})\b/gi)) found.set(m[1], m[0].trim());
+  if (/\d\s*\/\s*\d/.test(description)) return null; // "4/12CT", "6/#10": nested packs are left to the reader
+  if (found.size !== 1) return null;
+  const [[n, text]] = [...found.entries()];
+  const size = new Decimal(n);
+  return size.greaterThan(0) ? { packSize: size, packUnit: 'EA', packText: text } : null;
+}
+
 /** Cost of one unit (e.g. per lb, per gal, per each) from the printed unit price. Null if unknown. */
 export function unitCost(l: LineInput): { cost: D; unit: UnitCode } | null {
   if (l.kind !== 'product' || !l.unitPrice) return null;

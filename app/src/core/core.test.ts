@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { Decimal, parseAmount, toDb } from './decimal';
 import { convert, normalizeUnit } from './units';
-import { checkInvoice, checkLine, purchaseUnit, unitCost, type LineInput } from './invoice';
+import { checkInvoice, checkLine, countPackFromName, purchaseUnit, unitCost, type LineInput } from './invoice';
 
 const d = (s: string) => new Decimal(s);
 const line = (p: Partial<LineInput>): LineInput => ({
@@ -75,6 +75,36 @@ describe('unit cost', () => {
     const l = line({ quantityUnit: 'CS', packSize: null, packUnit: null });
     expect(unitCost(l)).toBeNull();
     expect(checkLine(l)).toContain('unknown_pack');
+  });
+});
+
+describe('count pack from the item name ("12CT" = pack of 12)', () => {
+  const p = (s: string) => { const r = countPackFromName(s); return r ? `${r.packSize.toString()} ${r.packUnit}` : null; };
+  it('reads a number followed by CT / PK / PCS / COUNT, or CASE OF n', () => {
+    expect(p('BRIOCHE BUNS 12CT')).toBe('12 EA');
+    expect(p('BRIOCHE 12 CT')).toBe('12 EA');
+    expect(p('brioche buns 12ct')).toBe('12 EA');
+    expect(p('CLUB CASE 60PCS')).toBe('60 EA');
+    expect(p('HALF SHEET PAN 2PK')).toBe('2 EA');
+    expect(p('BRIOCHE BUNS CASE OF 60')).toBe('60 EA');
+    expect(p('CUP HOT 12OZ 1000CT')).toBe('1000 EA');
+    expect(p('KAISER 24-CT')).toBe('24 EA');
+  });
+  it('stays out of the way when there is no count or it is ambiguous', () => {
+    expect(p('CHKN BRST BNLS 10#')).toBeNull();
+    expect(p('MAYO 4/1GAL')).toBeNull();
+    expect(p('BUNS 4/12CT')).toBeNull();          // nested pack: left to the reader
+    expect(p('ROLLS 12CT 2PK')).toBeNull();       // two different counts
+    expect(p('KAISER ROLL 4.5IN')).toBeNull();
+    expect(p('CTN MILK 1GAL')).toBeNull();        // "CT" not after a number
+    expect(p('0CT')).toBeNull();
+  });
+  it('a $6.50 bag of 12CT brioche costs 0.5417 each', () => {
+    const r = countPackFromName('BRIOCHE BUNS 12CT')!;
+    const uc = unitCost({ kind: 'product', quantity: new Decimal(1), unitPrice: new Decimal('6.50'), lineTotal: new Decimal('6.50'), packCount: null,
+      packSize: r.packSize, packUnit: r.packUnit, quantityUnit: 'EA', catchWeight: false, confidence: 'high' });
+    expect(uc!.unit).toBe('ea');
+    expect(uc!.cost.toFixed(4)).toBe('0.5417');
   });
 });
 
