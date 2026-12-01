@@ -18,7 +18,7 @@ export const CATEGORIES = [
   { id: 'packaging', label: 'Packaging & to-go', group: 'non_food', inFoodCost: false },
   { id: 'supplies', label: 'Cleaning & supplies', group: 'non_food', inFoodCost: false },
   { id: 'equipment', label: 'Equipment & smallwares', group: 'non_food', inFoodCost: false },
-  { id: 'other', label: 'Other', group: 'non_food', inFoodCost: false },
+  { id: 'other', label: 'Other (not food)', group: 'non_food', inFoodCost: false },
 ] as const;
 
 export type CategoryId = (typeof CATEGORIES)[number]['id'];
@@ -32,6 +32,58 @@ export function countsInFoodCost(category: string): boolean {
 /** True for categories that are not food or drink at all (equipment, cleaning, packaging, other). */
 export function isNonFood(category: string): boolean {
   return (CATEGORIES.find((c) => c.id === category)?.group ?? 'non_food') === 'non_food';
+}
+
+// ---------------------------------------------------------------------------
+// Safety net for the AI's category: food words on a line marked non-food
+// ---------------------------------------------------------------------------
+// Whole words (after splitting on anything that isn't a letter). Abbreviations seen on invoices and receipts included.
+const FOOD_WORDS = new Set([
+  // bakery
+  'bun', 'buns', 'brioche', 'roll', 'rolls', 'club', 'bread', 'breads', 'loaf', 'loaves', 'bagel', 'bagels', 'baguette', 'ciabatta',
+  'focaccia', 'sourdough', 'tortilla', 'tortillas', 'pita', 'croissant', 'croissants', 'muffin', 'muffins', 'hoagie', 'sub', 'kaiser',
+  'pretzel', 'naan', 'biscuit', 'biscuits', 'dough', 'cake', 'pie', 'cookie', 'cookies',
+  // meat, poultry, seafood
+  'chicken', 'chkn', 'chix', 'beef', 'bf', 'pork', 'bacon', 'ham', 'sausage', 'turkey', 'trky', 'steak', 'brisket', 'ribs', 'wings',
+  'wing', 'breast', 'brst', 'thigh', 'thighs', 'ground', 'patty', 'patties', 'salami', 'pepperoni', 'prosciutto', 'lamb', 'veal',
+  'fish', 'salmon', 'tuna', 'cod', 'shrimp', 'crab', 'lobster', 'scallops', 'tilapia', 'clams', 'mussels', 'oysters',
+  // dairy & eggs
+  'cheese', 'chs', 'cheddar', 'mozzarella', 'mozz', 'parmesan', 'provolone', 'swiss', 'feta', 'milk', 'cream', 'butter', 'yogurt',
+  'egg', 'eggs',
+  // produce
+  'lettuce', 'romaine', 'tomato', 'tomatoes', 'onion', 'onions', 'potato', 'potatoes', 'pepper', 'peppers', 'garlic', 'carrot',
+  'carrots', 'celery', 'cucumber', 'spinach', 'kale', 'cabbage', 'mushroom', 'mushrooms', 'avocado', 'avocados', 'lemon', 'lemons',
+  'lime', 'limes', 'apple', 'apples', 'banana', 'bananas', 'berries', 'strawberries', 'herbs', 'cilantro', 'parsley', 'basil',
+  'jalapeno', 'jalapenos', 'corn', 'beans', 'broccoli',
+  // pantry & frozen
+  'oil', 'evoo', 'canola', 'shortening', 'flour', 'sugar', 'salt', 'rice', 'pasta', 'noodles', 'sauce', 'mayo', 'mayonnaise',
+  'ketchup', 'mustard', 'vinegar', 'dressing', 'spice', 'seasoning', 'honey', 'syrup', 'jam', 'pickles', 'olives', 'fries',
+  'chips', 'crackers', 'cereal', 'oats', 'nuts', 'peanut', 'chocolate', 'vanilla', 'broth', 'stock', 'soup', 'salsa',
+  // beverages
+  'coffee', 'tea', 'juice', 'soda', 'cola', 'lemonade',
+]);
+// Words that make a line clearly NOT food even if a food word appears ("BUN PAN", "STOCK POT", "OIL FILTER").
+const NOT_FOOD_WORDS = new Set([
+  'pan', 'pans', 'pot', 'pots', 'tray', 'trays', 'rack', 'racks', 'filter', 'filters', 'container', 'containers', 'lid', 'lids',
+  'bag', 'bags', 'box', 'boxes', 'cup', 'cups', 'glove', 'gloves', 'wrap', 'foil', 'cutter', 'knife', 'knives', 'slicer',
+  'dispenser', 'warmer', 'brush', 'scoop', 'tongs', 'ladle', 'whisk', 'board', 'boards', 'label', 'labels', 'liner', 'liners',
+  'cleaner', 'degreaser', 'sanitizer', 'detergent', 'soap', 'towel', 'towels', 'napkin', 'napkins', 'straw', 'straws', 'plate',
+  'plates', 'bowl', 'bowls', 'fork', 'forks', 'spoon', 'spoons', 'machine', 'fryer', 'oven', 'mixer', 'scale', 'thermometer',
+]);
+
+export type CategoryCheck = 'looks_like_food' | null;
+
+/**
+ * Deterministic second opinion on the AI's category. Returns 'looks_like_food' when a product/credit line
+ * is in a category that isn't counted as food cost but its description contains a food word and no
+ * equipment/supply word. Alcohol is left alone (wine names are often food words, e.g. "Butter Chardonnay").
+ */
+export function checkCategory(description: string, category: string, kind: string): CategoryCheck {
+  if (kind !== 'product' && kind !== 'credit') return null;
+  if (countsInFoodCost(category) || category === 'alcohol') return null;
+  const words = description.toLowerCase().split(/[^a-z]+/).filter(Boolean);
+  if (words.some((w) => NOT_FOOD_WORDS.has(w))) return null;
+  return words.some((w) => FOOD_WORDS.has(w)) ? 'looks_like_food' : null;
 }
 
 // Labels for spending rows that aren't product categories.

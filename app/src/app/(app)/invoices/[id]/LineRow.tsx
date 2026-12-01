@@ -9,7 +9,7 @@ export type LineView = {
   id: string; kind: LineDraft['kind']; description: string; item_code: string | null;
   quantity: string | null; quantity_unit: string | null; unit_price: string | null; line_total: string | null;
   pack_text: string | null; pack_count: string | null; pack_size: string | null; pack_unit: string | null;
-  catch_weight: boolean; confidence: string; edited: boolean; flags: string[]; unit_cost: string | null;
+  catch_weight: boolean; confidence: string; edited: boolean; flags: string[]; unit_cost: string | null; looksLikeFood: boolean;
   category: string;
   display: { quantity: string; unit_price: string; line_total: string };
 };
@@ -30,7 +30,8 @@ export function LineRow({ line, invoiceId, editable }: { line: LineView; invoice
   const flagged = line.flags.length > 0;
   const pack = line.pack_text || [trimZeros(line.pack_count), trimZeros(line.pack_size) && `${trimZeros(line.pack_size)} ${line.pack_unit ?? ''}`].filter(Boolean).join(' × ') || '—';
   const isGoods = line.kind === 'product' || line.kind === 'credit';
-  const notFood = isGoods && isNonFood(line.category);
+  // A line that looks like food gets the amber "check" warning instead of the gray non-food styling.
+  const notFood = isGoods && isNonFood(line.category) && !line.looksLikeFood;
   const notCounted = isGoods && !countsInFoodCost(line.category);
 
   const save = () => start(async () => {
@@ -55,7 +56,7 @@ export function LineRow({ line, invoiceId, editable }: { line: LineView; invoice
             {isGoods ? <span className="tag">{categoryLabel(line.category)}</span> : <span className="tag">{KIND_LABEL[line.kind]}</span>}
             {line.item_code && <span className="mono">{line.item_code}</span>}
             {notFood && <span className="tag tag-nonfood">Not food · not in food cost</span>}
-            {notCounted && !notFood && <span className="tag tag-nonfood">Not in food cost</span>}
+            {notCounted && !notFood && !line.looksLikeFood && <span className="tag tag-nonfood">Not in food cost</span>}
             {line.catch_weight && <span className="tag">Catch weight</span>}
             {line.edited && <span className="tag tag-info">Edited</span>}
           </div>

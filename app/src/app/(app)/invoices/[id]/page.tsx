@@ -7,7 +7,7 @@ import { formatDate, formatMoney, formatQty } from '@/core/format';
 import { unitCost, INVOICE_FLAG_TEXT, LINE_FLAG_TEXT, type InvoiceFlag, type LineFlag } from '@/core/invoice';
 import { toLineInput } from '@/lib/invoices/process';
 import { numStr } from '@/lib/supabase/numeric';
-import { isNonFood } from '@/core/categories';
+import { categoryLabel, checkCategory, isNonFood } from '@/core/categories';
 import { Decimal, parseAmount } from '@/core/decimal';
 import { StatusBadge } from '../status';
 import { QueuePoller } from '../QueuePoller';
@@ -45,7 +45,13 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
       quantity: numStr(l.quantity), quantity_unit: l.quantity_unit, unit_price: numStr(l.unit_price), line_total: numStr(l.line_total),
       pack_text: l.pack_text, pack_count: numStr(l.pack_count), pack_size: numStr(l.pack_size), pack_unit: l.pack_unit,
       catch_weight: l.catch_weight, confidence: l.confidence, edited: l.edited, category: l.category,
-      flags: (l.flags as LineFlag[]).map((f) => LINE_FLAG_TEXT[f] ?? f),
+      flags: [
+        ...(l.flags as LineFlag[]).map((f) => LINE_FLAG_TEXT[f] ?? f),
+        ...(checkCategory(l.description, l.category, l.kind) === 'looks_like_food'
+          ? [`This looks like food but is in “${categoryLabel(l.category)}”, so it isn’t counted in food cost. ${inv.status === 'approved' ? 'Reopen the invoice and edit' : 'Edit'} the line to pick the right category.`]
+          : []),
+      ],
+      looksLikeFood: checkCategory(l.description, l.category, l.kind) === 'looks_like_food',
       unit_cost: uc ? `${formatMoney(uc.cost, inv.currency, uc.cost.abs().lessThan(1) ? 4 : 2)} / ${uc.unit}` : null,
       display: {
         quantity: formatQty(l.quantity), unit_price: formatMoney(l.unit_price, inv.currency, 2), line_total: formatMoney(l.line_total, inv.currency),
@@ -53,7 +59,8 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
     };
   });
   const flaggedLines = lineViews.filter((l) => l.flags.length).length;
-  const nonFoodLines = (lines ?? []).filter((l) => (l.kind === 'product' || l.kind === 'credit') && isNonFood(l.category));
+  const nonFoodLines = (lines ?? []).filter((l) => (l.kind === 'product' || l.kind === 'credit') && isNonFood(l.category)
+    && checkCategory(l.description, l.category, l.kind) === null);
   const nonFoodTotal = nonFoodLines.reduce((a, l) => a.plus(parseAmount(l.line_total) ?? 0), new Decimal(0));
   const invoiceFlags = (inv.flags as InvoiceFlag[]);
   const warningCount = invoiceFlags.length + flaggedLines;

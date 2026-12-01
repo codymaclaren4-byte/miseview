@@ -5,12 +5,14 @@ import { CATEGORIES, type CategoryId } from '@/core/categories';
 export type LineDraft = {
   kind: 'product' | 'fee' | 'credit' | 'tax' | 'other'; description: string; quantity: string; quantity_unit: string;
   unit_price: string; line_total: string; pack_count: string; pack_size: string; pack_unit: string;
-  catch_weight: boolean; category: CategoryId;
+  catch_weight: boolean; category: CategoryId | ''; // '' = not chosen yet (required for products and credits)
 };
 
+// No default category: a hand-added line must be categorised on purpose, otherwise food could silently
+// land in "Other (not food)" and drop out of food cost.
 export const EMPTY_LINE: LineDraft = {
   kind: 'product', description: '', quantity: '', quantity_unit: '', unit_price: '', line_total: '',
-  pack_count: '', pack_size: '', pack_unit: '', catch_weight: false, category: 'other',
+  pack_count: '', pack_size: '', pack_unit: '', catch_weight: false, category: '',
 };
 
 export const KIND_LABEL = { product: 'Product', fee: 'Fee / delivery', credit: 'Credit / return', tax: 'Tax', other: 'Other charge' } as const;
@@ -27,7 +29,10 @@ export function LineFields({ v, onChange }: { v: LineDraft; onChange: (v: LineDr
       </label>
       {isProduct && (
         <label className="f"><span>Category</span>
-          <select value={v.category} onChange={set('category')}>{CATEGORIES.map((c) => <option key={c.id} value={c.id}>{c.label}</option>)}</select>
+          <select value={v.category} onChange={set('category')} required>
+            {v.category === '' && <option value="" disabled>Choose a category…</option>}
+            {CATEGORIES.map((c) => <option key={c.id} value={c.id}>{c.label}</option>)}
+          </select>
         </label>
       )}
       <label className="f"><span>Quantity</span><input inputMode="decimal" value={v.quantity} onChange={set('quantity')} /></label>

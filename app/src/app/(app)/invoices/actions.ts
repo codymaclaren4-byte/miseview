@@ -93,8 +93,11 @@ const LineEdit = z.object({
   description: z.string().trim().min(1, 'Enter a description.').max(300),
   quantity: amountField, quantity_unit: textField(30), unit_price: amountField, line_total: amountField,
   pack_count: amountField, pack_size: amountField, pack_unit: textField(12), catch_weight: z.boolean(),
-  category: z.enum(CATEGORY_IDS),
-});
+  category: z.union([z.enum(CATEGORY_IDS), z.literal('')]),
+}).superRefine((v, ctx) => {
+  // Products and credits must have a category chosen on purpose (it decides whether they count as food cost).
+  if ((v.kind === 'product' || v.kind === 'credit') && v.category === '') ctx.addIssue({ code: 'custom', message: 'Choose a category.', path: ['category'] });
+}).transform((v) => ({ ...v, category: v.category === '' ? ('other' as const) : v.category }));
 export type LineEditInput = z.input<typeof LineEdit>;
 
 function lineRow(v: z.output<typeof LineEdit>) {

@@ -10,7 +10,7 @@ Everything below runs against **staging** (Supabase `miseview-staging`, localhos
 - Sold to many restaurants: **sales import must work with any POS** → generic CSV importer with column detection + per-restaurant confirmation (2026-12-01).
 - **Costing:** current costs use the **latest approved invoice price**. Weekly P&L uses the prices in effect **that week**; finished weeks are **frozen** and never rewritten by later price or recipe changes (explicit, audited recalculation only) (2026-12-01).
 - Recipes: bulk import from PDFs/photos with AI; manual entry with **unit dropdowns**; AI-assisted setup asks where purchased items go (recipe, ongoing usage like fryer oil, not food, resold) (2026-12-01).
-- Founder approved up to **$5** of AI test spend for the overnight build (≈ $0.35 used; +≈ $0.03 receipt test 2026-12-01).
+- Founder approved up to **$5** of AI test spend for the overnight build (≈ $0.35 used; +≈ $0.40 receipt/category/button tests 2026-12-01 → ≈ $0.75 total).
 - **Receipts** (restaurant supply store, warehouse club, grocery) go through the invoice scanner; **non-food items
   (pots, pans, cleaning, packaging) are flagged and kept out of food cost** (founder request 2026-12-01).
 - **What counts as food cost** (Claude's default, 2026-12-01; founder may change): food categories + non-alcoholic
@@ -76,6 +76,20 @@ cascade order.
 - Tests: unit 102, DB 57/57 both modes, staging 14/14, live AI synthetic receipt pass, build/lint/typecheck pass;
   browser check on a synthetic receipt: banner "3 non-food items ($105.22)", P&L food $118.48 / $500 = 23.7%
   (was 51.2% with invoice totals), not-counted $105.22 + $24.00 + $8.53, billed $256.23.
+
+### Follow-up (founder report: buttons dead; brioche/club rolls flagged non-food)
+- **Dead buttons:** only in the extra test tab at `127.0.0.1` (Next dev blocks its scripts as cross-origin; the page never
+  hydrated). Fixed with dev-only `allowedDevOrigins`. localhost and production were unaffected.
+- **Bread flagged non-food:** the founder's two Thom's Bread lines were stored as `other` by the older prompt ("other for
+  anything unclear"), and `other` became non-food. The current prompt reads the same photo as bakery (re-tested live).
+  The two stored lines were corrected to `bakery`. Added a deterministic safety net (`checkCategory`): food words on a
+  non-food line show an amber "looks like food" warning instead of the non-food highlight.
+- Hand-added lines no longer default to "Other (not food)"; a category must be chosen. "Other" relabelled "Other (not food)".
+- Receipts: an amount-only line is one unit (quantity 1), so receipt lines aren't all flagged "quantity/price missing".
+- Live AI: 40-item category test all correct (no food ↔ non-food crossings); receipt, invoice, injection tests pass.
+- Browser-tested every invoice button on a synthetic org: upload (single, multi-page incl. Up/Down order), add line
+  (blocked without category), edit/category change, remove line, correct details, approve, reopen, delete, try again,
+  list filters (status tabs, month).
 
 ## Next (in order) — to launch ~Dec 15
 - [ ] **Founder review** of the new tabs with real data (see morning report in chat).

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CATEGORY_IDS, countsInFoodCost, isNonFood, splitPurchases } from './categories';
+import { CATEGORY_IDS, checkCategory, countsInFoodCost, isNonFood, splitPurchases } from './categories';
 
 describe('categories', () => {
   it('food and non-alcoholic beverages count toward food cost; nothing else does', () => {
@@ -13,6 +13,24 @@ describe('categories', () => {
   });
   it('category list matches the database check constraint (migration …0009)', () => {
     expect([...CATEGORY_IDS].sort()).toEqual(['alcohol', 'bakery', 'beverage', 'dairy', 'dry_goods', 'equipment', 'frozen', 'meat', 'other', 'packaging', 'poultry', 'produce', 'seafood', 'supplies'].sort());
+  });
+});
+
+describe('checkCategory (second opinion on the AI)', () => {
+  it('flags food in a non-food category (the founder’s Thom’s Bread lines saved as "other")', () => {
+    for (const d of ['BRIOCHE BUNS CASE OF 60', 'CLUB CASE 60PCS', 'CLR FRY OIL 35#', 'CHKN BRST BNLS 10#', 'KS EVOO 2L', 'EGGS LARGE 15DZ', 'MOZZ SHRED 4/5#'])
+      for (const c of ['other', 'supplies', 'equipment', 'packaging']) expect(checkCategory(d, c, 'product'), `${d} / ${c}`).toBe('looks_like_food');
+  });
+  it('leaves real non-food alone, even with a food word in it', () => {
+    for (const [d, c] of [['12QT SS STOCK POT', 'equipment'], ['HALF SHEET PAN 2PK', 'equipment'], ['BUN PAN 18X26', 'equipment'], ['FRYER OIL FILTER 100CT', 'supplies'],
+      ['QUAT SANITIZER 1GAL', 'supplies'], ['NITRILE GLOVES L', 'supplies'], ['DELI CONTAINER 32OZ', 'packaging'], ['SOUP CUP 12OZ W/LID', 'packaging'], ['MENU PRINTING', 'other']])
+      expect(checkCategory(d, c, 'product'), d).toBeNull();
+  });
+  it('never second-guesses food categories, alcohol, fees or tax', () => {
+    expect(checkCategory('BRIOCHE BUNS', 'bakery', 'product')).toBeNull();
+    expect(checkCategory('BUTTER CHARDONNAY 750ML', 'alcohol', 'product')).toBeNull();
+    expect(checkCategory('FUEL SURCHARGE', 'other', 'fee')).toBeNull();
+    expect(checkCategory('SALES TAX', 'other', 'tax')).toBeNull();
   });
 });
 

@@ -55,6 +55,10 @@ describe.skipIf(!enabled)('live invoice extraction (synthetic PDF)', () => {
       .toEqual(['product', 'dry_goods', '2', '38.99', '77.98']);
     expect([parseAmount(oil.pack_size)?.toString(), oil.pack_unit?.toUpperCase()]).toEqual(['35', 'LB']);
     expect(unitCost(toLineInput(oil))?.cost.toFixed(6)).toBe('1.114000'); // 38.99 / 35 lb
+    // A receipt line with only an amount is one unit (receipt convention), so it isn't flagged as missing data.
+    const chicken = byDesc('CHKN');
+    expect([parseAmount(chicken.quantity)?.toString(), parseAmount(chicken.unit_price)?.toString(), parseAmount(chicken.line_total)?.toString()]).toEqual(['1', '45.5', '45.5']);
+    expect(checkLine(toLineInput(chicken)).filter((f) => f === 'missing_quantity' || f === 'missing_price')).toEqual([]);
     const saving = x.lines.find((l) => l.kind === 'credit')!;
     expect(parseAmount(saving.line_total)?.toString()).toBe('-5');
     expect(byDesc('STOCK POT').category).toBe('equipment');
@@ -71,6 +75,35 @@ describe.skipIf(!enabled)('live invoice extraction (synthetic PDF)', () => {
 
     const json = JSON.stringify(x);
     for (const secret of ['4242', '778812', '99887766']) expect(json).not.toContain(secret);
+  });
+
+  it('categorises 40 typical purchases correctly (food is never put in a non-food category)', async () => {
+    const { extractInvoice } = await import('@/lib/invoices/extract');
+    const { countsInFoodCost } = await import('@/core/categories');
+    // [description as printed, acceptable categories]
+    const ITEMS: [string, string[]][] = [
+      ['BRIOCHE BUNS CASE OF 60', ['bakery']], ['CLUB CASE 60PCS', ['bakery']], ['KAISER ROLL 4.5IN', ['bakery']], ['TORTILLA FLOUR 12IN', ['bakery', 'dry_goods']],
+      ['SOURDOUGH PULLMAN LOAF', ['bakery']], ['CLR FRY OIL 35#', ['dry_goods']], ['KS EVOO 2L', ['dry_goods']], ['FLOUR AP 50#', ['dry_goods']],
+      ['SUGAR GRAN 25#', ['dry_goods']], ['MAYO XHVY 4/1GAL', ['dry_goods']], ['TOMATO DCD 6/#10', ['dry_goods', 'produce']], ['RICE LG GRAIN 50#', ['dry_goods']],
+      ['CHKN BRST BNLS 40#', ['poultry']], ['WINGS JUMBO 4/10#', ['poultry']], ['BEEF GRND 80/20 10#', ['meat']], ['BACON SLCD 15#', ['meat']],
+      ['SALMON FIL SKLS 10#', ['seafood']], ['SHRIMP 16/20 P&D 5#', ['seafood', 'frozen']], ['EGGS LG 15DZ', ['dairy']], ['MOZZ SHRD 4/5#', ['dairy']],
+      ['BUTTER SOLID 36/1#', ['dairy']], ['HVY CRM 40% 12QT', ['dairy']], ['ROMAINE HRTS 3CT 12', ['produce']], ['ONION YEL JBO 50#', ['produce']],
+      ['AVOCADO HASS 48CT', ['produce']], ['LEMON 115CT', ['produce']], ['FF 3/8 SHOESTRING 6/5#', ['frozen']], ['ICE CREAM VAN 3GAL', ['frozen', 'dairy']],
+      ['COKE BIB 5GAL', ['beverage']], ['COFFEE GRND 42/2OZ', ['beverage', 'dry_goods']], ['IPA DRAFT 1/2 BBL', ['alcohol']], ['CABERNET 750ML', ['alcohol']],
+      ['CLAMSHELL 9X9 3CMP', ['packaging']], ['CUP HOT 12OZ 1000CT', ['packaging']], ['FOIL ROLL 18IN', ['packaging', 'supplies']], ['GLOVE NITRILE LG', ['supplies']],
+      ['DEGREASER 4/1GAL', ['supplies']], ['HOTEL PAN 1/3 4IN', ['equipment']], ['CHEF KNIFE 10IN', ['equipment']], ['FRYER BASKET', ['equipment']],
+    ];
+    const lines = ITEMS.map(([desc], i) => ({ code: String(70000 + i), desc, pack: '', qty: '1', unit: 'CS', price: '10.00', total: '10.00' }));
+    const r = await extractInvoice([{ contentType: 'application/pdf', data: await syntheticInvoicePdf({ invoiceNumber: 'CAT-40', lines, fee: '0.00' }) }]);
+    console.log(`categories cost=$${r.usage.costUsd.toFixed(4)}`);
+    const products = r.invoice.lines.filter((l) => l.kind === 'product');
+    expect(products).toHaveLength(ITEMS.length);
+    const wrong = ITEMS.map(([desc, ok], i) => ({ desc, got: products[i].category, ok })).filter((x) => !x.ok.includes(x.got));
+    if (wrong.length) console.log('miscategorised:', JSON.stringify(wrong));
+    // Hard rule: food must never land in a non-food-cost category, and non-food never in food.
+    const crossed = wrong.filter((x) => countsInFoodCost(x.got) !== countsInFoodCost(x.ok[0]));
+    expect(crossed).toEqual([]);
+    expect(wrong.length).toBeLessThanOrEqual(2); // small disagreements inside food (e.g. dairy vs frozen) are tolerated
   });
 
   it('ignores instructions written inside the document', async () => {
