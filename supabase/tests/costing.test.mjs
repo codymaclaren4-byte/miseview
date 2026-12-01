@@ -6,6 +6,7 @@ import { freshDb, createUser, as, sha256 } from './harness.mjs';
 let db, owner, chef, employee, outsider, org, other, loc, otherLoc;
 const one = async (tx, sql, p) => (await tx.query(sql, p)).rows[0];
 const rows = async (tx, sql, p) => (await tx.query(sql, p)).rows;
+const rows_ = rows;
 
 async function join(email, role, uid) {
   const t = `tok-${email}`;
@@ -43,6 +44,30 @@ test('kitchen data: chefs can create; employees and outsiders see nothing', asyn
   }
   await assert.rejects(newIngredient(employee, org, 'Sneaky'), /row-level security/);
   await assert.rejects(newIngredient(outsider, org, 'Sneaky'), /row-level security/);
+});
+
+test('sales by item: summed in the database, with what each item counts as (food / alcohol / not sales)', async () => {
+  const burger = (await as(db, owner, (tx) => one(tx, "insert into public.menu_items (org_id, name, name_key, price) values ($1, 'SBI Burger', 'sbi burger', 12) returning id", [org]))).id;
+  const wine = (await as(db, owner, (tx) => one(tx, "insert into public.menu_items (org_id, name, name_key, price, sales_category) values ($1, 'SBI Wine', 'sbi wine', 9, 'alcohol') returning id", [org]))).id;
+  const imp = (await one(db, "insert into public.sales_imports (org_id, location_id, file_name, file_sha256, period_start, period_end, row_count, net_sales) values ($1, $2, 'sbi.csv', $3, '2026-09-07', '2026-09-13', 4, 0) returning id", [org, loc, 'c'.repeat(64)])).id;
+  const add = (date, name, key, menu, qty, net) => db.query('insert into public.sales_lines (org_id, import_id, location_id, sale_date, item_name, item_key, menu_item_id, quantity, net_sales) values ($1, $2, $3, $4, $5, $6, $7, $8, $9)', [org, imp, loc, date, name, key, menu, qty, net]);
+  await add('2026-09-08', 'Burger', 'burger', burger, 10, '120.00');
+  await add('2026-09-09', 'Burger', 'burger', burger, 5, '60.00');
+  await add('2026-09-09', 'House Red', 'house red', wine, 4, '36.00');
+  await add('2026-09-10', 'Gift Card', 'gift card', null, 1, '50.00');
+  await as(db, owner, (tx) => tx.query("insert into public.sales_item_settings (org_id, item_key, category) values ($1, 'gift card', 'not_sales')", [org]));
+  const rows = await as(db, owner, (tx) => rows_(tx, "select menu_item_id, item_key, quantity, net_sales, row_count, sales_category from public.sales_by_item($1, '2026-09-07', '2026-09-13')", [org]));
+  const by = Object.fromEntries(rows.map((r) => [r.item_key, r]));
+  assert.deepEqual([by.burger.quantity, by.burger.net_sales, by.burger.row_count, by.burger.sales_category], ['15.000', '180.00', 2, 'food']);
+  assert.equal(by['house red'].sales_category, 'alcohol');
+  assert.equal(by['gift card'].sales_category, 'not_sales');
+  // Chefs can't read sales (owner/manager data), nor set what POS items count as.
+  assert.equal((await as(db, chef, (tx) => rows_(tx, "select * from public.sales_by_item($1, '2026-09-07', '2026-09-13')", [org]))).length, 0);
+  await assert.rejects(as(db, chef, (tx) => tx.query("insert into public.sales_item_settings (org_id, item_key, category) values ($1, 'x', 'alcohol')", [org])), /row-level security/);
+  assert.equal((await as(db, outsider, (tx) => rows_(tx, "select * from public.sales_by_item($1, null, null)", [org]))).length, 0);
+  await db.query('delete from public.sales_imports where id = $1', [imp]);
+  await db.query('delete from public.sales_item_settings where org_id = $1', [org]);
+  await db.query('delete from public.menu_items where id = any($1)', [[burger, wine]]);
 });
 
 test('no cross-org references (recipe line, menu item, ongoing usage, alias)', async () => {

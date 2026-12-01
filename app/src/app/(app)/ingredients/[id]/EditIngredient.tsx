@@ -14,7 +14,7 @@ export function EditIngredient({ id, initial, canDelete }: { id: string; initial
     setMsg(r.ok ? { ok: true, text: 'Saved.' } : { ok: false, text: r.error });
   });
   const remove = () => {
-    if (!confirm('Delete this ingredient? Linked purchases will be unlinked. This can’t be undone.')) return;
+    if (!confirm('Delete this ingredient? Its purchases stay on their invoices but are no longer linked to anything. This can’t be undone.')) return;
     start(async () => { const r = await deleteIngredient(id); if (r && !r.ok) setMsg({ ok: false, text: r.error }); });
   };
   return (

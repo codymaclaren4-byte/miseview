@@ -13,6 +13,7 @@ export function AttachCosts({ recipeId, recipeName, ingredients, attached, prefi
 }) {
   const [open, setOpen] = useState(attached.length === 0 && Boolean(readNote));
   const [d, setD] = useState<Draft>(prefill);
+  const [editingId, setEditingId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [suggestion, setSuggestion] = useState<CoverageSuggestion | null>(null);
   const [pending, start] = useTransition();
@@ -20,9 +21,9 @@ export function AttachCosts({ recipeId, recipeName, ingredients, attached, prefi
 
   const save = () => start(async () => {
     setError(null);
-    const r = await saveAddon({ recipe_id: recipeId, ingredient_id: d.ingredientId, batches: d.batches, covers_qty: d.coversQty, covers_unit: d.coversUnit as RecipeUnit });
+    const r = await saveAddon({ id: editingId ?? '', recipe_id: recipeId, ingredient_id: d.ingredientId, batches: d.batches, covers_qty: d.coversQty, covers_unit: d.coversUnit as RecipeUnit });
     if (!r.ok) { setError(r.error); return; }
-    setOpen(false); setSuggestion(null);
+    setOpen(false); setSuggestion(null); setEditingId(null);
   });
   const suggest = () => start(async () => {
     setError(null); setSuggestion(null);
@@ -44,7 +45,7 @@ export function AttachCosts({ recipeId, recipeName, ingredients, attached, prefi
             <li key={a.id}>
               <strong>{a.batches === '1' ? '1 batch' : `${a.batches} batches`}</strong> per {a.coversQty} {a.coversUnit} of <strong>{a.ingredientName}</strong>
               {a.perUnitText && <span className="muted"> · adds {a.perUnitText}</span>}
-              {' '}<button type="button" className="link-btn" disabled={pending} onClick={() => { setD({ ingredientId: a.ingredientId, batches: a.batches, coversQty: a.coversQty, coversUnit: a.coversUnit as RecipeUnit }); setOpen(true); }}>Change</button>
+              {' '}<button type="button" className="link-btn" disabled={pending} onClick={() => { setEditingId(a.id); setD({ ingredientId: a.ingredientId, batches: a.batches, coversQty: a.coversQty, coversUnit: a.coversUnit as RecipeUnit }); setOpen(true); }}>Change</button>
               {' '}<button type="button" className="link-btn danger" disabled={pending} onClick={() => { if (confirm(`Stop adding ${recipeName} to ${a.ingredientName}?`)) start(async () => { const r = await removeAddon(a.id, recipeId); if (!r.ok) setError(r.error); }); }}>Remove</button>
             </li>
           ))}
@@ -54,7 +55,7 @@ export function AttachCosts({ recipeId, recipeName, ingredients, attached, prefi
       {readNote && <p className="notice">The imported recipe says: “{readNote}”. Check the amounts below, then attach it.</p>}
 
       {!open ? (
-        <button type="button" className="link-btn add-line" onClick={() => setOpen(true)}>+ Attach to an ingredient</button>
+        <button type="button" className="link-btn add-line" onClick={() => { setEditingId(null); setD(prefill); setOpen(true); }}>+ Attach to an ingredient</button>
       ) : (
         <div className="attach-form">
           <div className="edit-grid">
@@ -87,7 +88,7 @@ export function AttachCosts({ recipeId, recipeName, ingredients, attached, prefi
           <div className="form-actions">
             <button type="button" className="btn btn-sm" onClick={save} disabled={pending || !d.ingredientId}>{pending ? 'Saving…' : 'Attach'}</button>
             <button type="button" className="btn btn-sm btn-ghost" onClick={suggest} disabled={pending || !d.ingredientId} title={!d.ingredientId ? 'Choose the ingredient first' : undefined}>Suggest with AI</button>
-            <button type="button" className="btn btn-sm btn-ghost" onClick={() => { setOpen(false); setError(null); setSuggestion(null); }} disabled={pending}>Cancel</button>
+            <button type="button" className="btn btn-sm btn-ghost" onClick={() => { setOpen(false); setError(null); setSuggestion(null); setEditingId(null); }} disabled={pending}>Cancel</button>
           </div>
         </div>
       )}

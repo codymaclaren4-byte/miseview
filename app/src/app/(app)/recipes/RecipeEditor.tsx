@@ -6,8 +6,9 @@ import { deleteRecipe, saveRecipe, type RecipeInput } from './actions';
 import { createIngredient } from '../ingredients/actions';
 import { RECIPE_UNITS, UNIT_LABELS, type YieldUnit } from '@/core/costing';
 
-export type EditorIngredient = { id: string; name: string; dimension: 'mass' | 'volume' | 'count' };
-export type EditorRecipe = { id: string; name: string; yieldUnit: string };
+// hidden: archived ingredient / recipe that isn't marked prep. Only listed on lines that already use it.
+export type EditorIngredient = { id: string; name: string; dimension: 'mass' | 'volume' | 'count'; hidden?: boolean };
+export type EditorRecipe = { id: string; name: string; yieldUnit: string; hidden?: boolean };
 type Line = { ref: string; quantity: string; unit: YieldUnit | ''; note: string; raw_text: string; suggest?: { ref: string; name: string } };
 export type EditorInitial = {
   name: string; is_prep: boolean; yield_qty: string; yield_unit: YieldUnit; category: string; notes: string; status: 'draft' | 'active';
@@ -20,12 +21,12 @@ const UNIT_GROUPS: { label: string; units: YieldUnit[] }[] = [
   { label: 'Count', units: ['ea', 'dozen'] },
 ];
 
-function UnitSelect({ value, onChange, allowPortion, id }: { value: string; onChange: (v: YieldUnit | '') => void; allowPortion: boolean; id?: string }) {
+function UnitSelect({ value, onChange, allowPortion, portionOnly = false, id }: { value: string; onChange: (v: YieldUnit | '') => void; allowPortion: boolean; portionOnly?: boolean; id?: string }) {
   return (
     <select id={id} value={value} onChange={(e) => onChange(e.target.value as YieldUnit | '')}>
       <option value="">Unit…</option>
       {allowPortion && <option value="portion">{UNIT_LABELS.portion}</option>}
-      {UNIT_GROUPS.map((g) => (
+      {!portionOnly && UNIT_GROUPS.map((g) => (
         <optgroup key={g.label} label={g.label}>{g.units.map((u) => <option key={u} value={u}>{UNIT_LABELS[u]}</option>)}</optgroup>
       ))}
     </select>
@@ -42,7 +43,10 @@ export function RecipeEditor({ id, initial, ingredients: initialIngredients, rec
   const [saved, setSaved] = useState(false);
   const [pending, start] = useTransition();
   const [newIng, setNewIng] = useState<{ line: number; name: string; dimension: EditorIngredient['dimension'] } | null>(null);
-  const prepRecipes = useMemo(() => recipes.filter((x) => x.id !== id), [recipes, id]);
+  // Archived ingredients and recipes that are no longer prep stay selectable only on lines that already use them.
+  const inUse = useMemo(() => new Set(initial.lines.map((l) => l.ref)), [initial.lines]);
+  const prepRecipes = useMemo(() => recipes.filter((x) => x.id !== id && (!x.hidden || inUse.has(`r:${x.id}`))), [recipes, id, inUse]);
+  const ingredientOptions = useMemo(() => ingredients.filter((g) => !g.hidden || inUse.has(`i:${g.id}`)), [ingredients, inUse]);
 
   const setLine = (i: number, patch: Partial<Line>) => { setSaved(false); setR({ ...r, lines: r.lines.map((l, k) => (k === i ? { ...l, ...patch } : l)) }); };
   const addLine = () => setR({ ...r, lines: [...r.lines, { ref: '', quantity: '', unit: '', note: '', raw_text: '' }] });
@@ -99,18 +103,20 @@ export function RecipeEditor({ id, initial, ingredients: initialIngredients, rec
         {unlinked > 0 && <p className="notice">{unlinked} line{unlinked === 1 ? '' : 's'} from the import still need an ingredient chosen (shown in amber).</p>}
         {r.lines.map((l, i) => {
           const isSub = l.ref.startsWith('r:');
+          // A prep recipe that makes "portions" has no weight or volume, so it can only be used by the portion.
+          const portionOnly = isSub && recipes.find((x) => `r:${x.id}` === l.ref)?.yieldUnit === 'portion';
           return (
             <div key={i} className="recipe-line">
               <label className="f ing"><span>Ingredient or prep recipe</span>
-                <select value={l.ref} onChange={(e) => { if (e.target.value === '__new') { setNewIng({ line: i, name: l.raw_text || '', dimension: 'mass' }); return; } setLine(i, { ref: e.target.value }); }}>
+                <select value={l.ref} onChange={(e) => { if (e.target.value === '__new') { setNewIng({ line: i, name: l.raw_text || '', dimension: 'mass' }); return; } const v = e.target.value; const sub = recipes.find((x) => `r:${x.id}` === v); setLine(i, sub?.yieldUnit === 'portion' ? { ref: v, unit: 'portion' } : { ref: v, unit: !v.startsWith('r:') && l.unit === 'portion' ? '' : l.unit }); }}>
                   <option value="">Choose…</option>
                   <option value="__new">+ New ingredient…</option>
-                  <optgroup label="Ingredients">{ingredients.map((g) => <option key={g.id} value={`i:${g.id}`}>{g.name}</option>)}</optgroup>
-                  {prepRecipes.length > 0 && <optgroup label="Prep recipes">{prepRecipes.map((x) => <option key={x.id} value={`r:${x.id}`}>{x.name}</option>)}</optgroup>}
+                  <optgroup label="Ingredients">{ingredientOptions.map((g) => <option key={g.id} value={`i:${g.id}`}>{g.name}{g.hidden ? ' (archived)' : ''}</option>)}</optgroup>
+                  {prepRecipes.length > 0 && <optgroup label="Prep recipes">{prepRecipes.map((x) => <option key={x.id} value={`r:${x.id}`}>{x.name}{x.hidden ? ' (not a prep recipe)' : ''}</option>)}</optgroup>}
                 </select>
               </label>
               <label className="f"><span>Amount</span><input inputMode="decimal" value={l.quantity} onChange={(e) => setLine(i, { quantity: e.target.value })} placeholder="e.g. 2" /></label>
-              <label className="f"><span>Unit</span><UnitSelect value={l.unit} onChange={(u) => setLine(i, { unit: u })} allowPortion={isSub} /></label>
+              <label className="f"><span>Unit</span><UnitSelect value={l.unit} onChange={(u) => setLine(i, { unit: u })} allowPortion={isSub} portionOnly={portionOnly} /></label>
               <label className="f"><span>Note</span><input value={l.note} onChange={(e) => setLine(i, { note: e.target.value })} maxLength={200} placeholder="optional, e.g. diced" /></label>
               <div className="line-btns">
                 <button type="button" className="link-btn" onClick={() => move(i, -1)} disabled={i === 0} aria-label="Move up">↑</button>

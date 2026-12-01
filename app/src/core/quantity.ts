@@ -29,3 +29,16 @@ export function parseQuantity(raw: string | null | undefined): D | null {
   if (m) return new Decimal(s);
   return null;
 }
+
+/**
+ * An amount typed into a recipe or menu form, stored as numeric(12,4): fractions and decimals both work.
+ * Returns the exact string to store, or null when it isn't a usable amount greater than zero
+ * (including amounts too small to store, which would silently become 0).
+ */
+export function normalizeAmount(raw: string | null | undefined, places = 4): string | null {
+  const d = parseQuantity(raw);
+  if (!d || !d.greaterThan(0)) return null;
+  const rounded = d.toDecimalPlaces(places);
+  if (!rounded.greaterThan(0) || rounded.greaterThanOrEqualTo('1e8')) return null;
+  return rounded.toFixed();
+}

@@ -19,7 +19,13 @@ Founder has limited coding experience: explain external setup step by step, neve
 - Fryer oil: `core/fryer.ts` (pure math + flags) and `lib/equipment/oil.ts` (data for an 8-week window), wired into
   `loadCosting` so menu/P&L costs include oil per fried order. PostgREST joins from `recipe_lines` to `recipes` must
   name the FK (`recipes!recipe_lines_recipe_id_fkey`): there are two, and an ambiguous join silently returns nothing.
-- `app/src/lib/ai/allowance.ts` — fail-closed allowance check for small AI helpers (suggest buttons).
+- `app/src/lib/ai/allowance.ts` — AI spend: reserve before a call (`reserveAi`/`reserveHelper`), settle after (`settleAi`).
+- Lists from Supabase are capped at 1,000 rows per request: page with `fetchAll`/`fetchAllData` (`lib/supabase/paging.ts`)
+  and a stable `.order()`.
+- Food cost % is over **food sales** (bar drinks and gift cards/merch excluded; `sales_category`). Inventory counts
+  adjust it on view (`core/inventory.ts`) and never rewrite frozen weeks.
+- Before deleting an ingredient/recipe, check `lib/costing/dependents.ts` (FK cascades would silently drop marinades,
+  weekly usage and fryer oil). Recipe/menu amounts go through `normalizeAmount` (fractions allowed).
 - Server-side writes with the service role must first verify access with the user's client (RLS) or role checks.
   Any SQL function the server calls must be granted to `service_role` explicitly (no default grants).
 - `app/test/` — staging integration tests (`npm run test:staging`; live AI only with `RUN_LIVE_AI=1`).

@@ -10,7 +10,7 @@ export type PartIngredient = { id: string; name: string; dimension: 'mass' | 'vo
 export type PartRecipe = { id: string; name: string; yieldUnit: string; isPrep: boolean };
 /** ref: "i:<ingredient id>" or "r:<recipe id>" */
 export type Part = { ref: string; quantity: string; unit: YieldUnit | ''; note: string };
-export type MenuDraft = { name: string; price: string; category: string; active: boolean; parts: Part[] };
+export type MenuDraft = { name: string; price: string; category: string; active: boolean; sales_category?: 'food' | 'alcohol'; parts: Part[] };
 
 const GROUPS: { label: string; units: YieldUnit[] }[] = [
   { label: 'Weight', units: ['g', 'kg', 'oz', 'lb'] },
@@ -66,7 +66,7 @@ export function MenuItemForm({ id, initial, ingredients: initialIngredients, rec
   const save = () => start(async () => {
     setError(null);
     const r = await saveMenuItem(itemId, {
-      name: v.name, price: v.price, category: v.category, active: v.active,
+      name: v.name, price: v.price, category: v.category, active: v.active, sales_category: v.sales_category ?? 'food',
       parts: used.map((p) => ({
         ingredient_id: p.ref.startsWith('i:') ? p.ref.slice(2) : '', sub_recipe_id: p.ref.startsWith('r:') ? p.ref.slice(2) : '',
         quantity: p.quantity, unit: p.unit as YieldUnit, note: p.note,
@@ -95,6 +95,12 @@ export function MenuItemForm({ id, initial, ingredients: initialIngredients, rec
           <label className="f wide"><span>Name on the menu</span><input value={v.name} onChange={(e) => setV({ ...v, name: e.target.value })} maxLength={160} placeholder="e.g. Chicken sandwich" /></label>
           <label className="f"><span>Sell price ($)</span><input inputMode="decimal" value={v.price} onChange={(e) => setV({ ...v, price: e.target.value })} placeholder="e.g. 12.50" /></label>
           <label className="f"><span>Category (optional)</span><input value={v.category} onChange={(e) => setV({ ...v, category: e.target.value })} maxLength={60} /></label>
+          <label className="f"><span>Counts as</span>
+            <select value={v.sales_category ?? 'food'} onChange={(e) => setV({ ...v, sales_category: e.target.value as 'food' | 'alcohol' })}>
+              <option value="food">Food (incl. non-alcoholic drinks)</option>
+              <option value="alcohol">Bar drink (not in food cost %)</option>
+            </select>
+          </label>
           <label className="check"><input type="checkbox" checked={v.active} onChange={(e) => setV({ ...v, active: e.target.checked })} /> On the menu now</label>
         </div>
 
@@ -163,7 +169,7 @@ export function MenuItemForm({ id, initial, ingredients: initialIngredients, rec
           <button type="button" className="btn btn-sm btn-ghost" onClick={() => setOpen(false)} disabled={pending}>{savedId ? 'Done' : 'Cancel'}</button>
           <button type="button" className="btn btn-sm btn-ghost" onClick={() => runCheck(itemId, v)} disabled={pending || !v.name.trim()}>Check for missing items</button>
           {id && canDelete && <button type="button" className="link-btn danger push-right" disabled={pending}
-            onClick={() => { if (confirm('Remove this menu item? Past P&L weeks keep their numbers.')) start(async () => { const r = await deleteMenuItem(id); if (!r.ok) setError(r.error); else setOpen(false); }); }}>Delete</button>}
+            onClick={() => { if (confirm('Delete this menu item for good? Its parts list, fryer settings and POS matches go with it; past P&L weeks keep their numbers.\n\nIf it\'s only off the menu for now, cancel and untick “On the menu now” instead.')) start(async () => { const r = await deleteMenuItem(id); if (!r.ok) setError(r.error); else setOpen(false); }); }}>Delete</button>}
         </div>
 
         {newIng && (

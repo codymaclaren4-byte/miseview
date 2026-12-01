@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseQuantity } from './quantity';
+import { normalizeAmount, parseQuantity } from './quantity';
 
 describe('parseQuantity', () => {
   it.each([
@@ -12,4 +12,9 @@ describe('parseQuantity', () => {
   it.each([['2-3'], ['2 to 3'], ['1 or 2'], ['a pinch'], ['to taste'], [''], [null], ['1/0'], ['some'], ['½ x']])('rejects %s', (raw) => {
     expect(parseQuantity(raw as string | null)).toBeNull();
   });
+});
+
+describe('normalizeAmount', () => {
+  it.each([['1/2', '0.5'], ['1 1/2', '1.5'], ['½', '0.5'], ['1,000', '1000'], ['1/3', '0.3333'], [' 2 ', '2']])('%s -> %s', (raw, out) => expect(normalizeAmount(raw)).toBe(out));
+  it.each([['0'], ['0.00001'], ['-1'], ['2-3'], ['abc'], [''], ['100000000']])('rejects %s', (raw) => expect(normalizeAmount(raw)).toBeNull());
 });

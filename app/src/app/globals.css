@@ -77,6 +77,10 @@ p { margin: 0; text-wrap: pretty; }
 .f [aria-invalid="true"] { border-color: var(--red); }
 .f .hint { font-size: 13px; color: var(--slate-500); }
 .err-msg { font-size: 13px; color: var(--red); }
+.ok-msg { font-size: 13px; color: var(--green); }
+.inline-pair { display: flex; gap: 8px; }
+.inline-pair input { flex: 1 1 auto; min-width: 0; }
+.inline-pair select { flex: 0 0 auto; width: auto; }
 .form-status { font-size: 14.5px; line-height: 1.5; }
 .form-status.err { color: var(--red); background: var(--red-050); border-radius: var(--r); padding: 10px 12px; }
 .notice { font-size: 14.5px; background: var(--blue-050); color: var(--ink); border-radius: var(--r); padding: 10px 12px; margin: 0 0 18px; }
@@ -359,6 +363,8 @@ p { margin: 0; text-wrap: pretty; }
 
 .ai-hint { margin-top: 6px; padding: 6px 10px; border-radius: var(--r); background: var(--blue-050); color: var(--ink); }
 .inline-edit.wrap { flex-wrap: wrap; margin-left: 0; }
+.inline-edit input.w-date { width: 150px; }
+.inline-edit input.w-money { width: 190px; }
 .questions { display: grid; gap: 10px; }
 
 .page.narrow-wide { max-width: 860px; }

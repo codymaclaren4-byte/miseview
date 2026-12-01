@@ -78,13 +78,37 @@ function valid(y: number, m: number, d: number): string | null {
   return new Date(`${iso}T00:00:00Z`).toISOString().slice(0, 10) === iso ? iso : null;
 }
 
-/** Date as printed -> YYYY-MM-DD. US month-first for slashes. Times are ignored (the business date as printed). */
-export function parseSaleDate(raw: string): string | null {
+export type DateOrder = 'mdy' | 'dmy';
+export type DateOptions = { order?: DateOrder; timeZone?: string | null };
+
+/** Slash/dot/dash dates with the day or month first ("05/11/2026", "05.11.2026"). */
+const DMY_LIKE = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{2}|\d{4})(?:[\s,T].*)?$/;
+
+/** Local calendar date of an instant in a time zone (YYYY-MM-DD). */
+function dateIn(instant: Date, timeZone: string): string | null {
+  try { return new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(instant); } catch { return null; }
+}
+
+/**
+ * Date as printed -> YYYY-MM-DD.
+ * - Slash dates: month-first ("mdy", US) unless told day-first ("dmy").
+ * - Timestamps with a time zone (…Z or …-05:00) are converted to the restaurant's local date, so late-night sales
+ *   stay on the right day. Timestamps without a zone keep their printed date.
+ */
+export function parseSaleDate(raw: string, opts: DateOptions = {}): string | null {
   const s = raw.trim();
+  const zoned = /^\d{4}-\d{2}-\d{2}[T\s]\d{1,2}:\d{2}(?::\d{2}(?:\.\d+)?)?\s?(?:Z|[+-]\d{2}:?\d{2})$/i.test(s);
+  if (zoned && opts.timeZone) {
+    const t = new Date(s.replace(' ', 'T').replace(/\s/g, '').replace(/([+-]\d{2})(\d{2})$/, '$1:$2'));
+    if (!Number.isNaN(t.getTime())) return dateIn(t, opts.timeZone);
+  }
   let m = /^(\d{4})-(\d{1,2})-(\d{1,2})(?:[T\s].*)?$/.exec(s);
   if (m) return valid(+m[1], +m[2], +m[3]);
-  m = /^(\d{1,2})\/(\d{1,2})\/(\d{2}|\d{4})(?:[\s,].*)?$/.exec(s);
-  if (m) return valid(m[3].length === 2 ? 2000 + +m[3] : +m[3], +m[1], +m[2]);
+  m = DMY_LIKE.exec(s);
+  if (m) {
+    const y = m[3].length === 2 ? 2000 + +m[3] : +m[3];
+    return opts.order === 'dmy' ? valid(y, +m[2], +m[1]) : valid(y, +m[1], +m[2]);
+  }
   m = /^([A-Za-z]{3,9})\.?\s+(\d{1,2}),?\s+(\d{4})(?:[\s,].*)?$/.exec(s);
   if (m && MONTHS[m[1].slice(0, 4).toLowerCase()] !== undefined) return valid(+m[3], MONTHS[m[1].slice(0, 4).toLowerCase()], +m[2]);
   if (m && MONTHS[m[1].slice(0, 3).toLowerCase()] !== undefined) return valid(+m[3], MONTHS[m[1].slice(0, 3).toLowerCase()], +m[2]);
@@ -101,8 +125,30 @@ export type ParseResult = {
   dateRange: { from: string; to: string } | null;
 };
 
+/**
+ * Which way round the dates in a column are. A first number over 12 means day-first; a second number over 12
+ * means month-first. If the column never tells (all numbers 12 or under), the restaurant's region decides and
+ * the result says it was a judgment so the person can confirm it.
+ */
+export function detectDateOrder(values: string[], fallback: DateOrder): { order: DateOrder; certain: boolean } {
+  let dayFirst = false, monthFirst = false;
+  for (const v of values) {
+    const m = DMY_LIKE.exec(v.trim());
+    if (!m) continue;
+    if (+m[1] > 12) dayFirst = true;
+    if (+m[2] > 12) monthFirst = true;
+  }
+  if (dayFirst && !monthFirst) return { order: 'dmy', certain: true };
+  if (monthFirst && !dayFirst) return { order: 'mdy', certain: true };
+  return { order: fallback, certain: false };
+}
+
+/** Day/month order a restaurant's region normally uses (US and Canada month-first; most others day-first). */
+export const regionDateOrder = (timeZone?: string | null): DateOrder =>
+  !timeZone || /^America\//.test(timeZone) || /^US\//.test(timeZone) || timeZone === 'Pacific/Honolulu' ? 'mdy' : 'dmy';
+
 /** Applies a mapping to CSV rows. Rows with unreadable numbers are skipped and reported, never guessed. */
-export function extractSales(rows: string[][], m: Mapping): ParseResult {
+export function extractSales(rows: string[][], m: Mapping, opts: DateOptions = {}): ParseResult {
   const out: SaleRow[] = [];
   const skipped: { line: number; reason: string }[] = [];
   let total = new Decimal(0);
@@ -121,7 +167,7 @@ export function extractSales(rows: string[][], m: Mapping): ParseResult {
     if (net === null) { skipped.push({ line, reason: `Net sales not a number (“${r[m.net_sales ?? 0] ?? ''}”)` }); continue; }
     let date: string | null = null;
     if (m.date !== null) {
-      date = parseSaleDate(r[m.date] ?? '');
+      date = parseSaleDate(r[m.date] ?? '', opts);
       if (!date) { skipped.push({ line, reason: `Date not recognized (“${r[m.date] ?? ''}”)` }); continue; }
       if (!from || date < from) from = date;
       if (!to || date > to) to = date;
@@ -132,4 +178,6 @@ export function extractSales(rows: string[][], m: Mapping): ParseResult {
   return { rows: out, skipped, totalNet: total, dateRange: from && to ? { from, to } : null };
 }
 
-export const itemKeyOf = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().slice(0, 200);
+/** Matching key: case, accents and punctuation ignored; letters of any language kept ("Phở" = "pho", "宫保鸡丁"). */
+export const itemKeyOf = (name: string) => name.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  .replace(/[^\p{L}\p{N}]+/gu, ' ').trim().slice(0, 200);

@@ -37,7 +37,7 @@ export default async function RecipePage({ params, searchParams }: { params: Pro
   const fmt = formatUnitMoney;
   const isPlate = recipe.is_plate;
 
-  const ingList = lists.ingredients.map((i) => ({ id: i.id, name: i.name }));
+  const ingList = lists.ingredients.filter((i) => !i.hidden).map((i) => ({ id: i.id, name: i.name }));
   const suggestFor = (text: string) => { const m = bestMatches(text, ingList, 1, 0.5)[0]; return m ? { ref: `i:${m.ingredient.id}`, name: m.ingredient.name } : undefined; };
   const initial: EditorInitial = {
     name: recipe.name, is_prep: recipe.is_prep, yield_qty: qtyStr(recipe.yield_qty), yield_unit: recipe.yield_unit as YieldUnit,
@@ -49,7 +49,7 @@ export default async function RecipePage({ params, searchParams }: { params: Pro
     })),
   };
   // From the setup assistant: open with a new line for this ingredient, ready for the amount.
-  if (add && /^[0-9a-f-]{36}$/.test(add) && lists.ingredients.some((i) => i.id === add) && !initial.lines.some((l) => l.ref === `i:${add}`)) {
+  if (add && /^[0-9a-f-]{36}$/.test(add) && lists.ingredients.some((i) => i.id === add && !i.hidden) && !initial.lines.some((l) => l.ref === `i:${add}`)) {
     initial.lines.push({ ref: `i:${add}`, quantity: '', unit: '', note: '', raw_text: '' });
   }
   const name = (l: NonNullable<typeof lines>[number]) => l.ingredient_id ? costing.ctx.ingredients.get(l.ingredient_id)?.name : l.sub_recipe_id ? costing.ctx.recipes.get(l.sub_recipe_id)?.name : l.raw_text;

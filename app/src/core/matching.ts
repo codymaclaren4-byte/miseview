@@ -47,4 +47,6 @@ export function suggestDimension(packUnit: string | null, quantityUnit: string |
   return u ? dimensionOf(u) : null;
 }
 
-export const keyOf = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().slice(0, 200);
+/** Name key: case, accents and punctuation ignored; letters of any language kept. */
+export const keyOf = (s: string) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  .replace(/[^\p{L}\p{N}]+/gu, ' ').trim().slice(0, 200);

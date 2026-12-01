@@ -78,7 +78,7 @@ describe('costing and weekly P&L on staging', () => {
     ]);
     const { computeWeekData } = await import('@/lib/pnl/week');
     const d = await computeWeekData(owner.client as never, org, '2026-10-12', null);
-    expect(d.version).toBe(2);
+    expect(d.version).toBe(3);
     expect(d.purchases).toBe('40');
     expect(d.notInFoodCost).toEqual({ alcohol: '0', nonFood: '64.99', taxAndFees: '0', unitemized: '5.2', billed: '110.19' });
   });

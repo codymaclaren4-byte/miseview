@@ -7,6 +7,7 @@ import { createClient, getUserClaims } from '@/lib/supabase/server';
 import { adminClient } from '@/lib/supabase/admin';
 import { fetchAll } from '@/lib/supabase/paging';
 import { requireWorkspace } from '@/lib/workspace';
+import { ingredientDependents } from '@/lib/costing/dependents';
 import { CATEGORY_IDS } from '@/core/categories';
 import { parseAmount } from '@/core/decimal';
 import { convert } from '@/core/units';
@@ -86,9 +87,14 @@ export async function updateIngredient(id: string, input: IngredientInputT): Pro
 
 export async function deleteIngredient(id: string): Promise<Result> {
   if (!uuid.safeParse(id).success) return { ok: false, error: 'Ingredient not found.' };
+  const ws = await requireWorkspace();
+  if (!['owner', 'manager'].includes(ws.org.role)) return { ok: false, error: 'Only owners and managers can delete ingredients.' };
   const supabase = await createClient();
+  // Deleting would silently drop marinades, weekly usage and fryer oil costs, so say what still uses it.
+  const deps = await ingredientDependents(supabase, id);
+  if (deps.length) return { ok: false, error: `This ingredient is still used. Remove it from these first. ${deps.join('. ')}.` };
   const { data, error } = await supabase.from('ingredients').delete().eq('id', id).select('id');
-  if (error?.code === '23503') return { ok: false, error: 'This ingredient is used in a recipe. Remove it from those recipes first, or archive it instead.' };
+  if (error?.code === '23503') return { ok: false, error: 'This ingredient is used in a recipe. Remove it from those recipes first.' };
   if (error || !data?.length) return { ok: false, error: 'Could not delete the ingredient.' };
   revalidatePath('/ingredients');
   redirect('/ingredients?notice=deleted');

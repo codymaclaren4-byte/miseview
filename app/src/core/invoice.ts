@@ -185,3 +185,15 @@ export const INVOICE_FLAG_TEXT: Record<InvoiceFlag, string> = {
   not_an_invoice: 'This doesn’t look like a supplier invoice',
   too_many_lines: 'This invoice has more than 500 lines; only the first 500 were saved. Check the original for the rest',
 };
+
+/**
+ * A unit cost far from the last price paid for the same ingredient usually means a typo (4.50 entered as 45.00),
+ * the wrong unit (per case read as per pound) or a wrong pack size. Returns how many times higher or lower, or null.
+ */
+export function priceJump(current: D | null, previous: D | null, factor = 3): { direction: 'up' | 'down'; times: D } | null {
+  if (!current || !previous || !current.greaterThan(0) || !previous.greaterThan(0)) return null;
+  const ratio = current.dividedBy(previous);
+  if (ratio.greaterThan(factor)) return { direction: 'up', times: ratio };
+  if (ratio.lessThan(new Decimal(1).dividedBy(factor))) return { direction: 'down', times: new Decimal(1).dividedBy(ratio) };
+  return null;
+}

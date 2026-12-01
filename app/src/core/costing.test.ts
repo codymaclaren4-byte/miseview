@@ -182,6 +182,21 @@ describe('menu costing', () => {
     expect(w.ongoingNonFoodCost.toFixed(2)).toBe('26.00');
     expect(w.theoreticalCost.toFixed(2)).toBe('105.00');
   });
+  it('food cost % is over FOOD sales: bar sales and gift cards don’t dilute it (hand-checked)', () => {
+    // Food $1,200 (100 burgers), bar $600, gift card $500. Food purchases $400.
+    const w = computeWeek({
+      sales: [
+        { menuItemId: 'm1', itemName: 'Burger', quantity: d(100), netSales: d('1200.00') },
+        { menuItemId: null, itemName: 'Draft IPA', quantity: d(100), netSales: d('600.00'), category: 'alcohol' },
+        { menuItemId: null, itemName: 'Gift Card', quantity: d(10), netSales: d('500.00'), category: 'not_sales' },
+      ],
+      purchases: d('400.00'), menu: new Map([['m1', item]]), ongoing: [], ctx: ctx([burger]),
+    });
+    expect([w.foodSales.toFixed(2), w.alcoholSales.toFixed(2), w.notSales.toFixed(2), w.netSales.toFixed(2)]).toEqual(['1200.00', '600.00', '500.00', '1800.00']);
+    expect(w.actualFoodCostPct!.toFixed(2)).toBe('33.33');      // 400 / 1200, not 400 / 2300 (17.39)
+    expect(w.theoreticalFoodCostPct!.toFixed(2)).toBe('8.75');  // 105 / 1200
+    expect(w.unmatchedSales).toEqual([]);                       // bar items and gift cards aren't "unmatched food"
+  });
   it('no sales -> percentages are null, not zero or infinity', () => {
     const w = computeWeek({ sales: [], purchases: d(10), menu: new Map(), ongoing: [], ctx: ctx([]) });
     expect(w.actualFoodCostPct).toBeNull();

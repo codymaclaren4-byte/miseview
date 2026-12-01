@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { detectMapping, extractSales, parseCsv, parseSaleDate } from './csv';
+import { detectDateOrder, detectMapping, extractSales, itemKeyOf, parseCsv, parseSaleDate, regionDateOrder } from './csv';
+import { keyOf } from './matching';
 
 describe('parseCsv', () => {
   it('handles quotes, escaped quotes, commas and newlines inside quotes, BOM, CRLF', () => {
@@ -60,5 +61,46 @@ describe('extractSales', () => {
     expect(r.skipped.map((s) => s.reason)).toEqual([
       'Quantity not a number (“two”)', 'Date not recognized (“13/40/2026”)', 'Total row',
     ]);
+  });
+});
+
+describe('dates from around the world (review findings)', () => {
+  it('day-first exports are detected from the column, never silently swapped', () => {
+    expect(detectDateOrder(['05/11/2026', '13/11/2026', '30/11/2026'], 'mdy')).toEqual({ order: 'dmy', certain: true });
+    expect(detectDateOrder(['11/05/2026', '11/13/2026'], 'dmy')).toEqual({ order: 'mdy', certain: true });
+    expect(detectDateOrder(['05/11/2026', '06/11/2026'], 'dmy')).toEqual({ order: 'dmy', certain: false }); // ambiguous: region decides, shown to confirm
+    expect(parseSaleDate('05/11/2026', { order: 'dmy' })).toBe('2026-11-05');
+    expect(parseSaleDate('05.11.2026', { order: 'dmy' })).toBe('2026-11-05');
+    expect(parseSaleDate('05/11/2026')).toBe('2026-05-11');
+  });
+  it('region default: US/Canada month-first, elsewhere day-first', () => {
+    expect(regionDateOrder('America/Chicago')).toBe('mdy');
+    expect(regionDateOrder('Europe/London')).toBe('dmy');
+    expect(regionDateOrder('Australia/Sydney')).toBe('dmy');
+    expect(regionDateOrder(null)).toBe('mdy');
+  });
+  it('timestamps with a zone land on the restaurant’s local day (Sunday 10:15 pm in New York stays Sunday)', () => {
+    expect(parseSaleDate('2026-11-30T03:15:00Z', { timeZone: 'America/New_York' })).toBe('2026-11-29');
+    expect(parseSaleDate('2026-11-30 03:15:00+00:00', { timeZone: 'America/New_York' })).toBe('2026-11-29');
+    expect(parseSaleDate('2026-11-29T22:15:00-0500', { timeZone: 'America/New_York' })).toBe('2026-11-29');
+    expect(parseSaleDate('2026-11-30T03:15:00', { timeZone: 'America/New_York' })).toBe('2026-11-30'); // no zone: as printed
+  });
+  it('extractSales uses the chosen order for the whole file', () => {
+    const rows = parseCsv('Date,Item,Qty,Net Sales\n05/11/2026,Burger,2,20.00\n13/11/2026,Burger,1,10.00');
+    const r = extractSales(rows, { date: 0, item: 1, quantity: 2, net_sales: 3, headerRow: 0 }, { order: 'dmy' });
+    expect(r.dateRange).toEqual({ from: '2026-11-05', to: '2026-11-13' });
+    expect(r.skipped).toEqual([]);
+  });
+});
+
+describe('item names in any language (review findings)', () => {
+  it('keeps non-English letters and ignores accents, case and punctuation', () => {
+    expect(itemKeyOf('Phở Bò')).toBe('pho bo');
+    expect(itemKeyOf('宫保鸡丁')).toBe('宫保鸡丁');
+    expect(itemKeyOf('Ελληνική Σαλάτα')).not.toBe('');
+    expect(itemKeyOf('宫保鸡丁')).not.toBe(itemKeyOf('麻婆豆腐')); // different dishes stay different
+    expect(itemKeyOf('Crème Brûlée!')).toBe('creme brulee');
+    expect(keyOf('Jalapeño Poppers')).toBe('jalapeno poppers');
+    expect(itemKeyOf('Chicken Sandwich')).toBe('chicken sandwich'); // plain English unchanged
   });
 });

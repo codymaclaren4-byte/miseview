@@ -7,17 +7,16 @@ import { z } from 'zod';
 import { createClient, getUserClaims } from '@/lib/supabase/server';
 import { fetchAllData } from '@/lib/supabase/paging';
 import { requireWorkspace } from '@/lib/workspace';
-import { parseAmount } from '@/core/decimal';
 import { RECIPE_UNITS } from '@/core/costing';
-import { dbNum } from '@/lib/supabase/numeric';
 import { RECIPE_AI } from '@/lib/recipes/extract';
 import { reserveHelper, settleAi } from '@/lib/ai/allowance';
+import { normalizeAmount } from '@/core/quantity';
 
 type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
 const uuid = z.uuid();
 
 const AnswerSchema = z.discriminatedUnion('answer', [
-  z.object({ answer: z.literal('ongoing'), quantity: z.string(), unit: z.enum(RECIPE_UNITS), note: z.string().max(200).default('') }),
+  z.object({ answer: z.literal('ongoing'), quantity: z.string().max(20), unit: z.enum(RECIPE_UNITS), note: z.string().max(200).default(''), location_id: z.union([z.uuid(), z.literal('')]).default('') }),
   z.object({ answer: z.literal('not_food') }),
   z.object({ answer: z.literal('resold') }),
   z.object({ answer: z.literal('ignore') }),
@@ -34,12 +33,19 @@ export async function answerIngredient(ingredientId: string, input: AnswerInput)
   const { data: ing } = await supabase.from('ingredients').select('id, org_id').eq('id', ingredientId).maybeSingle();
   if (!ing) return { ok: false, error: 'Ingredient not found.' };
   if (p.data.answer === 'ongoing') {
-    const q = parseAmount(p.data.quantity);
-    if (!q || !q.greaterThan(0)) return { ok: false, error: 'Enter how much you use per week, e.g. 2.' };
-    const { error } = await supabase.from('ongoing_usage').insert({ org_id: ing.org_id, ingredient_id: ing.id, quantity: dbNum(q, 4) as number, unit: p.data.unit, note: p.data.note || null });
-    if (error) return { ok: false, error: 'Could not save. Check the unit matches how the item is measured.' };
+    const q = normalizeAmount(p.data.quantity);
+    if (!q) return { ok: false, error: 'Enter how much you use per week, e.g. 2.' };
+    // Weekly usage belongs to one location; with several, a P&L for one location must not count another's.
+    const { data: locs } = await supabase.from('locations').select('id').eq('org_id', ing.org_id).order('id').limit(100);
+    const locationId = p.data.location_id || (locs?.length === 1 ? locs[0].id : '');
+    if (!locationId || !(locs ?? []).some((l) => l.id === locationId)) return { ok: false, error: 'Choose which location uses it.' };
+    const { error } = await supabase.from('ongoing_usage').insert({ org_id: ing.org_id, ingredient_id: ing.id, location_id: locationId, quantity: q as unknown as number, unit: p.data.unit, note: p.data.note || null });
+    if (error) { console.error('save ongoing failed', error.code, error.message); return { ok: false, error: 'Could not save. Check the unit matches how the item is measured.' }; }
   }
-  if (p.data.answer === 'not_food') await supabase.from('ingredients').update({ not_food: true }).eq('id', ing.id);
+  if (p.data.answer === 'not_food') {
+    const { error } = await supabase.from('ingredients').update({ not_food: true }).eq('id', ing.id);
+    if (error) return { ok: false, error: 'Could not save the answer.' };
+  }
   const { error } = await supabase.from('ingredient_answers').upsert({ ingredient_id: ing.id, org_id: ing.org_id, answer: p.data.answer, answered_by: user?.id ?? null, answered_at: new Date().toISOString() });
   if (error) return { ok: false, error: 'Could not save the answer.' };
   void ws;
@@ -49,10 +55,10 @@ export async function answerIngredient(ingredientId: string, input: AnswerInput)
 
 export async function updateOngoing(id: string, quantity: string, unit: string, active: boolean): Promise<Result> {
   if (!uuid.safeParse(id).success) return { ok: false, error: 'Not found.' };
-  const q = parseAmount(quantity);
-  if (!q || !q.greaterThan(0) || !(RECIPE_UNITS as readonly string[]).includes(unit)) return { ok: false, error: 'Enter an amount and unit.' };
+  const q = normalizeAmount(quantity);
+  if (!q || !(RECIPE_UNITS as readonly string[]).includes(unit)) return { ok: false, error: 'Enter an amount and unit.' };
   const supabase = await createClient();
-  const { data, error } = await supabase.from('ongoing_usage').update({ quantity: dbNum(q, 4) as number, unit, active }).eq('id', id).select('id');
+  const { data, error } = await supabase.from('ongoing_usage').update({ quantity: q as unknown as number, unit, active }).eq('id', id).is('equipment_id', null).select('id');
   if (error || !data?.length) return { ok: false, error: 'Could not save.' };
   revalidatePath('/setup');
   return { ok: true };
@@ -61,18 +67,34 @@ export async function updateOngoing(id: string, quantity: string, unit: string, 
 export async function deleteOngoing(id: string): Promise<Result> {
   if (!uuid.safeParse(id).success) return { ok: false, error: 'Not found.' };
   const supabase = await createClient();
-  const { data: row } = await supabase.from('ongoing_usage').select('ingredient_id').eq('id', id).maybeSingle();
-  await supabase.from('ongoing_usage').delete().eq('id', id);
-  if (row) await supabase.from('ingredient_answers').delete().eq('ingredient_id', row.ingredient_id).eq('answer', 'ongoing');
+  // Equipment usage (butter on the flat-top) is changed on the Equipment page, where it's saved as a list.
+  const { data, error } = await supabase.from('ongoing_usage').delete().eq('id', id).is('equipment_id', null).select('ingredient_id');
+  if (error || !data?.length) return { ok: false, error: 'Could not remove it. You may not have permission, or it was already removed.' };
+  // The setup question comes back only when nothing else records this item's weekly use.
+  const { count } = await supabase.from('ongoing_usage').select('id', { count: 'exact', head: true }).eq('ingredient_id', data[0].ingredient_id);
+  if (!count) await supabase.from('ingredient_answers').delete().eq('ingredient_id', data[0].ingredient_id).eq('answer', 'ongoing');
   revalidatePath('/setup');
+  revalidatePath('/pnl');
   return { ok: true };
 }
 
+/** Undo an answer: the item goes back to the questions. "Not food" is unset and setup's weekly usage is removed. */
 export async function reopenQuestion(ingredientId: string): Promise<Result> {
   if (!uuid.safeParse(ingredientId).success) return { ok: false, error: 'Not found.' };
   const supabase = await createClient();
-  await supabase.from('ingredient_answers').delete().eq('ingredient_id', ingredientId);
+  const { data: ans } = await supabase.from('ingredient_answers').select('answer').eq('ingredient_id', ingredientId).maybeSingle();
+  if (ans?.answer === 'not_food') {
+    const { error } = await supabase.from('ingredients').update({ not_food: false }).eq('id', ingredientId);
+    if (error) return { ok: false, error: 'Could not undo. You may not have permission.' };
+  }
+  if (ans?.answer === 'ongoing') {
+    const { error } = await supabase.from('ongoing_usage').delete().eq('ingredient_id', ingredientId).is('equipment_id', null);
+    if (error) return { ok: false, error: 'Could not undo. You may not have permission.' };
+  }
+  const { error } = await supabase.from('ingredient_answers').delete().eq('ingredient_id', ingredientId);
+  if (error) return { ok: false, error: 'Could not undo. You may not have permission.' };
   revalidatePath('/setup');
+  revalidatePath('/pnl');
   return { ok: true };
 }
 

@@ -36,7 +36,8 @@ const ALIASES: Record<string, UnitCode> = {
   tsp: 'tsp', teaspoon: 'tsp', teaspoons: 'tsp',
   tbsp: 'tbsp', tbs: 'tbsp', tablespoon: 'tbsp', tablespoons: 'tbsp',
   'fl oz': 'fl oz', floz: 'fl oz', 'fl. oz': 'fl oz', 'fluid ounce': 'fl oz', 'fluid ounces': 'fl oz',
-  cup: 'cup', cups: 'cup', c: 'cup',
+  // No bare "c": on invoices it usually means case, and reading a case as a cup would misprice it.
+  cup: 'cup', cups: 'cup',
   pt: 'pt', pint: 'pt', pints: 'pt',
   qt: 'qt', quart: 'qt', quarts: 'qt',
   gal: 'gal', gals: 'gal', gallon: 'gal', gallons: 'gal', ga: 'gal',

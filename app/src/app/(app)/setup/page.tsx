@@ -10,7 +10,7 @@ import { costRecipe, toIngredientBase, type RecipeCost } from '@/core/costing';
 import { formatDate, formatMoney, formatQty } from '@/core/format';
 import { parseAmount } from '@/core/decimal';
 import type { Dimension } from '@/core/units';
-import { Questions, type Question } from './Questions';
+import { AnsweredList, Questions, type AnsweredItem, type Question } from './Questions';
 import { OngoingList, type OngoingRow } from './OngoingList';
 
 export const metadata: Metadata = { title: 'Setup assistant' };
@@ -25,7 +25,7 @@ export default async function SetupPage() {
     fetchAllData((a, b) => supabase.from('ingredients').select('id, name, category, dimension, archived').eq('org_id', ws.org.id).order('id').range(a, b)),
     fetchAllData((a, b) => supabase.from('recipe_lines').select('id, ingredient_id, sub_recipe_id').eq('org_id', ws.org.id).order('id').range(a, b)),
     fetchAllData((a, b) => supabase.from('ingredient_answers').select('ingredient_id, answer').eq('org_id', ws.org.id).order('ingredient_id').range(a, b)),
-    fetchAllData((a, b) => supabase.from('ongoing_usage').select('id, ingredient_id, quantity, unit, active').eq('org_id', ws.org.id).order('created_at').order('id').range(a, b)),
+    fetchAllData((a, b) => supabase.from('ongoing_usage').select('id, ingredient_id, quantity, unit, active, location_id, equipment(name)').eq('org_id', ws.org.id).order('created_at').order('id').range(a, b)),
     fetchAllData((a, b) => supabase.from('recipes').select('id, name, status, is_prep, covers_qty, covers_unit, covers_note').eq('org_id', ws.org.id).eq('is_plate', false).order('name').order('id').range(a, b)),
     fetchAllData((a, b) => supabase.from('menu_items').select('id, recipe_id, active').eq('org_id', ws.org.id).order('id').range(a, b)),
     loadCosting(supabase, ws.org.id, today()),
@@ -33,9 +33,20 @@ export default async function SetupPage() {
     supabase.from('recipes').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('status', 'draft'),
     isManager ? fetchAll((a, b) => supabase.rpc('sales_by_item', { p_org: ws.org.id, p_from: null as unknown as string, p_to: null as unknown as string, p_unmatched_only: true }).range(a, b)).then((data) => ({ data })) : Promise.resolve({ data: [] as { item_key: string }[] }),
   ]);
-  const { data: addons } = await supabase.from('ingredient_addons').select('addon_recipe_id').eq('org_id', ws.org.id);
+  const [{ data: addons }, { data: locations }, { data: fryerOils }] = await Promise.all([
+    supabase.from('ingredient_addons').select('addon_recipe_id').eq('org_id', ws.org.id),
+    supabase.from('locations').select('id, name').eq('org_id', ws.org.id).order('name'),
+    supabase.from('equipment').select('oil_ingredient_id').eq('org_id', ws.org.id).not('oil_ingredient_id', 'is', null),
+  ]);
+  const locName = new Map((locations ?? []).map((l) => [l.id, l.name]));
+  const ANSWER_TEXT: Record<string, string> = { not_food: 'not food', resold: 'sold as is', ignore: 'skipped' };
+  const ingName = new Map((ings ?? []).map((i) => [i.id, i.name]));
+  const answeredItems: AnsweredItem[] = (answers ?? []).filter((a) => a.answer !== 'ongoing' && ingName.has(a.ingredient_id))
+    .map((a) => ({ id: a.ingredient_id, name: ingName.get(a.ingredient_id)!, answerText: ANSWER_TEXT[a.answer] ?? a.answer }))
+    .sort((a, b) => a.name.localeCompare(b.name));
 
-  const usedSet = new Set((used ?? []).map((u) => u.ingredient_id).filter(Boolean));
+  // Used in a recipe, or the oil in a fryer (costed per fried order on the Equipment page).
+  const usedSet = new Set([...(used ?? []).map((u) => u.ingredient_id), ...(fryerOils ?? []).map((e) => e.oil_ingredient_id)].filter(Boolean));
   // Prep recipes (sauces, marinades, breading) not used anywhere yet: ask where they go.
   const placed = new Set<string>([...(used ?? []).map((u) => u.sub_recipe_id).filter((x): x is string => !!x), ...(addons ?? []).map((a) => a.addon_recipe_id)]);
   const unplacedPreps = (recipes ?? []).filter((r) => r.is_prep && r.status === 'active' && !placed.has(r.id));
@@ -63,13 +74,16 @@ export default async function SetupPage() {
       const b = toIngredientBase(qty, o.unit, ing);
       costText = b.ok ? `${formatMoney(b.value.times(price).dividedBy(ing.yieldPct.dividedBy(100)))} per week at today’s price` : 'unit doesn’t match how it’s measured';
     }
-    return { id: o.id, name: ing?.name ?? 'Unknown', quantity: formatQty(o.quantity).replace(/,/g, ''), unit: o.unit, costText, active: o.active };
+    return { id: o.id, name: ing?.name ?? 'Unknown', quantity: formatQty(o.quantity).replace(/,/g, ''), unit: o.unit, costText, active: o.active,
+      equipment: o.equipment?.name ?? null,
+      // With several locations, usage without one isn't counted in any location's P&L.
+      location: o.location_id ? (locName.get(o.location_id) ?? null) : ((locations ?? []).length > 1 ? 'no location set, so not counted: remove it and add it again' : null) };
   });
 
   const steps = [
     { done: (unmatchedPurchases ?? 0) === 0, text: 'Match purchased items to ingredients', detail: `${unmatchedPurchases ?? 0} to match`, href: '/ingredients/match' },
     { done: (drafts ?? 0) === 0, text: 'Check imported recipe drafts', detail: `${drafts ?? 0} draft${drafts === 1 ? '' : 's'}`, href: '/recipes' },
-    { done: questions.length === 0, text: 'Tell MiseView where purchased items go', detail: `${questions.length} questions`, href: '#q-h' },
+    { done: questions.length === 0, text: 'Tell MiseView where purchased items go', detail: `${questions.length} question${questions.length === 1 ? "" : "s"}`, href: '#q-h' },
     { done: incompleteRecipes === 0, text: 'Complete recipe costs', detail: `${incompleteRecipes} recipe${incompleteRecipes === 1 ? '' : 's'} missing prices or amounts`, href: '/recipes' },
     { done: unplacedPreps.length === 0, text: 'Tell MiseView where prep recipes go (sauces, marinades, breading)', detail: `${unplacedPreps.length} not used anywhere`, href: '#prep-h' },
     { done: menuNoRecipe === 0, text: 'Add what goes into each menu item', detail: `${menuNoRecipe} with nothing added`, href: '/menu' },
@@ -110,7 +124,8 @@ export default async function SetupPage() {
           </ul>
         </section>
       )}
-      {questions.length > 0 && <Questions questions={questions} recipes={(recipes ?? []).map((r) => ({ id: r.id, name: r.name }))} aiEnabled={!!process.env.ANTHROPIC_API_KEY} />}
+      {questions.length > 0 && <Questions questions={questions} recipes={(recipes ?? []).map((r) => ({ id: r.id, name: r.name }))} locations={locations ?? []} aiEnabled={!!process.env.ANTHROPIC_API_KEY} />}
+      <AnsweredList items={answeredItems} />
       <section aria-labelledby="og-h">
         <h2 id="og-h" className="h4">Used up over time (per week)</h2>
         <p className="muted small">Counted in the weekly P&amp;L’s theoretical cost, at that week’s price.</p>

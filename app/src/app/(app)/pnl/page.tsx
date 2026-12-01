@@ -3,11 +3,14 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
-import { getWeek, recentWeeks } from '@/lib/pnl/freeze';
+import { getWeeks, recentWeeks } from "@/lib/pnl/freeze";
 import type { WeekData } from '@/lib/pnl/week';
 import { Decimal, parseAmount } from '@/core/decimal';
 import { formatDate, formatMoney, formatPct, formatQty, formatUnitMoney } from '@/core/format';
 import { RecalcButton } from './RecalcButton';
+import { InventoryCountForm, RemoveCount, type CountRow } from './InventoryCounts';
+import { countsForWeek, inventoryFoodCost } from '@/core/inventory';
+import { addDays } from '@/core/costing';
 
 export const metadata: Metadata = { title: 'Weekly P&L' };
 
@@ -32,6 +35,16 @@ function NotFoodCost({ n, ongoingNonFood }: { n: NonNullable<WeekData['notInFood
   );
 }
 
+/** Under "Food sales": what else was sold but isn't part of food cost (weeks frozen before this change show all sales). */
+function salesNote(d: WeekData): string {
+  if (d.foodSales === undefined) return `all sales (${d.salesRowCount} row${d.salesRowCount === 1 ? "" : "s"})`;
+  const parts = [
+    parseAmount(d.alcoholSales)?.greaterThan(0) ? `+ ${formatMoney(d.alcoholSales)} bar` : null,
+    parseAmount(d.notSales)?.greaterThan(0) ? `${formatMoney(d.notSales)} gift cards/other not counted` : null,
+  ].filter(Boolean);
+  return parts.length ? parts.join(" · ") : `${d.salesRowCount} sales row${d.salesRowCount === 1 ? "" : "s"}`;
+}
+
 const pctClass = (p: string | null, target: Decimal) => {
   const d = parseAmount(p);
   if (!d) return '';
@@ -45,7 +58,7 @@ export default async function PnlPage({ searchParams }: { searchParams: Promise<
   const supabase = await createClient();
   const [{ data: org }, { data: locations }] = await Promise.all([
     supabase.from('organizations').select('week_starts_on, target_food_cost_pct, timezone').eq('id', ws.org.id).single(),
-    supabase.from('locations').select('id, name').eq('org_id', ws.org.id).order('name'),
+    supabase.from('locations').select('id, name, active').eq('org_id', ws.org.id).order('name'),
   ]);
   const target = parseAmount(org?.target_food_cost_pct) ?? new Decimal(30);
   const weeks = recentWeeks(12, org?.week_starts_on ?? 1, org?.timezone);
@@ -53,10 +66,22 @@ export default async function PnlPage({ searchParams }: { searchParams: Promise<
   const selected = sp.week && weeks.includes(sp.week) ? sp.week : weeks[0];
   const userId = ws.user.id;
 
-  const views = [];
-  for (const w of weeks) views.push({ week: w, view: await getWeek(supabase, ws.org.id, w, locationId, userId) });
+  const views = await getWeeks(supabase, ws.org.id, weeks, locationId, userId);
   const sel = views.find((v) => v.week === selected)!.view;
   const d = sel.data;
+  // Inventory counts in this 12-week window (a count can open or close a week, so one day either side).
+  const { data: countRows } = await supabase.from('inventory_counts').select('id, location_id, count_date, food_value, note')
+    .eq('org_id', ws.org.id).gte('count_date', addDays(weeks[weeks.length - 1], -1)).lte('count_date', addDays(weeks[0], 7))
+    .order('count_date', { ascending: false }).limit(1000);
+  const activeLocs = (locations ?? []).filter((l) => l.active);
+  const countLocs = locationId ? [locationId] : activeLocs.map((l) => l.id);
+  const counts = (countRows ?? []).map((c) => ({ locationId: c.location_id, date: c.count_date, value: parseAmount(c.food_value)! }));
+  const inv = countsForWeek(counts, d.weekStart, countLocs);
+  const invCost = inventoryFoodCost({ ...inv, purchases: parseAmount(d.purchases)!, foodSales: parseAmount(d.foodSales ?? d.netSales)! });
+  const locName = new Map((locations ?? []).map((l) => [l.id, l.name]));
+  const weekCountRows: CountRow[] = (countRows ?? [])
+    .filter((c) => (!locationId || c.location_id === locationId) && c.count_date >= addDays(d.weekStart, -1) && c.count_date <= addDays(d.weekEnd, 1))
+    .map((c) => ({ id: c.id, location: locName.get(c.location_id) ?? '', date: c.count_date, dateText: formatDate(c.count_date, { weekday: 'short', month: 'short', day: 'numeric' }), valueText: formatMoney(c.food_value), note: c.note }));
   const href = (week: string) => `/pnl?week=${week}${locationId ? `&location=${locationId}` : ''}`;
 
   return (
@@ -81,11 +106,11 @@ export default async function PnlPage({ searchParams }: { searchParams: Promise<
 
       <div className="table-wrap">
         <table className="table compact">
-          <thead><tr><th scope="col">Week</th><th scope="col" className="num">Net sales</th><th scope="col" className="num">Food purchases</th><th scope="col" className="num">Actual food cost</th><th scope="col" className="num">Theoretical</th><th scope="col">Status</th></tr></thead>
+          <thead><tr><th scope="col">Week</th><th scope="col" className="num">Food sales</th><th scope="col" className="num">Food purchases</th><th scope="col" className="num">Actual food cost</th><th scope="col" className="num">Theoretical</th><th scope="col">Status</th></tr></thead>
           <tbody>{views.map(({ week, view }) => (
             <tr key={week} className={`clickable${week === selected ? ' selected-row' : ''}`}>
               <td><Link className="row-link" href={href(week)}>{formatDate(week, { month: 'short', day: 'numeric' })} – {formatDate(view.data.weekEnd, { month: 'short', day: 'numeric', year: 'numeric' })}</Link></td>
-              <td className="num tnum">{view.data.salesRowCount ? formatMoney(view.data.netSales) : <span className="muted">No sales</span>}</td>
+              <td className="num tnum">{view.data.salesRowCount ? formatMoney(view.data.foodSales ?? view.data.netSales) : <span className="muted">No sales</span>}</td>
               <td className="num tnum">{formatMoney(view.data.purchases)}</td>
               <td className={`num tnum ${pctClass(view.data.actualPct, target)}`}>{formatPct(view.data.actualPct)}</td>
               <td className={`num tnum ${pctClass(view.data.theoreticalPct, target)}`}>{formatPct(view.data.theoreticalPct)}</td>
@@ -104,9 +129,9 @@ export default async function PnlPage({ searchParams }: { searchParams: Promise<
           <p className="notice">New sales or invoices for this week arrived after it was frozen. <RecalcButton weekStart={d.weekStart} locationId={locationId} /> to include them (prices stay as of that week).</p>
         )}
         <dl className="kpis">
-          <div><dt>Net sales</dt><dd className="tnum">{formatMoney(d.netSales)}<small>{d.salesRowCount} sales rows</small></dd></div>
+          <div><dt>Food sales</dt><dd className="tnum">{formatMoney(d.foodSales ?? d.netSales)}<small>{salesNote(d)}</small></dd></div>
           <div><dt>Food purchases</dt><dd className="tnum">{formatMoney(d.purchases)}<small>{d.version === 1 ? 'invoice totals (calculated before non-food was separated)' : `from ${d.invoiceCount} approved invoice${d.invoiceCount === 1 ? '' : 's'}`}</small></dd></div>
-          <div><dt>Actual food cost</dt><dd className={`tnum ${pctClass(d.actualPct, target)}`}>{formatPct(d.actualPct)}<small>purchases ÷ sales</small></dd></div>
+          <div><dt>Actual food cost</dt><dd className={`tnum ${pctClass(d.actualPct, target)}`}>{formatPct(d.actualPct)}<small>food purchases ÷ food sales</small></dd></div>
           <div><dt>Theoretical food cost</dt><dd className={`tnum ${pctClass(d.theoreticalPct, target)}`}>{formatPct(d.theoreticalPct)}<small>{formatMoney(d.theoreticalCost)} from recipes + ongoing</small></dd></div>
         </dl>
         {!d.salesRowCount && <p className="muted">No sales imported for this week yet, so percentages can’t be calculated. <Link className="inline-link" href="/sales">Import sales</Link>.</p>}
@@ -117,6 +142,29 @@ export default async function PnlPage({ searchParams }: { searchParams: Promise<
           </ul>
         )}
         {d.notInFoodCost && <NotFoodCost n={d.notInFoodCost} ongoingNonFood={d.ongoingNonFoodCost ?? '0'} />}
+
+        <div className="chart-card" aria-labelledby="inv-h">
+          <h3 id="inv-h" className="label-head">Food cost with inventory counts</h3>
+          {invCost.ok ? (
+            <>
+              <p className="tnum"><strong className={pctClass(invCost.pct?.toFixed() ?? null, target)}>{formatPct(invCost.pct?.toFixed() ?? null)}</strong>
+                <span className="muted small"> · {formatMoney(invCost.opening)} on hand at the start + {formatMoney(d.purchases)} bought − {formatMoney(invCost.closing)} on hand at the end = {formatMoney(invCost.used)} used</span></p>
+              {invCost.flags.includes('negative_use') && <p className="notice">This adds up to using less than nothing. A count may be wrong, or an invoice may be dated in a different week.</p>}
+              {invCost.flags.includes('big_swing') && !invCost.flags.includes('negative_use') && <p className="notice">Food on hand more than doubled or halved this week. Worth checking the counts for a typo.</p>}
+            </>
+          ) : (
+            <p className="muted small">Buying a lot one week and little the next makes purchases-only food cost jump around. Enter the value of food on hand
+              {' '}at the start and end of the week (e.g. Sunday night) and MiseView shows what was really used.
+              {inv.missing.length > 0 && <> Still needed: {inv.missing.map((m) => `${m.which} count${countLocs.length > 1 ? ` for ${locName.get(m.locationId) ?? 'a location'}` : ''}`).join(', ')}.</>}</p>
+          )}
+          {weekCountRows.length > 0 && (
+            <ul className="plain-list small">{weekCountRows.map((c) => (
+              <li key={c.id}>{c.dateText}{countLocs.length > 1 || activeLocs.length > 1 ? ` · ${c.location}` : ''}: <span className="tnum">{c.valueText}</span>{c.note ? <span className="muted"> · {c.note}</span> : null} <RemoveCount id={c.id} /></li>
+            ))}</ul>
+          )}
+          <InventoryCountForm locations={locationId ? activeLocs.filter((l) => l.id === locationId) : activeLocs} defaultDate={d.weekEnd} />
+          <p className="muted small">Count the night before the week starts (or that morning) and on its last night. One count can close one week and open the next.</p>
+        </div>
         <p className="muted small">Actual uses the food you bought this week; theoretical is what the items you sold should have cost. A big gap can mean waste, over-portioning, theft, or stock you bought for later weeks.</p>
 
         {d.items.length > 0 && (

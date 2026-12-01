@@ -67,6 +67,7 @@ export async function runTool(name: string, rawInput: unknown, t: ToolCtx): Prom
         out.push({
           week: `${d.weekStart} to ${d.weekEnd}`, status: frozen ? 'frozen' : 'live (week not finished or no sales yet)',
           net_sales: money(d.netSales),
+          ...(d.foodSales !== undefined ? { food_sales: money(d.foodSales), bar_sales: money(d.alcoholSales ?? '0'), gift_cards_and_other_not_sales: money(d.notSales ?? '0') } : {}),
           food_purchases: money(d.purchases),
           ...(d.notInFoodCost ? {
             not_in_food_cost: {
@@ -82,7 +83,7 @@ export async function runTool(name: string, rawInput: unknown, t: ToolCtx): Prom
           items_with_incomplete_cost: d.incomplete,
         });
       }
-      return { weeks: out, note: 'Actual = food purchases ÷ net sales (food and non-alcoholic beverage lines only; equipment, cleaning, packaging, alcohol, tax and fees are not food cost). Theoretical = recipe cost of items sold + ongoing food usage ÷ net sales, at that week’s prices.' };
+      return { weeks: out, note: 'Actual = food purchases ÷ food sales. Food purchases are food and non-alcoholic beverage lines only (equipment, cleaning, packaging, alcohol, tax and fees are not food cost); food sales exclude bar sales, gift cards and merchandise. Theoretical = recipe cost of food items sold + ongoing food usage ÷ food sales, at that week’s prices.' };
     }
     case 'get_menu_margins': {
       const c = await loadCosting(t.supabase, t.orgId, today());

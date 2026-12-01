@@ -139,6 +139,31 @@ Equipment tab (fryers + other equipment); oil weight/volume from the oil type; f
   oil-in-recipes flags; flat-top $3.25/wk; employee sees only equipment + Oil changed, logging works.
 - Not verified: real fryer data; AI check quality beyond one dish (~1–2¢ per check).
 
+## 2026-12-01 (evening) — full review: "every problem a restaurant could run into"
+Four independent reviews (data size, money math, roles/security, restaurant workflows), then fixes. Part 1 is
+commit f4ed743; part 2:
+- **Food sales vs bar vs not-sales** (migration 0014): menu items are food or bar; unmatched POS items (gift cards,
+  merch, tips, bar drinks) can be marked. Food cost % = food purchases ÷ **food sales** (P&L data version 3).
+- **Sales import**: day-first dates (05/11) detected from the file or the restaurant's region, confirmable; timestamps
+  converted to the restaurant's local date; overlapping imports blocked with a "replace the earlier import" option;
+  non-English item names keep their letters (Unicode keys).
+- **Deletes are safe**: an ingredient/recipe still used in recipes, menu items, marinades, fryers or weekly usage
+  can't be deleted (message lists where); owner/manager only; menu items delete atomically (`delete_menu_item`).
+- **Equipment saves are all-or-nothing** (`replace_equipment_items` / `replace_equipment_usage`).
+- **Attached costs**: "Change" edits that row (changing the ingredient no longer leaves a duplicate).
+- **Amounts** in recipes/menu accept 1/2, 1 1/2, ½, 1,000; errors name the line ("Line 3: …").
+- **Recipe editor**: archived ingredients / no-longer-prep recipes stay visible on lines that use them; a prep recipe
+  made in portions can only be used by the portion.
+- **Setup assistant**: Undo / "Ask again" for answers; weekly usage belongs to a location (asked when there are
+  several; unassigned rows are flagged); equipment usage is read-only there; fryer oil isn't asked about.
+- **Inventory counts** on the P&L: opening + food bought − closing = used, % of food sales, with flags for
+  negative use and stock that doubled/halved. Counts never change frozen weeks (computed on view).
+- **Price-jump warning** on invoice review: unit cost > 3× or < ⅓ of the last price for that ingredient.
+- Sign-in redirect check hardened (tabs/backslashes/other origins); "c" no longer means cup (on invoices it's case).
+- P&L page loads weeks 4 at a time (7.5 s → 3 s on staging).
+- Tests: unit 170, DB 73/73 both modes, staging 16/16, build + lint pass. Browser (synthetic org): inventory
+  $400 + $118.48 − $380 = $138.48 → 27.7%; marinade delete blocked ("Attached to ingredients: Chicken breast").
+
 ## Next (in order) — to launch ~Dec 15
 - [ ] **Founder review** of the new tabs with real data (see morning report in chat).
 - [ ] Team invitations UI + invite emails (needs Postmark).
@@ -161,8 +186,10 @@ Equipment tab (fryers + other equipment); oil weight/volume from the oil type; f
 - Multi-location P&L filter (built; tested only with one location).
 
 ## Known limitations
-- Unit conversions between **count and weight** (e.g. "1 onion" vs onions bought by the lb) are not supported; such
-  lines show "can't convert" until the recipe uses the purchase unit.
+- Count ↔ weight (e.g. "1 onion" vs onions bought by the lb) needs the ingredient's "weight of one piece";
+  without it the line shows "can't convert".
+- Two people editing the same recipe or invoice at once: the last save wins (no edit locking yet).
+- The P&L page computes live weeks on view (~3 s on staging); may need caching for restaurants with years of data.
 - Recipe import links ingredients only on an exact name match; otherwise the line is a draft with a one-click suggestion.
 - Theoretical cost excludes sold items not matched to the menu (shown as a warning with the $ amount).
 - Deleting a sales import or invoice after a week is frozen does not trigger the "new data" warning (only additions do).
@@ -173,18 +200,18 @@ Equipment tab (fryers + other equipment); oil weight/volume from the oil type; f
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0009` |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0014` |
 | Anthropic | Working | Key in `app/.env.local`; Opus 5.5; invoice ≈ 3 ¢/page, recipe ≈ 3.5 ¢/page, advisor ≈ 2–6 ¢/question |
 | Netlify | Existing site only | App not deployed |
 | Postmark | Not set up | Needed for invites + customer sign-ups |
 | Stripe | Not set up | |
 
-## Test results (latest run 2026-12-01, overnight)
+## Test results (latest run 2026-12-01, evening)
 | Suite | Command | Result |
 |---|---|---|
-| Unit: engine (decimal, units, invoice checks, costing, quantities, CSV), image prep | `cd app; npm test` | 95/95 pass |
-| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 56/56 pass (both) |
-| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 13/13 pass (+2 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
+| Unit: engine (decimal, units, invoice checks, costing, quantities, CSV), image prep | `cd app; npm test` | 170/170 pass |
+| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 73/73 pass (both) |
+| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 16/16 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
 | Live AI (synthetic invoice exact transcription; prompt injection ignored) | `RUN_LIVE_AI=1 …live-extraction` | 2/2 pass |
 | Public scanner (offline) | `cd site; npm test` | 13/13 pass |
 | Build / typecheck / lint | `cd app; npm run build; npm run typecheck; npm run lint` | pass |

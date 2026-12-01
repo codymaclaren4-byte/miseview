@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { Decimal, parseAmount, toDb } from './decimal';
 import { convert, normalizeUnit } from './units';
-import { checkInvoice, checkLine, countPackFromName, purchaseUnit, unitCost, type LineInput } from './invoice';
+import { checkInvoice, checkLine, countPackFromName, priceJump, purchaseUnit, unitCost, type LineInput } from './invoice';
 
 const d = (s: string) => new Decimal(s);
 const line = (p: Partial<LineInput>): LineInput => ({
@@ -176,5 +176,19 @@ describe('invoice checks', () => {
   });
   it('flags a missing date instead of guessing one', () => {
     expect(checkInvoice({ subtotal: d('78.60'), tax: d('0'), total: d('90.60'), invoiceDate: null }, lines, '2026-12-01')).toEqual(['missing_date']);
+  });
+});
+
+describe('priceJump', () => {
+
+  it('flags a price ten times the last one, or a tenth of it', () => {
+    expect(priceJump(d('45'), d('4.5'))).toMatchObject({ direction: 'up' });
+    expect(priceJump(d('0.45'), d('4.5'))!.times.toString()).toBe('10');
+  });
+  it('leaves normal price moves alone, and missing prices', () => {
+    expect(priceJump(d('5.40'), d('4.50'))).toBeNull();
+    expect(priceJump(d('2'), d('4.50'))).toBeNull();
+    expect(priceJump(null, d('4.50'))).toBeNull();
+    expect(priceJump(d('1'), d('0'))).toBeNull();
   });
 });

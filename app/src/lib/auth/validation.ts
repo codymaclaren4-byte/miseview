@@ -24,8 +24,16 @@ export const nameSchema = z.string().trim().min(1, 'Enter your name.').max(120, 
  * (prevents open redirects such as ?next=//evil.example).
  */
 export function safeNext(next: unknown, fallback = '/'): string {
-  if (typeof next !== 'string') return fallback;
-  if (!next.startsWith('/') || next.startsWith('//') || next.startsWith('/\\')) return fallback;
-  if (/[\r\n]/.test(next)) return fallback;
-  return next;
+  if (typeof next !== 'string' || next.length > 2000) return fallback;
+  // Browsers drop tabs/newlines and treat "\" as "/", so "/\t/evil.com" or "/\evil.com" would leave the site.
+  if (/[\u0000-\u001f\u007f\\]/.test(next)) return fallback;
+  if (!next.startsWith('/') || next.startsWith('//')) return fallback;
+  try {
+    const base = 'https://app.invalid';
+    const u = new URL(next, base);
+    if (u.origin !== base) return fallback;
+    return u.pathname + u.search + u.hash;
+  } catch {
+    return fallback;
+  }
 }

@@ -18,6 +18,7 @@ const positive = (msg: string) => z.string().trim().max(20).refine((s) => parseA
 
 // "batches of <recipe> per <covers_qty covers_unit> of <ingredient>"
 const AddonSchema = z.object({
+  id: z.union([uuid, z.literal('')]).optional(),
   recipe_id: uuid,
   ingredient_id: uuid,
   batches: positive('Batches must be a number greater than zero, e.g. 1.'),
@@ -43,12 +44,16 @@ export async function saveAddon(input: AddonInput): Promise<Result> {
   const supabase = await createClient();
   const { data: recipe } = await supabase.from('recipes').select('id, is_prep, is_plate').eq('id', v.recipe_id).maybeSingle();
   if (!recipe || recipe.is_plate) return { ok: false, error: 'Recipe not found.' };
-  const { error } = await supabase.from('ingredient_addons').upsert({
-    org_id: ws.org.id, ingredient_id: v.ingredient_id, addon_recipe_id: v.recipe_id,
+  const values = {
+    ingredient_id: v.ingredient_id,
     batches: dbNum(parseAmount(v.batches), 4) as number, covers_qty: dbNum(parseAmount(v.covers_qty), 4) as number, covers_unit: v.covers_unit,
-    created_by: ws.user.id,
-  }, { onConflict: 'ingredient_id,addon_recipe_id' });
+  };
+  // Editing a row changes that row (even its ingredient); a new one is added or merged with the same pairing.
+  const { error } = v.id
+    ? await supabase.from('ingredient_addons').update(values).eq('id', v.id).eq('addon_recipe_id', v.recipe_id)
+    : await supabase.from('ingredient_addons').upsert({ org_id: ws.org.id, addon_recipe_id: v.recipe_id, created_by: ws.user.id, ...values }, { onConflict: 'ingredient_id,addon_recipe_id' });
   if (error) {
+    if (error.code === '23505') return { ok: false, error: 'This recipe is already attached to that ingredient. Change that entry instead.' };
     if (error.code === '42501') return { ok: false, error: 'You don’t have permission to change this.' };
     console.error('save addon failed', error.code, error.message);
     return { ok: false, error: 'Could not save. Please try again.' };

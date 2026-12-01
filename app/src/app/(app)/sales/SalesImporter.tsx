@@ -2,7 +2,7 @@
 
 import { useMemo, useState, useTransition } from 'react';
 import { useRouter } from 'next/navigation';
-import { detectMapping, extractSales, parseCsv, type Mapping } from '@/core/csv';
+import { detectDateOrder, detectMapping, extractSales, parseCsv, regionDateOrder, type DateOrder, type Mapping } from '@/core/csv';
 import { formatMoney, formatQty } from '@/core/format';
 import { importSales } from './actions';
 
@@ -13,36 +13,44 @@ const ROLES: { key: keyof Omit<Mapping, 'headerRow'>; label: string; required: b
   { key: 'date', label: 'Date (if each row has one)', required: false },
 ];
 
-export function SalesImporter({ locations }: { locations: { id: string; name: string }[] }) {
+export function SalesImporter({ locations, timeZone }: { locations: { id: string; name: string }[]; timeZone: string | null }) {
   const router = useRouter();
   const [file, setFile] = useState<{ name: string; text: string } | null>(null);
   const [mapping, setMapping] = useState<Mapping | null>(null);
   const [locationId, setLocationId] = useState(locations[0]?.id ?? '');
   const [period, setPeriod] = useState({ start: '', end: '' });
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<{ text: string; overlap?: boolean } | null>(null);
+  const [orderChoice, setOrderChoice] = useState<DateOrder | null>(null);
   const [pending, start] = useTransition();
 
   const rows = useMemo(() => (file ? parseCsv(file.text) : []), [file]);
-  const preview = useMemo(() => (mapping && mapping.item !== null && mapping.quantity !== null && mapping.net_sales !== null ? extractSales(rows, mapping) : null), [rows, mapping]);
+  // Day/month order: read from the date column; when it can't tell, the region's usual order (shown to confirm).
+  const detected = useMemo(() => {
+    if (!mapping || mapping.date === null) return null;
+    return detectDateOrder(rows.slice(mapping.headerRow + 1).map((r) => r[mapping.date!] ?? ''), regionDateOrder(timeZone));
+  }, [rows, mapping, timeZone]);
+  const dateOrder: DateOrder = orderChoice ?? detected?.order ?? regionDateOrder(timeZone);
+  const preview = useMemo(() => (mapping && mapping.item !== null && mapping.quantity !== null && mapping.net_sales !== null ? extractSales(rows, mapping, { order: dateOrder, timeZone }) : null), [rows, mapping, dateOrder, timeZone]);
   const headers = mapping ? rows[mapping.headerRow] ?? [] : [];
 
   async function pick(f: File | undefined) {
     setError(null);
     if (!f) return;
-    if (f.size > 5 * 1024 * 1024) { setError('That file is larger than 5 MB. Export a shorter date range.'); return; }
-    if (!/\.(csv|txt|tsv)$/i.test(f.name)) { setError('Export your sales as a CSV file (most POS systems have “Export CSV”).'); return; }
+    if (f.size > 5 * 1024 * 1024) { setError({ text: 'That file is larger than 5 MB. Export a shorter date range.' }); return; }
+    if (!/\.(csv|txt|tsv)$/i.test(f.name)) { setError({ text: 'Export your sales as a CSV file (most POS systems have “Export CSV”).' }); return; }
     const text = await f.text();
     const parsed = parseCsv(text);
-    if (parsed.length < 2) { setError('That file looks empty.'); return; }
+    if (parsed.length < 2) { setError({ text: 'That file looks empty.' }); return; }
+    setOrderChoice(null);
     setFile({ name: f.name, text });
     setMapping(detectMapping(parsed));
   }
 
-  const submit = () => start(async () => {
+  const submit = (replace = false) => start(async () => {
     if (!file || !mapping) return;
     setError(null);
-    const r = await importSales({ fileName: file.name, text: file.text, locationId, mapping, periodStart: period.start, periodEnd: period.end });
-    if (!r.ok) { setError(r.error); return; }
+    const r = await importSales({ fileName: file.name, text: file.text, locationId, mapping, periodStart: period.start, periodEnd: period.end, dateOrder, replace });
+    if (!r.ok) { setError({ text: r.error, overlap: r.overlap }); return; }
     setFile(null); setMapping(null); setPeriod({ start: '', end: '' });
     router.push(`/sales?imported=${r.rows}&skipped=${r.skipped}`);
   });
@@ -73,6 +81,17 @@ export function SalesImporter({ locations }: { locations: { id: string; name: st
               </label>
             )}
           </div>
+          {mapping.date !== null && detected && (
+            <div className="edit-grid">
+              <label className="f"><span>Dates in this file are</span>
+                <select value={dateOrder} onChange={(e) => setOrderChoice(e.target.value as DateOrder)}>
+                  <option value="mdy">Month first (11/05 = Nov 5)</option>
+                  <option value="dmy">Day first (05/11 = Nov 5)</option>
+                </select>
+                {!detected.certain && <small className="hint">The file doesn’t make it clear, so this is your region’s usual order. Check a date in the preview below.</small>}
+              </label>
+            </div>
+          )}
           {mapping.date === null && (
             <div className="edit-grid">
               <label className="f"><span>First day covered</span><input type="date" value={period.start} onChange={(e) => setPeriod({ ...period, start: e.target.value })} /></label>
@@ -108,10 +127,15 @@ export function SalesImporter({ locations }: { locations: { id: string; name: st
         </section>
       )}
 
-      {error && <p className="form-status err" role="alert">{error}</p>}
+      {error && (
+        <div className="form-status err" role="alert">
+          <p>{error.text}</p>
+          {error.overlap && <p><button type="button" className="btn btn-sm" disabled={pending} onClick={() => submit(true)}>Replace the earlier import with this file</button> <span className="small">Only if this file covers the same days and should be used instead.</span></p>}
+        </div>
+      )}
       {preview && (
         <div className="form-actions">
-          <button type="button" className="btn" onClick={submit} disabled={pending || !preview.rows.length}>{pending ? 'Importing…' : `Import ${preview.rows.length} rows`}</button>
+          <button type="button" className="btn" onClick={() => submit(false)} disabled={pending || !preview.rows.length}>{pending ? 'Importing…' : `Import ${preview.rows.length} rows`}</button>
         </div>
       )}
     </div>

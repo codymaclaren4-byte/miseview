@@ -973,6 +973,7 @@ export type Database = {
           org_id: string
           price: number | null
           recipe_id: string | null
+          sales_category: string
           serving_qty: number
           serving_unit: string
           updated_at: string
@@ -988,6 +989,7 @@ export type Database = {
           org_id: string
           price?: number | null
           recipe_id?: string | null
+          sales_category?: string
           serving_qty?: number
           serving_unit?: string
           updated_at?: string
@@ -1002,6 +1004,7 @@ export type Database = {
           org_id?: string
           price?: number | null
           recipe_id?: string | null
+          sales_category?: string
           serving_qty?: number
           serving_unit?: string
           updated_at?: string
@@ -1554,6 +1557,39 @@ export type Database = {
           },
         ]
       }
+      sales_item_settings: {
+        Row: {
+          category: string
+          item_key: string
+          org_id: string
+          updated_at: string
+          updated_by: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          category: string
+          item_key: string
+          org_id: string
+          updated_at?: string
+          updated_by?: string | null
+        }
+        Update: {
+          category?: string
+          item_key?: string
+          org_id?: string
+          updated_at?: string
+          updated_by?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "sales_item_settings_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       sales_lines: {
         Row: {
           id: string
@@ -1878,6 +1914,7 @@ export type Database = {
           net_sales: string
           quantity: string
           row_count: number
+          sales_category: string
         }[]
       }
       save_menu_item: {

@@ -2,20 +2,24 @@ import 'server-only';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { Database } from '@/lib/supabase/database.types';
 import { Decimal, parseAmount } from '@/core/decimal';
-import { addDays, computeWeek, costMenuItem, toIngredientBase, type RecipeCost } from '@/core/costing';
+import { addDays, computeWeek, costMenuItem, toIngredientBase, type RecipeCost, type SalesCategory } from '@/core/costing';
 import { splitPurchases } from '@/core/categories';
 import { loadCosting } from '@/lib/costing/context';
 import { fetchAll } from '@/lib/supabase/paging';
 
 /** Stored P&L for one week. All money as exact decimal strings. */
 export type WeekData = {
-  /** 1 = purchases were whole invoice totals (weeks frozen before 2026-12-01); 2 = food lines only. */
-  version: 1 | 2;
+  /** 1 = purchases were whole invoice totals; 2 = food lines only; 3 = also food sales separated from bar/other. */
+  version: 1 | 2 | 3;
   weekStart: string;
   weekEnd: string;
   computedAt: string;
   pricesAsOf: string;
   netSales: string;
+  /** Version 3: food cost % is over food sales; bar sales and gift cards/merch are shown separately. */
+  foodSales?: string;
+  alcoholSales?: string;
+  notSales?: string;
   purchases: string; // version 2: food and non-alcoholic beverage purchases only
   /** Version 2: what was bought in the week but is not food cost. */
   notInFoodCost?: { alcohol: string; nonFood: string; taxAndFees: string; unitemized: string; billed: string };
@@ -56,6 +60,7 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
 
   const soldItems = sales.map((r) => ({
     menuItemId: r.menu_item_id, itemName: r.item_name, quantity: parseAmount(r.quantity) ?? new Decimal(0), netSales: parseAmount(r.net_sales) ?? new Decimal(0),
+    category: (r.sales_category === 'alcohol' || r.sales_category === 'not_sales' ? r.sales_category : 'food') as SalesCategory,
   }));
   // Only food (and non-alcoholic beverage) lines count as food cost. Everything else is shown separately.
   const split = splitPurchases((invoices ?? []).map((i) => ({
@@ -100,8 +105,8 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
   }
 
   return {
-    version: 2, weekStart, weekEnd, computedAt: new Date().toISOString(), pricesAsOf: weekEnd,
-    netSales: s(w.netSales), purchases: s(w.purchases),
+    version: 3, weekStart, weekEnd, computedAt: new Date().toISOString(), pricesAsOf: weekEnd,
+    netSales: s(w.netSales), foodSales: s(w.foodSales), alcoholSales: s(w.alcoholSales), notSales: s(w.notSales), purchases: s(w.purchases),
     notInFoodCost: { alcohol: s(split.alcohol), nonFood: s(split.nonFood), taxAndFees: s(split.taxAndFees), unitemized: s(split.unitemized), billed: s(split.billed) },
     ongoingNonFoodCost: s(w.ongoingNonFoodCost),
     menuCost: s(w.menuCost), ongoingCost: s(w.ongoingCost), theoreticalCost: s(w.theoreticalCost),

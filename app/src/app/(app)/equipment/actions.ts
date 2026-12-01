@@ -18,7 +18,7 @@ const KITCHEN = ['owner', 'manager', 'chef'];
 
 function refresh() { revalidatePath('/equipment'); revalidatePath('/menu'); revalidatePath('/pnl'); revalidatePath('/setup'); }
 function dbError(error: { code?: string; message?: string } | null, what: string) {
-  if (error?.code === '42501') return 'You don’t have permission to change equipment.';
+  if (error?.code === '42501') return 'Something in this list no longer exists (for example a menu item was deleted), or you don’t have permission. Reload the page and try again.';
   console.error(`${what} failed`, error?.code, error?.message);
   return 'Could not save. Please try again.';
 }
@@ -68,15 +68,12 @@ export async function saveFryer(id: string | null, input: FryerInput): Promise<R
       if (!dErr) await refreshIngredientPrices(v.oil_ingredient_id);
     }
   }
-  // Replace what's fried in it.
-  const { error: delErr } = await supabase.from('equipment_menu_items').delete().eq('equipment_id', data.id);
-  if (delErr) return { ok: false, error: dbError(delErr, 'clear fried items') };
-  if (v.items.length) {
-    const { error: insErr } = await supabase.from('equipment_menu_items').insert(v.items.map((i) => ({
-      org_id: ws.org.id, equipment_id: data.id, menu_item_id: i.menu_item_id, fried_qty: num(i.fried_qty, 3), fried_unit: i.fried_unit,
-    })));
-    if (insErr) return { ok: false, error: dbError(insErr, 'save fried items') };
-  }
+  // Replace what's fried in it, all or nothing (a failure leaves the previous list in place).
+  const { error: itemsErr } = await supabase.rpc('replace_equipment_items', {
+    p_org: ws.org.id, p_equipment: data.id,
+    p_items: v.items.map((i) => ({ menu_item_id: i.menu_item_id, fried_qty: String(num(i.fried_qty, 3)), fried_unit: i.fried_unit })),
+  });
+  if (itemsErr) return { ok: false, error: dbError(itemsErr, 'save fried items') };
   refresh();
   return { ok: true, id: data.id };
 }
@@ -107,14 +104,12 @@ export async function saveEquipment(id: string | null, input: OtherInput): Promi
     ? await supabase.from('equipment').update(row).eq('id', id).neq('kind', 'fryer').select('id').single()
     : await supabase.from('equipment').insert({ org_id: ws.org.id, ...row }).select('id').single();
   if (error || !data) return { ok: false, error: dbError(error, 'save equipment') };
-  const { error: delErr } = await supabase.from('ongoing_usage').delete().eq('equipment_id', data.id);
-  if (delErr) return { ok: false, error: dbError(delErr, 'clear usage') };
-  if (v.usage.length) {
-    const { error: insErr } = await supabase.from('ongoing_usage').insert(v.usage.map((u) => ({
-      org_id: ws.org.id, ingredient_id: u.ingredient_id, quantity: num(u.quantity, 4), unit: u.unit, equipment_id: data.id, note: `Used by ${v.name}`.slice(0, 200),
-    })));
-    if (insErr) return { ok: false, error: dbError(insErr, 'save usage') };
-  }
+  // Replace what it uses up each week, all or nothing; the usage belongs to the equipment's location.
+  const { error: useErr } = await supabase.rpc('replace_equipment_usage', {
+    p_org: ws.org.id, p_equipment: data.id, p_location: v.location_id, p_note: `Used by ${v.name}`,
+    p_items: v.usage.map((u) => ({ ingredient_id: u.ingredient_id, quantity: String(num(u.quantity, 4)), unit: u.unit })),
+  });
+  if (useErr) return { ok: false, error: dbError(useErr, 'save usage') };
   refresh();
   return { ok: true, id: data.id };
 }

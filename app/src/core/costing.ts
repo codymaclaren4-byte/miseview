@@ -259,11 +259,16 @@ export function costMenuItem(item: MenuItem, ctx: CostContext, memo = new Map<st
 // ---------------------------------------------------------------------------
 // Weekly P&L (cost side + sales)
 // ---------------------------------------------------------------------------
-export type SoldItem = { menuItemId: string | null; itemName: string; quantity: D; netSales: D };
+/** What a sale counts as: food (incl. non-alcoholic drinks), alcohol (bar), or not sales at all (gift cards, merch, tips). */
+export type SalesCategory = 'food' | 'alcohol' | 'not_sales';
+export type SoldItem = { menuItemId: string | null; itemName: string; quantity: D; netSales: D; category?: SalesCategory };
 export type OngoingUsage = { ingredientId: string; quantity: D; unit: string }; // per week
 
 export type WeekResult = {
-  netSales: D;
+  netSales: D;                  // food + bar sales (gift cards, merchandise etc. excluded)
+  foodSales: D;                 // the base for food cost %
+  alcoholSales: D;
+  notSales: D;                  // gift cards, merchandise, service charges: shown, never in food cost
   purchases: D;                 // food purchases on approved invoices dated in the week (non-food excluded by the caller)
   theoreticalCost: D;           // what the sold items should have cost, plus ongoing food usage
   menuCost: D;
@@ -286,12 +291,19 @@ export function computeWeek(input: {
   const memo = new Map<string, RecipeCost>();
   const menuCosts = new Map<string, MenuCost>();
   let netSales = new Decimal(0);
+  let foodSales = new Decimal(0);
+  let alcoholSales = new Decimal(0);
+  let notSales = new Decimal(0);
   let menuCost = new Decimal(0);
   const unmatched = new Map<string, { itemName: string; netSales: D; quantity: D }>();
   const incomplete = new Set<string>();
 
   for (const s of input.sales) {
+    const category = s.category ?? 'food';
+    if (category === 'not_sales') { notSales = notSales.plus(s.netSales); continue; }
     netSales = netSales.plus(s.netSales);
+    if (category === 'alcohol') { alcoholSales = alcoholSales.plus(s.netSales); continue; } // bar: not food cost
+    foodSales = foodSales.plus(s.netSales);
     const item = s.menuItemId ? input.menu.get(s.menuItemId) : undefined;
     if (!item) {
       const u = unmatched.get(s.itemName) ?? { itemName: s.itemName, netSales: new Decimal(0), quantity: new Decimal(0) };
@@ -322,9 +334,10 @@ export function computeWeek(input: {
   }
 
   const theoretical = menuCost.plus(ongoingCost);
-  const pct = (x: D) => (netSales.greaterThan(0) ? x.dividedBy(netSales).times(100) : null);
+  // Food cost % = food purchases (or usage) / FOOD sales. Bar sales and non-sales would make it look lower than it is.
+  const pct = (x: D) => (foodSales.greaterThan(0) ? x.dividedBy(foodSales).times(100) : null);
   return {
-    netSales, purchases: input.purchases, theoreticalCost: theoretical, menuCost, ongoingCost, ongoingNonFoodCost,
+    netSales, foodSales, alcoholSales, notSales, purchases: input.purchases, theoreticalCost: theoretical, menuCost, ongoingCost, ongoingNonFoodCost,
     actualFoodCostPct: pct(input.purchases), theoreticalFoodCostPct: pct(theoretical),
     unmatchedSales: [...unmatched.values()].sort((a, b) => b.netSales.comparedTo(a.netSales)),
     incompleteItems: [...incomplete].sort(), ongoingIssues,

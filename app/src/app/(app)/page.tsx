@@ -98,7 +98,7 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
             <Link className="inline-link small" href={`/pnl?week=${week.data.weekStart}`}>Weekly P&amp;L</Link>
           </div>
           <dl className="kpis">
-            <div><dt>Net sales</dt><dd className="tnum">{formatMoney(week.data.netSales)}</dd></div>
+            <div><dt>Food sales</dt><dd className="tnum">{formatMoney(week.data.foodSales ?? week.data.netSales)}</dd></div>
             <div><dt>Food purchases</dt><dd className="tnum">{formatMoney(week.data.purchases)}</dd></div>
             <div><dt>Actual food cost</dt><dd className={`tnum ${pctClass(parseAmount(week.data.actualPct), target)}`}>{formatPct(week.data.actualPct)}</dd></div>
             <div><dt>Theoretical</dt><dd className={`tnum ${pctClass(parseAmount(week.data.theoreticalPct), target)}`}>{formatPct(week.data.theoreticalPct)}<small>target {formatPct(target)}</small></dd></div>

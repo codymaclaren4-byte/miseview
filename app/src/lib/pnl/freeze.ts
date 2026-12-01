@@ -56,3 +56,17 @@ export function recentWeeks(count: number, weekStartsOn: number, timeZone?: stri
   const current = weekStartOf(today, weekStartsOn);
   return Array.from({ length: count }, (_, i) => addDays(current, -7 * i));
 }
+
+/** Several weeks at once, a few at a time (each live week loads prices and recipes, so in a row it was slow). */
+export async function getWeeks(supabase: SupabaseClient<Database>, orgId: string, weeks: string[], locationId: string | null, userId: string | null, concurrency = 4) {
+  const out: { week: string; view: WeekView }[] = new Array(weeks.length);
+  let next = 0;
+  const worker = async () => {
+    while (next < weeks.length) {
+      const i = next++;
+      out[i] = { week: weeks[i], view: await getWeek(supabase, orgId, weeks[i], locationId, userId) };
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(concurrency, weeks.length) }, worker));
+  return out;
+}

@@ -1,18 +1,20 @@
 'use server';
 
+import { recipeDependents } from '@/lib/costing/dependents';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { z } from 'zod';
 import { createClient } from '@/lib/supabase/server';
 import { requireWorkspace } from '@/lib/workspace';
-import { parseAmount } from '@/core/decimal';
+import { normalizeAmount } from '@/core/quantity';
+import { firstIssue } from '@/lib/forms';
 import { YIELD_UNITS, wouldCreateCycle } from '@/core/costing';
 import { keyOf } from '@/core/matching';
 import { loadCosting, today } from '@/lib/costing/context';
 
 type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
 const uuid = z.uuid();
-const qty = z.string().trim().max(20).refine((s) => s === '' || (parseAmount(s)?.greaterThan(0) ?? false), 'Amounts must be numbers greater than zero, e.g. 2 or 0.5.');
+const qty = z.string().trim().max(20).refine((s) => s === '' || normalizeAmount(s) !== null, 'Amounts must be greater than zero, e.g. 2, 0.5 or 1 1/2.');
 
 const LineSchema = z.object({
   ingredient_id: z.union([uuid, z.literal('')]).default(''),
@@ -29,7 +31,7 @@ const LineSchema = z.object({
 const RecipeSchema = z.object({
   name: z.string().trim().min(1, 'Name the recipe.').max(160),
   is_prep: z.boolean(),
-  yield_qty: z.string().trim().refine((s) => parseAmount(s)?.greaterThan(0) ?? false, 'Yield must be a number greater than zero.'),
+  yield_qty: z.string().trim().max(20).refine((s) => normalizeAmount(s) !== null, 'Yield must be a number greater than zero, e.g. 2 or 1 1/2.'),
   yield_unit: z.enum(YIELD_UNITS),
   category: z.string().trim().max(60).default(''),
   notes: z.string().trim().max(4000).default(''),
@@ -42,7 +44,7 @@ export async function saveRecipe(id: string | null, input: RecipeInput): Promise
   const ws = await requireWorkspace();
   if (id !== null && !uuid.safeParse(id).success) return { ok: false, error: 'Recipe not found.' };
   const p = RecipeSchema.safeParse(input);
-  if (!p.success) return { ok: false, error: p.error.issues[0]?.message ?? 'Check the recipe.' };
+  if (!p.success) return { ok: false, error: firstIssue(p.error, 'Check the recipe.', { lines: 'Line' }) };
   const r = p.data;
   const supabase = await createClient();
   if (id) {
@@ -64,8 +66,8 @@ export async function saveRecipe(id: string | null, input: RecipeInput): Promise
   const { data, error } = await supabase.rpc('save_recipe', {
     p_org: ws.org.id,
     p_recipe: id as unknown as string,
-    p_header: { name: r.name, name_key: keyOf(r.name) || r.name.toLowerCase(), is_prep: r.is_prep, yield_qty: r.yield_qty, yield_unit: r.yield_unit, category: r.category, notes: r.notes, status: r.status },
-    p_lines: r.lines.map((l) => ({ ...l, unit: l.unit })),
+    p_header: { name: r.name, name_key: keyOf(r.name) || r.name.toLowerCase(), is_prep: r.is_prep, yield_qty: normalizeAmount(r.yield_qty), yield_unit: r.yield_unit, category: r.category, notes: r.notes, status: r.status },
+    p_lines: r.lines.map((l) => ({ ...l, quantity: l.quantity ? normalizeAmount(l.quantity) : '', unit: l.unit })),
   });
   if (error || !data) {
     if (error?.code === '23505') return { ok: false, error: 'A recipe with that name already exists.' };
@@ -81,7 +83,12 @@ export async function saveRecipe(id: string | null, input: RecipeInput): Promise
 
 export async function deleteRecipe(id: string): Promise<Result> {
   if (!uuid.safeParse(id).success) return { ok: false, error: 'Recipe not found.' };
+  const ws = await requireWorkspace();
+  if (!['owner', 'manager'].includes(ws.org.role)) return { ok: false, error: 'Only owners and managers can delete recipes.' };
   const supabase = await createClient();
+  // A marinade attached to chicken would silently stop being charged, so say what still uses it.
+  const deps = await recipeDependents(supabase, id);
+  if (deps.length) return { ok: false, error: `This recipe is still used. Remove it from these first. ${deps.join('. ')}.` };
   // A menu item's parts list is deleted with the menu item, not here.
   const { data, error } = await supabase.from('recipes').delete().eq('id', id).eq('is_plate', false).select('id');
   if (error?.code === '23503') return { ok: false, error: 'This recipe is used inside another recipe. Remove it there first.' };

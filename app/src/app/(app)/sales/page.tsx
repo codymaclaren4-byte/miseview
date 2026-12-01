@@ -7,7 +7,7 @@ import { fetchAll } from '@/lib/supabase/paging';
 import { formatDate, formatMoney, formatQty } from '@/core/format';
 import { Decimal, parseAmount } from '@/core/decimal';
 import { SalesImporter } from './SalesImporter';
-import { ItemMapper, DeleteImport } from './SalesControls';
+import { ItemMapper, DeleteImport, UnmarkItem } from './SalesControls';
 
 export const metadata: Metadata = { title: 'Sales' };
 
@@ -16,15 +16,18 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
   if (ws.org.role !== 'owner' && ws.org.role !== 'manager') redirect('/');
   const sp = await searchParams;
   const supabase = await createClient();
-  const [{ data: imports }, { data: locations }, unmatched, menu] = await Promise.all([
+  const [{ data: imports }, { data: locations }, unmatched, menu, { data: org }] = await Promise.all([
     supabase.from('sales_imports').select('id, file_name, period_start, period_end, row_count, net_sales, created_at, locations(name)').eq('org_id', ws.org.id).order('period_start', { ascending: false }).limit(200),
     supabase.from('locations').select('id, name').eq('org_id', ws.org.id).eq('active', true).order('name'),
     // Summed per POS item in the database, all pages (no 1,000-row cut-off).
     fetchAll((a, b) => supabase.rpc('sales_by_item', { p_org: ws.org.id, p_from: null as unknown as string, p_to: null as unknown as string, p_unmatched_only: true }).range(a, b)),
     fetchAll((a, b) => supabase.from('menu_items').select('id, name').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
+    supabase.from('organizations').select('timezone').eq('id', ws.org.id).single(),
   ]);
+  // POS items already marked as bar drinks or not food sales aren't waiting to be matched.
+  const marked = unmatched.filter((u) => u.sales_category === 'alcohol' || u.sales_category === 'not_sales');
   const groups = new Map<string, { key: string; name: string; qty: Decimal; net: Decimal }>();
-  for (const u of unmatched) {
+  for (const u of unmatched.filter((x) => x.sales_category === 'food')) {
     const g = groups.get(u.item_key) ?? { key: u.item_key, name: u.item_name, qty: new Decimal(0), net: new Decimal(0) };
     g.qty = g.qty.plus(parseAmount(u.quantity) ?? 0); g.net = g.net.plus(parseAmount(u.net_sales) ?? 0);
     groups.set(u.item_key, g);
@@ -43,12 +46,12 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
         <Link className="btn btn-ghost" href="/pnl">Weekly P&amp;L</Link>
       </header>
 
-      <SalesImporter locations={locations ?? []} />
+      <SalesImporter locations={locations ?? []} timeZone={org?.timezone ?? null} />
 
       {unmatchedList.length > 0 && (
         <section aria-labelledby="map-h">
           <h2 id="map-h" className="h4">Match sold items to your menu ({unmatchedList.length})</h2>
-          <p className="muted small">Items that aren’t matched can’t be costed in the P&amp;L. MiseView remembers each match for future imports.</p>
+          <p className="muted small">Items that aren’t matched can’t be costed in the P&amp;L. Bar drinks, gift cards and merchandise can be marked so they don’t count as food sales. MiseView remembers each choice for future imports.</p>
           <div className="table-wrap">
             <table className="table compact">
               <thead><tr><th scope="col">Item in your POS</th><th scope="col" className="num">Qty</th><th scope="col" className="num">Net sales</th><th scope="col">Menu item</th></tr></thead>
@@ -59,6 +62,15 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
             </table>
           </div>
         </section>
+      )}
+
+      {marked.length > 0 && (
+        <details className="table-toggle">
+          <summary>{marked.length} POS item{marked.length === 1 ? '' : 's'} marked as bar drinks or not food sales</summary>
+          <ul className="plain-list">{marked.map((m) => (
+            <li key={m.item_key} className="small">{m.item_name} <span className="muted">· {m.sales_category === 'alcohol' ? 'bar drink' : 'not food sales'} · {formatMoney(m.net_sales)}</span> <UnmarkItem itemKey={m.item_key} /></li>
+          ))}</ul>
+        </details>
       )}
 
       <section aria-labelledby="imp-h">

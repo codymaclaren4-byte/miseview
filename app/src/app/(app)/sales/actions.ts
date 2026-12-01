@@ -8,11 +8,11 @@ import { adminClient } from '@/lib/supabase/admin';
 import { fetchAllData } from '@/lib/supabase/paging';
 import { requireWorkspace } from '@/lib/workspace';
 import { Decimal } from '@/core/decimal';
-import { extractSales, itemKeyOf, parseCsv, parseSaleDate, type Mapping } from '@/core/csv';
+import { extractSales, itemKeyOf, parseCsv, parseSaleDate, regionDateOrder, type Mapping } from '@/core/csv';
 import { weekStart } from '@/core/costing';
 import { dbNum } from '@/lib/supabase/numeric';
 
-type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
+type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string; overlap?: boolean };
 const uuid = z.uuid();
 const MAX_BYTES = 5 * 1024 * 1024;
 const col = z.number().int().min(0).max(500).nullable();
@@ -24,6 +24,8 @@ const ImportSchema = z.object({
   mapping: z.object({ date: col, item: col, quantity: col, net_sales: col, headerRow: z.number().int().min(0).max(50) }),
   periodStart: z.string().optional().default(''),
   periodEnd: z.string().optional().default(''),
+  dateOrder: z.enum(['mdy', 'dmy']).optional(),
+  replace: z.boolean().optional().default(false),
 });
 export type ImportInput = z.input<typeof ImportSchema>;
 
@@ -39,11 +41,12 @@ export async function importSales(input: ImportInput): Promise<Result<{ importId
   const supabase = await createClient();
   const [{ data: loc }, { data: org }] = await Promise.all([
     supabase.from('locations').select('id').eq('id', locationId).eq('org_id', ws.org.id).maybeSingle(),
-    supabase.from('organizations').select('week_starts_on').eq('id', ws.org.id).single(),
+    supabase.from('organizations').select('week_starts_on, timezone').eq('id', ws.org.id).single(),
   ]);
   if (!loc) return { ok: false, error: 'Choose a location.' };
 
-  const parsed = extractSales(parseCsv(text), mapping as Mapping);
+  // Dates: the order confirmed on screen (or the region's usual one); zoned timestamps go to the restaurant's local day.
+  const parsed = extractSales(parseCsv(text), mapping as Mapping, { order: p.data.dateOrder ?? regionDateOrder(org?.timezone), timeZone: org?.timezone });
   if (!parsed.rows.length) return { ok: false, error: 'No sales rows could be read with these columns.' };
 
   // Without a date column the export must cover one P&L week (so sales land in the right week).
@@ -72,12 +75,32 @@ export async function importSales(input: ImportInput): Promise<Result<{ importId
     a.qty = a.qty.plus(r.quantity); a.net = a.net.plus(r.netSales);
     agg.set(k, a);
   }
+  // Already imported for these days at this location? Importing again would count those sales twice.
+  const { data: overlapping } = await supabase.from('sales_imports').select('id, file_name, period_start, period_end')
+    .eq('org_id', ws.org.id).eq('location_id', locationId).lte('period_start', periodEnd).gte('period_end', periodStart);
+  if (overlapping?.length) {
+    const list = overlapping.map((o) => `“${o.file_name}” (${o.period_start} to ${o.period_end})`).join(', ');
+    if (!p.data.replace) {
+      return { ok: false, overlap: true, error: `Sales for some of these days are already imported for this location: ${list}. Importing again would count them twice.` };
+    }
+    const outside = overlapping.filter((o) => o.period_start < periodStart || o.period_end > periodEnd);
+    if (outside.length) {
+      return { ok: false, error: `An earlier import also covers days outside this file (${outside.map((o) => `${o.period_start} to ${o.period_end}`).join(', ')}). Delete it on the Sales page first, then import again.` };
+    }
+  }
+
   const keys = [...new Set([...agg.values()].map((a) => a.key))];
-  const [{ data: aliases }, { data: menu }] = await Promise.all([
-    supabase.from('menu_item_aliases').select('alias_key, menu_item_id').eq('org_id', ws.org.id).in('alias_key', keys),
+  // Remembered POS names, looked up in chunks (a single huge lookup could fail and silently match nothing).
+  const aliases: { alias_key: string; menu_item_id: string }[] = [];
+  for (let i = 0; i < keys.length; i += 150) {
+    const { data, error: aErr } = await supabase.from('menu_item_aliases').select('alias_key, menu_item_id').eq('org_id', ws.org.id).in('alias_key', keys.slice(i, i + 150));
+    if (aErr) return { ok: false, error: 'Could not look up your matched items. Nothing was imported; please try again.' };
+    aliases.push(...(data ?? []));
+  }
+  const [{ data: menu }] = await Promise.all([
     fetchAllData((a, b) => supabase.from('menu_items').select('id, name_key').eq('org_id', ws.org.id).order('id').range(a, b)),
   ]);
-  const byAlias = new Map((aliases ?? []).map((a) => [a.alias_key, a.menu_item_id]));
+  const byAlias = new Map(aliases.map((a) => [a.alias_key, a.menu_item_id]));
   const byName = new Map((menu ?? []).map((m) => [m.name_key, m.id]));
 
   const sha = createHash('sha256').update(text).digest('hex');
@@ -102,6 +125,8 @@ export async function importSales(input: ImportInput): Promise<Result<{ importId
       return { ok: false, error: 'Could not save the sales rows. Nothing was imported.' };
     }
   }
+  // Replacing: the earlier imports for these days go only after the new one is fully saved.
+  if (overlapping?.length && p.data.replace) await db.from('sales_imports').delete().in('id', overlapping.map((o) => o.id)).eq('org_id', ws.org.id);
   revalidatePath('/sales');
   revalidatePath('/pnl');
   return { ok: true, importId: imp.id, rows: lines.length, skipped: parsed.skipped.length };
@@ -119,8 +144,10 @@ export async function mapSalesItem(itemKey: string, menuItemId: string | null): 
   } else {
     await supabase.from('menu_item_aliases').delete().eq('org_id', ws.org.id).eq('alias_key', itemKey);
   }
-  const { error } = await supabase.from('sales_lines').update({ menu_item_id: menuItemId }).eq('org_id', ws.org.id).eq('item_key', itemKey);
+  // matched_at tells frozen weeks there's newer data to recalculate with.
+  const { error } = await supabase.from('sales_lines').update({ menu_item_id: menuItemId, matched_at: new Date().toISOString() }).eq('org_id', ws.org.id).eq('item_key', itemKey);
   if (error) return { ok: false, error: 'Could not update past sales.' };
+  if (menuItemId) await supabase.from('sales_item_settings').delete().eq('org_id', ws.org.id).eq('item_key', itemKey);
   revalidatePath('/sales');
   revalidatePath('/pnl');
   return { ok: true };
@@ -131,6 +158,25 @@ export async function deleteSalesImport(id: string): Promise<Result> {
   const supabase = await createClient();
   const { data, error } = await supabase.from('sales_imports').delete().eq('id', id).select('id');
   if (error || !data?.length) return { ok: false, error: 'Could not delete this import.' };
+  revalidatePath('/sales');
+  revalidatePath('/pnl');
+  return { ok: true };
+}
+
+/**
+ * Marks a POS item that isn't a menu dish: bar drinks ('alcohol') or not sales at all ('not_sales': gift cards,
+ * merchandise, service charges, tips). Neither counts in food sales. null clears the mark.
+ */
+export async function setSalesItemCategory(itemKey: string, category: 'alcohol' | 'not_sales' | null): Promise<Result> {
+  const ws = await requireWorkspace();
+  if (ws.org.role !== 'owner' && ws.org.role !== 'manager') return { ok: false, error: 'Only owners and managers can do this.' };
+  if (!itemKey || itemKey.length > 200 || (category !== null && category !== 'alcohol' && category !== 'not_sales')) return { ok: false, error: 'Invalid item.' };
+  const supabase = await createClient();
+  const { error } = category
+    ? await supabase.from('sales_item_settings').upsert({ org_id: ws.org.id, item_key: itemKey, category }, { onConflict: 'org_id,item_key' })
+    : await supabase.from('sales_item_settings').delete().eq('org_id', ws.org.id).eq('item_key', itemKey);
+  if (error) return { ok: false, error: 'Could not save that.' };
+  await supabase.from('sales_lines').update({ matched_at: new Date().toISOString() }).eq('org_id', ws.org.id).eq('item_key', itemKey).is('menu_item_id', null);
   revalidatePath('/sales');
   revalidatePath('/pnl');
   return { ok: true };
