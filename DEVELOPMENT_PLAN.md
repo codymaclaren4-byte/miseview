@@ -280,7 +280,8 @@ commit f4ed743; part 2:
   trial/subscription ends (data kept, AI off), founder orgs stay 'beta'. Product tax code txcd_10103001 (Stripe's
   Managed Payments is on by default in this account). Tests: billing.int.test.ts 6/6 against the sandbox.
 - [ ] Stripe before launch: business details + bank account; activate the Customer portal (Settings → Billing →
-  Customer portal); decide Managed Payments vs Stripe Tax; add the webhook endpoint
+  Customer portal); Managed Payments chosen (founder, 2026-12-01: Stripe handles sales tax; checkout requests it
+  explicitly); add the webhook endpoint
   (https://app.miseview.com/api/stripe/webhook, events customer.subscription.*, checkout.session.completed,
   invoice.paid, invoice.payment_failed) and put its signing secret in Netlify as STRIPE_WEBHOOK_SECRET; live key only
   with STRIPE_LIVE_APPROVED=yes after the founder's go-ahead.

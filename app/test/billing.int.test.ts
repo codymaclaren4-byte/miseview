@@ -60,6 +60,7 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     expect(s.line_items!.data[0].price!.unit_amount).toBe(17900); // $179 per location
     expect(s.line_items!.data[0].amount_total).toBe(0); // nothing due today: the trial stays free
     expect(s.client_reference_id).toBe(org);
+    expect(s.managed_payments?.enabled).toBe(true); // Stripe handles sales tax
   });
 
   it('a paid subscription (test card) shows as active via the webhook', async () => {

@@ -90,6 +90,8 @@ export async function checkoutUrl(stripe: Stripe, org: { id: string; name: strin
     line_items: [{ price: await planPriceId(stripe), quantity: Math.max(1, count ?? 1) }],
     subscription_data: { metadata: { org_id: org.id }, ...(keepTrial ? { trial_end: trialEnd } : {}) },
     allow_promotion_codes: true,
+    // Founder's decision (2026-12-01): Stripe is the seller of record and handles sales tax (Managed Payments).
+    managed_payments: { enabled: true },
     success_url: `${publicEnv.appUrl}/billing?checkout=done&session_id={CHECKOUT_SESSION_ID}`,
     cancel_url: `${publicEnv.appUrl}/billing?checkout=cancelled`,
   });

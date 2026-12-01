@@ -78,7 +78,7 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
           </div>
         )}
       </section>
-      <p className="fine">Adding or closing a location changes the monthly total from the next bill (Stripe prorates the difference). Prices exclude any sales tax that may apply.</p>
+      <p className="fine">Adding or closing a location changes the monthly total from the next bill (Stripe prorates the difference). Sales tax, where it applies, is calculated and added by Stripe at checkout.</p>
     </div>
   );
 }
