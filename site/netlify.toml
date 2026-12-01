@@ -1,0 +1,45 @@
+[build]
+  publish = "public"
+
+# Retired URLs from the previous site structure.
+[[redirects]]
+  from = "/features"
+  to = "/product"
+  status = 301
+[[redirects]]
+  from = "/features.html"
+  to = "/product"
+  status = 301
+[[redirects]]
+  from = "/how-it-works"
+  to = "/#how-it-works"
+  status = 301
+[[redirects]]
+  from = "/how-it-works.html"
+  to = "/#how-it-works"
+  status = 301
+[[redirects]]
+  from = "/early-access"
+  to = "/signup"
+  status = 301
+[[redirects]]
+  from = "/early-access.html"
+  to = "/signup"
+  status = 301
+[[redirects]]
+  from = "/get-started"
+  to = "/signup"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+    X-Frame-Options = "SAMEORIGIN"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

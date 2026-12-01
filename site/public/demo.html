@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("fx")</script>
+<title>Restaurant Invoice Scanning: Try It Free | MiseView</title>
+<meta name="description" content="Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.">
+<link rel="canonical" href="https://misenwell.com/demo">
+<meta name="theme-color" content="#081426">
+<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MiseView">
+<meta property="og:title" content="Restaurant Invoice Scanning: Try It Free | MiseView">
+<meta property="og:description" content="Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.">
+<meta property="og:url" content="https://misenwell.com/demo">
+<meta property="og:image" content="https://miseview.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MiseView. Know your costs. Keep your profits.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Restaurant Invoice Scanning: Try It Free | MiseView">
+<meta name="twitter:description" content="Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.">
+<meta name="twitter:image" content="https://miseview.com/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MiseView","url":"https://misenwell.com/","logo":"https://miseview.com/apple-touch-icon.png","description":"Restaurant financial intelligence software for invoice processing, recipe costing, ingredient price tracking and menu profitability."}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-theme="light">
+  <div class="container nav">
+    <a class="brand" href="/" aria-label="MiseView home"><img class="brand-logo" src="/logo-wordmark.png" width="1079" height="169" alt=""></a>
+    <nav class="nav-links" aria-label="Primary"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#savings">Savings</a><a href="/pricing">Pricing</a><a href="/about">About</a></nav>
+    <div class="nav-actions">
+      <a class="nav-login" href="/login">Log In</a>
+      <a class="btn btn-sm" href="/signup" data-track="cta_click" data-track-location="header">Get Started</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" id="mobile-nav">
+  <nav aria-label="Mobile"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#savings">Savings</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/demo">Live invoice scanner</a><a href="/login">Log In</a></nav>
+  <div class="mobile-actions">
+    <a class="btn" href="/signup" data-track="cta_click" data-track-location="mobile-nav">Get Started</a>
+    <a class="btn btn-ghost" href="/#calculator">Calculate Your Savings</a>
+  </div>
+</div>
+<main id="main">
+<section class="page-hero ">
+  <div class="container">
+    <p class="eyebrow"><span class="accent">Live</span> · Try it with a real invoice</p>
+    <h1>Photograph an invoice. Get your real prices.</h1>
+    <p class="lede">Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.</p>
+    <div class="actions"><a class="btn" href="#scan">Scan an invoice</a><a class="link" href="#sample">Or explore the sample demo <span class="arr">→</span></a></div>
+  </div>
+</section>
+<section class="section-tight" id="scan" aria-labelledby="scan-h">
+  <div class="container">
+    <h2 class="sr-only" id="scan-h">Live invoice scanner</h2>
+    <div class="scanner">
+      <div class="scan-in">
+        <p class="eyebrow no-rule" style="margin:0">01 · Upload</p>
+        <label class="drop" id="drop"><input type="file" id="inv-file" accept="image/jpeg,image/png,image/webp,image/gif,application/pdf" aria-describedby="drop-hint"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 15h7l3-5h12l3 5h7v23H8z"/><circle cx="24" cy="26" r="7"/></svg><b>Take a photo or choose a file</b><span id="drop-hint">JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</span></label>
+        <div class="preview" id="inv-preview" hidden><img id="inv-img" alt="Selected invoice preview"><div class="pdf" id="inv-pdf" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg><span id="inv-pdfname"></span></div><span class="sweep" aria-hidden="true"></span><button type="button" class="clear" id="inv-clear" aria-label="Remove file">×</button></div>
+        <button type="button" id="inv-go" class="btn go" disabled>Scan invoice</button>
+        <p class="note">Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.</p>
+      </div>
+      <div class="scan-out" aria-live="polite">
+        <div class="empty" id="inv-empty"><p class="eyebrow no-rule" style="margin:0 0 12px">02 · Results</p><h3>Every line, priced per unit.</h3><p>Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.</p><div class="ghost-rows" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+        <div class="working" id="inv-working" hidden><div class="card-head"><b id="inv-stage">Reading the invoice…</b><span class="chip">Scanning</span></div><div class="skel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="note">This usually takes 10 to 40 seconds.</p></div>
+        <div class="err" id="inv-err" hidden role="alert"></div>
+        <div class="result" id="inv-result" hidden><div class="card-head"><div><b id="r-supplier"></b><small id="r-meta"></small></div><span class="chip ok" id="r-chip">Extracted</span></div><div class="checks-row" id="r-checks"></div><div class="scroll"><table class="itable"><thead><tr><th scope="col">Ingredient</th><th scope="col">Pack</th><th scope="col">Qty</th><th scope="col">Line total</th><th scope="col">Your price</th></tr></thead><tbody id="r-rows"></tbody></table></div><div class="r-foot"><div id="r-totals"></div><div class="r-actions"><button type="button" class="btn btn-ghost btn-sm" id="r-csv">Download CSV</button><button type="button" class="btn btn-sm" id="r-again">Scan another</button></div></div><p class="note">Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.</p></div>
+      </div>
+    </div>
+    <div class="pricebook" id="pricebook" hidden><div class="card-head"><div><b>Your price list</b><small>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</small></div><span class="chip" id="pb-count"></span></div><div class="scroll"><table class="itable"><thead><tr><th scope="col">Ingredient</th><th scope="col">Supplier</th><th scope="col">Latest price</th><th scope="col">Previous</th><th scope="col">Change</th></tr></thead><tbody id="pb-rows"></tbody></table></div><p class="note">Kept in this browser tab only. Saving price history to your account is coming with early access.</p></div>
+  </div>
+</section>
+<section class="section bg-mist" id="sample" aria-labelledby="sample-h">
+  <div class="container">
+    <div class="section-head split-head"><p class="eyebrow">Sample demonstration</p><h2 class="h2" id="sample-h">See where it’s heading.</h2><p class="lede">Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.</p></div>
+    <div class="demo-shell" data-demo data-track-location="demo">
+  <div class="demo-bar">
+    <ol class="demo-steps" aria-label="Demonstration steps">
+      <li class="on" data-step="1"><b>1</b><span>Sample invoice</span></li>
+      <li data-step="2"><b>2</b><span>Extracted data</span></li>
+      <li data-step="3"><b>3</b><span>Recipe cost</span></li>
+      <li data-step="4"><b>4</b><span>Menu impact</span></li>
+    </ol>
+    <span class="status status-sample">Sample data · no AI processing</span>
+  </div>
+  <div class="demo-grid">
+    <div class="demo-left">
+      <div class="paper" id="demo-paper" role="img" aria-label="Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60">
+  <span class="scanline" aria-hidden="true"></span>
+  <div class="p-top"><div class="p-sup "><span class="hl" style="--hd:.3s">Harbor Foodservice</span><small>Broadline distribution · Route 14</small></div><div class="p-meta"><b>INVOICE</b><span class="hl" style="--hd:.45s">#10482</span><br><span class="hl" style="--hd:.6s">Nov 24, 2026</span></div></div>
+  <table aria-hidden="true">
+    <thead><tr><th>Item</th><th>Pack</th><th class="r">Qty</th><th class="r">Ext.</th></tr></thead>
+    <tbody><tr class="line-hl" data-line="0"><td><span class="hl" style="--hd:0.80s">CHKN BRST BNLS SKLS</span></td><td>4/10 LB</td><td class="r">1</td><td class="r">94.00</td></tr><tr class="line-hl" data-line="1"><td><span class="hl" style="--hd:0.95s">BUN BRIOCHE 4IN</span></td><td>4/12 CT</td><td class="r">1</td><td class="r">28.80</td></tr><tr class="line-hl" data-line="2"><td><span class="hl" style="--hd:1.10s">MAYO HVY DTY</span></td><td>4/1 GAL</td><td class="r">1</td><td class="r">49.20</td></tr><tr class="line-hl" data-line="3"><td><span class="hl" style="--hd:1.25s">FLOUR AP BLEACHED</span></td><td>50 LB</td><td class="r">1</td><td class="r">21.50</td></tr><tr class="line-hl" data-line="4"><td><span class="hl" style="--hd:1.40s">OIL CANOLA FRY</span></td><td>35 LB</td><td class="r">1</td><td class="r">38.15</td></tr>
+    <tr><td>FUEL SURCHARGE</td><td></td><td></td><td class="r">4.95</td></tr></tbody>
+  </table>
+  <div class="p-tot"><span>Subtotal 231.65</span><b><span class="hl" style="--hd:1.6s">Total $236.60</span></b></div>
+</div>
+      <div class="actions" style="justify-content:center">
+        <button type="button" class="btn" data-demo-run>Run sample extraction</button>
+        <button type="button" class="btn btn-ghost" data-demo-reset hidden>Reset</button>
+      </div>
+      <p class="fine" style="text-align:center;max-width:42ch">This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.</p>
+    </div>
+    <div class="demo-right" aria-live="polite">
+      <div class="demo-empty" data-demo-empty><b>Start with the sample invoice.</b>Run the extraction to see each printed line become structured, priced ingredient data.</div>
+      <div data-demo-extract hidden>
+        <div class="d-block-head"><h3>Extracted from invoice #10482</h3><span class="tag down">Math checked</span></div>
+        <div class="scroll"><table class="d-table">
+          <thead><tr><th>Ingredient</th><th>Pack</th><th class="r">Line total</th><th class="r">Your price</th><th class="r">vs #10391</th></tr></thead>
+          <tbody data-demo-rows></tbody>
+        </table></div>
+        <div class="actions" style="margin-top:16px"><button type="button" class="btn" data-demo-apply>Update recipe costs</button><span class="fine">3 price changes affect 4 menu items.</span></div>
+      </div>
+      <div data-demo-recipe hidden>
+        <div class="d-block-head"><h3>Chicken sandwich · per portion</h3><span class="tag blue">Recipe re-costed</span></div>
+        <div class="scroll"><table class="d-table">
+          <thead><tr><th>Ingredient</th><th>Qty</th><th class="r">Before</th><th class="r">Now</th></tr></thead>
+          <tbody data-demo-recipe-rows></tbody>
+        </table></div>
+        <div class="d-summary" style="margin-top:16px">
+          <div><small>Ingredient cost</small><b data-demo-cost>$3.21</b></div>
+          <div><small>Gross profit</small><b data-demo-gp>$10.04</b></div>
+          <div><small>Ingredient margin</small><b data-demo-margin>75.8%</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="menu-lab" data-demo-menu>
+    <div>
+      <p class="eyebrow">Menu profitability</p>
+      <h3>What if chicken keeps climbing?</h3>
+      <p class="muted" style="font-size:15px">Move the price to see how a single ingredient changes the margin on every dish that uses it.</p>
+      <div class="field">
+        <label for="demo-chk">Chicken breast price<small>Per lb · last invoice $2.12</small></label>
+        <span class="num-input"><span>$</span><input id="demo-chk-n" type="number" inputmode="decimal" min="1" max="6" step="0.01" value="2.35" aria-label="Chicken breast price per pound"><span>/lb</span></span>
+        <input class="range" id="demo-chk" type="range" min="1.80" max="3.40" step="0.01" value="2.35" aria-label="Chicken breast price slider">
+      </div>
+      <div class="ml-impact"><span>Monthly gross profit change vs. $2.12/lb</span><strong data-demo-impact>−$276</strong><span class="fine">Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</span></div>
+    </div>
+    <div class="scroll">
+      <table class="d-table">
+        <caption class="sr-only">Sample menu profitability</caption>
+        <thead><tr><th>Menu item</th><th class="r">Price</th><th class="r">Cost</th><th class="r">Food cost</th><th class="r">Margin</th><th class="r">Status</th></tr></thead>
+        <tbody data-demo-menu-rows></tbody>
+      </table>
+      <p class="fine" style="margin-top:12px">Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.</p>
+    </div>
+  </div>
+  <div class="demo-foot">
+    <span class="fine">Have a real invoice? The live scanner reads your own file.</span>
+    <a class="link" href="/demo#scan" data-track="cta_click" data-track-location="demo-demo">Scan your own invoice <span class="arr">→</span></a>
+  </div>
+</div>
+  </div>
+</section>
+<section class="section" aria-labelledby="margin-h">
+  <div class="container">
+    <div class="two-col">
+      <div><p class="eyebrow">Menu margin calculator <span class="status status-live" style="margin-left:8px">Available now</span></p><h2 class="h2" id="margin-h">Price with confidence.</h2><p class="lede" style="margin-top:18px">Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.</p></div>
+      <div class="form-card" data-margin>
+        <div class="form-grid">
+          <label class="f" for="m-cost"><span>Ingredient cost per plate ($)</span><input id="m-cost" type="number" inputmode="decimal" min="0" step="0.01" value="3.21"></label>
+          <label class="f" for="m-price"><span>Menu price ($)</span><input id="m-price" type="number" inputmode="decimal" min="0.01" step="0.01" value="13.25"></label>
+          <label class="f full" for="m-target"><span>Target food cost (%)</span><input id="m-target" type="number" inputmode="decimal" min="1" max="100" step="0.5" value="28"></label>
+        </div>
+        <dl class="kv" style="margin-top:24px" aria-live="polite">
+          <div><dt>Food cost</dt><dd id="m-fc">24.2%</dd></div>
+          <div><dt>Gross profit before other expenses</dt><dd id="m-gp">$10.04</dd></div>
+          <div><dt>Ingredient-level gross margin</dt><dd id="m-gm">75.8%</dd></div>
+          <div><dt>Price that hits your target</dt><dd id="m-rec">$11.46</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section final on-dark" aria-label="Get started">
+  <div class="container">
+    <h2 style="font-size:clamp(2.2rem,5vw,4rem)">Ready for the full picture?</h2>
+    <p class="lede">Get early access to recipe costing, price history and menu profitability as they launch.</p>
+    <div class="actions stack-sm"><a class="btn" href="/signup" data-track="cta_click" data-track-location="band">Get Started with MiseView <span class="arr">→</span></a><a class="btn btn-ghost" href="/#calculator">Calculate Your Savings</a></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="brand" href="/" aria-label="MiseView home"><img class="brand-logo" src="/logo-wordmark.png" width="1079" height="169" alt=""></a>
+        <p>Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.</p>
+        <form class="updates" name="waitlist" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" data-ajax novalidate data-event="newsletter_signup" data-success="You’re on the list. We’ll email you product updates and launch news.">
+          <input type="hidden" name="form-name" value="waitlist"><input type="hidden" name="subject" value="MiseView · New product updates signup (%{submissionId})"><p class="hp" aria-hidden="true"><label>Leave this empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="gclid"><input type="hidden" name="landing_page"><input type="hidden" name="page">
+          <div class="f">
+            <label for="updates-email">Product updates and launch news</label>
+            <div class="updates-row"><input id="updates-email" name="email" type="email" required autocomplete="email" placeholder="you@restaurant.com" data-required="Enter your email address."><button class="btn btn-sm" type="submit">Subscribe</button></div>
+            <span class="err-msg" aria-live="polite"></span>
+          </div>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="foot-col">
+        <h2>Product</h2>
+        <ul>
+          <li><a href="/product">Platform</a></li>
+          <li><a href="/#how-it-works">How It Works</a></li>
+          <li><a href="/demo">Live invoice scanner</a></li>
+          <li><a href="/#savings">Savings calculator</a></li>
+          <li><a href="/pricing">Pricing</a></li>
+          <li><a href="/restaurants">Who it’s for</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/contact?topic=support">Support</a></li>
+          <li><a href="/enquiry">Partners &amp; groups</a></li>
+          <li><a href="/faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h2>Trust</h2>
+        <ul>
+          <li><a href="/security">Security</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 MiseView. All rights reserved.</span>
+      <nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a></nav>
+    </div>
+  </div>
+</footer>
+<script src="/site.js" defer></script>
+<script src="/scanner.js" defer></script>
+<script src="/demo.js" defer></script>
+</body>
+</html>
