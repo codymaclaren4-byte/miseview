@@ -244,6 +244,20 @@ commit f4ed743; part 2:
   auto-added + flagged menu items, marked item never added, deleted item stays deleted). Browser: Toast instructions +
   form, non-Toast URL rejected, "Needs details" banner/badge. **Not tested against a real Toast account.**
 
+## 2026-12-01 (night, cont.) — look & feel
+- App restyled to match miseview.com (navy sidebar with icons, navy page-header panels, white cards on mist, sign-in
+  pages on the site's navy hero). Pop-ups opened from header buttons stay light and on top.
+- Clicks feel instant: removed the fade-in (it delayed content ~0.7 s); `(app)/loading.tsx` shows a skeleton at once
+  (production: ~8 ms to respond). Full page time is now dominated by database distance (~120 ms per round trip from
+  the founder's PC to staging; expected ~10 ms when hosted in the database's region).
+- **Spending & food cost** page (migration 0021 `sales_by_month`): headline numbers for the chosen month with change vs
+  the month before; interactive line chart (food sales blue, food cost amber dashed, left after food cost green; legend
+  toggles; hover readout; click a month); "Every month" table with food cost % pills and a meter against the target,
+  12-month totals. Months without invoices/sales are gaps and "no sales", never $0. Chefs see purchasing only.
+  Food cost = food purchases (same rule as the weekly P&L), not adjusted for inventory. Hand-checked on synthetic months.
+- Overview "Needs attention" lists menu items that need details. Team list in a card. Sidebar fits short windows.
+- Tests: unit 187, DB 80/80 both modes, staging 29/29, build + lint pass.
+
 ## Next (in order) — to launch ~Dec 15
 - [ ] **Toast with one real restaurant**: confirm the price reading MiseView picks, page numbering (we start at 1), and
   that the location GUID check works; compare one day with Toast's own sales summary.
@@ -292,7 +306,7 @@ commit f4ed743; part 2:
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0020` |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0021` |
 | Anthropic | Working | Key in `app/.env.local`; Opus 5.5; invoice ≈ 3 ¢/page, recipe ≈ 3.5 ¢/page, advisor ≈ 2–6 ¢/question |
 | Netlify | Existing site only | App not deployed |
 | Postmark | Not set up | Needed for invites + customer sign-ups |
@@ -302,7 +316,7 @@ commit f4ed743; part 2:
 | Suite | Command | Result |
 |---|---|---|
 | Unit: engine (decimal, units, invoice checks, costing, quantities, CSV, POS sync), image prep, token sealing | `cd app; npm test` | 187/187 pass |
-| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 79/79 pass (both) |
+| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 80/80 pass (both) |
 | Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 29/29 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
 | Live AI (synthetic invoice exact transcription; prompt injection ignored) | `RUN_LIVE_AI=1 …live-extraction` | 2/2 pass |
 | Public scanner (offline) | `cd site; npm test` | 13/13 pass |

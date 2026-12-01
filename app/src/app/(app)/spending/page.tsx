@@ -4,10 +4,11 @@ import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
 import { Decimal, parseAmount } from '@/core/decimal';
-import { formatMoney } from '@/core/format';
-import { categoryLabel } from '@/core/categories';
+import { formatMoney, formatPct } from '@/core/format';
+import { categoryLabel, countsInFoodCost } from '@/core/categories';
+import { TrendChart, type TrendPoint } from './TrendChart';
 
-export const metadata: Metadata = { title: 'Spending history' };
+export const metadata: Metadata = { title: 'Spending & food cost' };
 
 type Row = { month: string; group_kind: string; group_key: string; group_label: string; amount: string; invoice_count: number };
 
@@ -38,22 +39,53 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
   const to = `${months[11]}-${String(lastDay).padStart(2, '0')}`;
 
   const supabase = await createClient();
-  const [{ data: raw, error }, { data: exclusions }] = await Promise.all([
+  // Sales are visible to owners and managers only (chefs see purchasing).
+  const salesVisible = ws.org.role === 'owner' || ws.org.role === 'manager';
+  const [{ data: raw, error }, { data: exclusions }, { data: salesRaw }, { data: org }] = await Promise.all([
     supabase.rpc('spending_by_month', { p_org: ws.org.id, p_from: from, p_to: to }),
     supabase.rpc('spending_exclusions', { p_org: ws.org.id }),
+    salesVisible ? supabase.rpc('sales_by_month', { p_org: ws.org.id, p_from: from, p_to: to }) : Promise.resolve({ data: [] as { month: string; food_sales: string; alcohol_sales: string; not_sales: string; line_count: number }[] }),
+    supabase.from('organizations').select('target_food_cost_pct').eq('id', ws.org.id).single(),
   ]);
   if (error) throw new Error('Could not load spending.');
   const rows = (raw ?? []) as Row[];
   const ym = (r: Row) => r.month.slice(0, 7);
 
+  const target = parseAmount(org?.target_food_cost_pct) ?? new Decimal(30);
+  const zero = new Decimal(0);
+  // Per month: everything paid to suppliers; food cost = food purchases only (same rule as the weekly P&L);
+  // food sales (null when no sales were imported that month: never shown as $0).
   const totals = months.map((m) => {
     const t = rows.find((r) => ym(r) === m && r.group_kind === 'total');
-    return { month: m, amount: t ? parseAmount(t.amount)! : new Decimal(0), count: t?.invoice_count ?? 0 };
+    const foodCost = rows.filter((r) => ym(r) === m && r.group_kind === 'category' && countsInFoodCost(r.group_key)).reduce((a, r) => a.plus(parseAmount(r.amount) ?? 0), zero);
+    const sale = (salesRaw ?? []).find((x) => x.month.slice(0, 7) === m);
+    const sales = sale ? parseAmount(sale.food_sales) ?? zero : null;
+    const other = sale ? (parseAmount(sale.alcohol_sales) ?? zero) : null;
+    const left = sales ? sales.minus(foodCost) : null;
+    const pct = sales && sales.greaterThan(0) ? foodCost.dividedBy(sales).times(100) : null;
+    return { month: m, amount: t ? parseAmount(t.amount)! : zero, count: t?.invoice_count ?? 0, foodCost, sales, other, left, pct };
   });
-  const maxTotal = Decimal.max(new Decimal(0), ...totals.map((t) => t.amount));
-  const withData = totals.filter((t) => t.count > 0);
+  const hasSales = totals.some((t) => t.sales !== null);
+  const pctClass = (p: Decimal | null) => (!p ? '' : p.lessThanOrEqualTo(target) ? 'pct-good' : p.lessThanOrEqualTo(target.plus(5)) ? 'pct-warn' : 'pct-bad');
+  const points: TrendPoint[] = totals.map((t) => ({
+    month: t.month, label: monthLabel(t.month), short: monthLabel(t.month, 'short'),
+    sales: t.sales ? Number(t.sales.toFixed(2)) : null, cost: t.count ? Number(t.foodCost.toFixed(2)) : null /* no invoices ≠ $0 spent */, left: t.left ? Number(t.left.toFixed(2)) : null,
+    salesText: t.sales ? formatMoney(t.sales) : 'no sales imported', costText: t.count ? formatMoney(t.foodCost) : 'no invoices', leftText: t.left ? formatMoney(t.left) : '—',
+    pctText: t.pct ? formatPct(t.pct.toFixed(1)) : '—', invoices: t.count,
+  }));
+  const sum = (k: 'foodCost' | 'amount') => totals.reduce((a, t) => a.plus(t[k]), zero);
+  const salesSum = totals.reduce((a, t) => (t.sales ? a.plus(t.sales) : a), zero);
+  const costWithSales = totals.reduce((a, t) => (t.sales ? a.plus(t.foodCost) : a), zero);
+  const yearPct = salesSum.greaterThan(0) ? costWithSales.dividedBy(salesSum).times(100) : null;
+  const withData = totals.filter((t) => t.count > 0 || t.sales !== null);
   const selected = /^\d{4}-\d{2}$/.test(sp.month ?? '') && months.includes(sp.month!) ? sp.month! : withData.at(-1)?.month ?? months[11];
   const sel = totals.find((t) => t.month === selected)!;
+  const prev = totals[totals.findIndex((t) => t.month === selected) - 1];
+  const change = (now: Decimal | null, before: Decimal | null | undefined) => {
+    if (!now || !before || before.isZero()) return null;
+    const c = now.minus(before).dividedBy(before.abs()).times(100);
+    return `${c.isNegative() ? '▼' : '▲'} ${c.abs().toFixed(1)}% vs ${monthLabel(prev!.month, 'short')}`;
+  };
   const breakdown = (kind: 'category' | 'supplier') => rows
     .filter((r) => ym(r) === selected && r.group_kind === kind)
     .map((r) => ({ key: r.group_key, label: kind === 'category' ? categoryLabel(r.group_label) : r.group_label, amount: parseAmount(r.amount)!, count: r.invoice_count }))
@@ -73,8 +105,8 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
       <header className="page-head row">
         <div>
           <p className="eyebrow">Purchasing</p>
-          <h1 className="h3">Spending history</h1>
-          <p className="muted small">What you paid suppliers, by invoice date, from approved invoices. Last 12 months: <strong className="tnum">{formatMoney(yearTotal)}</strong></p>
+          <h1 className="h3">Spending &amp; food cost</h1>
+          <p className="muted small">What you paid suppliers (approved invoices, by invoice date){salesVisible ? ', next to your food sales' : ''}. Last 12 months: <strong className="tnum">{formatMoney(yearTotal)}</strong> paid to suppliers.</p>
         </div>
         <Link className="btn btn-ghost" href="/invoices">Invoices</Link>
       </header>
@@ -96,33 +128,69 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
         </section>
       ) : (
         <>
-          <section aria-labelledby="monthly-h" className="chart-card">
-            <h2 id="monthly-h" className="h4">Spending by month</h2>
-            <div className="colchart" role="list">
-              {totals.map((t) => (
-                <Link key={t.month} role="listitem" href={`/spending?month=${t.month}`} scroll={false}
-                  className={`col${t.month === selected ? ' selected' : ''}${t.count === 0 ? ' empty' : ''}`}
-                  aria-label={`${monthLabel(t.month)}: ${formatMoney(t.amount)} from ${t.count} invoice${t.count === 1 ? '' : 's'}`}>
-                  <span className="tip" aria-hidden="true">{monthLabel(t.month)}<br /><strong>{formatMoney(t.amount)}</strong><br />{t.count} invoice{t.count === 1 ? '' : 's'}</span>
-                  <span className="bar-area"><span className="bar" style={{ height: `${share(t.amount, maxTotal)}%` }} /></span>
-                  <span className="col-label">{monthLabel(t.month, 'short')}</span>
-                </Link>
-              ))}
+          <dl className="kpis hero-kpis">
+            <div><dt>Food sales · {monthLabel(selected, 'short')}</dt><dd>{sel.sales ? formatMoney(sel.sales) : '—'}<small>{sel.sales ? change(sel.sales, prev?.sales) ?? 'from your POS sales' : salesVisible ? 'no sales imported' : 'owners and managers see sales'}</small></dd></div>
+            <div><dt>Food cost</dt><dd>{formatMoney(sel.foodCost)}<small>{change(sel.foodCost, prev?.foodCost) ?? 'food purchases'}</small></dd></div>
+            <div><dt>Food cost %</dt><dd className={pctClass(sel.pct)}>{sel.pct ? formatPct(sel.pct.toFixed(1)) : '—'}<small>target {formatPct(target.toFixed(1))}</small></dd></div>
+            <div><dt>Left after food cost</dt><dd className={!sel.left ? '' : sel.left.isNegative() ? 'neg' : 'pos'}>{sel.left ? formatMoney(sel.left) : '—'}<small>{sel.left ? change(sel.left, prev?.left) ?? 'food sales − food cost' : 'needs sales'}</small></dd></div>
+          </dl>
+
+          <section aria-labelledby="trend-h" className="chart-card trend-card">
+            <div className="panel-head">
+              <h2 id="trend-h" className="h4">Sales and food cost, month by month</h2>
+              <span className="muted small">Hover for numbers · click a month for its breakdown</span>
             </div>
-            <details className="table-toggle">
-              <summary>Show as table</summary>
-              <table className="table compact">
-                <thead><tr><th scope="col">Month</th><th scope="col" className="num">Invoices</th><th scope="col" className="num">Spent</th></tr></thead>
+            <TrendChart points={points} selected={selected} salesVisible={salesVisible && hasSales} />
+            {salesVisible && !hasSales && <p className="muted small">Import sales on the <Link className="inline-link" href="/sales">Sales page</Link> (or connect your POS) to add food sales and what’s left after food cost.</p>}
+          </section>
+
+          <section aria-labelledby="table-h">
+            <div className="section-row"><h2 id="table-h" className="h4">Every month</h2><span className="muted small">Food cost = food purchases from approved invoices (not adjusted for inventory counts; the weekly P&amp;L does that).</span></div>
+            <div className="table-wrap">
+              <table className="table data-table">
+                <thead><tr>
+                  <th scope="col">Month</th>
+                  {salesVisible && <th scope="col" className="num">Food sales</th>}
+                  <th scope="col" className="num">Food cost</th>
+                  {salesVisible && <th scope="col">Food cost %</th>}
+                  {salesVisible && <th scope="col" className="num">Left after food cost</th>}
+                  {salesVisible && <th scope="col" className="num">Bar sales</th>}
+                  <th scope="col" className="num">Paid to suppliers</th>
+                  <th scope="col" className="num">Invoices</th>
+                </tr></thead>
                 <tbody>{totals.slice().reverse().map((t) => (
-                  <tr key={t.month}><td>{monthLabel(t.month)}</td><td className="num tnum">{t.count}</td><td className="num tnum">{formatMoney(t.amount)}</td></tr>
+                  <tr key={t.month} className={`clickable${t.month === selected ? ' is-selected' : ''}`}>
+                    <td><Link className="row-link" href={`/spending?month=${t.month}`} scroll={false}>{monthLabel(t.month)}</Link></td>
+                    {salesVisible && <td className="num tnum">{t.sales ? formatMoney(t.sales) : <span className="muted small">no sales</span>}</td>}
+                    <td className="num tnum">{t.count ? formatMoney(t.foodCost) : <span className="muted">—</span>}</td>
+                    {salesVisible && <td>{t.pct ? (
+                      <span className="pct-meter"><span className={`pct-pill ${pctClass(t.pct)}`}>{formatPct(t.pct.toFixed(1))}</span>
+                        <span className="pm-track" aria-hidden="true"><span className={`pm-fill ${pctClass(t.pct)}`} style={{ width: `${Math.min(100, Number(t.pct.toFixed(1)) * 2)}%` }} /><span className="pm-target" style={{ left: `${Math.min(100, Number(target.toFixed(1)) * 2)}%` }} /></span></span>
+                    ) : <span className="muted">—</span>}</td>}
+                    {salesVisible && <td className={`num tnum ${t.left?.isNegative() ? 'neg' : t.left ? 'pos' : ''}`}>{t.left ? formatMoney(t.left) : <span className="muted">—</span>}</td>}
+                    {salesVisible && <td className="num tnum">{t.other && !t.other.isZero() ? formatMoney(t.other) : <span className="muted">—</span>}</td>}
+                    <td className="num tnum">{t.count ? formatMoney(t.amount) : <span className="muted">—</span>}</td>
+                    <td className="num tnum">{t.count || <span className="muted">0</span>}</td>
+                  </tr>
                 ))}</tbody>
+                <tfoot><tr>
+                  <th scope="row">12 months</th>
+                  {salesVisible && <td className="num tnum">{hasSales ? formatMoney(salesSum) : '—'}</td>}
+                  <td className="num tnum">{formatMoney(sum('foodCost'))}</td>
+                  {salesVisible && <td>{yearPct ? <span className={`pct-pill ${pctClass(yearPct)}`}>{formatPct(yearPct.toFixed(1))}</span> : '—'}</td>}
+                  {salesVisible && <td className="num tnum">{hasSales ? formatMoney(salesSum.minus(costWithSales)) : '—'}</td>}
+                  {salesVisible && <td className="num tnum">{formatMoney(totals.reduce((a, t) => (t.other ? a.plus(t.other) : a), zero))}</td>}
+                  <td className="num tnum">{formatMoney(sum('amount'))}</td>
+                  <td className="num tnum">{totals.reduce((a, t) => a + t.count, 0)}</td>
+                </tr></tfoot>
               </table>
-            </details>
+            </div>
+            {salesVisible && hasSales && <p className="fine">Food cost % for the year counts only months with sales imported. “Left after food cost” is before labor, rent and other costs.</p>}
           </section>
 
           <section aria-labelledby="month-h">
             <div className="section-row">
-              <h2 id="month-h" className="h4">{monthLabel(selected)}</h2>
+              <h2 id="month-h" className="h4">Where the money went · {monthLabel(selected)}</h2>
               <span className="tnum"><strong>{formatMoney(sel.amount)}</strong> <span className="muted">· {sel.count} invoice{sel.count === 1 ? '' : 's'}</span></span>
             </div>
             {sel.count === 0 ? <p className="muted">No approved invoices dated in this month.</p> : (
@@ -157,10 +225,6 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
         </>
       )}
 
-      <section className="empty-panel subtle">
-        <h2 className="h4">Turning this into a P&amp;L</h2>
-        <p className="muted">This page is your purchasing (cost of goods) side. Once you import sales from your POS, MiseView will show food and beverage cost as a percentage of sales for each month. Labor and other expenses aren’t tracked yet.</p>
-      </section>
     </div>
   );
 }

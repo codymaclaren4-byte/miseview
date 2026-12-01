@@ -34,6 +34,9 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
   }
 
   const monthAgo = addDays(today(), -30);
+  // Menu items on the menu that can't be costed yet (e.g. added automatically from the POS): no parts or no price.
+  // Started now so it runs alongside the other lookups (never one more wait).
+  const needDetailsQ = supabase.from('menu_items').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('active', true).or('recipe_id.is.null,price.is.null');
   const [{ data: org }, { count: invoiceCount }, { count: reviewCount }, { count: unmatched }, { count: recipeCount }, { count: menuCount },
     { count: salesCount }, costing, { data: changes }, { data: ings }] = await Promise.all([
     supabase.from('organizations').select('week_starts_on, target_food_cost_pct, timezone').eq('id', ws.org.id).single(),
@@ -48,6 +51,7 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
     fetchAllData((a, b) => supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).order('id').range(a, b)),
   ]);
   const target = parseAmount(org?.target_food_cost_pct) ?? new Decimal(30);
+  const { count: needDetails } = await needDetailsQ;
 
   // Last finished week (owners/managers)
   const lastWeek = isManager ? recentWeeks(2, org?.week_starts_on ?? 1, org?.timezone)[1] : null;
@@ -117,8 +121,9 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
           <ul className="plain-list">
             {(reviewCount ?? 0) > 0 && <li><Link className="inline-link" href="/invoices?status=review">{reviewCount} invoice{reviewCount === 1 ? '' : 's'} to review</Link></li>}
             {(unmatched ?? 0) > 0 && <li><Link className="inline-link" href="/ingredients/match">{unmatched} purchased item{unmatched === 1 ? '' : 's'} to match</Link></li>}
+            {(needDetails ?? 0) > 0 && <li><Link className="inline-link" href="/menu">{needDetails} menu item{needDetails === 1 ? ' needs' : 's need'} details</Link> <span className="muted small">(what goes in it or a price)</span></li>}
             {overTarget.map(({ m, c }) => <li key={m.id}><Link className="inline-link" href="/menu">{m.name}</Link> at <span className="pct-bad tnum">{formatPct(c.foodCostPct)}</span> food cost{!c.complete ? ' (incomplete)' : ''}</li>)}
-            {!reviewCount && !unmatched && !overTarget.length && <li className="muted">Nothing right now.</li>}
+            {!reviewCount && !unmatched && !needDetails && !overTarget.length && <li className="muted">Nothing right now.</li>}
           </ul>
         </section>
         <section className="chart-card" aria-labelledby="pi-h">

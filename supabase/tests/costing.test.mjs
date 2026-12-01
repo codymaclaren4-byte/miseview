@@ -226,3 +226,22 @@ test('week start setting: owners/managers only', async () => {
   assert.equal(r.affectedRows, 0);
   await assert.rejects(as(db, owner, (tx) => tx.query('update public.organizations set week_starts_on = 9 where id = $1', [org])), /check constraint/);
 });
+
+test('sales_by_month splits food, bar and not-sales; managers only see their own org', async () => {
+  const { freshDb: f2, createUser: cu, as: as2 } = await import('./harness.mjs');
+  const db2 = await f2();
+  const o = await cu(db2, 'm-owner@example.test');
+  const x = await cu(db2, 'm-out@example.test');
+  const org2 = (await as2(db2, o, (tx) => tx.query("select public.create_organization('Monthly Cafe', 'Main') as id"))).rows[0].id;
+  const loc2 = (await db2.query('select id from public.locations where org_id = $1', [org2])).rows[0].id;
+  const imp = (await db2.query("insert into public.sales_imports (org_id, location_id, file_name, file_sha256, period_start, period_end, row_count, net_sales) values ($1, $2, 'm.csv', $3, '2026-10-01', '2026-11-30', 3, 0) returning id", [org2, loc2, 'c'.repeat(64)])).rows[0].id;
+  const ipa = (await db2.query("insert into public.menu_items (org_id, name, name_key, sales_category) values ($1, 'IPA', 'ipa', 'alcohol') returning id", [org2])).rows[0].id;
+  await db2.query("insert into public.sales_item_settings (org_id, item_key, category) values ($1, 'gift card', 'not_sales')", [org2]);
+  await db2.query(`insert into public.sales_lines (org_id, import_id, location_id, sale_date, item_name, item_key, menu_item_id, quantity, net_sales) values
+    ($1, $2, $3, '2026-10-05', 'Burger', 'burger', null, 10, 120.50), ($1, $2, $3, '2026-10-20', 'IPA', 'ipa', $4, 4, 28),
+    ($1, $2, $3, '2026-11-02', 'Gift Card', 'gift card', null, 1, 50), ($1, $2, $3, '2026-11-03', 'Burger', 'burger', null, 1, 12)`, [org2, imp, loc2, ipa]);
+  const r = (await as2(db2, o, (tx) => tx.query("select * from public.sales_by_month($1, '2026-09-01', '2026-11-30')", [org2]))).rows;
+  assert.deepEqual(r.map((x2) => [x2.month.toISOString().slice(0, 7), Number(x2.food_sales), Number(x2.alcohol_sales), Number(x2.not_sales)]), [['2026-10', 120.5, 28, 0], ['2026-11', 12, 0, 50]]);
+  const other = (await as2(db2, x, (tx) => tx.query("select * from public.sales_by_month($1, '2026-09-01', '2026-11-30')", [org2]))).rows;
+  assert.equal(other.length, 0);
+});

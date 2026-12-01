@@ -595,3 +595,53 @@ p { margin: 0; text-wrap: pretty; }
   .app-side::before { display: none; }
   .page-head { border-radius: var(--r-lg); }
 }
+
+/* ---- Spending & food cost: chart + table in the style of the website's dashboard ---- */
+.pos { color: var(--green); }
+.neg { color: var(--red); }
+.panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 16px; flex-wrap: wrap; }
+.hero-kpis dd small { margin-top: 4px; font-size: 12px; letter-spacing: 0; }
+.hero-kpis dd.pct-good { color: var(--green); } .hero-kpis dd.pct-warn { color: var(--amber); } .hero-kpis dd.pct-bad { color: var(--red); }
+.trend-card { gap: 10px; }
+.trend-legend { display: flex; flex-wrap: wrap; gap: 6px; }
+.legend-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font-size: 13px; font-weight: 500; color: var(--slate-700); transition: background-color .15s, opacity .15s; }
+.legend-btn:hover { background: var(--mist); }
+.legend-btn.off { opacity: .45; }
+.legend-btn.off svg { filter: grayscale(1); }
+.trend-plot { position: relative; }
+.trend-svg { width: 100%; height: auto; overflow: visible; display: block; }
+.trend-svg .grid { stroke: #edf0f4; stroke-width: 1; }
+.trend-svg .zero { stroke: var(--line-strong); stroke-width: 1; }
+.trend-svg .axis { font-family: var(--mono); font-size: 11px; fill: var(--slate-400); }
+.trend-svg .axis.sel { fill: var(--blue); font-weight: 600; }
+.trend-svg .crosshair { stroke: var(--slate-300); stroke-width: 1; stroke-dasharray: 3 3; }
+.trend-svg .end-label { font-size: 12px; font-weight: 600; }
+.trend-svg circle { transition: r .12s; }
+.trend-tip {
+  position: absolute; top: 4px; transform: translateX(-50%); pointer-events: none; z-index: 2;
+  display: grid; gap: 4px; min-width: 210px; padding: 10px 12px; border-radius: 10px;
+  background: var(--navy-900); color: #fff; font-size: 12.5px; box-shadow: 0 12px 28px -10px rgba(5, 13, 25, .6);
+}
+.trend-tip.at-left { transform: translateX(-12px); }
+.trend-tip.at-right { transform: translateX(calc(-100% + 12px)); }
+.trend-tip strong { font-size: 13px; margin-bottom: 2px; }
+.trend-tip span { display: flex; align-items: center; gap: 8px; color: rgba(255, 255, 255, .75); }
+.trend-tip span b { margin-left: auto; color: #fff; font-variant-numeric: tabular-nums; font-weight: 600; }
+.trend-tip i { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.trend-tip .tip-pct { color: rgba(255, 255, 255, .55); font-size: 11.5px; margin-top: 2px; }
+.data-table td, .data-table th { white-space: nowrap; }
+.data-table tbody tr.is-selected td { background: var(--blue-050); }
+.data-table tbody tr.is-selected td:first-child { box-shadow: inset 3px 0 0 var(--blue); }
+.data-table tfoot th, .data-table tfoot td { padding: 12px; border-top: 1px solid var(--line); background: #fafbfc; font-weight: 600; font-family: var(--sans); font-size: 15px; text-transform: none; letter-spacing: 0; color: var(--ink); text-align: right; }
+.data-table tfoot th { text-align: left; padding-left: 16px; }
+.data-table tfoot td:nth-child(4) { text-align: left; }
+.pct-meter { display: inline-flex; align-items: center; gap: 10px; }
+.pct-pill { display: inline-block; min-width: 54px; text-align: center; padding: 2px 8px; border-radius: 999px; font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums; background: var(--line-soft); color: var(--slate-700); }
+.pct-pill.pct-good { background: var(--green-050); color: var(--green); }
+.pct-pill.pct-warn { background: var(--amber-050); color: var(--amber); }
+.pct-pill.pct-bad { background: var(--red-050); color: var(--red); }
+.pm-track { position: relative; width: 90px; height: 6px; border-radius: 3px; background: var(--line-soft); }
+.pm-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--slate-300); }
+.pm-fill.pct-good { background: var(--green-500); } .pm-fill.pct-warn { background: #d7a24a; } .pm-fill.pct-bad { background: #d4604a; }
+.pm-target { position: absolute; top: -3px; bottom: -3px; width: 2px; border-radius: 1px; background: var(--ink); opacity: .5; }
+@media (max-width: 640px) { .pm-track { display: none; } .trend-tip { min-width: 170px; } }

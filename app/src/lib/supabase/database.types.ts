@@ -2170,6 +2170,16 @@ export type Database = {
           sales_category: string
         }[]
       }
+      sales_by_month: {
+        Args: { p_from: string; p_org: string; p_to: string }
+        Returns: {
+          alcohol_sales: string
+          food_sales: string
+          line_count: number
+          month: string
+          not_sales: string
+        }[]
+      }
       save_menu_item: {
         Args: { p_header: Json; p_item: string; p_lines: Json; p_org: string }
         Returns: string

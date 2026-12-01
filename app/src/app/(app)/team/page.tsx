@@ -22,6 +22,7 @@ export default async function TeamPage() {
         <h1 className="h3">Team</h1>
         <p className="muted">People with access to {ws.org.name}. Inviting teammates is coming in the next update.</p>
       </header>
+      <div className="table-wrap">
       <table className="table">
         <thead><tr><th scope="col">Name</th><th scope="col">Role</th><th scope="col">Joined</th></tr></thead>
         <tbody>
@@ -34,6 +35,7 @@ export default async function TeamPage() {
           ))}
         </tbody>
       </table>
+      </div>
     </div>
   );
 }
