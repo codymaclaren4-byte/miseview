@@ -62,5 +62,6 @@ Founder has limited coding experience: explain external setup step by step, neve
 - TypeScript strict mode. Validate all input with zod at server boundaries.
 - UI matches miseview.com (founder request, 2026-12-01): navy sidebar and page-header panels with ledger rules, electric
   blue, big tight type, white cards on mist (the "Visual refresh" layer at the end of `globals.css`). Motion is limited to
-  a short entrance (`backwards` fill, never leaving a transform: it would trap pop-ups) and respects reduced motion.
+  hover lifts and press feedback: nothing may delay content (founder: clicks must feel instant). `(app)/loading.tsx`
+  shows a skeleton the moment a tab is clicked; never make a page wait on background work (use `after()`).
 - Errors shown to users are plain-language; details go to server logs (no secrets or customer financial data in logs).
