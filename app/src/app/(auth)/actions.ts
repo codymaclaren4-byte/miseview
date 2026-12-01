@@ -35,7 +35,7 @@ export async function signUp(_: FormState, fd: FormData): Promise<FormState> {
   const { error } = await supabase.auth.signUp({
     email: parsed.data.email,
     password: parsed.data.password,
-    options: { data: { full_name: parsed.data.fullName }, emailRedirectTo: callback('/onboarding') },
+    options: { data: { full_name: parsed.data.fullName }, emailRedirectTo: callback(safeNext(field(fd, 'next')) === '/' ? '/onboarding' : safeNext(field(fd, 'next'))) },
   });
   if (error) {
     console.error('signup failed', error.status, error.code);

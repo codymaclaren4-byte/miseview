@@ -655,3 +655,5 @@ p { margin: 0; text-wrap: pretty; }
 .plan-choice:first-child { border-color: var(--blue-100); box-shadow: inset 0 2px 0 var(--blue); }
 .plan-price { font-size: 1.6rem; font-weight: 600; letter-spacing: -.03em; margin: 0; }
 .plan-price small { font-size: 13px; font-weight: 400; color: var(--slate-500); letter-spacing: 0; }
+.inline-edit input.w-link { width: 34em; max-width: 100%; font-size: 12.5px; }
+#inv-email { min-width: 16em; flex: 1 1 16em; }

@@ -4,10 +4,11 @@ import { useActionState } from 'react';
 import { signUp } from '../actions';
 import { Field, FormError } from '@/components/Field';
 
-export function SignupForm() {
+export function SignupForm({ next }: { next: string }) {
   const [state, action, pending] = useActionState(signUp, undefined);
   return (
     <form action={action} className="auth-form" noValidate>
+      <input type="hidden" name="next" value={next} />
       <Field label="Your name" name="fullName" autoComplete="name" required maxLength={120}
         defaultValue={state?.values?.fullName} errors={state?.fieldErrors?.fullName} />
       <Field label="Work email" name="email" type="email" autoComplete="email" required

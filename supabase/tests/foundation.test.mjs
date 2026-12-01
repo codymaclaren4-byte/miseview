@@ -247,3 +247,12 @@ test('non-owners cannot delete the organization', async () => {
   const d = await as(db, bob, (tx) => tx.query('delete from public.organizations where id = $1', [orgA]));
   assert.equal(d.affectedRows, 0);
 });
+
+test('an invitation link shows what it is for; a wrong token shows nothing', async () => {
+  const token = 'preview-token-synthetic';
+  await as(db, alice, (tx) => tx.query("insert into public.invitations (org_id, email, role, token_hash, invited_by) values ($1, 'newchef@example.test', 'chef', $2, $3)", [orgA, sha256(token), alice]));
+  const r = (await db.query('select * from public.invitation_preview($1)', [token])).rows;
+  assert.equal(r.length, 1);
+  assert.deepEqual([r[0].role, r[0].email, r[0].state], ['chef', 'newchef@example.test', 'valid']);
+  assert.equal((await db.query('select * from public.invitation_preview($1)', ['wrong'])).rows.length, 0);
+});

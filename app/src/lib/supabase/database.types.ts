@@ -2136,6 +2136,15 @@ export type Database = {
           supplier_name: string
         }[]
       }
+      invitation_preview: {
+        Args: { p_token: string }
+        Returns: {
+          email: string
+          org_name: string
+          role: Database["public"]["Enums"]["member_role"]
+          state: string
+        }[]
+      }
       invoice_object_access: {
         Args: { p_for_upload: boolean; p_name: string }
         Returns: boolean
