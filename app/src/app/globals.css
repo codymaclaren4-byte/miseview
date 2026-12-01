@@ -436,7 +436,7 @@ p { margin: 0; text-wrap: pretty; }
 .app-shell { background: var(--mist); }
 .app-side {
   color: #fff; border-right: 0; isolation: isolate; overflow-y: auto; gap: 16px;
-  scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .14) transparent;
+  scrollbar-width: none; /* still scrolls with the wheel or a swipe; no grey bar */
   background:
     radial-gradient(120% 40% at 0% 0%, rgba(31, 91, 255, .22), transparent 60%),
     linear-gradient(180deg, var(--navy-950), var(--navy-900) 70%, var(--navy-850));
@@ -473,6 +473,23 @@ p { margin: 0; text-wrap: pretty; }
 .app-side .link-btn { color: rgba(255, 255, 255, .55); }
 .app-side .link-btn:hover { color: #fff; }
 .app-side :focus-visible { outline-color: var(--blue-on-dark); }
+.app-side::-webkit-scrollbar { display: none; }
+/* Shorter windows: tighten the sidebar so everything, including your name and Log out, fits without scrolling. */
+@media (min-width: 821px) and (max-height: 760px) {
+  .app-side { gap: 10px; padding-top: 16px; padding-bottom: 14px; }
+  .org-chip { padding: 7px 10px; }
+  .nav-item { min-height: 31px; font-size: 14px; }
+  .app-nav .group { margin: 8px 10px 2px; }
+  .app-user { padding-top: 10px; }
+  .app-user .avatar { width: 30px; height: 30px; }
+}
+@media (min-width: 821px) and (max-height: 600px) {
+  .app-brand img { width: 112px; }
+  .org-role { display: none; }
+  .nav-item { min-height: 27px; font-size: 13.5px; }
+  .nav-icon { width: 16px; height: 16px; }
+  .app-nav .group { display: none; }
+}
 
 /* ---- Page header: a navy panel like the site's hero ---- */
 .page { gap: 24px; }
