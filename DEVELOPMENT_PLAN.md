@@ -283,7 +283,8 @@ commit f4ed743; part 2:
 - [x] Founder decisions 2026-12-01 (migration 0023): 14-day trial WITH a card (Stripe Checkout,
   payment_method_collection always; one trial per restaurant); new restaurants have no access until they start it
   (onboarding → Billing); monthly $179/location or annual $2,148/location (12×); beta restaurants pay the same
-  monthly and get $300 off annual with promotion code BETA300 (coupon miseview-beta-annual-300, once, annual product
+  monthly and get $300 off annual PER RESTAURANT (founder confirmed) with promotion code BETA300 (coupon
+  miseview-beta-annual-300, a fixed $300 off the annual invoice whatever the number of locations; once; annual product
   only; exists in the sandbox). Founder's own orgs stay 'beta' (complimentary). Sandbox tests 7/7.
 - [ ] Stripe before launch: business details + bank account; activate the Customer portal (Settings → Billing →
   Customer portal); Managed Payments chosen (founder, 2026-12-01: Stripe handles sales tax; checkout requests it
