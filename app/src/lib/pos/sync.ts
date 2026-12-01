@@ -20,6 +20,7 @@ import { aggregateToastOrders, inferToastPriceMode, toastDate, toastMenuToItems,
 import { listCatalog, refreshToken, searchOrders, squareConfig, SquareError, type SquareConfig } from './square';
 import { toastLogin, toastMenus, toastOrdersForDay, ToastError, type ToastCreds } from './toast';
 import { seal, unseal } from './seal';
+import { reportError } from '@/lib/errors/report';
 
 export type Provider = 'square' | 'toast';
 export const PROVIDER_LABEL: Record<Provider, string> = { square: 'Square', toast: 'Toast' };
@@ -242,6 +243,7 @@ export async function syncConnection(connectionId: string, opts: { budgetMs?: nu
   } catch (e) {
     const reconnect = needsReconnect(e);
     console.error(`${conn.provider} sync failed`, e instanceof Error ? e.message : 'unknown');
+    if (!needsReconnect(e) && !(e instanceof Unverified)) await reportError('pos-sync', conn.provider, e);
     const error = e instanceof Unverified ? e.message
       : reconnect ? (conn.provider === 'toast' ? 'Toast didn’t accept the access key (it may have been rotated or deleted). Please enter it again.' : 'Square access was removed or expired. Please reconnect Square.')
       : `${label} sync didn’t finish. MiseView will try again; your earlier sales are unchanged.`;

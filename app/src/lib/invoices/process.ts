@@ -12,6 +12,7 @@ import { reserveAi, settleAi } from '@/lib/ai/allowance';
 import { MAX_FILE_BYTES, MAX_FILES, MAX_PAGES, TYPE_BY_EXT, signatureMatches } from './files';
 import { prepareForReading } from './prepare';
 import { CATEGORY_IDS } from '@/core/categories';
+import { reportError } from '@/lib/errors/report';
 
 const BUCKET = 'invoices';
 /** Supplier name key: case, punctuation and legal endings ignored ("SYSCO BOSTON, LLC" = "Sysco Boston"). */
@@ -214,6 +215,7 @@ export async function processInvoice(invoiceId: string) {
     await saveExtraction(invoiceId, orgId, result.invoice, result.model, claimed.flags as InvoiceFlag[], claimed.user_confirmed);
   } catch (err) {
     console.error('invoice processing error', invoiceId, (err as Error)?.message);
+    await reportError('invoice-read', null, err);
     await fail('Something went wrong while reading this invoice. Please try again.');
   }
 }

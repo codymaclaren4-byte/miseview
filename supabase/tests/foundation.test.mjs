@@ -256,3 +256,13 @@ test('an invitation link shows what it is for; a wrong token shows nothing', asy
   assert.deepEqual([r[0].role, r[0].email, r[0].state], ['chef', 'newchef@example.test', 'valid']);
   assert.equal((await db.query('select * from public.invitation_preview($1)', ['wrong'])).rows.length, 0);
 });
+
+test('app errors are grouped and alerts throttled to one an hour; nobody signed in can read them', async () => {
+  const sig = 'e'.repeat(64);
+  const rec = async () => (await db.query("select public.record_app_error($1, 'request', '/x', 'boom', null) as a", [sig])).rows[0].a;
+  assert.equal(await rec(), true);   // new: alert
+  assert.equal(await rec(), false);  // same error again within the hour: no second alert
+  assert.equal((await db.query('select occurrences from public.app_errors where signature = $1', [sig])).rows[0].occurrences, 2);
+  await assert.rejects(as(db, alice, (tx) => tx.query('select * from public.app_errors')), /permission denied/);
+  await assert.rejects(as(db, alice, (tx) => tx.query("select public.record_app_error($1, 'x', null, 'y', null)", ['f'.repeat(64)])), /permission denied/);
+});

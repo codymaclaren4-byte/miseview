@@ -130,6 +130,43 @@ export type Database = {
           },
         ]
       }
+      app_errors: {
+        Row: {
+          digest: string | null
+          first_seen: string
+          kind: string
+          last_alerted_at: string | null
+          last_seen: string
+          message: string
+          occurrences: number
+          route: string | null
+          signature: string
+        }
+        ComputedFields: never
+        Insert: {
+          digest?: string | null
+          first_seen?: string
+          kind: string
+          last_alerted_at?: string | null
+          last_seen?: string
+          message: string
+          occurrences?: number
+          route?: string | null
+          signature: string
+        }
+        Update: {
+          digest?: string | null
+          first_seen?: string
+          kind?: string
+          last_alerted_at?: string | null
+          last_seen?: string
+          message?: string
+          occurrences?: number
+          route?: string | null
+          signature?: string
+        }
+        Relationships: []
+      }
       audit_log: {
         Row: {
           action: string
@@ -2161,6 +2198,16 @@ export type Database = {
           previous_date: string
           supplier_name: string
         }[]
+      }
+      record_app_error: {
+        Args: {
+          p_digest: string
+          p_kind: string
+          p_message: string
+          p_route: string
+          p_signature: string
+        }
+        Returns: boolean
       }
       reopen_invoice: { Args: { p_invoice: string }; Returns: undefined }
       replace_equipment_items: {

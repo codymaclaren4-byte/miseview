@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 import type Stripe from 'stripe';
 import { adminClient } from '@/lib/supabase/admin';
 import { stripeClient, syncSubscription } from '@/lib/billing/stripe';
+import { reportError } from '@/lib/errors/report';
 
 // Stripe → MiseView: subscription and payment updates. Every request must carry Stripe's signature
 // (STRIPE_WEBHOOK_SECRET); each event is handled once.
@@ -46,6 +47,7 @@ export async function POST(request: NextRequest) {
     // Let Stripe retry later: forget we saw it.
     await db.from('stripe_events').delete().eq('id', event.id);
     console.error('stripe webhook failed', event.type, e instanceof Error ? e.message : '');
+    await reportError('stripe-webhook', event.type, e);
     return NextResponse.json({ error: 'try again' }, { status: 500 });
   }
 }
