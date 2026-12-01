@@ -22,7 +22,7 @@ export default async function OnboardingPage({ searchParams }: { searchParams: P
         <div className="auth-card">
           <p className="eyebrow">Restaurant setup</p>
           <h1 className="h3">{firstName ? `Welcome, ${firstName}.` : 'Welcome.'} Tell us about your restaurant.</h1>
-          <p className="muted auth-sub">You can add more locations and invite your team afterwards.</p>
+          <p className="muted auth-sub">{sp.deleted ? 'Your restaurant was deleted. ' : ''}You can add more locations and invite your team afterwards.</p>
           <OnboardingForm />
         </div>
       </main>

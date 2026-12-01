@@ -657,3 +657,7 @@ p { margin: 0; text-wrap: pretty; }
 .plan-price small { font-size: 13px; font-weight: 400; color: var(--slate-500); letter-spacing: 0; }
 .inline-edit input.w-link { width: 34em; max-width: 100%; font-size: 12.5px; }
 #inv-email { min-width: 16em; flex: 1 1 16em; }
+.danger-zone { display: grid; gap: 10px; }
+.danger-zone .f input { max-width: 320px; }
+.btn.danger:not(.btn-ghost) { --bg: var(--red); --bd: var(--red); --fg: #fff; justify-self: start; }
+.btn.danger:not(.btn-ghost):hover { --bg: #9c2f1e; --bd: #9c2f1e; box-shadow: none; }

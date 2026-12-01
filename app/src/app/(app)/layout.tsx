@@ -52,6 +52,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
           {MANAGERS.includes(role) && <NavLink href="/locations">Locations</NavLink>}
           <NavLink href="/team">Team</NavLink>
           {MANAGERS.includes(role) && <NavLink href="/billing">Billing</NavLink>}
+          <NavLink href="/account">Account &amp; data</NavLink>
         </nav>
         <div className="app-user">
           <span className="avatar" aria-hidden="true">{display.split(/[\s@.]+/).filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase()).join('')}</span>
