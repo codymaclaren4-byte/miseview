@@ -92,7 +92,7 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
                 <div className="plan-choice">
                   <p className="label-head">Annual</p>
                   <p className="plan-price tnum">{formatMoney(perYear)}<small> / location / year</small></p>
-                  <p className="muted small">{n} location{n === 1 ? '' : 's'}: {formatMoney(perYear.times(n))} a year, paid once. Beta restaurants: enter your code at checkout for $300 off.</p>
+                  <p className="muted small">{n} location{n === 1 ? '' : 's'}: {formatMoney(perYear.times(n))} a year, paid once. Saves {formatMoney(per.times(12).minus(perYear).times(n))} a year. Beta restaurants: enter your code at checkout to save more.</p>
                   <SubscribeButton interval="year" ghost label={firstTrial ? `Start ${trialDaysOffer}-day free trial` : 'Subscribe yearly'} />
                 </div>
               </div>

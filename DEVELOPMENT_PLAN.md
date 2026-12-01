@@ -283,10 +283,10 @@ commit f4ed743; part 2:
 - [x] Founder decisions 2026-12-01 (migration 0023): 14-day trial WITH a card (Stripe Checkout,
   payment_method_collection always; one trial per restaurant); new restaurants have no access until they start it
   (onboarding → Billing); monthly $179/location or annual $2,148/location (12×); beta restaurants pay the same
-  monthly and get $300 off annual PER RESTAURANT (founder confirmed) with promotion code BETA300 (coupon
-  miseview-beta-annual-300, a fixed $300 off the annual invoice whatever the number of locations; FIRST YEAR ONLY
-  (founder confirmed; duration once); annual product
-  only; exists in the sandbox). Founder's own orgs stay 'beta' (complimentary). Sandbox tests 7/7.
+  monthly. Pricing (founder, 2026-12-01, migration 0024): monthly $179/location; annual $1,948/location
+  (12 × $179 − $200 per location); beta restaurants: promotion code BETA300 = a further $100 off the annual invoice per
+  restaurant, EVERY year (coupon miseview-beta-annual-100-yearly, forever, annual product only) → $1,848/yr for one
+  location (saves $300 in total). Founder's own orgs stay 'beta' (complimentary). Sandbox tests 7/7.
 - [ ] Stripe before launch: business details + bank account; activate the Customer portal (Settings → Billing →
   Customer portal); Managed Payments chosen (founder, 2026-12-01: Stripe handles sales tax; checkout requests it
   explicitly); add the webhook endpoint
@@ -324,7 +324,7 @@ commit f4ed743; part 2:
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0023` |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0024` |
 | Anthropic | Working | Key in `app/.env.local`; Opus 5.5; invoice ≈ 3 ¢/page, recipe ≈ 3.5 ¢/page, advisor ≈ 2–6 ¢/question |
 | Netlify | Existing site only | App not deployed |
 | Postmark | Not set up | Needed for invites + customer sign-ups |

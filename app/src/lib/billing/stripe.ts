@@ -13,9 +13,12 @@ const PLAN: Record<Interval, { code: string; lookup: string; product: string }> 
   month: { code: 'standard', lookup: 'miseview_standard_monthly', product: 'MiseView (per location)' },
   year: { code: 'standard_annual', lookup: 'miseview_standard_annual', product: 'MiseView annual (per location)' },
 };
-/** Beta restaurants' promotion code: $300 off the annual plan, first year only (duration once), per RESTAURANT (founder 2026-12-01), not per location. */
+/**
+ * Beta restaurants' promotion code (founder, 2026-12-01): a further $100 off the annual plan per RESTAURANT, every year,
+ * so beta saves $300/yr in total for one location (annual already saves $200 per location vs monthly).
+ */
 export const BETA_CODE = 'BETA300';
-const BETA_COUPON = 'miseview-beta-annual-300';
+const BETA_COUPON = 'miseview-beta-annual-100-yearly';
 
 /**
  * Stripe client, or null when billing isn't set up. A LIVE key (real money) is refused unless going live was
@@ -43,10 +46,18 @@ export async function planPriceId(stripe: Stripe, interval: Interval = 'month'):
     } catch { /* deleted or other account: find/create below */ }
   }
   const found = (await stripe.prices.list({ lookup_keys: [cfg.lookup], active: true, limit: 1 })).data[0];
+  const oldProduct = found ? (typeof found.product === 'string' ? found.product : found.product.id) : null;
   const price = found && fits(found) ? found : await stripe.prices.create({
     currency: plan.currency.toLowerCase(), unit_amount: plan.price_cents_per_location, recurring: { interval: plan.billing_interval as Interval },
-    lookup_key: cfg.lookup, transfer_lookup_key: true, product_data: { name: cfg.product, tax_code: TAX_CODE },
+    lookup_key: cfg.lookup, transfer_lookup_key: true,
+    // A price change keeps the same Stripe product (so discounts tied to it keep working).
+    ...(oldProduct ? { product: oldProduct } : { product_data: { name: cfg.product, tax_code: TAX_CODE } }),
   });
+  if (found && found.id !== price.id) {
+    // The new price becomes the product's main price; the old one stops being offered.
+    if (oldProduct) await stripe.products.update(oldProduct, { default_price: price.id });
+    if (found.active) await stripe.prices.update(found.id, { active: false });
+  }
   const productId = typeof price.product === 'string' ? price.product : price.product.id;
   const product = await stripe.products.retrieve(productId);
   if (!product.tax_code) await stripe.products.update(productId, { tax_code: TAX_CODE });
@@ -59,10 +70,16 @@ export async function ensureBetaCode(stripe: Stripe): Promise<string> {
   const annualPrice = await stripe.prices.retrieve(await planPriceId(stripe, 'year'));
   const annualProduct = typeof annualPrice.product === 'string' ? annualPrice.product : annualPrice.product.id;
   try { await stripe.coupons.retrieve(BETA_COUPON); } catch {
-    await stripe.coupons.create({ id: BETA_COUPON, name: 'Beta: $300 off annual', amount_off: 30000, currency: 'usd', duration: 'once', applies_to: { products: [annualProduct] } });
+    await stripe.coupons.create({ id: BETA_COUPON, name: 'Beta: extra $100 off annual, every year', amount_off: 10000, currency: 'usd', duration: 'forever', applies_to: { products: [annualProduct] } });
   }
-  const existing = (await stripe.promotionCodes.list({ code: BETA_CODE, active: true, limit: 1 })).data[0];
-  if (existing) return existing.id;
+  // An existing BETA300 that points at an older discount is switched off and replaced.
+  const existing = (await stripe.promotionCodes.list({ code: BETA_CODE, active: true, limit: 10, expand: ['data.promotion.coupon'] })).data;
+  for (const pc of existing) {
+    const coupon = (pc.promotion as unknown as { coupon?: { id?: string } | string }).coupon;
+    const couponId = typeof coupon === 'string' ? coupon : coupon?.id;
+    if (couponId === BETA_COUPON) return pc.id;
+    await stripe.promotionCodes.update(pc.id, { active: false });
+  }
   return (await stripe.promotionCodes.create({ promotion: { type: 'coupon', coupon: BETA_COUPON }, code: BETA_CODE, restrictions: { first_time_transaction: false } })).id;
 }
 

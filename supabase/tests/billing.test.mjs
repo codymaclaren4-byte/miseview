@@ -22,11 +22,11 @@ test('a new restaurant has no access until it starts the trial (card required); 
   assert.equal(await access(), false);
 });
 
-test('monthly and annual plans: annual is exactly 12 × monthly', async () => {
+test('monthly and annual plans: annual is 12 × monthly minus $200 per location', async () => {
   const r = (await db.query("select code, price_cents_per_location, billing_interval, trial_days from public.plans order by code")).rows;
   assert.deepEqual(r, [
     { code: 'standard', price_cents_per_location: 17900, billing_interval: 'month', trial_days: 14 },
-    { code: 'standard_annual', price_cents_per_location: 214800, billing_interval: 'year', trial_days: 14 },
+    { code: 'standard_annual', price_cents_per_location: 194800, billing_interval: 'year', trial_days: 14 }, // 12 × $179 − $200
   ]);
 });
 

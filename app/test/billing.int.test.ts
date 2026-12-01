@@ -47,14 +47,17 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     expect(await access()).toBe(false);
   });
 
-  it('annual price is 12 × monthly, and BETA300 takes $300 off the annual plan only', async () => {
+  it('annual is $1,948 per location; BETA300 takes a further $100 off the annual plan, every year', async () => {
     const { planPriceId, ensureBetaCode } = await import('@/lib/billing/stripe');
     const [m, y] = await Promise.all([stripe.prices.retrieve(await planPriceId(stripe, 'month')), stripe.prices.retrieve(await planPriceId(stripe, 'year'))]);
-    expect([m.unit_amount, m.recurring?.interval, y.unit_amount, y.recurring?.interval]).toEqual([17900, 'month', 214800, 'year']);
+    expect([m.unit_amount, m.recurring?.interval, y.unit_amount, y.recurring?.interval]).toEqual([17900, 'month', 194800, 'year']);
     const promo = await stripe.promotionCodes.retrieve(await ensureBetaCode(stripe), { expand: ['promotion.coupon.applies_to'] });
     expect(promo.code).toBe('BETA300');
     const coupon = (promo.promotion as unknown as { coupon: Stripe.Coupon }).coupon;
-    expect([coupon.amount_off, coupon.duration, coupon.applies_to?.products]).toEqual([30000, 'once', [typeof y.product === 'string' ? y.product : y.product.id]]);
+    expect([coupon.amount_off, coupon.duration, coupon.applies_to?.products]).toEqual([10000, 'forever', [typeof y.product === 'string' ? y.product : y.product.id]]);
+    // The old $2,148 annual price is no longer offered.
+    const old = (await stripe.prices.list({ product: typeof y.product === 'string' ? y.product : y.product.id, limit: 10 })).data.filter((p) => p.unit_amount === 214800);
+    expect(old.every((p) => !p.active)).toBe(true);
   });
 
   it('opens Stripe Checkout at $179 × locations with a 14-day trial and a card required', async () => {
