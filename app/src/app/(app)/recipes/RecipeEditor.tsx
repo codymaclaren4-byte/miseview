@@ -8,7 +8,7 @@ import { RECIPE_UNITS, UNIT_LABELS, type YieldUnit } from '@/core/costing';
 
 export type EditorIngredient = { id: string; name: string; dimension: 'mass' | 'volume' | 'count' };
 export type EditorRecipe = { id: string; name: string; yieldUnit: string };
-type Line = { ref: string; quantity: string; unit: YieldUnit | ''; note: string; raw_text: string };
+type Line = { ref: string; quantity: string; unit: YieldUnit | ''; note: string; raw_text: string; suggest?: { ref: string; name: string } };
 export type EditorInitial = {
   name: string; is_prep: boolean; yield_qty: string; yield_unit: YieldUnit; category: string; notes: string; status: 'draft' | 'active';
   lines: Line[];
@@ -117,7 +117,11 @@ export function RecipeEditor({ id, initial, ingredients: initialIngredients, rec
                 <button type="button" className="link-btn" onClick={() => move(i, 1)} disabled={i === r.lines.length - 1} aria-label="Move down">↓</button>
                 <button type="button" className="link-btn danger" onClick={() => removeLine(i)} aria-label="Remove line">Remove</button>
               </div>
-              {!l.ref && l.raw_text && <p className="raw">From import: “{l.raw_text}” — choose the matching ingredient.</p>}
+              {!l.ref && l.raw_text && (
+                <p className="raw">From import: “{l.raw_text}”. Choose the matching ingredient
+                  {l.suggest && <> or <button type="button" className="link-btn" onClick={() => setLine(i, { ref: l.suggest!.ref })}>use {l.suggest.name}</button></>}.
+                </p>
+              )}
             </div>
           );
         })}

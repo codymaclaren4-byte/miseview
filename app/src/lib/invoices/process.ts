@@ -17,7 +17,7 @@ const supplierKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, 
 const isoDate = (s: string | null) => (s && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(`${s}T00:00:00Z`)) ? s : null);
 const clip = (s: string | null | undefined, n: number) => (typeof s === 'string' && s.trim() ? s.trim().slice(0, n) : null);
 
-async function countPdfPages(data: Buffer): Promise<number> {
+export async function countPdfPages(data: Buffer): Promise<number> {
   try {
     const doc = await PDFDocument.load(data, { ignoreEncryption: true, updateMetadata: false });
     return doc.getPageCount();

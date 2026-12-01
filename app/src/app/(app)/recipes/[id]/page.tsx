@@ -7,6 +7,7 @@ import { loadCosting, today } from '@/lib/costing/context';
 import { costRecipe, ISSUE_TEXT, type YieldUnit } from '@/core/costing';
 import { formatDate, formatMoney, formatQty, formatUnitMoney } from '@/core/format';
 import { RecipeEditor, type EditorInitial } from '../RecipeEditor';
+import { bestMatches } from '@/core/matching';
 import { editorLists } from '../editor-data';
 
 export const metadata: Metadata = { title: 'Recipe' };
@@ -30,12 +31,15 @@ export default async function RecipePage({ params }: { params: Promise<{ id: str
   const costByLine = new Map(cost.lines.map((l) => [l.lineId, l]));
   const fmt = formatUnitMoney;
 
+  const ingList = lists.ingredients.map((i) => ({ id: i.id, name: i.name }));
+  const suggestFor = (text: string) => { const m = bestMatches(text, ingList, 1, 0.5)[0]; return m ? { ref: `i:${m.ingredient.id}`, name: m.ingredient.name } : undefined; };
   const initial: EditorInitial = {
     name: recipe.name, is_prep: recipe.is_prep, yield_qty: formatQty(recipe.yield_qty).replace(/,/g, ''), yield_unit: recipe.yield_unit as YieldUnit,
     category: recipe.category ?? '', notes: recipe.notes ?? '', status: recipe.status as 'draft' | 'active',
     lines: (lines ?? []).map((l) => ({
       ref: l.ingredient_id ? `i:${l.ingredient_id}` : l.sub_recipe_id ? `r:${l.sub_recipe_id}` : '',
       quantity: l.quantity === null ? '' : formatQty(l.quantity).replace(/,/g, ''), unit: (l.unit ?? '') as YieldUnit | '', note: l.note ?? '', raw_text: l.raw_text ?? '',
+      suggest: !l.ingredient_id && !l.sub_recipe_id && l.raw_text ? suggestFor(l.raw_text) : undefined,
     })),
   };
   const name = (l: NonNullable<typeof lines>[number]) => l.ingredient_id ? costing.ctx.ingredients.get(l.ingredient_id)?.name : l.sub_recipe_id ? costing.ctx.recipes.get(l.sub_recipe_id)?.name : l.raw_text;

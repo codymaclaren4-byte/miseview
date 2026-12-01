@@ -158,6 +158,13 @@ test('save_recipe: atomic; a bad line saves nothing; RLS applies', async () => {
   await assert.rejects(as(db, employee, (tx) => tx.query('select public.save_recipe($1, null, $2, $3)', [org, { ...header, name: 'E', name_key: 'e' }, '[]'])), /row-level security/);
 });
 
+test('server (service_role) can save imported recipe drafts', async () => {
+  const id = (await as(db, 'service', (tx) => one(tx, 'select public.save_recipe($1, null, $2, $3) as id',
+    [org, { name: 'Imported draft', name_key: 'imported draft', yield_qty: '1', yield_unit: 'portion', status: 'draft', source: 'import' }, JSON.stringify([{ raw_text: '2 cloves garlic' }])]))).id;
+  const r = await one(db, 'select status, source from public.recipes where id = $1', [id]);
+  assert.deepEqual(r, { status: 'draft', source: 'import' });
+});
+
 test('week start setting: owners/managers only', async () => {
   await as(db, owner, (tx) => tx.query('update public.organizations set week_starts_on = 0 where id = $1', [org]));
   const r = await as(db, chef, (tx) => tx.query('update public.organizations set week_starts_on = 3 where id = $1', [org]));
