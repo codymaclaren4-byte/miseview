@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useTransition } from 'react';
-import { disconnectSquare, linkSquareLocation, requestIntegration, startSquareConnect, syncSquareNow } from './actions';
+import { disconnectSquare, linkSquareLocation, requestIntegration, setAutoMenuPrices, startSquareConnect, syncSquareNow } from './actions';
 
 type Msg = { ok: boolean; text: string } | null;
 const Status = ({ msg }: { msg: Msg }) => (msg ? <span className={msg.ok ? 'ok-msg' : 'err-msg'} role="status">{msg.text}</span> : null);
@@ -80,5 +80,19 @@ export function RequestIntegration({ provider, requested }: { provider: string; 
       </button>
       {err && <span className="err-msg">{err}</span>}
     </>
+  );
+}
+
+export function AutoPrices({ on }: { on: boolean }) {
+  const [v, setV] = useState(on);
+  const [msg, setMsg] = useState<Msg>(null);
+  const [pending, start] = useTransition();
+  return (
+    <label className="check small">
+      <input type="checkbox" checked={v} disabled={pending}
+        onChange={(e) => { const next = e.target.checked; setV(next); start(async () => { const r = await setAutoMenuPrices(next); if (!r.ok) { setV(!next); setMsg({ ok: false, text: r.error }); } else setMsg(null); }); }} />
+      <span>Keep menu prices the same as Square (checked daily; items whose price differs by location are left alone)</span>
+      <Status msg={msg} />
+    </label>
   );
 }

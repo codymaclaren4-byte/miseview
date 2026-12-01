@@ -129,6 +129,8 @@ export async function importSales(input: ImportInput): Promise<Result<{ importId
   }
   // Replacing: the earlier imports for these days go only after the new one is fully saved.
   if (overlapping?.length && p.data.replace) await db.from('sales_imports').delete().in('id', overlapping.map((o) => o.id)).eq('org_id', ws.org.id);
+  // A POS sync running right now can't slip a day in under this file (same per-location lock as the sync's day writes).
+  await db.rpc('drop_pos_days', { p_org: ws.org.id, p_location: locationId, p_from: periodStart, p_to: periodEnd });
   revalidatePath('/sales');
   revalidatePath('/pnl');
   return { ok: true, importId: imp.id, rows: lines.length, skipped: parsed.skipped.length };
@@ -158,8 +160,18 @@ export async function mapSalesItem(itemKey: string, menuItemId: string | null): 
 export async function deleteSalesImport(id: string): Promise<Result> {
   if (!uuid.safeParse(id).success) return { ok: false, error: 'Import not found.' };
   const supabase = await createClient();
-  const { data, error } = await supabase.from('sales_imports').delete().eq('id', id).select('id');
+  const { data, error } = await supabase.from('sales_imports').delete().eq('id', id).select('id, org_id, location_id, period_start, source');
   if (error || !data?.length) return { ok: false, error: 'Could not delete this import.' };
+  // Days a deleted file covered come back from the connected POS on its next sync.
+  const d = data[0];
+  if (d.source === 'file') {
+    const db = adminClient();
+    const { data: link } = await db.from('pos_location_links').select('connection_id, pos_connections(resync_from)').eq('org_id', d.org_id).eq('location_id', d.location_id).maybeSingle();
+    if (link) {
+      const cur = (link.pos_connections as unknown as { resync_from: string | null } | null)?.resync_from;
+      if (!cur || d.period_start < cur) await db.from('pos_connections').update({ resync_from: d.period_start, last_sync_at: null }).eq('id', link.connection_id);
+    }
+  }
   revalidatePath('/sales');
   revalidatePath('/pnl');
   return { ok: true };

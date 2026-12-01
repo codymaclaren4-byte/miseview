@@ -4,7 +4,9 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { createClient, getUserClaims } from '@/lib/supabase/server';
 import { adminClient } from '@/lib/supabase/admin';
 import { publicEnv } from '@/lib/env';
-import { exchangeCode, listLocations, squareConfig, SQUARE_STATE_COOKIE } from '@/lib/pos/square';
+import { exchangeCode, listLocations, revokeToken, squareConfig, SQUARE_STATE_COOKIE } from '@/lib/pos/square';
+import { accessToken } from '@/lib/pos/sync';
+import { auditPos } from '@/lib/pos/audit';
 import { seal } from '@/lib/pos/seal';
 
 // Square sends the owner back here after they approve (or cancel) read-only access.
@@ -36,7 +38,11 @@ export async function GET(request: NextRequest) {
     const locations = (await listLocations(cfg, tok.access_token)).filter((l) => (l.status ?? 'ACTIVE') === 'ACTIVE');
     const db = adminClient();
     const { data: prev } = await db.from('pos_connections').select('id, merchant_id').eq('org_id', orgId).eq('provider', 'square').maybeSingle();
-    if (prev && prev.merchant_id !== tok.merchant_id) await db.from('pos_connections').delete().eq('id', prev.id); // a different Square account: start fresh
+    if (prev && prev.merchant_id !== tok.merchant_id) {
+      // A different Square account: release the old one's token, then start fresh.
+      try { await revokeToken(cfg, await accessToken(cfg, prev.id), true); } catch { /* best effort */ }
+      await db.from('pos_connections').delete().eq('id', prev.id);
+    }
     const sameAccount = prev && prev.merchant_id === tok.merchant_id;
     const { data: conn, error } = await db.from('pos_connections').upsert({
       ...(sameAccount ? { id: prev.id } : {}),
@@ -55,6 +61,7 @@ export async function GET(request: NextRequest) {
     if (!count && ours?.length === 1 && locations.length === 1) {
       await db.from('pos_location_links').insert({ connection_id: conn.id, org_id: orgId, location_id: ours[0].id, external_location_id: locations[0].id, external_location_name: locations[0].name ?? null });
     }
+    await auditPos(orgId, user.id, 'pos.connected', { provider: 'square', merchant_id: tok.merchant_id });
     return back('connected');
   } catch (e) {
     console.error('square connect failed', e instanceof Error ? e.message : 'unknown');

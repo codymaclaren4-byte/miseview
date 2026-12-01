@@ -187,9 +187,41 @@ commit f4ed743; part 2:
   location linking, *Sync now* → "Needs reconnecting", Disconnect; Google button reaches Supabase (provider not yet
   enabled there).
 
+## 2026-12-01 (night) — menus from the POS, sync hardening
+- **Menu import** (Menu → Import from POS): from Square's item library (ListCatalog ITEM/ITEM_VARIATION/CATEGORY;
+  variations become "Burger (Double)", same names as sales) or from any POS's item/price CSV (columns auto-detected,
+  changeable). Review screen: new items / price changes / no fixed price; nothing changes until Apply. New items
+  have no parts yet; past unmatched sales under the same name are matched to them.
+- **Automatic menu prices** from Square once a day for matched items (on by default; switch on Connect page; items
+  whose price differs by location are left alone). Menu page says how many prices changed and how many Square items
+  aren't on the menu.
+- **Sync hardening** (migration 0016): one-week pieces within a ~20 s budget (a big first sync continues next run);
+  Square 429/5xx/network errors retried with back-off (Retry-After honoured); after a failure, automatic retries
+  wait 30 min (no retry storm on every page view); hourly scheduled job `netlify/functions/pos-sync.mts` →
+  `POST /api/cron/pos-sync` (Bearer `CRON_SECRET`, ≥32 chars) so sales stay current when nobody opens MiseView.
+- Toast: still not built. Its Orders/Menus API reference pages return 403/404 to us; hostnames are issued per client.
+- **Independent review → 12 fixes** (migration 0017):
+  - Each POS day is written in ONE transaction (`replace_pos_day`) under a per-location advisory lock shared with file
+    imports (`drop_pos_days` after a file is saved): no half-written or duplicated days; a file always wins.
+  - The time budget is enforced inside Square calls (timeouts and retry waits capped; nothing starts after it); the
+    first week always runs so every run makes progress.
+  - A menu-sync failure no longer marks the sales sync as failed.
+  - Re-linking a Square location removes the old location's synced sales (no double count); the new link is
+    validated before the old one is removed.
+  - Deleting an uploaded file re-pulls its days from Square (`resync_from`).
+  - Ambiguous prices (two sizes matched to one menu item, two Square items sharing a name) are never auto-applied.
+  - Inactive locations don't sync, and still-linked inactive ones are shown so they can be unlinked.
+  - Day boundaries use each location's time zone.
+  - Disconnect revokes only this connection's token when another restaurant shares the Square account.
+  - Connect, disconnect, link and auto-price changes are written to the audit log.
+- Tests: unit 181, DB 77/77 both modes, staging 25/25 (POS 9/9 incl. file-delete re-pull, inactive location) (8 weekly pieces × 2 pages, menu price 12 → 13.50, budget 0 → partial then
+  complete, back-off). Browser: file menu import → 3 added → re-upload → "$12.00 → $12.50" applied (test items deleted).
+
 ## Next (in order) — to launch ~Dec 15
 - [ ] **Square developer app** (free): create it, put sandbox credentials in `.env.local`, add the redirect URL, test
   with a Square sandbox seller; then production credentials in Netlify.
+- [ ] Netlify env: `CRON_SECRET` (random, ≥32 chars), `POS_TOKEN_KEY`, Square keys; confirm the hourly
+  scheduled function runs (untested: nothing deployed).
 - [ ] **Google sign-in**: Google Cloud OAuth client → Supabase (Authentication → Providers → Google), then
   `NEXT_PUBLIC_GOOGLE_SIGN_IN=on`.
 - [ ] **Founder review** of the new tabs with real data (see morning report in chat).
@@ -210,6 +242,7 @@ commit f4ed743; part 2:
 - Real POS exports from Square/Toast/Clover (importer tested with synthetic CSVs shaped like typical exports).
 - Square connection against real Square (sandbox or live): only tested with a fake Square on the staging DB.
 - Google sign-in end to end (needs Google enabled in Supabase).
+- Square catalog against real Square (variation nesting, location price overrides); Netlify scheduled function.
 - Recipe import on real handwritten recipe cards (tested on a synthetic PDF only).
 - Real store receipt photos (faded thermal paper, curled, long receipts in several photos); tested on a synthetic receipt PDF.
 - Multi-location P&L filter (built; tested only with one location).
@@ -229,7 +262,7 @@ commit f4ed743; part 2:
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0015` |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0017` |
 | Anthropic | Working | Key in `app/.env.local`; Opus 5.5; invoice ≈ 3 ¢/page, recipe ≈ 3.5 ¢/page, advisor ≈ 2–6 ¢/question |
 | Netlify | Existing site only | App not deployed |
 | Postmark | Not set up | Needed for invites + customer sign-ups |
@@ -238,9 +271,9 @@ commit f4ed743; part 2:
 ## Test results (latest run 2026-12-01, evening)
 | Suite | Command | Result |
 |---|---|---|
-| Unit: engine (decimal, units, invoice checks, costing, quantities, CSV, POS sync), image prep, token sealing | `cd app; npm test` | 177/177 pass |
-| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 76/76 pass (both) |
-| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 21/21 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
+| Unit: engine (decimal, units, invoice checks, costing, quantities, CSV, POS sync), image prep, token sealing | `cd app; npm test` | 181/181 pass |
+| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 77/77 pass (both) |
+| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 25/25 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
 | Live AI (synthetic invoice exact transcription; prompt injection ignored) | `RUN_LIVE_AI=1 …live-extraction` | 2/2 pass |
 | Public scanner (offline) | `cd site; npm test` | 13/13 pass |
 | Build / typecheck / lint | `cd app; npm run build; npm run typecheck; npm run lint` | pass |

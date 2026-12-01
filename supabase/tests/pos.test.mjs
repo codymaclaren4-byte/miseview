@@ -40,3 +40,23 @@ test('integration requests: managers of the restaurant only', async () => {
   await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.integration_requests (org_id, provider, requested_by) values ($1, 'clover', $2)", [org, outsider])), /permission denied/);
   assert.equal((await as(db, outsider, (tx) => one(tx, 'select count(*)::int n from public.integration_requests'))).n, 0);
 });
+
+test('POS day writes: all-or-nothing, unchanged days untouched, an uploaded file wins', async () => {
+  const loc = (await one(db, 'select id from public.locations where org_id = $1', [org])).id;
+  const rows = JSON.stringify([{ item_name: 'Burger', item_key: 'burger', menu_item_id: null, quantity: '2', net_sales: '24.00' }]);
+  const call = (sha, r = rows) => one(db, "select public.replace_pos_day($1, $2, '2026-11-20', 'square', $3, 'Square · Main', 24, $4::jsonb) as r", [org, loc, sha, r]);
+  assert.equal((await call('a'.repeat(64))).r, 'changed');
+  assert.equal((await call('a'.repeat(64))).r, 'same');
+  assert.equal((await call('b'.repeat(64))).r, 'changed');
+  assert.equal((await one(db, "select count(*)::int n from public.sales_imports where org_id = $1 and source = 'square'", [org])).n, 1);
+  assert.equal((await one(db, "select count(*)::int n from public.sales_lines where org_id = $1", [org])).n, 1);
+  // A broken row aborts the whole day: the previous day's data stays.
+  await assert.rejects(call('c'.repeat(64), JSON.stringify([{ item_name: 'X', item_key: 'x', quantity: 'abc', net_sales: '1' }])));
+  assert.equal((await one(db, "select file_sha256 from public.sales_imports where org_id = $1 and source = 'square'", [org])).file_sha256, 'b'.repeat(64));
+  // A file for that day wins, and dropping POS days for a file's range works.
+  await db.query("insert into public.sales_imports (org_id, location_id, file_name, file_sha256, period_start, period_end, row_count, net_sales) values ($1, $2, 'f.csv', $3, '2026-11-19', '2026-11-21', 0, 0)", [org, loc, 'd'.repeat(64)]);
+  assert.equal((await call('e'.repeat(64))).r, 'file');
+  assert.equal((await one(db, "select count(*)::int n from public.sales_imports where org_id = $1 and source = 'square'", [org])).n, 0);
+  // Signed-in users can't call either function.
+  await assert.rejects(as(db, owner, (tx) => tx.query("select public.drop_pos_days($1, $2, '2026-11-01', '2026-11-30')", [org, loc])), /permission denied/);
+});

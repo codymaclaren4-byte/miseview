@@ -403,6 +403,8 @@ p { margin: 0; text-wrap: pretty; }
 .equip-card { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 16px; display: grid; gap: 8px; background: #fff; align-content: start; }
 .equip-card .h4 { margin: 0; }
 .pos-card { margin-bottom: 28px; }
+.stack { display: grid; gap: 18px; }
+.table caption { text-align: left; font-weight: 600; padding: 10px 0 6px; color: var(--ink); }
 .equip-card > .link-btn { justify-self: start; }
 .oil-log { display: grid; gap: 6px; }
 .oil-btn .btn { min-height: 44px; }

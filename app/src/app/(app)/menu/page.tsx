@@ -25,6 +25,8 @@ export default async function MenuPage() {
   const ws = await requireWorkspace();
   if (ws.org.role === 'employee') redirect('/');
   const supabase = await createClient();
+  // Owners/managers see what the POS sync found (chefs can't read POS connections; that's fine).
+  const { data: pos } = await supabase.from('pos_connections').select('menu_new_items, menu_prices_updated, menu_synced_at, auto_menu_prices').eq('org_id', ws.org.id).maybeSingle();
   // Paged: the API returns at most 1,000 rows per request, and an incomplete parts list must never be edited and saved.
   const [items, { data: org }, recipes, ings, plateLines, costing] = await Promise.all([
     fetchAll((a, b) => supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit, category, active, sales_category').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
@@ -83,8 +85,17 @@ export default async function MenuPage() {
           <h1 className="h3">Menu</h1>
           <p className="muted small">Plate cost from each item’s parts at today’s ingredient prices, including attached marinades and breading. Green is at or under your food cost target, amber is within 5 points, red is above.</p>
         </div>
-        <div className="head-actions"><MenuItemForm id={null} ingredients={partIngredients} recipes={partRecipes} label="Add menu item" /></div>
+        <div className="head-actions">
+          <Link className="btn btn-ghost" href="/menu/import">Import from POS</Link>
+          <MenuItemForm id={null} ingredients={partIngredients} recipes={partRecipes} label="Add menu item" />
+        </div>
       </header>
+      {pos && (pos.menu_new_items > 0 || pos.menu_prices_updated > 0) && (
+        <p className="notice">
+          {pos.menu_prices_updated > 0 && pos.auto_menu_prices ? `${pos.menu_prices_updated} price${pos.menu_prices_updated === 1 ? ' was' : 's were'} updated from Square${pos.menu_synced_at ? ` on ${new Date(pos.menu_synced_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}` : ''}. ` : ''}
+          {pos.menu_new_items > 0 && <>{pos.menu_new_items} item{pos.menu_new_items === 1 ? '' : 's'} on Square {pos.menu_new_items === 1 ? 'isn’t' : 'aren’t'} on this menu yet. <Link className="inline-link" href="/menu/import">Review</Link></>}
+        </p>
+      )}
 
       <dl className="kpis">
         <div><dt>Items on the menu</dt><dd className="tnum">{active.length}</dd></div>

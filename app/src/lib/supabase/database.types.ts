@@ -1292,15 +1292,21 @@ export type Database = {
       }
       pos_connections: {
         Row: {
+          auto_menu_prices: boolean
           connected_by: string | null
           created_at: string
           id: string
+          last_attempt_at: string | null
           last_error: string | null
           last_sync_at: string | null
+          menu_new_items: number
+          menu_prices_updated: number
+          menu_synced_at: string | null
           merchant_id: string
           merchant_name: string | null
           org_id: string
           provider: string
+          resync_from: string | null
           status: string
           sync_started_at: string | null
           synced_through: string | null
@@ -1308,30 +1314,42 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          auto_menu_prices?: boolean
           connected_by?: string | null
           created_at?: string
           id?: string
+          last_attempt_at?: string | null
           last_error?: string | null
           last_sync_at?: string | null
+          menu_new_items?: number
+          menu_prices_updated?: number
+          menu_synced_at?: string | null
           merchant_id: string
           merchant_name?: string | null
           org_id: string
           provider: string
+          resync_from?: string | null
           status?: string
           sync_started_at?: string | null
           synced_through?: string | null
           updated_at?: string
         }
         Update: {
+          auto_menu_prices?: boolean
           connected_by?: string | null
           created_at?: string
           id?: string
+          last_attempt_at?: string | null
           last_error?: string | null
           last_sync_at?: string | null
+          menu_new_items?: number
+          menu_prices_updated?: number
+          menu_synced_at?: string | null
           merchant_id?: string
           merchant_name?: string | null
           org_id?: string
           provider?: string
+          resync_from?: string | null
           status?: string
           sync_started_at?: string | null
           synced_through?: string | null
@@ -2009,6 +2027,15 @@ export type Database = {
         Returns: string
       }
       delete_menu_item: { Args: { p_item: string }; Returns: undefined }
+      drop_pos_days: {
+        Args: {
+          p_from: string
+          p_location: string
+          p_org: string
+          p_to: string
+        }
+        Returns: number
+      }
       has_org_role: {
         Args: {
           p_org: string
@@ -2071,6 +2098,19 @@ export type Database = {
           p_org: string
         }
         Returns: undefined
+      }
+      replace_pos_day: {
+        Args: {
+          p_day: string
+          p_file_name: string
+          p_location: string
+          p_net: number
+          p_org: string
+          p_rows: Json
+          p_sha: string
+          p_source: string
+        }
+        Returns: string
       }
       sales_by_item: {
         Args: {

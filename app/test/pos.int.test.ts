@@ -17,7 +17,8 @@ let org: string, loc: string, conn: string, menuItem: string, d1: string, d2: st
 const usd = (c: number) => ({ amount: c, currency: 'USD' });
 let orders: unknown[] = [];
 let squareStatus = 200;
-const searches: { cursor?: string; location_ids: string[] }[] = [];
+let catalog: unknown[] = [];
+const searches: { cursor?: string; location_ids: string[]; query: { filter: { date_time_filter: { closed_at: { start_at: string } } } } }[] = [];
 
 async function admin() { const { adminClient } = await import('@/lib/supabase/admin'); return adminClient(); }
 
@@ -33,6 +34,7 @@ beforeAll(async () => {
       // Two pages to exercise the cursor.
       return body.cursor ? Response.json({ orders: orders.slice(1) }) : Response.json({ orders: orders.slice(0, 1), cursor: 'page2' });
     }
+    if (u.includes('/v2/catalog/list')) return Response.json({ objects: catalog });
     return new Response('{}', { status: 404 });
   });
 
@@ -50,6 +52,10 @@ beforeAll(async () => {
   await db.from('pos_tokens').insert({ connection_id: conn, access_token_enc: seal('synthetic-access'), refresh_token_enc: seal('synthetic-refresh'), expires_at: new Date(Date.now() + 20 * 864e5).toISOString() });
   await db.from('pos_location_links').insert({ connection_id: conn, org_id: org, location_id: loc, external_location_id: 'SYNTH-LOC', external_location_name: 'Main St' });
   const noon = (d: string) => `${d}T17:00:00Z`; // noon in New York
+  catalog = [
+    { type: 'ITEM', id: 'I1', item_data: { name: 'Int Burger', variations: [{ type: 'ITEM_VARIATION', item_variation_data: { name: 'Regular', pricing_type: 'FIXED_PRICING', price_money: usd(1350) } }] } },
+    { type: 'ITEM', id: 'I2', item_data: { name: 'Int Salad', variations: [{ type: 'ITEM_VARIATION', item_variation_data: { name: 'Regular', pricing_type: 'FIXED_PRICING', price_money: usd(900) } }] } },
+  ];
   orders = [
     { state: 'COMPLETED', closed_at: noon(d1), line_items: [{ name: 'Int Burger', variation_name: 'Regular', quantity: '2', gross_sales_money: usd(2400), total_discount_money: usd(200) }] },
     { state: 'COMPLETED', closed_at: noon(d1), line_items: [{ name: 'Int Burger', quantity: '1', gross_sales_money: usd(1200) }, { name: 'Gift Card', quantity: '1', item_type: 'GIFT_CARD', gross_sales_money: usd(2500) }] },
@@ -65,7 +71,8 @@ describe('Square sales sync on staging (fake Square)', () => {
     const { syncOrg } = await import('@/lib/pos/sync');
     const r = await syncOrg(org);
     expect(r.ok).toBe(true);
-    expect(searches.map((s) => !!s.cursor)).toEqual([false, true]);
+    expect(searches.length).toBe(16); // 8 one-week pieces × 2 pages each
+    expect(searches.filter((s) => s.cursor).length).toBe(8);
     expect(searches[0].location_ids).toEqual(['SYNTH-LOC']);
     const l = await lines();
     const burger = l.find((x) => x.sale_date === d1 && x.item_key === 'int burger')!;
@@ -78,6 +85,11 @@ describe('Square sales sync on staging (fake Square)', () => {
     const { data: c } = await (await admin()).from('pos_connections').select('synced_through, sync_started_at, last_error').eq('id', conn).single();
     expect(c!.synced_through).not.toBeNull();
     expect(c!.sync_started_at).toBeNull();
+    // Menu price follows Square (12 → 13.50); the salad is counted as new on Square, not added.
+    const { data: m } = await (await admin()).from('menu_items').select('price').eq('id', menuItem).single();
+    expect(Number(m!.price)).toBe(13.5);
+    const { data: c2 } = await (await admin()).from('pos_connections').select('menu_new_items, menu_prices_updated').eq('id', conn).single();
+    expect(c2).toEqual({ menu_new_items: 1, menu_prices_updated: 1 });
   });
 
   it('a re-sync with the same data changes nothing (frozen weeks stay quiet)', async () => {
@@ -106,6 +118,50 @@ describe('Square sales sync on staging (fake Square)', () => {
     const r = await syncOrg(org);
     expect(r.ok).toBe(false);
     await db.from('pos_connections').update({ sync_started_at: null }).eq('id', conn);
+  });
+
+  it('a tight time budget stops after a week and continues next time', async () => {
+    const db = await admin();
+    await db.from('pos_connections').update({ synced_through: null }).eq('id', conn);
+    const { syncOrg } = await import('@/lib/pos/sync');
+    const r = await syncOrg(org, { budgetMs: 3_000 }); // room for about one week
+    expect(r.ok && r.partial).toBe(true);
+    const { data: c } = await db.from('pos_connections').select('synced_through').eq('id', conn).single();
+    expect(c!.synced_through).not.toBeNull();
+    const r2 = await syncOrg(org);
+    expect(r2.ok && r2.partial).toBe(false);
+  });
+
+  it('days of a deleted file come back from Square on the next sync', async () => {
+    const db = await admin();
+    const { data: f } = await db.from('sales_imports').insert({ org_id: org, location_id: loc, file_name: 'old.csv', file_sha256: randomBytes(32).toString('hex'), period_start: d2, period_end: d2, row_count: 0, net_sales: 0 }).select('id').single();
+    await db.rpc('drop_pos_days', { p_org: org, p_location: loc, p_from: d2, p_to: d2 });
+    const has = async () => (await lines()).some((x) => x.sale_date === d2);
+    expect(await has()).toBe(false);
+    await db.from('sales_imports').delete().eq('id', f!.id);
+    await db.from('pos_connections').update({ resync_from: d2 }).eq('id', conn); // what deleting the file on the Sales page does
+    const { syncOrg } = await import('@/lib/pos/sync');
+    expect((await syncOrg(org)).ok).toBe(true);
+    expect(await has()).toBe(true);
+    const { data: c } = await db.from('pos_connections').select('resync_from').eq('id', conn).single();
+    expect(c!.resync_from).toBeNull();
+  });
+
+  it('an inactive location gets no new sales', async () => {
+    const db = await admin();
+    await db.from('locations').update({ active: false }).eq('id', loc);
+    const { syncOrg } = await import('@/lib/pos/sync');
+    const r = await syncOrg(org);
+    expect(r.ok).toBe(false);
+    await db.from('locations').update({ active: true }).eq('id', loc);
+  });
+
+  it('after a failed sync, automatic retries wait 30 minutes', async () => {
+    const { isDue } = await import('@/lib/pos/sync');
+    const now = Date.now();
+    expect(isDue({ last_sync_at: null, last_attempt_at: new Date(now - 60_000).toISOString() }, now)).toBe(false);
+    expect(isDue({ last_sync_at: null, last_attempt_at: new Date(now - 31 * 60_000).toISOString() }, now)).toBe(true);
+    expect(isDue({ last_sync_at: new Date(now - 60_000).toISOString(), last_attempt_at: null }, now)).toBe(false);
   });
 
   it('revoked Square access marks the connection for reconnecting and keeps earlier sales', async () => {

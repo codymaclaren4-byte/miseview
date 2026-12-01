@@ -18,12 +18,35 @@ export function squareConfig() {
 export type SquareConfig = NonNullable<ReturnType<typeof squareConfig>>;
 
 export class SquareError extends Error {
+  retryAfterMs?: number;
   constructor(message: string, public status: number, public code?: string) { super(message); }
   get needsReconnect() { return this.status === 401 || this.code === 'UNAUTHORIZED' || this.code === 'ACCESS_TOKEN_REVOKED' || this.code === 'ACCESS_TOKEN_EXPIRED' || this.code === 'INVALID_GRANT'; }
 }
 
-async function call<T>(cfg: SquareConfig, path: string, init: { method?: string; token?: string; body?: unknown; auth?: string } = {}): Promise<T> {
-  const ctrl = AbortSignal.timeout(30_000);
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+/** deadline: epoch ms by which the call must finish (sync time budget). Past it, nothing new starts. */
+type Init = { method?: string; token?: string; body?: unknown; auth?: string; deadline?: number };
+export const outOfTime = () => new SquareError('Out of time for this run.', 408, 'BUDGET');
+
+/** One Square request. Busy (429) or server errors (5xx) and network failures are retried up to 2 times with back-off. */
+async function call<T>(cfg: SquareConfig, path: string, init: Init = {}): Promise<T> {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await callOnce<T>(cfg, path, init);
+    } catch (e) {
+      const retryable = !(e instanceof SquareError) || e.status === 429 || e.status >= 500;
+      if (!retryable || attempt >= 2 || (e instanceof SquareError && e.code === 'BUDGET')) throw e;
+      const wait = e instanceof SquareError && e.retryAfterMs ? Math.min(e.retryAfterMs, 10_000) : 500 * 2 ** attempt;
+      if (init.deadline && Date.now() + wait + 2_000 > init.deadline) throw outOfTime();
+      await sleep(wait);
+    }
+  }
+}
+
+async function callOnce<T>(cfg: SquareConfig, path: string, init: Init): Promise<T> {
+  const left = init.deadline ? init.deadline - Date.now() : 15_000;
+  if (left < 1_500) throw outOfTime();
+  const ctrl = AbortSignal.timeout(Math.min(15_000, left));
   const res = await fetch(`${cfg.host}${path}`, {
     method: init.method ?? 'GET',
     headers: {
@@ -39,7 +62,10 @@ async function call<T>(cfg: SquareConfig, path: string, init: { method?: string;
   if (!res.ok) {
     const code = json.errors?.[0]?.code ?? json.type;
     // Never include tokens; Square error details are safe to log.
-    throw new SquareError(`Square ${path} failed (${res.status} ${code ?? ''})`, res.status, code?.toUpperCase());
+    const err = new SquareError(`Square ${path} failed (${res.status} ${code ?? ''})`, res.status, code?.toUpperCase());
+    const ra = Number(res.headers.get('retry-after'));
+    if (Number.isFinite(ra) && ra > 0) err.retryAfterMs = ra * 1000;
+    throw err;
   }
   return json as T;
 }
@@ -61,8 +87,9 @@ export const exchangeCode = (cfg: SquareConfig, code: string) =>
 export const refreshToken = (cfg: SquareConfig, refresh: string) =>
   call<TokenResponse>(cfg, '/oauth2/token', { method: 'POST', body: { client_id: cfg.appId, client_secret: cfg.secret, refresh_token: refresh, grant_type: 'refresh_token' } });
 
-export const revokeMerchant = (cfg: SquareConfig, merchantId: string) =>
-  call<{ success?: boolean }>(cfg, '/oauth2/revoke', { method: 'POST', auth: `Client ${cfg.secret}`, body: { client_id: cfg.appId, merchant_id: merchantId } });
+/** Revokes this connection's token. onlyThisToken: another MiseView restaurant uses the same Square account, so keep its access. */
+export const revokeToken = (cfg: SquareConfig, accessToken: string, onlyThisToken: boolean) =>
+  call<{ success?: boolean }>(cfg, '/oauth2/revoke', { method: 'POST', auth: `Client ${cfg.secret}`, body: { client_id: cfg.appId, access_token: accessToken, revoke_only_access_token: onlyThisToken } });
 
 export type SqLocation = { id: string; name?: string; status?: string; timezone?: string; business_name?: string };
 export async function listLocations(cfg: SquareConfig, token: string): Promise<SqLocation[]> {
@@ -70,7 +97,7 @@ export async function listLocations(cfg: SquareConfig, token: string): Promise<S
 }
 
 /** Every COMPLETED order closed in the window at one location (all pages; capped so a runaway can't loop forever). */
-export async function searchOrders(cfg: SquareConfig, token: string, locationId: string, startAt: string, endAt: string): Promise<SqOrder[]> {
+export async function searchOrders(cfg: SquareConfig, token: string, locationId: string, startAt: string, endAt: string, deadline?: number): Promise<SqOrder[]> {
   const query = {
     filter: { state_filter: { states: ['COMPLETED'] }, date_time_filter: { closed_at: { start_at: startAt, end_at: endAt } } },
     sort: { sort_field: 'CLOSED_AT', sort_order: 'ASC' },
@@ -79,11 +106,25 @@ export async function searchOrders(cfg: SquareConfig, token: string, locationId:
   let cursor: string | undefined;
   for (let page = 0; page < 400; page++) {
     const r = await call<{ orders?: SqOrder[]; cursor?: string }>(cfg, '/v2/orders/search', {
-      method: 'POST', token, body: { location_ids: [locationId], query, limit: 500, ...(cursor ? { cursor } : {}) },
+      method: 'POST', token, deadline, body: { location_ids: [locationId], query, limit: 500, ...(cursor ? { cursor } : {}) },
     });
     out.push(...(r.orders ?? []));
     if (!r.cursor) return out;
     cursor = r.cursor;
   }
   throw new SquareError('Too many orders to sync at once.', 413, 'TOO_MANY');
+}
+
+/** The whole item library: items, their variations and categories (100 per page; capped). */
+export async function listCatalog(cfg: SquareConfig, token: string, deadline?: number): Promise<unknown[]> {
+  const out: unknown[] = [];
+  let cursor: string | undefined;
+  for (let page = 0; page < 300; page++) {
+    const q = new URLSearchParams({ types: 'ITEM,ITEM_VARIATION,CATEGORY', ...(cursor ? { cursor } : {}) });
+    const r = await call<{ objects?: unknown[]; cursor?: string }>(cfg, `/v2/catalog/list?${q}`, { token, deadline });
+    out.push(...(r.objects ?? []));
+    if (!r.cursor) return out;
+    cursor = r.cursor;
+  }
+  throw new SquareError('Item library too large to read at once.', 413, 'TOO_MANY');
 }

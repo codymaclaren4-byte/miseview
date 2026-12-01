@@ -7,7 +7,7 @@ import { formatDate } from '@/core/format';
 import { listLocations, squareConfig, SquareError, type SqLocation } from '@/lib/pos/square';
 import { adminClient } from '@/lib/supabase/admin';
 import { accessToken } from '@/lib/pos/sync';
-import { ConnectSquare, Disconnect, LocationLink, RequestIntegration, SyncNow } from './ConnectControls';
+import { AutoPrices, ConnectSquare, Disconnect, LocationLink, RequestIntegration, SyncNow } from './ConnectControls';
 
 export const metadata: Metadata = { title: 'Connect your POS' };
 
@@ -32,8 +32,8 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
   const supabase = await createClient();
   const cfg = squareConfig();
   const [{ data: conn }, { data: locations }, { data: requests }] = await Promise.all([
-    supabase.from('pos_connections').select('id, merchant_name, status, last_sync_at, synced_through, last_error, created_at').eq('org_id', ws.org.id).eq('provider', 'square').maybeSingle(),
-    supabase.from('locations').select('id, name').eq('org_id', ws.org.id).eq('active', true).order('name'),
+    supabase.from('pos_connections').select('id, merchant_name, status, last_sync_at, synced_through, last_error, created_at, auto_menu_prices, menu_new_items').eq('org_id', ws.org.id).eq('provider', 'square').maybeSingle(),
+    supabase.from('locations').select('id, name, active').eq('org_id', ws.org.id).order('name'),
     supabase.from('integration_requests').select('provider').eq('org_id', ws.org.id),
   ]);
   const { data: links } = conn ? await supabase.from('pos_location_links').select('location_id, external_location_id, external_location_name').eq('connection_id', conn.id) : { data: [] };
@@ -52,8 +52,10 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
   // Keep showing a linked Square location even if Square couldn't be reached just now.
   const options = [...squareLocations.map((l) => ({ id: l.id, name: l.name ?? l.id }))];
   for (const l of links ?? []) if (!options.some((o) => o.id === l.external_location_id)) options.push({ id: l.external_location_id, name: l.external_location_name ?? l.external_location_id });
+  // Inactive locations appear only while still linked, so the link can be removed (they don't receive new sales).
+  const shown = (locations ?? []).filter((l) => l.active || (links ?? []).some((k) => k.location_id === l.id));
   const requested = new Set((requests ?? []).map((r) => r.provider));
-  const unlinked = (locations ?? []).filter((l) => !(links ?? []).some((k) => k.location_id === l.id));
+  const unlinked = shown.filter((l) => !(links ?? []).some((k) => k.location_id === l.id));
 
   return (
     <div className="page wide">
@@ -88,8 +90,8 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
                 <div className="table-wrap">
                   <table className="table compact">
                     <thead><tr><th scope="col">MiseView location</th><th scope="col">Square location</th></tr></thead>
-                    <tbody>{(locations ?? []).map((l) => (
-                      <tr key={l.id}><td>{l.name}</td><td>
+                    <tbody>{shown.map((l) => (
+                      <tr key={l.id}><td>{l.name}{!l.active && <span className="muted small"> (inactive: not syncing)</span>}</td><td>
                         <LocationLink locationId={l.id} value={(links ?? []).find((k) => k.location_id === l.id)?.external_location_id ?? ''} options={options} />
                       </td></tr>
                     ))}</tbody>
@@ -98,6 +100,8 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
                 {unlinked.length > 0 && (links ?? []).length === 0 && <p className="warn-text small">Choose which Square location feeds each MiseView location. Nothing syncs until at least one is linked.</p>}
                 <p className="muted small">Sales sync automatically a few times a day when someone opens MiseView. Days you already uploaded from a file are kept as they are (never counted twice). Refunds are subtracted; gift cards are marked as not food sales.</p>
                 <SyncNow />
+                <AutoPrices on={conn.auto_menu_prices} />
+                <p className="small"><Link className="inline-link" href="/menu/import">Import menu items from Square</Link>{conn.menu_new_items > 0 ? ` (${conn.menu_new_items} not on your MiseView menu yet)` : ''}</p>
               </>
             )}
             <Disconnect />

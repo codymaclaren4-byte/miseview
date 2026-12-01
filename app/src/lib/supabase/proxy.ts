@@ -4,7 +4,7 @@ import { publicEnv } from '@/lib/env';
 import type { Database } from './database.types';
 
 // Paths anyone can open. Everything else requires a signed-in user.
-const PUBLIC_PATHS = ['/login', '/signup', '/forgot-password', '/check-email', '/auth/'];
+const PUBLIC_PATHS = ['/login', '/signup', '/forgot-password', '/check-email', '/auth/', '/api/cron/'];  // /api/cron/ checks its own secret
 // Signed-in users are sent from these to the app.
 const GUEST_ONLY = ['/login', '/signup', '/forgot-password'];
 
