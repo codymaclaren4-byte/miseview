@@ -419,3 +419,160 @@ p { margin: 0; text-wrap: pretty; }
 .inline-num { width: 64px; min-height: 32px; display: inline-block; margin: 0 4px; }
 .ai-check { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 12px 14px; display: grid; gap: 8px; background: var(--mist); }
 .ai-check ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+
+/* =====================================================================================================
+   Visual refresh (Dec 2026): the marketing site's look inside the app. Deep navy with ledger rules,
+   electric blue, big tight type, white cards on mist. Layered last so it overrides the base rules above.
+   ===================================================================================================== */
+:root {
+  --r-lg: 12px; --r-xl: 16px;
+  --blue-on-dark: #7ea3ff; --green-on-dark: #4fd39c; --green-500: #12a06f;
+  --navy-line: rgba(255, 255, 255, .1); --navy-line-strong: rgba(255, 255, 255, .18);
+  --card-shadow: 0 1px 2px rgba(8, 20, 38, .05), 0 8px 24px -14px rgba(8, 20, 38, .22);
+  --glow: 0 8px 22px -8px rgba(31, 91, 255, .65);
+}
+
+/* ---- Shell ---- */
+.app-shell { background: var(--mist); }
+.app-side {
+  color: #fff; border-right: 0; isolation: isolate; overflow-y: auto; gap: 16px;
+  scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .14) transparent;
+  background:
+    radial-gradient(120% 40% at 0% 0%, rgba(31, 91, 255, .22), transparent 60%),
+    linear-gradient(180deg, var(--navy-950), var(--navy-900) 70%, var(--navy-850));
+}
+.app-side::before {
+  /* Ledger rules, as on miseview.com */
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: linear-gradient(rgba(255, 255, 255, .035) 1px, transparent 1px); background-size: 100% 44px;
+  -webkit-mask-image: linear-gradient(180deg, #000, transparent 70%); mask-image: linear-gradient(180deg, #000, transparent 70%);
+}
+.app-brand img { filter: brightness(0) invert(1); width: 132px; }
+.org-chip { background: rgba(255, 255, 255, .06); border-color: var(--navy-line); backdrop-filter: blur(8px); }
+.org-name { color: #fff; }
+.org-role { color: var(--blue-on-dark); }
+.app-nav .group { color: rgba(255, 255, 255, .38); }
+.nav-item { color: rgba(255, 255, 255, .66); min-height: 38px; transition: background-color .2s, color .2s; }
+.nav-label { display: inline-flex; align-items: center; gap: 11px; }
+.nav-icon { flex: none; opacity: .8; }
+.nav-item:hover { background: rgba(255, 255, 255, .06); color: #fff; }
+.nav-item.active {
+  color: #fff; font-weight: 550;
+  background: linear-gradient(90deg, rgba(31, 91, 255, .34), rgba(31, 91, 255, .08));
+  box-shadow: inset 2px 0 0 var(--blue-on-dark), 0 0 0 1px rgba(126, 163, 255, .14);
+}
+.nav-item.active .nav-icon { opacity: 1; color: var(--blue-on-dark); }
+.nav-item.disabled, .nav-item.disabled:hover { color: rgba(255, 255, 255, .3); background: none; }
+.app-user { border-top-color: var(--navy-line); grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 10px; }
+.app-user .avatar {
+  grid-row: span 2; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+  font-size: 12.5px; font-weight: 600; letter-spacing: .02em; color: #fff;
+  background: linear-gradient(135deg, var(--blue), #6a8dff); box-shadow: 0 0 0 2px rgba(255, 255, 255, .08);
+}
+.user-name { color: #fff; }
+.app-side .link-btn { color: rgba(255, 255, 255, .55); }
+.app-side .link-btn:hover { color: #fff; }
+.app-side :focus-visible { outline-color: var(--blue-on-dark); }
+
+/* ---- Page header: a navy panel like the site's hero ---- */
+.page { gap: 24px; }
+.page-head {
+  position: relative; isolation: isolate; overflow: hidden; color: #fff;
+  z-index: 3; /* pop-ups opened from header buttons must sit above the content below */
+  padding: clamp(22px, 3vw, 34px) clamp(20px, 3vw, 34px);
+  border-radius: var(--r-xl);
+  background:
+    radial-gradient(90% 120% at 100% 0%, rgba(31, 91, 255, .28), transparent 55%),
+    linear-gradient(160deg, var(--navy-900), var(--navy-950));
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .06) inset, 0 18px 40px -22px rgba(5, 13, 25, .7);
+}
+.page-head::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: linear-gradient(rgba(255, 255, 255, .045) 1px, transparent 1px); background-size: 100% 36px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%, #000); mask-image: linear-gradient(90deg, transparent, #000 40%, #000);
+}
+.page-head .eyebrow { color: rgba(255, 255, 255, .6); }
+.page-head .h3 { font-size: clamp(1.75rem, 3vw, 2.4rem); letter-spacing: -.04em; line-height: 1.04; color: #fff; }
+.page-head .muted, .page-head .small, .page-head p { color: rgba(255, 255, 255, .7); }
+.page-head .inline-link { color: var(--blue-on-dark); }
+.page-head .btn { box-shadow: var(--glow); }
+.page-head .btn-ghost { --fg: #fff; --bd: rgba(255, 255, 255, .26); box-shadow: none; }
+.page-head .btn-ghost:hover { --bg: rgba(255, 255, 255, .08); --bd: rgba(255, 255, 255, .45); }
+.page-head :focus-visible { outline-color: var(--blue-on-dark); }
+/* Anything that opens from a header button (forms, panels, pop-ups) is a normal light surface again. */
+.page-head :is(.modal, .modal-backdrop, .edit-panel, .inline-panel, form, input, select, textarea) { color: var(--ink); }
+.page-head :is(.modal, .edit-panel, .inline-panel) :is(.muted, .small, p) { color: var(--slate-600); }
+.page-head :is(.modal, .edit-panel, .inline-panel) .btn-ghost { --fg: var(--ink); --bd: var(--line-strong); }
+.crumbs { margin-bottom: -10px; color: var(--slate-500); }
+.crumbs a { color: var(--blue); }
+
+/* ---- Cards and surfaces ---- */
+.table-wrap, .chart-card, .equip-card, .empty-panel, .kpis, .facts, .file-list, .summary, .auth-card, .modal {
+  background: #fff; border-color: var(--line); border-radius: var(--r-lg); box-shadow: var(--card-shadow);
+}
+.equip-card, .chart-card { transition: transform .25s var(--ease), box-shadow .25s var(--ease); }
+.equip-card:hover, .chart-card:hover { box-shadow: 0 1px 2px rgba(8, 20, 38, .05), 0 16px 36px -16px rgba(8, 20, 38, .28); }
+.dropzone { background: #fff; border-radius: var(--r-lg); }
+.inline-panel { background: #fff; }
+.modal { border-radius: var(--r-xl); }
+.modal-backdrop { background: rgba(5, 13, 25, .55); backdrop-filter: blur(3px); }
+
+/* ---- Headline numbers ---- */
+.kpis { overflow: hidden; }
+.kpis div { position: relative; padding: 18px 20px; }
+.kpis div::before { content: ""; position: absolute; left: 20px; right: 20px; top: 0; height: 2px; border-radius: 0 0 2px 2px; background: linear-gradient(90deg, var(--blue), transparent); opacity: .55; }
+.kpis dd, .facts dd { font-size: clamp(1.5rem, 2.2vw, 1.9rem); letter-spacing: -.04em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.facts div { padding: 18px 22px; }
+
+/* ---- Tables ---- */
+.table th { background: #fafbfc; border-bottom-color: var(--line); padding-top: 12px; padding-bottom: 12px; }
+.table tbody tr { transition: background-color .15s; }
+.table tbody tr:hover td { background: #f9fafc; }
+.table td { border-bottom-color: var(--line-soft); }
+.table caption { padding-left: 16px; }
+
+/* ---- Buttons ---- */
+.btn { border-radius: 8px; transition: background-color .2s, border-color .2s, color .2s, transform .2s var(--ease), box-shadow .2s; }
+.btn:not(.btn-ghost):not(.danger):not(.btn-google):hover { box-shadow: var(--glow); }
+.btn-ghost { background: #fff; }
+.page-head .btn-ghost { background: transparent; }
+
+/* ---- Notices and badges ---- */
+.notice { border: 1px solid var(--blue-100); box-shadow: inset 3px 0 0 var(--blue); border-radius: 10px; padding: 12px 14px; }
+.notice.ok { border-color: #c9eadb; box-shadow: inset 3px 0 0 var(--green-500); }
+.notice.warn-notice { border-color: #f1dcb2; box-shadow: inset 3px 0 0 #d7a24a; }
+.badge { letter-spacing: .005em; }
+.badge-ok::before, .badge-bad::before, .badge-warn::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; margin-right: 6px; }
+
+/* ---- Sign-in pages: the site's hero ---- */
+.auth-shell {
+  position: relative; isolation: isolate; color: #fff;
+  background: radial-gradient(70% 50% at 50% 0%, rgba(31, 91, 255, .25), transparent 70%), linear-gradient(180deg, var(--navy-950), var(--navy-900));
+}
+.auth-shell::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: linear-gradient(rgba(255, 255, 255, .045) 1px, transparent 1px); background-size: 100% 44px;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 20%, #000 60%, transparent 90%); mask-image: linear-gradient(180deg, transparent, #000 20%, #000 60%, transparent 90%);
+}
+.auth-logo { filter: brightness(0) invert(1); }
+.auth-card { color: var(--ink); box-shadow: 0 2px 4px rgba(8, 20, 38, .06), 0 32px 80px -24px rgba(0, 0, 0, .6); border: 0; }
+.auth-foot, .auth-foot a { color: rgba(255, 255, 255, .55); }
+.auth-foot a:hover { color: #fff; }
+
+/* ---- Gentle entrance (off for people who prefer less motion) ---- */
+@media (prefers-reduced-motion: no-preference) {
+  /* "backwards": once finished, nothing stays applied (a leftover transform would trap pop-ups inside the header). */
+  .page > * { animation: mv-rise .55s var(--ease) backwards; }
+  .page > :nth-child(2) { animation-delay: .04s; }
+  .page > :nth-child(3) { animation-delay: .08s; }
+  .page > :nth-child(4) { animation-delay: .12s; }
+  .page > :nth-child(n+5) { animation-delay: .16s; }
+  .equip-card:hover, .chart-card:hover { transform: translateY(-2px); }
+}
+@keyframes mv-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+/* ---- Small screens: the sidebar becomes a top bar ---- */
+@media (max-width: 860px) {
+  .app-side::before { display: none; }
+  .page-head { border-radius: var(--r-lg); }
+}

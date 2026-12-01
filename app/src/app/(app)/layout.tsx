@@ -40,6 +40,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
           <NavLink href="/team">Team</NavLink>
         </nav>
         <div className="app-user">
+          <span className="avatar" aria-hidden="true">{display.split(/[\s@.]+/).filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase()).join('')}</span>
           <span className="user-name" title={ws.user.email ?? undefined}>{display}</span>
           <form action="/auth/signout" method="post">
             <button type="submit" className="link-btn">Log out</button>
