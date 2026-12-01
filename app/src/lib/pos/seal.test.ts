@@ -18,3 +18,10 @@ describe('POS token sealing', () => {
     expect(() => seal('tok', '')).toThrow(/POS_TOKEN_KEY/);
   });
 });
+
+describe('POS token sealing, empty values', () => {
+  it('round-trips an empty string', () => {
+    const k = randomBytes(32).toString('base64');
+    expect(unseal(seal('', k), k)).toBe('');
+  });
+});

@@ -16,7 +16,7 @@ export function seal(plain: string, b64Key = process.env.POS_TOKEN_KEY): string 
 
 export function unseal(sealed: string, b64Key = process.env.POS_TOKEN_KEY): string {
   const [v, iv, tag, ct] = sealed.split('.');
-  if (v !== 'v1' || !iv || !tag || !ct) throw new Error('Unreadable sealed token.');
+  if (v !== 'v1' || !iv || !tag || ct === undefined) throw new Error('Unreadable sealed token.');
   const d = createDecipheriv('aes-256-gcm', keyFrom(b64Key), Buffer.from(iv, 'base64url'));
   d.setAuthTag(Buffer.from(tag, 'base64url'));
   return Buffer.concat([d.update(Buffer.from(ct, 'base64url')), d.final()]).toString('utf8');

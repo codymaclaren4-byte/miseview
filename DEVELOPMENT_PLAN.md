@@ -217,7 +217,36 @@ commit f4ed743; part 2:
 - Tests: unit 181, DB 77/77 both modes, staging 25/25 (POS 9/9 incl. file-delete re-pull, inactive location) (8 weekly pieces × 2 pages, menu price 12 → 13.50, budget 0 → partial then
   complete, back-off). Browser: file menu import → 3 added → re-upload → "$12.00 → $12.50" applied (test items deleted).
 
+## 2026-12-01 (late night) — Toast by access key; menus added automatically
+- **Toast** (migrations 0018–0020): the restaurant creates read-only *Standard API access* credentials in Toast Web
+  (Integrations → Toast API access → Manage credentials → Create new credentials → Standard API; scopes orders:read,
+  menus:read, restaurants:read) and pastes the API access URL, client ID and client secret on Sales → Connect your
+  POS (step-by-step instructions on the page). MiseView checks the key with Toast, stores it encrypted, and each
+  location's GUID (from Toast's email) is checked by reading that location's orders before it's linked.
+  Only `https://*.toasttab.com` hosts are ever called with a customer's key.
+- Toast sync: one business day per piece (`ordersBulk?businessDate=`, pages of 100, ≤5 req/s), voids/deletes skipped,
+  refunds subtracted, gift-card sales flagged, house-account payments ignored; re-checks 14 days (late refunds).
+  **Toast's docs don't say whether a selection's price is per unit or the line total, or whether add-ons are in it**,
+  so MiseView decides from the data: the reading must add up to each check's own pre-tax amount on ≥95% of the checks
+  that can tell the readings apart (and of all checks). If no reading adds up, nothing is imported and the restaurant
+  is told to upload files for those days. Stored as `pos_connections.price_mode`.
+- **Menu items arrive automatically** (Square and Toast) once a day: items the POS has never shown before are added
+  with `source` and `auto_added_at`, no parts, and flagged **Needs details** (what goes in it / a price) at the top of the
+  Menu page. Items with more than one price are added without one. Items marked "not food sales" on the Sales page are
+  never added; deleted ones don't come back (`pos_menu_seen`). Past unmatched sales are matched to new items unless
+  marked (`match_sales_to_menu`). File menu imports pre-select everything, including items without a price.
+- Second independent review → 9 fixes: price-reading inference counts only deciding checks and refuses mismatches;
+  Toast 1-day pieces + cron fair share (≤9 s each, least-recently-worked first); a re-pull of old days moves forward
+  and "synced through" never goes back; marks respected; deleted items stay deleted; mixed prices never auto-applied;
+  one failing POS doesn't stop the other; Square card/disconnect visible even when Square isn't set up; unlinking
+  keeps sales history; one POS per location (a day from the current POS replaces another POS's synced day).
+- Tests: unit 187, DB 79/79 both modes, staging 29/29 (Toast fake: refuses non-adding data, line reading, day sales,
+  auto-added + flagged menu items, marked item never added, deleted item stays deleted). Browser: Toast instructions +
+  form, non-Toast URL rejected, "Needs details" banner/badge. **Not tested against a real Toast account.**
+
 ## Next (in order) — to launch ~Dec 15
+- [ ] **Toast with one real restaurant**: confirm the price reading MiseView picks, page numbering (we start at 1), and
+  that the location GUID check works; compare one day with Toast's own sales summary.
 - [ ] **Square developer app** (free): create it, put sandbox credentials in `.env.local`, add the redirect URL, test
   with a Square sandbox seller; then production credentials in Netlify.
 - [ ] Netlify env: `CRON_SECRET` (random, ≥32 chars), `POS_TOKEN_KEY`, Square keys; confirm the hourly
@@ -243,6 +272,7 @@ commit f4ed743; part 2:
 - Square connection against real Square (sandbox or live): only tested with a fake Square on the staging DB.
 - Google sign-in end to end (needs Google enabled in Supabase).
 - Square catalog against real Square (variation nesting, location price overrides); Netlify scheduled function.
+- Toast against a real Toast account (only a fake Toast shaped like the published docs).
 - Recipe import on real handwritten recipe cards (tested on a synthetic PDF only).
 - Real store receipt photos (faded thermal paper, curled, long receipts in several photos); tested on a synthetic receipt PDF.
 - Multi-location P&L filter (built; tested only with one location).
@@ -262,7 +292,7 @@ commit f4ed743; part 2:
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0017` |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0020` |
 | Anthropic | Working | Key in `app/.env.local`; Opus 5.5; invoice ≈ 3 ¢/page, recipe ≈ 3.5 ¢/page, advisor ≈ 2–6 ¢/question |
 | Netlify | Existing site only | App not deployed |
 | Postmark | Not set up | Needed for invites + customer sign-ups |
@@ -271,9 +301,9 @@ commit f4ed743; part 2:
 ## Test results (latest run 2026-12-01, evening)
 | Suite | Command | Result |
 |---|---|---|
-| Unit: engine (decimal, units, invoice checks, costing, quantities, CSV, POS sync), image prep, token sealing | `cd app; npm test` | 181/181 pass |
-| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 77/77 pass (both) |
-| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 25/25 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
+| Unit: engine (decimal, units, invoice checks, costing, quantities, CSV, POS sync), image prep, token sealing | `cd app; npm test` | 187/187 pass |
+| Database RLS/isolation/roles/RPCs/costing tables, both grant styles | `cd supabase/tests; npm test` (+ `MISEVIEW_DB_DEFAULTS=legacy`) | 79/79 pass (both) |
+| Staging integration (invoice pipeline mocked AI; costing + frozen P&L) | `cd app; npm run test:staging` | 29/29 pass (+5 live-AI tests skipped unless `RUN_LIVE_AI=1`) |
 | Live AI (synthetic invoice exact transcription; prompt injection ignored) | `RUN_LIVE_AI=1 …live-extraction` | 2/2 pass |
 | Public scanner (offline) | `cd site; npm test` | 13/13 pass |
 | Build / typecheck / lint | `cd app; npm run build; npm run typecheck; npm run lint` | pass |

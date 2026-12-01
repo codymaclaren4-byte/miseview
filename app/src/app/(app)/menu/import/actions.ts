@@ -9,8 +9,10 @@ import { fetchAllData } from '@/lib/supabase/paging';
 import { keyOf } from '@/core/matching';
 import { parseAmount } from '@/core/decimal';
 import { compareMenu, squareCatalogToMenu, type MenuRow, type PosMenuItem } from '@/core/menu-import';
+import { toastMenuToItems } from '@/core/toast';
 import { listCatalog, squareConfig } from '@/lib/pos/square';
-import { accessToken } from '@/lib/pos/sync';
+import { toastMenus } from '@/lib/pos/toast';
+import { accessToken, toastSession } from '@/lib/pos/sync';
 
 type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
 const MENU_ROLES = new Set(['owner', 'manager', 'chef']);
@@ -29,21 +31,36 @@ async function compareWithMenu(orgId: string, items: PosMenuItem[]): Promise<Men
   return compareMenu(items, (menu ?? []).map((m) => ({ ...m, price: m.price as string | number | null })), aliases ?? []);
 }
 
-/** Reads the Square item library and compares it with the MiseView menu. Nothing is saved. */
-export async function previewSquareMenu(): Promise<Result<{ rows: MenuRow[] }>> {
+/** Reads the connected POS's menu (Square item library / Toast menus) and compares it with the MiseView menu. Nothing is saved. */
+export async function previewPosMenu(provider: 'square' | 'toast'): Promise<Result<{ rows: MenuRow[] }>> {
   const ws = await editor();
   if (!ws) return { ok: false, error: 'Only owners, managers and chefs can import the menu.' };
-  const cfg = squareConfig();
-  if (!cfg) return { ok: false, error: 'Square isn’t available on this MiseView server yet.' };
-  const { data: conn } = await adminClient().from('pos_connections').select('id, status').eq('org_id', ws.org.id).eq('provider', 'square').maybeSingle();
-  if (!conn || conn.status !== 'active') return { ok: false, error: 'Connect Square first (Sales → Connect your POS).' };
+  if (provider !== 'square' && provider !== 'toast') return { ok: false, error: 'Unknown POS.' };
+  const label = provider === 'toast' ? 'Toast' : 'Square';
+  const { data: conn } = await adminClient().from('pos_connections').select('id, status').eq('org_id', ws.org.id).eq('provider', provider).maybeSingle();
+  if (!conn || conn.status !== 'active') return { ok: false, error: `Connect ${label} first (Sales → Connect your POS).` };
   try {
-    const items = squareCatalogToMenu((await listCatalog(cfg, await accessToken(cfg, conn.id))) as never[]);
-    if (!items.length) return { ok: false, error: 'Your Square item library is empty.' };
+    let items: PosMenuItem[];
+    if (provider === 'square') {
+      const cfg = squareConfig();
+      if (!cfg) return { ok: false, error: 'Square isn’t available on this MiseView server yet.' };
+      items = squareCatalogToMenu((await listCatalog(cfg, await accessToken(cfg, conn.id))) as never[]);
+    } else {
+      const { data: links } = await adminClient().from('pos_location_links').select('external_location_id').eq('connection_id', conn.id);
+      if (!links?.length) return { ok: false, error: 'Enter a Toast location ID on the Connect page first.' };
+      const { creds, token } = await toastSession(conn.id);
+      const merged = new Map<string, PosMenuItem>();
+      for (const l of links) for (const it of toastMenuToItems(await toastMenus(creds.host, token, l.external_location_id))) {
+        const prev = merged.get(it.key);
+        if (!prev) merged.set(it.key, it); else if (prev.price !== it.price) prev.priceVaries = true;
+      }
+      items = [...merged.values()];
+    }
+    if (!items.length) return { ok: false, error: `Your ${label} menu is empty.` };
     return { ok: true, rows: await compareWithMenu(ws.org.id, items) };
   } catch (e) {
-    console.error('square menu read failed', e instanceof Error ? e.message : '');
-    return { ok: false, error: 'Couldn’t read your Square item library. Please try again.' };
+    console.error(`${provider} menu read failed`, e instanceof Error ? e.message : '');
+    return { ok: false, error: `Couldn’t read your ${label} menu. Please try again.` };
   }
 }
 
@@ -66,6 +83,7 @@ export async function previewMenuFile(items: PosMenuItem[]): Promise<Result<{ ro
 const ApplySchema = z.object({
   add: z.array(z.object({ name: z.string().trim().min(1).max(160), price: z.string().max(12).nullable(), category: z.string().trim().max(60).nullable(), alcohol: z.boolean() })).max(3000),
   prices: z.array(z.object({ id: z.uuid(), price: z.string().max(12) })).max(3000),
+  source: z.enum(['square', 'toast', 'file']).default('file'),
 });
 
 /** Adds the chosen new items (no parts yet: they show "Nothing added yet" until parts are added) and updates prices. */
@@ -78,7 +96,7 @@ export async function applyMenuImport(input: z.input<typeof ApplySchema>): Promi
   const supabase = await createClient();
 
   const seen = new Set<string>();
-  const rows = p.data.add.map((a) => ({ org_id: ws.org.id, name: a.name, name_key: keyOf(a.name).slice(0, 160), price: money(a.price) as unknown as number | null, category: a.category || null, sales_category: a.alcohol ? 'alcohol' : 'food', active: true }))
+  const rows = p.data.add.map((a) => ({ org_id: ws.org.id, name: a.name, name_key: keyOf(a.name).slice(0, 160), price: money(a.price) as unknown as number | null, category: a.category || null, sales_category: a.alcohol ? 'alcohol' : 'food', active: true, source: p.data.source }))
     .filter((r) => r.name_key && !seen.has(r.name_key) && seen.add(r.name_key));
   let added = 0;
   for (let i = 0; i < rows.length; i += 500) {

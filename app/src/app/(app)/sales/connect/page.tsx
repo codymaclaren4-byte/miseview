@@ -3,11 +3,11 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
+import { adminClient } from '@/lib/supabase/admin';
 import { formatDate } from '@/core/format';
 import { listLocations, squareConfig, SquareError, type SqLocation } from '@/lib/pos/square';
-import { adminClient } from '@/lib/supabase/admin';
 import { accessToken } from '@/lib/pos/sync';
-import { AutoPrices, ConnectSquare, Disconnect, LocationLink, RequestIntegration, SyncNow } from './ConnectControls';
+import { AutoPrices, ConnectSquare, Disconnect, LocationLink, RequestIntegration, SyncNow, ToastKeyForm } from './ConnectControls';
 
 export const metadata: Metadata = { title: 'Connect your POS' };
 
@@ -20,9 +20,12 @@ const NOTICES: Record<string, { ok: boolean; text: string }> = {
 
 // Other POS systems: not connected directly yet (honest status). Their item-sales CSV export works today.
 const OTHERS: { id: string; name: string }[] = [
-  { id: 'toast', name: 'Toast' }, { id: 'clover', name: 'Clover' }, { id: 'lightspeed', name: 'Lightspeed' }, { id: 'spoton', name: 'SpotOn' },
+  { id: 'clover', name: 'Clover' }, { id: 'lightspeed', name: 'Lightspeed' }, { id: 'spoton', name: 'SpotOn' },
   { id: 'revel', name: 'Revel' }, { id: 'touchbistro', name: 'TouchBistro' }, { id: 'heartland', name: 'Heartland' }, { id: 'other', name: 'Another POS' },
 ];
+
+type Conn = { id: string; provider: string; merchant_name: string | null; status: string; last_sync_at: string | null; synced_through: string | null; last_error: string | null; auto_menu_prices: boolean; menu_new_items: number };
+type LinkRow = { connection_id: string; location_id: string; external_location_id: string; external_location_name: string | null };
 
 export default async function ConnectPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const ws = await requireWorkspace();
@@ -31,31 +34,64 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
   const notice = sp.square ? NOTICES[sp.square] : undefined;
   const supabase = await createClient();
   const cfg = squareConfig();
-  const [{ data: conn }, { data: locations }, { data: requests }] = await Promise.all([
-    supabase.from('pos_connections').select('id, merchant_name, status, last_sync_at, synced_through, last_error, created_at, auto_menu_prices, menu_new_items').eq('org_id', ws.org.id).eq('provider', 'square').maybeSingle(),
+  const [{ data: conns }, { data: locations }, { data: requests }] = await Promise.all([
+    supabase.from('pos_connections').select('id, provider, merchant_name, status, last_sync_at, synced_through, last_error, auto_menu_prices, menu_new_items').eq('org_id', ws.org.id),
     supabase.from('locations').select('id, name, active').eq('org_id', ws.org.id).order('name'),
     supabase.from('integration_requests').select('provider').eq('org_id', ws.org.id),
   ]);
-  const { data: links } = conn ? await supabase.from('pos_location_links').select('location_id, external_location_id, external_location_name').eq('connection_id', conn.id) : { data: [] };
+  const square = (conns ?? []).find((c) => c.provider === 'square') as Conn | undefined;
+  const toast = (conns ?? []).find((c) => c.provider === 'toast') as Conn | undefined;
+  const ids = (conns ?? []).map((c) => c.id);
+  const { data: links } = ids.length ? await supabase.from('pos_location_links').select('connection_id, location_id, external_location_id, external_location_name').in('connection_id', ids) : { data: [] as LinkRow[] };
+  const linksOf = (c?: Conn) => (links ?? []).filter((l) => c && l.connection_id === c.id);
+
   let squareLocations: SqLocation[] = [];
   let squareErr = false;
-  if (conn && cfg && conn.status === 'active') {
-    try { squareLocations = (await listLocations(cfg, await accessToken(cfg, conn.id))).filter((l) => (l.status ?? 'ACTIVE') === 'ACTIVE'); } catch (e) {
+  if (square && cfg && square.status === 'active') {
+    try { squareLocations = (await listLocations(cfg, await accessToken(cfg, square.id))).filter((l) => (l.status ?? 'ACTIVE') === 'ACTIVE'); } catch (e) {
       if (e instanceof SquareError && e.needsReconnect) {
         // Access was removed at Square: say so now rather than at the next sync.
-        conn.status = 'needs_reconnect';
-        conn.last_error = 'Square access was removed or expired. Please reconnect Square.';
-        await adminClient().from('pos_connections').update({ status: conn.status, last_error: conn.last_error }).eq('id', conn.id).eq('org_id', ws.org.id);
+        square.status = 'needs_reconnect';
+        square.last_error = 'Square access was removed or expired. Please reconnect Square.';
+        await adminClient().from('pos_connections').update({ status: square.status, last_error: square.last_error }).eq('id', square.id).eq('org_id', ws.org.id);
       } else squareErr = true;
     }
   }
-  // Keep showing a linked Square location even if Square couldn't be reached just now.
-  const options = [...squareLocations.map((l) => ({ id: l.id, name: l.name ?? l.id }))];
-  for (const l of links ?? []) if (!options.some((o) => o.id === l.external_location_id)) options.push({ id: l.external_location_id, name: l.external_location_name ?? l.external_location_id });
+  const squareOptions = squareLocations.map((l) => ({ id: l.id, name: l.name ?? l.id }));
+  for (const l of linksOf(square)) if (!squareOptions.some((o) => o.id === l.external_location_id)) squareOptions.push({ id: l.external_location_id, name: l.external_location_name ?? l.external_location_id });
   // Inactive locations appear only while still linked, so the link can be removed (they don't receive new sales).
-  const shown = (locations ?? []).filter((l) => l.active || (links ?? []).some((k) => k.location_id === l.id));
+  const shownFor = (c?: Conn) => (locations ?? []).filter((l) => l.active || linksOf(c).some((k) => k.location_id === l.id));
   const requested = new Set((requests ?? []).map((r) => r.provider));
-  const unlinked = shown.filter((l) => !(links ?? []).some((k) => k.location_id === l.id));
+
+  const statusLine = (c: Conn, name: string) => (
+    <p className="small">
+      {c.status === 'active' ? <span className="badge badge-ok">Connected</span> : <span className="badge badge-bad">Needs reconnecting</span>}{' '}
+      {c.merchant_name && c.merchant_name !== name ? `${c.merchant_name} · ` : ''}{c.last_sync_at ? `last synced ${formatDate(c.last_sync_at)}${c.synced_through ? `, sales through ${formatDate(c.synced_through)}` : ''}` : 'not synced yet'}
+    </p>
+  );
+  const locationTable = (c: Conn, provider: 'square' | 'toast', options?: { id: string; name: string }[]) => (
+    <div className="table-wrap">
+      <table className="table compact">
+        <thead><tr><th scope="col">MiseView location</th><th scope="col">{provider === 'toast' ? 'Toast location ID' : 'Square location'}</th></tr></thead>
+        <tbody>{shownFor(c).map((l) => {
+          const link = linksOf(c).find((k) => k.location_id === l.id);
+          return (
+            <tr key={l.id}>
+              <td>{l.name}{!l.active && <span className="muted small"> (inactive: not syncing)</span>}{provider === 'toast' && link?.external_location_name && <div className="muted small">Toast: {link.external_location_name}</div>}</td>
+              <td><LocationLink provider={provider} locationId={l.id} value={link?.external_location_id ?? ''} options={options} /></td>
+            </tr>
+          );
+        })}</tbody>
+      </table>
+    </div>
+  );
+  const after = (c: Conn, name: string) => (
+    <>
+      {linksOf(c).length === 0 && <p className="warn-text small">Link at least one location. Nothing syncs until then.</p>}
+      <p className="muted small">Sales sync automatically every hour. Days you uploaded from a file are kept as they are (never counted twice). New {name} menu items are added to your menu automatically and marked “needs details” until you add what goes in them.</p>
+      <AutoPrices provider={c.provider as 'square' | 'toast'} on={c.auto_menu_prices} />
+    </>
+  );
 
   return (
     <div className="page wide">
@@ -63,55 +99,75 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
       <header className="page-head">
         <p className="eyebrow">Sales</p>
         <h1 className="h3">Connect your POS</h1>
-        <p className="muted small">A connected POS sends item sales to MiseView automatically (read-only: MiseView can’t change anything in your POS). Any POS also works by uploading a sales export on the Sales page.</p>
+        <p className="muted small">A connected POS sends item sales and menu items to MiseView automatically (read-only: MiseView can’t change anything in your POS). Prefer not to connect? Upload a sales export on the <Link className="inline-link" href="/sales">Sales page</Link> instead; it works with any POS.</p>
       </header>
       {notice && <p className={notice.ok ? 'notice ok' : 'notice'} role="status">{notice.text}</p>}
 
+      <section aria-labelledby="toast-h" className="equip-card pos-card">
+        <h2 id="toast-h" className="h4">Toast</h2>
+        {toast && statusLine(toast, 'Toast')}
+        {toast?.last_error && <p className="err-msg small">{toast.last_error}</p>}
+        {toast?.status === 'active' && (<>{locationTable(toast, 'toast')}{after(toast, 'Toast')}</>)}
+        {(!toast || toast.status !== 'active') && (
+          <>
+            <details className="how-to" open={!toast}>
+              <summary>How to find your Toast access key (about 5 minutes)</summary>
+              <ol className="howto-steps small">
+                <li>Sign in to <strong>Toast Web</strong> as an owner or admin (on a computer, not the POS terminal).</li>
+                <li>Go to <strong>Integrations → Toast API access → Manage credentials</strong>.</li>
+                <li>Click the arrow next to <strong>Create new credentials</strong> and choose <strong>Standard API</strong>.</li>
+                <li>Name it <strong>MiseView</strong>. Under scopes, tick <strong>orders:read</strong>, <strong>menus:read</strong> and <strong>restaurants:read</strong>. Choose the locations to include, then click <strong>Apply</strong> and <strong>Confirm</strong>.</li>
+                <li>On the credentials page, use <strong>Copy API Access URL</strong>, <strong>Copy Client ID</strong> and the client secret, and paste them below. (<strong>View credentials in JSON format</strong> shows all of them together.)</li>
+                <li>Toast emails you each location’s <strong>ID (GUID)</strong>. After connecting, paste each one next to its MiseView location.</li>
+              </ol>
+              <p className="fine">Standard API access needs a Toast plan of RMS Essentials or higher at each location. It’s read-only: MiseView can’t change orders, menus or anything else in Toast.</p>
+            </details>
+            <ToastKeyForm replacing={!!toast} />
+          </>
+        )}
+        {toast?.status === 'active' && (
+          <details className="how-to"><summary>Replace the access key</summary><ToastKeyForm replacing /></details>
+        )}
+        {toast && <Disconnect provider="toast" />}
+      </section>
+
       <section aria-labelledby="sq-h" className="equip-card pos-card">
         <h2 id="sq-h" className="h4">Square</h2>
-        {!cfg ? (
-          <p className="muted small">Not available yet: Square connections are still being set up on MiseView’s side. Upload a Square “Item sales” export on the <Link className="inline-link" href="/sales">Sales page</Link> for now.</p>
-        ) : !conn ? (
+        {!cfg && square ? (
           <>
-            <p className="small">Sign in to Square and approve read-only access to orders, items and locations. MiseView pulls the last 8 weeks of item sales, then keeps them up to date.</p>
+            {statusLine(square, 'Square')}
+            <p className="muted small">Square syncing is paused while it’s being set up on MiseView’s side. Sales already imported stay.</p>
+            <Disconnect provider="square" />
+          </>
+        ) : !cfg ? (
+          <p className="muted small">Not available yet: Square connections are still being set up on MiseView’s side. Upload a Square “Item sales” export on the <Link className="inline-link" href="/sales">Sales page</Link> for now.</p>
+        ) : !square ? (
+          <>
+            <p className="small">Sign in to Square and approve read-only access to orders, items and locations. MiseView pulls the last 8 weeks of item sales and your item library, then keeps them up to date.</p>
             <ConnectSquare />
           </>
         ) : (
           <>
-            <p className="small">
-              {conn.status === 'active' ? <span className="badge badge-ok">Connected</span> : <span className="badge badge-bad">Needs reconnecting</span>}{' '}
-              {conn.merchant_name ?? 'Square account'} · {conn.last_sync_at ? `last synced ${formatDate(conn.last_sync_at)}${conn.synced_through ? `, sales through ${formatDate(conn.synced_through)}` : ''}` : 'not synced yet'}
-            </p>
-            {conn.last_error && <p className="err-msg small">{conn.last_error}</p>}
-            {conn.status !== 'active' && <ConnectSquare label="Reconnect Square" />}
-            {conn.status === 'active' && (
+            {statusLine(square, 'Square')}
+            {square.last_error && <p className="err-msg small">{square.last_error}</p>}
+            {square.status !== 'active' && <ConnectSquare label="Reconnect Square" />}
+            {square.status === 'active' && (
               <>
                 {squareErr && <p className="err-msg small">Couldn’t reach Square just now to list your locations. Refresh to try again.</p>}
-                <div className="table-wrap">
-                  <table className="table compact">
-                    <thead><tr><th scope="col">MiseView location</th><th scope="col">Square location</th></tr></thead>
-                    <tbody>{shown.map((l) => (
-                      <tr key={l.id}><td>{l.name}{!l.active && <span className="muted small"> (inactive: not syncing)</span>}</td><td>
-                        <LocationLink locationId={l.id} value={(links ?? []).find((k) => k.location_id === l.id)?.external_location_id ?? ''} options={options} />
-                      </td></tr>
-                    ))}</tbody>
-                  </table>
-                </div>
-                {unlinked.length > 0 && (links ?? []).length === 0 && <p className="warn-text small">Choose which Square location feeds each MiseView location. Nothing syncs until at least one is linked.</p>}
-                <p className="muted small">Sales sync automatically a few times a day when someone opens MiseView. Days you already uploaded from a file are kept as they are (never counted twice). Refunds are subtracted; gift cards are marked as not food sales.</p>
-                <SyncNow />
-                <AutoPrices on={conn.auto_menu_prices} />
-                <p className="small"><Link className="inline-link" href="/menu/import">Import menu items from Square</Link>{conn.menu_new_items > 0 ? ` (${conn.menu_new_items} not on your MiseView menu yet)` : ''}</p>
+                {locationTable(square, 'square', squareOptions)}
+                {after(square, 'Square')}
               </>
             )}
-            <Disconnect />
+            <Disconnect provider="square" />
           </>
         )}
       </section>
 
+      {((cfg && square?.status === 'active') || toast?.status === 'active') && <div className="pos-card"><SyncNow /></div>}
+
       <section aria-labelledby="other-h">
         <h2 id="other-h" className="h4">Other POS systems</h2>
-        <p className="muted small">Not connected directly yet. Until then, export item sales as a CSV and upload it on the <Link className="inline-link" href="/sales">Sales page</Link>: MiseView reads exports from any POS. Tell us which one you use and we’ll prioritise it.</p>
+        <p className="muted small">Not connected directly yet. Until then, export item sales as a CSV and upload it on the <Link className="inline-link" href="/sales">Sales page</Link>, and your menu on <Link className="inline-link" href="/menu/import">Menu → Import from POS</Link>: MiseView reads exports from any POS. Tell us which one you use and we’ll prioritise it.</p>
         <div className="equip-grid">
           {OTHERS.map((o) => (
             <div key={o.id} className="equip-card">

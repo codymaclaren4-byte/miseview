@@ -97,8 +97,9 @@ export function compareMenu(pos: PosMenuItem[], menu: { id: string; name_key: st
     const hit = hitOf(p0);
     const p = hit && (prices.get(hit.id)?.size ?? 0) > 1 ? { ...p0, priceVaries: true } : p0;
     const current = hit?.price === null || hit?.price === undefined ? null : new Decimal(String(hit.price)).toFixed(2);
-    const status: MenuRow['status'] = !hit ? (p.price === null ? 'no_price' : 'new') : p.price !== null && p.price !== current && !p.priceVaries ? 'price' : 'same';
-    return { ...p, status, menuItemId: hit?.id ?? null, currentPrice: current };
+    // A new item with more than one price (by location, by menu) is added WITHOUT a price, for the restaurant to enter.
+    const status: MenuRow['status'] = !hit ? (p.price === null || p.priceVaries ? 'no_price' : 'new') : p.price !== null && p.price !== current && !p.priceVaries ? 'price' : 'same';
+    return { ...p, price: !hit && p.priceVaries ? null : p.price, status, menuItemId: hit?.id ?? null, currentPrice: current };
   });
 }
 

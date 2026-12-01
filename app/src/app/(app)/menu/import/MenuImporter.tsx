@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { parseCsv } from '@/core/csv';
 import { detectMenuMapping, menuFromRows, type MenuMapping, type MenuRow } from '@/core/menu-import';
 import { formatMoney } from '@/core/format';
-import { applyMenuImport, previewMenuFile, previewSquareMenu } from './actions';
+import { applyMenuImport, previewMenuFile, previewPosMenu } from './actions';
 
 const COLS: { key: keyof Omit<MenuMapping, 'headerRow'>; label: string; required: boolean }[] = [
   { key: 'name', label: 'Item name', required: true },
@@ -14,9 +14,10 @@ const COLS: { key: keyof Omit<MenuMapping, 'headerRow'>; label: string; required
   { key: 'category', label: 'Category (optional)', required: false },
 ];
 
-export function MenuImporter({ squareReady }: { squareReady: boolean }) {
+export function MenuImporter({ connected }: { connected: ('square' | 'toast')[] }) {
   const [rows, setRows] = useState<MenuRow[] | null>(null);
   const [source, setSource] = useState<string>('');
+  const [origin, setOrigin] = useState<'square' | 'toast' | 'file'>('file');
   const [file, setFile] = useState<{ name: string; text: string } | null>(null);
   const [mapping, setMapping] = useState<MenuMapping | null>(null);
   const [pick, setPick] = useState<Set<string>>(new Set());
@@ -28,14 +29,14 @@ export function MenuImporter({ squareReady }: { squareReady: boolean }) {
 
   const show = (r: MenuRow[], from: string) => {
     setRows(r); setSource(from);
-    // Pre-selected: new items with a price and price changes. Items without a price are left for you to decide.
-    setPick(new Set(r.filter((x) => x.status === 'new' || x.status === 'price').map((x) => x.key)));
+    // Everything is pre-selected; items without a price are added and flagged so the price can be entered.
+    setPick(new Set(r.filter((x) => x.status === 'new' || x.status === 'price' || x.status === 'no_price').map((x) => x.key)));
   };
 
-  const loadSquare = () => start(async () => {
+  const loadPos = (p: 'square' | 'toast') => start(async () => {
     setMsg(null);
-    const r = await previewSquareMenu();
-    if (r.ok) show(r.rows, 'Square'); else setMsg({ ok: false, text: r.error });
+    const r = await previewPosMenu(p);
+    if (r.ok) { setOrigin(p); show(r.rows, p === 'toast' ? 'Toast' : 'Square'); } else setMsg({ ok: false, text: r.error });
   });
 
   async function onFile(f: File | undefined) {
@@ -53,7 +54,7 @@ export function MenuImporter({ squareReady }: { squareReady: boolean }) {
     const { items } = menuFromRows(csv, mapping);
     if (!items.length) { setMsg({ ok: false, text: 'No menu items could be read with these columns.' }); return; }
     const r = await previewMenuFile(items);
-    if (r.ok) show(r.rows, file?.name ?? 'file'); else setMsg({ ok: false, text: r.error });
+    if (r.ok) { setOrigin('file'); show(r.rows, file?.name ?? 'file'); } else setMsg({ ok: false, text: r.error });
   });
 
   const apply = () => start(async () => {
@@ -62,10 +63,11 @@ export function MenuImporter({ squareReady }: { squareReady: boolean }) {
     const r = await applyMenuImport({
       add: chosen.filter((x) => x.status === 'new' || x.status === 'no_price').map((x) => ({ name: x.name, price: x.price, category: x.category, alcohol: x.alcohol })),
       prices: chosen.filter((x) => x.status === 'price' && x.menuItemId && x.price).map((x) => ({ id: x.menuItemId!, price: x.price! })),
+      source: origin,
     });
     if (!r.ok) { setMsg({ ok: false, text: r.error }); return; }
     setRows(null); setFile(null); setMapping(null);
-    setMsg({ ok: true, text: `Added ${r.added} item${r.added === 1 ? '' : 's'} and updated ${r.updated} price${r.updated === 1 ? '' : 's'}.${r.matchedSales ? ` ${r.matchedSales} past sales rows now match these items.` : ''} Next: add each new item’s parts on the Menu page so it can be costed.` });
+    setMsg({ ok: true, text: `Added ${r.added} item${r.added === 1 ? '' : 's'} and updated ${r.updated} price${r.updated === 1 ? '' : 's'}.${r.matchedSales ? ` ${r.matchedSales} past sales rows now match these items.` : ''} New items are marked “needs details” on the Menu page until you add what goes in them.` });
   });
 
   const toggle = (k: string) => setPick((s) => { const n = new Set(s); if (n.has(k)) n.delete(k); else n.add(k); return n; });
@@ -77,13 +79,15 @@ export function MenuImporter({ squareReady }: { squareReady: boolean }) {
       {!rows && (
         <div className="equip-grid">
           <div className="equip-card">
-            <h2 className="h4">From Square</h2>
-            {squareReady ? (
+            <h2 className="h4">From your connected POS</h2>
+            {connected.length ? (
               <>
-                <p className="muted small">Reads your Square item library (each size or variation is its own menu item, e.g. “Burger (Double)”).</p>
-                <div><button type="button" className="btn btn-sm" disabled={pending} onClick={loadSquare}>{pending ? 'Reading Square…' : 'Load menu from Square'}</button></div>
+                <p className="muted small">New items are also added automatically once a day. Use this to see the whole list now.</p>
+                <div className="inline-edit wrap">{connected.map((p) => (
+                  <button key={p} type="button" className="btn btn-sm" disabled={pending} onClick={() => loadPos(p)}>{pending ? 'Reading…' : `Load menu from ${p === 'toast' ? 'Toast' : 'Square'}`}</button>
+                ))}</div>
               </>
-            ) : <p className="muted small">Connect Square first on <Link className="inline-link" href="/sales/connect">Sales → Connect your POS</Link>.</p>}
+            ) : <p className="muted small">Connect Square or Toast on <Link className="inline-link" href="/sales/connect">Sales → Connect your POS</Link>, and new menu items arrive automatically.</p>}
           </div>
           <div className="equip-card">
             <h2 className="h4">From any POS export</h2>
@@ -113,7 +117,7 @@ export function MenuImporter({ squareReady }: { squareReady: boolean }) {
         <section aria-labelledby="rev-h">
           <h2 id="rev-h" className="h4">Review what to change (from {source})</h2>
           <p className="muted small">{same} item{same === 1 ? ' is' : 's are'} already on your menu at the same price. Nothing changes until you click Apply.</p>
-          {([['new', 'New items to add'], ['price', 'Price changes'], ['no_price', 'No fixed price (set at the register)']] as const).map(([st, title]) => group(st).length > 0 && (
+          {([['new', 'New items to add'], ['price', 'Price changes'], ['no_price', 'No fixed price: added without a price, flagged for you to enter one']] as const).map(([st, title]) => group(st).length > 0 && (
             <div key={st} className="table-wrap">
               <table className="table compact">
                 <caption className="small">{title} ({group(st).length})</caption>

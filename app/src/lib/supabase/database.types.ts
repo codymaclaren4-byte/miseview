@@ -995,6 +995,7 @@ export type Database = {
       menu_items: {
         Row: {
           active: boolean
+          auto_added_at: string | null
           category: string | null
           created_at: string
           id: string
@@ -1006,11 +1007,13 @@ export type Database = {
           sales_category: string
           serving_qty: number
           serving_unit: string
+          source: string | null
           updated_at: string
         }
         ComputedFields: never
         Insert: {
           active?: boolean
+          auto_added_at?: string | null
           category?: string | null
           created_at?: string
           id?: string
@@ -1022,10 +1025,12 @@ export type Database = {
           sales_category?: string
           serving_qty?: number
           serving_unit?: string
+          source?: string | null
           updated_at?: string
         }
         Update: {
           active?: boolean
+          auto_added_at?: string | null
           category?: string | null
           created_at?: string
           id?: string
@@ -1037,6 +1042,7 @@ export type Database = {
           sales_category?: string
           serving_qty?: number
           serving_unit?: string
+          source?: string | null
           updated_at?: string
         }
         Relationships: [
@@ -1305,6 +1311,7 @@ export type Database = {
           merchant_id: string
           merchant_name: string | null
           org_id: string
+          price_mode: string | null
           provider: string
           resync_from: string | null
           status: string
@@ -1327,6 +1334,7 @@ export type Database = {
           merchant_id: string
           merchant_name?: string | null
           org_id: string
+          price_mode?: string | null
           provider: string
           resync_from?: string | null
           status?: string
@@ -1348,6 +1356,7 @@ export type Database = {
           merchant_id?: string
           merchant_name?: string | null
           org_id?: string
+          price_mode?: string | null
           provider?: string
           resync_from?: string | null
           status?: string
@@ -1408,6 +1417,36 @@ export type Database = {
           },
           {
             foreignKeyName: "pos_location_links_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      pos_menu_seen: {
+        Row: {
+          first_seen_at: string
+          item_key: string
+          org_id: string
+          provider: string
+        }
+        ComputedFields: never
+        Insert: {
+          first_seen_at?: string
+          item_key: string
+          org_id: string
+          provider: string
+        }
+        Update: {
+          first_seen_at?: string
+          item_key?: string
+          org_id?: string
+          provider?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "pos_menu_seen_org_id_fkey"
             columns: ["org_id"]
             isOneToOne: false
             referencedRelation: "organizations"
@@ -2073,6 +2112,7 @@ export type Database = {
         Args: { p_for_upload: boolean; p_name: string }
         Returns: boolean
       }
+      match_sales_to_menu: { Args: { p_org: string }; Returns: number }
       price_changes_since: {
         Args: { p_org: string; p_since: string }
         Returns: {

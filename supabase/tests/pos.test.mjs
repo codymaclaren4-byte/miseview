@@ -60,3 +60,27 @@ test('POS day writes: all-or-nothing, unchanged days untouched, an uploaded file
   // Signed-in users can't call either function.
   await assert.rejects(as(db, owner, (tx) => tx.query("select public.drop_pos_days($1, $2, '2026-11-01', '2026-11-30')", [org, loc])), /permission denied/);
 });
+
+test('Toast connections and Toast days are allowed; unknown POS names are not', async () => {
+  await db.query("insert into public.pos_connections (org_id, provider, merchant_id) values ($1, 'toast', 'toast-synthetic')", [org]);
+  await assert.rejects(db.query("insert into public.pos_connections (org_id, provider, merchant_id) values ($1, 'clover', 'x')", [org]), /check constraint/);
+  const loc = (await one(db, 'select id from public.locations where org_id = $1', [org])).id;
+  const rows = JSON.stringify([{ item_name: 'Soda', item_key: 'soda', menu_item_id: null, quantity: '1', net_sales: '5.00' }]);
+  const r = await one(db, "select public.replace_pos_day($1, $2, '2026-11-25', 'toast', $3, 'Toast · Main', 5, $4::jsonb) as r", [org, loc, 'f'.repeat(64), rows]);
+  assert.equal(r.r, 'changed');
+  await assert.rejects(one(db, "select public.replace_pos_day($1, $2, '2026-11-25', 'clover', $3, 'x', 0, '[]'::jsonb)", [org, loc, '1'.repeat(64)]), /unknown source/);
+  await assert.rejects(db.query("update public.menu_items set source = 'clover' where org_id = $1", [org]).then(async () => {
+    await db.query("insert into public.menu_items (org_id, name, name_key, source) values ($1, 'X', 'x', 'clover')", [org]);
+  }), /check constraint/);
+});
+
+test('a day from the current POS replaces another POS’s synced day at that location (never counted together)', async () => {
+  const loc = (await one(db, 'select id from public.locations where org_id = $1', [org])).id;
+  const rows = JSON.stringify([{ item_name: 'Soda', item_key: 'soda', menu_item_id: null, quantity: '1', net_sales: '5.00' }]);
+  await one(db, "select public.replace_pos_day($1, $2, '2026-11-26', 'square', $3, 'Square', 5, $4::jsonb)", [org, loc, '2'.repeat(64), rows]);
+  await one(db, "select public.replace_pos_day($1, $2, '2026-11-26', 'toast', $3, 'Toast', 5, $4::jsonb)", [org, loc, '3'.repeat(64), rows]);
+  const r = await db.query("select source from public.sales_imports where org_id = $1 and period_start = '2026-11-26'", [org]);
+  assert.deepEqual(r.rows.map((x) => x.source), ['toast']);
+  assert.equal((await db.query('select count(*)::int n from public.pos_menu_seen')).rows[0].n, 0);
+  await assert.rejects(as(db, owner, (tx) => tx.query('select * from public.pos_menu_seen')), /permission denied/);
+});

@@ -26,10 +26,10 @@ export default async function MenuPage() {
   if (ws.org.role === 'employee') redirect('/');
   const supabase = await createClient();
   // Owners/managers see what the POS sync found (chefs can't read POS connections; that's fine).
-  const { data: pos } = await supabase.from('pos_connections').select('menu_new_items, menu_prices_updated, menu_synced_at, auto_menu_prices').eq('org_id', ws.org.id).maybeSingle();
+  const { data: posList } = await supabase.from('pos_connections').select('provider, menu_new_items, menu_prices_updated, menu_synced_at, auto_menu_prices').eq('org_id', ws.org.id).order('provider');
   // Paged: the API returns at most 1,000 rows per request, and an incomplete parts list must never be edited and saved.
   const [items, { data: org }, recipes, ings, plateLines, costing] = await Promise.all([
-    fetchAll((a, b) => supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit, category, active, sales_category').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
+    fetchAll((a, b) => supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit, category, active, sales_category, source, auto_added_at').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
     supabase.from('organizations').select('target_food_cost_pct').eq('id', ws.org.id).single(),
     fetchAll((a, b) => supabase.from('recipes').select('id, name, yield_unit, is_prep, is_plate').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
     fetchAll((a, b) => supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).eq('archived', false).order('name').order('id').range(a, b)),
@@ -44,7 +44,13 @@ export default async function MenuPage() {
   const target = parseAmount(org?.target_food_cost_pct) ?? new Decimal(30);
   const memo = new Map<string, RecipeCost>();
   const isPlate = new Set(plateIds);
-  const rows = (items ?? []).map((m) => ({ m, c: costMenuItem(costing.menu.get(m.id)!, costing.ctx, memo) }));
+  // What an item still needs before it can be costed (items added from the POS start with nothing).
+  const needsOf = (m: { recipe_id: string | null; price: unknown }) => [...(m.recipe_id ? [] : ['what goes in it']), ...(m.price === null || m.price === undefined ? ['a price'] : [])];
+  const rows = (items ?? []).map((m) => ({ m, c: costMenuItem(costing.menu.get(m.id)!, costing.ctx, memo), needs: needsOf(m) }))
+    // Items on the menu that need details come first.
+    .sort((a, b) => Number(b.m.active && b.needs.length > 0) - Number(a.m.active && a.needs.length > 0));
+  const incomplete = rows.filter((r) => r.m.active && r.needs.length > 0);
+  const fromPos = incomplete.filter((r) => r.m.source === 'square' || r.m.source === 'toast').length;
   const active = rows.filter((r) => r.m.active);
   const costed = active.filter((r) => r.c.cost && r.c.foodCostPct);
   const avg = costed.length ? costed.reduce((s, r) => s.plus(r.c.foodCostPct!), new Decimal(0)).dividedBy(costed.length) : null;
@@ -90,12 +96,14 @@ export default async function MenuPage() {
           <MenuItemForm id={null} ingredients={partIngredients} recipes={partRecipes} label="Add menu item" />
         </div>
       </header>
-      {pos && (pos.menu_new_items > 0 || pos.menu_prices_updated > 0) && (
-        <p className="notice">
-          {pos.menu_prices_updated > 0 && pos.auto_menu_prices ? `${pos.menu_prices_updated} price${pos.menu_prices_updated === 1 ? ' was' : 's were'} updated from Square${pos.menu_synced_at ? ` on ${new Date(pos.menu_synced_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}` : ''}. ` : ''}
-          {pos.menu_new_items > 0 && <>{pos.menu_new_items} item{pos.menu_new_items === 1 ? '' : 's'} on Square {pos.menu_new_items === 1 ? 'isn’t' : 'aren’t'} on this menu yet. <Link className="inline-link" href="/menu/import">Review</Link></>}
+      {incomplete.length > 0 && (
+        <p className="notice warn-notice" role="status">
+          <strong>{incomplete.length} menu item{incomplete.length === 1 ? ' needs' : 's need'} details</strong>{fromPos ? ` (${fromPos} added automatically from your POS)` : ''}. They’re listed first and marked “Needs details”. Click <em>Edit</em> on each to add what goes in it{incomplete.some((r) => r.needs.includes('a price')) ? ' and its price' : ''}, so MiseView can work out its cost. Not a dish (merchandise, a modifier)? Turn off “On the menu now” or delete it; it won’t be added again.
         </p>
       )}
+      {(posList ?? []).filter((p) => p.menu_prices_updated > 0 && p.auto_menu_prices).map((p) => (
+        <p key={p.provider} className="notice">{p.menu_prices_updated} price{p.menu_prices_updated === 1 ? ' was' : 's were'} updated from {p.provider === 'toast' ? 'Toast' : 'Square'}{p.menu_synced_at ? ` on ${new Date(p.menu_synced_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}` : ''}.</p>
+      ))}
 
       <dl className="kpis">
         <div><dt>Items on the menu</dt><dd className="tnum">{active.length}</dd></div>
@@ -113,12 +121,13 @@ export default async function MenuPage() {
         <div className="table-wrap">
           <table className="table">
             <thead><tr><th scope="col">Item</th><th scope="col" className="num">Price</th><th scope="col" className="num">Plate cost</th><th scope="col" className="num">Margin</th><th scope="col" className="num">Food cost</th><th scope="col">What goes in</th><th scope="col"><span className="sr-only">Edit</span></th></tr></thead>
-            <tbody>{rows.map(({ m, c }) => {
+            <tbody>{rows.map(({ m, c, needs }) => {
               const s = summary(m);
               return (
                 <tr key={m.id} className={m.active ? '' : 'muted-row'}>
                   <td><strong>{m.name}</strong>{!m.active && <span className="tag"> Off menu</span>}{m.sales_category === 'alcohol' && <span className="tag"> Bar</span>}{m.category && <span className="muted small"> · {m.category}</span>}
-                    {!c.complete && c.issues.length > 0 && <ul className="line-flags">{[...new Set(c.issues.map(ISSUE_TEXT))].slice(0, 2).map((t) => <li key={t}>{t}</li>)}</ul>}
+                    {m.active && needs.length > 0 && <div><span className="badge badge-warn">Needs details</span> <span className="small warn-text">Add {needs.join(' and ')}{m.source === 'square' || m.source === 'toast' ? ` · added from ${m.source === 'toast' ? 'Toast' : 'Square'}` : ''}</span></div>}
+                    {!c.complete && c.issues.length > 0 && !(m.active && needs.length > 0) && <ul className="line-flags">{[...new Set(c.issues.map(ISSUE_TEXT))].slice(0, 2).map((t) => <li key={t}>{t}</li>)}</ul>}
                   </td>
                   <td className="num tnum">{formatMoney(m.price)}</td>
                   <td className="num tnum">{c.cost ? <>{formatMoney(c.cost)}{!c.complete && '+'}</> : '—'}{c.oil && <span className="addon-note">incl. {formatUnitMoney(c.oil)} fryer oil</span>}</td>

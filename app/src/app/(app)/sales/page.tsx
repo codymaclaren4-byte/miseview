@@ -26,7 +26,7 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
     fetchAll((a, b) => supabase.from('menu_items').select('id, name').eq('org_id', ws.org.id).order('name').order('id').range(a, b)),
     supabase.from('organizations').select('timezone').eq('id', ws.org.id).single(),
   ]);
-  const { data: pos } = await supabase.from('pos_connections').select('status, last_sync_at, synced_through, last_error').eq('org_id', ws.org.id).maybeSingle();
+  const { data: posList } = await supabase.from('pos_connections').select('provider, status, last_sync_at, synced_through, last_error').eq('org_id', ws.org.id).order('provider');
   // POS items already marked as bar drinks or not food sales aren't waiting to be matched.
   const marked = unmatched.filter((u) => u.sales_category === 'alcohol' || u.sales_category === 'not_sales');
   const groups = new Map<string, { key: string; name: string; qty: Decimal; net: Decimal }>();
@@ -44,19 +44,22 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
         <div>
           <p className="eyebrow">Sales</p>
           <h1 className="h3">Sales imports</h1>
-          <p className="muted small">Connect Square, or upload an item sales export from any POS. Sales feed the weekly P&amp;L.</p>
+          <p className="muted small">Connect Square or Toast, or upload an item sales export from any POS. Sales feed the weekly P&amp;L.</p>
         </div>
         <div className="head-actions">
-          <Link className="btn btn-ghost" href="/sales/connect">{pos ? 'POS connection' : 'Connect your POS'}</Link>
+          <Link className="btn btn-ghost" href="/sales/connect">{posList?.length ? 'POS connection' : 'Connect your POS'}</Link>
           <Link className="btn btn-ghost" href="/pnl">Weekly P&amp;L</Link>
         </div>
       </header>
-      {pos && (
-        <p className={pos.status === 'active' && !pos.last_error ? 'notice ok' : 'notice'}>
-          {pos.status !== 'active' ? 'Square needs reconnecting, so new sales aren’t arriving. ' : pos.last_error ? `${pos.last_error} ` : `Square connected${pos.synced_through ? `: sales through ${formatDate(pos.synced_through)}` : ' (first sync pending)'}. `}
-          <Link className="inline-link" href="/sales/connect">Manage</Link>
-        </p>
-      )}
+      {(posList ?? []).map((pos) => {
+        const name = pos.provider === 'toast' ? 'Toast' : 'Square';
+        return (
+          <p key={pos.provider} className={pos.status === 'active' && !pos.last_error ? 'notice ok' : 'notice'}>
+            {pos.status !== 'active' ? `${name} needs reconnecting, so new sales aren’t arriving. ` : pos.last_error ? `${pos.last_error} ` : `${name} connected${pos.synced_through ? `: sales through ${formatDate(pos.synced_through)}` : ' (first sync pending)'}. `}
+            <Link className="inline-link" href="/sales/connect">Manage</Link>
+          </p>
+        );
+      })}
 
       <SalesImporter locations={locations ?? []} timeZone={org?.timezone ?? null} />
 

@@ -29,6 +29,9 @@ Founder has limited coding experience: explain external setup step by step, neve
 - POS connections (`lib/pos/`): tokens only in `pos_tokens`, sealed with `POS_TOKEN_KEY` (`seal.ts`); never send them
   to the browser or logs. Synced sales are `sales_imports.source = 'square'`, one per location per day; a file import
   for the same day wins. Square shapes are pure-tested in `core/pos.ts`; menu import in `core/menu-import.ts`.
+  Toast: customer's Standard API key (sealed JSON in `pos_tokens`), hosts limited by `toastHost`; selection price reading
+  is inferred from check totals (`inferToastPriceMode`) and a mismatch imports nothing. POS menu items are auto-added
+  (`syncMenu`) as incomplete; never re-add keys in `pos_menu_seen`; never add items marked not_sales.
   Sync work must fit serverless limits: chunked + time budget (`syncOrg({ budgetMs })`); `/api/cron/` is public in the
   proxy and checks `CRON_SECRET` itself.
 - Server-side writes with the service role must first verify access with the user's client (RLS) or role checks.

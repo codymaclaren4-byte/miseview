@@ -85,11 +85,15 @@ describe('Square sales sync on staging (fake Square)', () => {
     const { data: c } = await (await admin()).from('pos_connections').select('synced_through, sync_started_at, last_error').eq('id', conn).single();
     expect(c!.synced_through).not.toBeNull();
     expect(c!.sync_started_at).toBeNull();
-    // Menu price follows Square (12 → 13.50); the salad is counted as new on Square, not added.
+    // Menu price follows Square (12 → 13.50); the salad is new on Square, so it's added and flagged (no parts yet).
     const { data: m } = await (await admin()).from('menu_items').select('price').eq('id', menuItem).single();
     expect(Number(m!.price)).toBe(13.5);
     const { data: c2 } = await (await admin()).from('pos_connections').select('menu_new_items, menu_prices_updated').eq('id', conn).single();
     expect(c2).toEqual({ menu_new_items: 1, menu_prices_updated: 1 });
+    const { data: salad } = await (await admin()).from('menu_items').select('price, source, recipe_id, auto_added_at').eq('org_id', org).eq('name_key', 'int salad').single();
+    expect(salad).toMatchObject({ source: 'square', recipe_id: null });
+    expect(Number(salad!.price)).toBe(9);
+    expect(salad!.auto_added_at).not.toBeNull();
   });
 
   it('a re-sync with the same data changes nothing (frozen weeks stay quiet)', async () => {

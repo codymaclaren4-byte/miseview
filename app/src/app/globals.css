@@ -85,6 +85,7 @@ p { margin: 0; text-wrap: pretty; }
 .form-status.err { color: var(--red); background: var(--red-050); border-radius: var(--r); padding: 10px 12px; }
 .notice { font-size: 14.5px; background: var(--blue-050); color: var(--ink); border-radius: var(--r); padding: 10px 12px; margin: 0 0 18px; }
 .notice.ok { background: var(--green-050); color: var(--green); }
+.notice.warn-notice { background: var(--amber-050); color: var(--ink); }
 
 /* Auth pages */
 .auth-shell { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr auto; background: var(--mist); }
@@ -404,6 +405,11 @@ p { margin: 0; text-wrap: pretty; }
 .equip-card .h4 { margin: 0; }
 .pos-card { margin-bottom: 28px; }
 .stack { display: grid; gap: 18px; }
+.key-form { display: grid; gap: 10px; max-width: 520px; }
+.key-form input { width: 100%; }
+.how-to summary { cursor: pointer; font-weight: 500; font-size: 14.5px; }
+.howto-steps { margin: 10px 0; padding-left: 20px; display: grid; gap: 6px; list-style: decimal; }
+.inline-edit input.w-guid { width: 23em; max-width: 100%; font-size: 13px; }
 .table caption { text-align: left; font-weight: 600; padding: 10px 0 6px; color: var(--ink); }
 .equip-card > .link-btn { justify-self: start; }
 .oil-log { display: grid; gap: 6px; }

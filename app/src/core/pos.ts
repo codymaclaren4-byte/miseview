@@ -85,11 +85,14 @@ export function dayCanonical(lines: DayLine[]): string {
   return lines.map((l) => `${l.key}\t${l.qty.toFixed(3)}\t${l.net.toFixed(2)}`).join('\n');
 }
 
-/** Days to pull: first sync goes back `initialDays`; later syncs re-check the last 3 days (Square offline orders arrive up to 72 h late). */
-export function syncRange(today: string, syncedThrough: string | null, initialDays = 56): { from: string; to: string } {
+/**
+ * Days to pull: first sync goes back `initialDays`; later syncs re-check the last `recheckDays` (Square offline orders
+ * arrive up to 72 h late; Toast refunds land on the order's business day, so Toast re-checks two weeks).
+ */
+export function syncRange(today: string, syncedThrough: string | null, initialDays = 56, recheckDays = 3): { from: string; to: string } {
   const earliest = addDays(today, -(initialDays - 1));
   if (!syncedThrough) return { from: earliest, to: today };
-  const from = addDays(syncedThrough, -3);
+  const from = addDays(syncedThrough, -recheckDays);
   return { from: from < earliest ? earliest : from, to: today };
 }
 
