@@ -1,0 +1,11 @@
+﻿{
+  "name": "miseview-db-tests",
+  "private": true,
+  "description": "RLS and tenant-isolation tests for supabase/migrations (PGlite, synthetic data)",
+  "scripts": {
+    "test": "node --test --test-concurrency=1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.16"
+  }
+}

@@ -4,7 +4,7 @@ Never paste passwords or **secret** keys into the Claude chat. Where a secret is
 
 ---
 
-## Step 1 — Install Git and Node.js (about 5 minutes, free)
+## Step 1 — Install Git and Node.js (about 5 minutes, free) — ✅ done 2026-11-30
 
 Open the Terminal panel in the Claude app (or Windows PowerShell) and run these two commands, one at a time. Accept any Windows prompt that asks for permission.
 

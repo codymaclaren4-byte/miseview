@@ -52,16 +52,24 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
   invitations (hashed tokens), audit log (triggers), plans ($179/location), subscriptions; RLS on all tables;
   `create_organization`, `accept_invitation` RPCs; last-owner protection.
 
+- 2026-11-30 Git installed; local repository with baseline commit (original site) and Phase 1 commit.
+- 2026-11-30 Database tests (`supabase/tests`, PGlite): 27 tests for tenant isolation, roles, invitations,
+  audit log, last-owner rule, org limit, scanner quotas/budget. Verified the harness detects disabled RLS.
+- 2026-11-30 Offline scanner tests (`site/tests`): 13 tests (fail-closed, limits, origin, upload checks,
+  strict schema request shape, refusal handling, output sanitizing, cost recording).
+  **Bug found and fixed:** unset limit variables were read as 0 (scans would be recorded at $0 and all
+  limits would read 0); blank values now fall back to defaults.
+
 ## In progress / next
-- [ ] Founder: install Git + Node.js, create GitHub repo, create Supabase staging project (`docs/SETUP_GUIDE.md`).
-- [ ] Baseline commit of the original site, then commit of today's changes; push to private GitHub repo.
-- [ ] Apply migrations to staging; run RLS/tenant-isolation tests.
+- [ ] Founder: create GitHub repo, create Supabase staging project (`docs/SETUP_GUIDE.md` steps 2–3).
+- [ ] Push to private GitHub repo.
+- [ ] Apply migrations to staging (`supabase db push`); re-run isolation checks against real Supabase.
 - [ ] Scaffold `app/` and `packages/core`; CI on GitHub Actions.
 
 ## Not yet verified (must test before deploy)
-- Scanner changes have not been run yet (no Node.js on the dev machine). The strict tool schema must be tested against the live API on a deploy preview before merging.
+- Scanner against the live Claude API (strict schema accepted, real invoice extraction) on a deploy preview.
 - CSP must be checked in a browser on a deploy preview (forms, scanner, calculators, analytics off).
-- Migrations have not been applied to a database yet.
+- Migrations have only run on local Postgres (PGlite with a Supabase stand-in), not on Supabase itself.
 
 ## Known limitations / bugs
 - Audit-log rows from a deleted organization are kept with `org_id = null`; the data-deletion procedure (Phase 8) must purge them.
@@ -78,4 +86,7 @@ Honest risk: items 10–12 are the most likely to slip. Beta accounts run on sub
 | Stripe | Pending (Dec 6) | Test mode only |
 
 ## Test results
-None yet. Will be recorded here per run.
+| Date | Suite | Command | Result |
+|---|---|---|---|
+| 2026-11-30 | Database (RLS, roles, invitations, scanner quotas) | `cd supabase/tests; npm test` | 27/27 pass |
+| 2026-11-30 | Public scanner (offline, mocked APIs) | `cd site; npm test` | 13/13 pass (after fixing blank-env bug) |

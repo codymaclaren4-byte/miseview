@@ -16,7 +16,8 @@ import { createHash } from 'node:crypto';
    ------------------------------------------------------------------ */
 
 const env = (k, d) => (process.env[k] ?? '').trim() || d;
-const num = (k, d) => { const v = Number(env(k, '')); return Number.isFinite(v) && v >= 0 ? v : d; };
+// Unset or blank -> default (Number('') would be 0 and silently disable limits/costing).
+const num = (k, d) => { const raw = env(k, ''); if (raw === '') return d; const v = Number(raw); return Number.isFinite(v) && v >= 0 ? v : d; };
 
 const CONFIG = {
   enabled: env('SCANNER_ENABLED', 'true') !== 'false',
