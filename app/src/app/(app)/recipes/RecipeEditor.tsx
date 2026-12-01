@@ -4,7 +4,7 @@ import { useMemo, useState, useTransition } from 'react';
 import { useRouter } from 'next/navigation';
 import { deleteRecipe, saveRecipe, type RecipeInput } from './actions';
 import { createIngredient } from '../ingredients/actions';
-import { RECIPE_UNITS, UNIT_LABELS, YIELD_UNITS, type YieldUnit } from '@/core/costing';
+import { RECIPE_UNITS, UNIT_LABELS, type YieldUnit } from '@/core/costing';
 
 export type EditorIngredient = { id: string; name: string; dimension: 'mass' | 'volume' | 'count' };
 export type EditorRecipe = { id: string; name: string; yieldUnit: string };

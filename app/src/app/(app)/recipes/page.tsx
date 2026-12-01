@@ -4,10 +4,31 @@ import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
 import { loadCosting, today } from '@/lib/costing/context';
-import { costRecipe, UNIT_LABELS, type YieldUnit } from '@/core/costing';
+import { costRecipe, UNIT_LABELS, type RecipeCost, type YieldUnit } from '@/core/costing';
 import { formatMoney, formatQty } from '@/core/format';
 
 export const metadata: Metadata = { title: 'Recipes' };
+
+type RecipeRow = { id: string; name: string; is_prep: boolean; yield_qty: number; yield_unit: string; category: string | null; status: string; cost: RecipeCost };
+
+function RecipeTable({ items }: { items: RecipeRow[] }) {
+return (
+  <div className="table-wrap">
+    <table className="table">
+      <thead><tr><th scope="col">Recipe</th><th scope="col">Makes</th><th scope="col" className="num">Total cost</th><th scope="col" className="num">Cost per unit</th><th scope="col">Status</th></tr></thead>
+      <tbody>{items.map((r) => (
+        <tr key={r.id} className="clickable">
+          <td><Link className="row-link" href={`/recipes/${r.id}`}>{r.name}</Link>{r.is_prep && <span className="tag"> Prep</span>}{r.category && <span className="muted small"> · {r.category}</span>}</td>
+          <td className="tnum">{formatQty(r.yield_qty)} {UNIT_LABELS[r.yield_unit as YieldUnit] ?? r.yield_unit}</td>
+          <td className="num tnum">{formatMoney(r.cost.total)}{!r.cost.complete && <span className="muted">+</span>}</td>
+          <td className="num tnum">{formatMoney(r.cost.perYieldUnit, 'USD', r.cost.perYieldUnit.lessThan(1) ? 4 : 2)} / {r.yield_unit === 'portion' ? 'portion' : r.yield_unit}</td>
+          <td>{r.status === 'draft' ? <span className="badge badge-warn">Draft</span> : r.cost.complete ? <span className="badge badge-ok">Costed</span> : <span className="badge badge-warn">{r.cost.issues.length} to fix</span>}</td>
+        </tr>
+      ))}</tbody>
+    </table>
+  </div>
+);
+}
 
 export default async function RecipesPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const ws = await requireWorkspace();
@@ -28,22 +49,6 @@ export default async function RecipesPage({ searchParams }: { searchParams: Prom
     return { ...r, cost: c };
   });
 
-  const Table = ({ items }: { items: ReturnType<typeof rows> }) => (
-    <div className="table-wrap">
-      <table className="table">
-        <thead><tr><th scope="col">Recipe</th><th scope="col">Makes</th><th scope="col" className="num">Total cost</th><th scope="col" className="num">Cost per unit</th><th scope="col">Status</th></tr></thead>
-        <tbody>{items.map((r) => (
-          <tr key={r.id} className="clickable">
-            <td><Link className="row-link" href={`/recipes/${r.id}`}>{r.name}</Link>{r.is_prep && <span className="tag"> Prep</span>}{r.category && <span className="muted small"> · {r.category}</span>}</td>
-            <td className="tnum">{formatQty(r.yield_qty)} {UNIT_LABELS[r.yield_unit as YieldUnit] ?? r.yield_unit}</td>
-            <td className="num tnum">{formatMoney(r.cost.total)}{!r.cost.complete && <span className="muted">+</span>}</td>
-            <td className="num tnum">{formatMoney(r.cost.perYieldUnit, 'USD', r.cost.perYieldUnit.lessThan(1) ? 4 : 2)} / {r.yield_unit === 'portion' ? 'portion' : r.yield_unit}</td>
-            <td>{r.status === 'draft' ? <span className="badge badge-warn">Draft</span> : r.cost.complete ? <span className="badge badge-ok">Costed</span> : <span className="badge badge-warn">{r.cost.issues.length} to fix</span>}</td>
-          </tr>
-        ))}</tbody>
-      </table>
-    </div>
-  );
 
   return (
     <div className="page wide">
@@ -73,8 +78,8 @@ export default async function RecipesPage({ searchParams }: { searchParams: Prom
         </section>
       ) : (
         <>
-          {drafts.length > 0 && <section><h2 className="h4">Imported drafts to check ({drafts.length})</h2><Table items={rows(drafts)} /></section>}
-          <section>{drafts.length > 0 && <h2 className="h4">Recipes</h2>}<Table items={rows(list.filter((r) => r.status !== 'draft'))} /></section>
+          {drafts.length > 0 && <section><h2 className="h4">Imported drafts to check ({drafts.length})</h2><RecipeTable items={rows(drafts)} /></section>}
+          <section>{drafts.length > 0 && <h2 className="h4">Recipes</h2>}<RecipeTable items={rows(list.filter((r) => r.status !== 'draft'))} /></section>
         </>
       )}
     </div>

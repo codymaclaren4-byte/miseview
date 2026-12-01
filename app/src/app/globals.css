@@ -306,6 +306,10 @@ p { margin: 0; text-wrap: pretty; }
 .kpis dt { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--slate-500); }
 .kpis dd { margin: 6px 0 0; font-size: 20px; font-weight: 600; letter-spacing: -.02em; }
 .kpis dd small { display: block; font-size: 12.5px; font-weight: 400; color: var(--slate-500); letter-spacing: 0; }
+.muted-row td { color: var(--slate-400); }
+.inline-edit { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; font-weight: 400; margin-left: 8px; }
+.inline-edit input { width: 56px; min-height: 32px; padding: 0 8px; border: 1px solid var(--line-strong); border-radius: var(--r); }
+.kpis dd .link-btn { display: block; margin-top: 4px; font-weight: 400; }
 .pct-good { color: var(--green); }
 .pct-warn { color: var(--amber); }
 .pct-bad { color: var(--red); }

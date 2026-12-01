@@ -10,7 +10,7 @@ const NAV: { href?: string; label: string }[] = [
   { href: '/spending', label: 'Spending' },
   { href: '/ingredients', label: 'Ingredients' },
   { href: '/recipes', label: 'Recipes' },
-  { label: 'Menu' },
+  { href: '/menu', label: 'Menu' },
   { label: 'Sales' },
   { label: 'Advisor' },
 ];
