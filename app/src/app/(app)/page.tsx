@@ -37,7 +37,7 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
     supabase.from('invoices').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).neq('status', 'uploading'),
     supabase.from('invoices').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('status', 'needs_review'),
     supabase.from('invoice_lines').select('id, invoices!inner(status)', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('kind', 'product').neq('category', 'equipment').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
-    supabase.from('recipes').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id),
+    supabase.from('recipes').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('is_plate', false),
     supabase.from('menu_items').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id),
     isManager ? supabase.from('sales_imports').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id) : Promise.resolve({ count: 0 }),
     loadCosting(supabase, ws.org.id, today()),

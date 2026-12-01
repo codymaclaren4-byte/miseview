@@ -7,7 +7,7 @@ import { loadCosting, today } from '@/lib/costing/context';
 import { costMenuItem, ISSUE_TEXT, type RecipeCost, type YieldUnit } from '@/core/costing';
 import { Decimal, parseAmount } from '@/core/decimal';
 import { formatMoney, formatPct, formatQty } from '@/core/format';
-import { MenuItemForm } from './MenuItemForm';
+import { MenuItemForm, type MenuDraft, type Part, type PartIngredient, type PartRecipe } from './MenuItemForm';
 import { TargetForm } from './TargetForm';
 
 export const metadata: Metadata = { title: 'Menu' };
@@ -18,30 +18,61 @@ function pctClass(pct: Decimal | null, target: Decimal) {
   if (pct.lessThanOrEqualTo(target.plus(5))) return 'pct-warn';
   return 'pct-bad';
 }
+const qtyStr = (q: unknown) => formatQty(q as number).replace(/,/g, '');
 
 export default async function MenuPage() {
   const ws = await requireWorkspace();
   if (ws.org.role === 'employee') redirect('/');
   const supabase = await createClient();
-  const [{ data: items }, { data: org }, { data: recipes }, costing] = await Promise.all([
+  const [{ data: items }, { data: org }, { data: recipes }, { data: ings }, costing] = await Promise.all([
     supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit, category, active').eq('org_id', ws.org.id).order('name'),
     supabase.from('organizations').select('target_food_cost_pct').eq('id', ws.org.id).single(),
-    supabase.from('recipes').select('id, name, yield_unit, is_prep').eq('org_id', ws.org.id).order('name'),
+    supabase.from('recipes').select('id, name, yield_unit, is_prep, is_plate').eq('org_id', ws.org.id).order('name'),
+    supabase.from('ingredients').select('id, name, dimension').eq('org_id', ws.org.id).eq('archived', false).order('name'),
     loadCosting(supabase, ws.org.id, today()),
   ]);
+  const plateIds = (recipes ?? []).filter((r) => r.is_plate).map((r) => r.id);
+  const { data: plateLines } = plateIds.length
+    ? await supabase.from('recipe_lines').select('recipe_id, position, ingredient_id, sub_recipe_id, quantity, unit, note').in('recipe_id', plateIds).order('position')
+    : { data: [] };
+  const linesByPlate = new Map<string, NonNullable<typeof plateLines>>();
+  for (const l of plateLines ?? []) linesByPlate.set(l.recipe_id, [...(linesByPlate.get(l.recipe_id) ?? []), l]);
+
   const target = parseAmount(org?.target_food_cost_pct) ?? new Decimal(30);
   const memo = new Map<string, RecipeCost>();
-  const rows = (items ?? []).map((m) => {
-    const item = costing.menu.get(m.id)!;
-    return { m, c: costMenuItem(item, costing.ctx, memo) };
-  });
+  const isPlate = new Set(plateIds);
+  const rows = (items ?? []).map((m) => ({ m, c: costMenuItem(costing.menu.get(m.id)!, costing.ctx, memo) }));
   const active = rows.filter((r) => r.m.active);
   const costed = active.filter((r) => r.c.cost && r.c.foodCostPct);
   const avg = costed.length ? costed.reduce((s, r) => s.plus(r.c.foodCostPct!), new Decimal(0)).dividedBy(costed.length) : null;
-  const recipeOpts = (recipes ?? []).map((r) => ({ id: r.id, name: r.name, yieldUnit: r.yield_unit }));
-  const onMenu = new Set((items ?? []).map((m) => m.recipe_id).filter(Boolean));
-  const notOnMenu = (recipes ?? []).filter((r) => !r.is_prep && !onMenu.has(r.id));
+  const partRecipes: PartRecipe[] = (recipes ?? []).filter((r) => !r.is_plate).map((r) => ({ id: r.id, name: r.name, yieldUnit: r.yield_unit, isPrep: r.is_prep }));
+  const partIngredients = (ings ?? []) as PartIngredient[];
+  const usedRecipes = new Set<string>();
+  for (const ls of linesByPlate.values()) for (const l of ls) if (l.sub_recipe_id) usedRecipes.add(l.sub_recipe_id);
+  for (const m of items ?? []) if (m.recipe_id && !isPlate.has(m.recipe_id)) usedRecipes.add(m.recipe_id);
+  const notOnMenu = (recipes ?? []).filter((r) => !r.is_prep && !r.is_plate && !usedRecipes.has(r.id));
   const canDelete = ws.org.role === 'owner' || ws.org.role === 'manager';
+
+  const partsOf = (m: NonNullable<typeof items>[number]): Part[] => {
+    if (m.recipe_id && isPlate.has(m.recipe_id)) {
+      return (linesByPlate.get(m.recipe_id) ?? []).map((l) => ({
+        ref: l.ingredient_id ? `i:${l.ingredient_id}` : `r:${l.sub_recipe_id}`, quantity: l.quantity === null ? '' : qtyStr(l.quantity), unit: (l.unit ?? '') as YieldUnit | '', note: l.note ?? '',
+      }));
+    }
+    // Older items linked to a whole recipe: that recipe becomes the first part.
+    if (m.recipe_id) return [{ ref: `r:${m.recipe_id}`, quantity: qtyStr(m.serving_qty), unit: m.serving_unit as YieldUnit, note: '' }];
+    return [{ ref: '', quantity: '', unit: '', note: '' }];
+  };
+  const draftOf = (m: NonNullable<typeof items>[number]): MenuDraft => ({
+    name: m.name, price: parseAmount(m.price)?.toFixed(2) ?? '', category: m.category ?? '', active: m.active, parts: partsOf(m),
+  });
+  const summary = (m: NonNullable<typeof items>[number]) => {
+    if (!m.recipe_id) return null;
+    if (!isPlate.has(m.recipe_id)) return costing.ctx.recipes.get(m.recipe_id)?.name ?? null;
+    const name = (l: NonNullable<typeof plateLines>[number]) => (l.ingredient_id ? costing.ctx.ingredients.get(l.ingredient_id)?.name : costing.ctx.recipes.get(l.sub_recipe_id!)?.name) ?? '?';
+    const ls = linesByPlate.get(m.recipe_id) ?? [];
+    return ls.slice(0, 4).map((l) => `${formatQty(l.quantity)} ${l.unit === 'portion' ? 'portion' : l.unit} ${name(l)}`).join(', ') + (ls.length > 4 ? `, +${ls.length - 4} more` : '');
+  };
 
   return (
     <div className="page wide">
@@ -49,9 +80,9 @@ export default async function MenuPage() {
         <div>
           <p className="eyebrow">Kitchen</p>
           <h1 className="h3">Menu</h1>
-          <p className="muted small">Plate cost from your recipes at today’s ingredient prices. Green is at or under your food cost target, amber is within 5 points, red is above.</p>
+          <p className="muted small">Plate cost from each item’s parts at today’s ingredient prices, including attached marinades and breading. Green is at or under your food cost target, amber is within 5 points, red is above.</p>
         </div>
-        <div className="head-actions"><MenuItemForm id={null} recipes={recipeOpts} label="Add menu item" /></div>
+        <div className="head-actions"><MenuItemForm id={null} ingredients={partIngredients} recipes={partRecipes} label="Add menu item" /></div>
       </header>
 
       <dl className="kpis">
@@ -64,36 +95,35 @@ export default async function MenuPage() {
       {!rows.length ? (
         <section className="empty-panel">
           <h2 className="h4">No menu items yet</h2>
-          <p className="muted">Add the dishes you sell with their price, and link each to its recipe to see plate cost and margin.</p>
+          <p className="muted">Add the dishes you sell with their price and what goes into one order (ingredients and prep recipes with amounts) to see plate cost and margin.</p>
         </section>
       ) : (
         <div className="table-wrap">
           <table className="table">
-            <thead><tr><th scope="col">Item</th><th scope="col" className="num">Price</th><th scope="col" className="num">Plate cost</th><th scope="col" className="num">Margin</th><th scope="col" className="num">Food cost</th><th scope="col">Recipe</th><th scope="col"><span className="sr-only">Edit</span></th></tr></thead>
-            <tbody>{rows.map(({ m, c }) => (
-              <tr key={m.id} className={m.active ? '' : 'muted-row'}>
-                <td><strong>{m.name}</strong>{!m.active && <span className="tag"> Off menu</span>}{m.category && <span className="muted small"> · {m.category}</span>}
-                  {!c.complete && c.issues.length > 0 && <ul className="line-flags">{[...new Set(c.issues.map(ISSUE_TEXT))].slice(0, 2).map((t) => <li key={t}>{t}</li>)}</ul>}
-                </td>
-                <td className="num tnum">{formatMoney(m.price)}</td>
-                <td className="num tnum">{c.cost ? <>{formatMoney(c.cost)}{!c.complete && '+'}</> : '—'}</td>
-                <td className="num tnum">{c.margin ? formatMoney(c.margin) : '—'}</td>
-                <td className={`num tnum ${pctClass(c.foodCostPct, target)}`}>{c.foodCostPct ? <>{formatPct(c.foodCostPct)}{!c.complete && '+'}</> : '—'}</td>
-                <td>{m.recipe_id ? <Link className="inline-link" href={`/recipes/${m.recipe_id}`}>{costing.ctx.recipes.get(m.recipe_id)?.name}</Link> : <span className="muted">None</span>}
-                  {m.recipe_id && <span className="muted small"> · {formatQty(m.serving_qty)} {m.serving_unit === 'portion' ? 'portion' : m.serving_unit}</span>}</td>
-                <td className="actions"><MenuItemForm id={m.id} recipes={recipeOpts} canDelete={canDelete} initial={{
-                  name: m.name, price: parseAmount(m.price)?.toFixed(2) ?? '', recipe_id: m.recipe_id ?? '', serving_qty: formatQty(m.serving_qty).replace(/,/g, ''),
-                  serving_unit: m.serving_unit as YieldUnit, category: m.category ?? '', active: m.active,
-                }} /></td>
-              </tr>
-            ))}</tbody>
+            <thead><tr><th scope="col">Item</th><th scope="col" className="num">Price</th><th scope="col" className="num">Plate cost</th><th scope="col" className="num">Margin</th><th scope="col" className="num">Food cost</th><th scope="col">What goes in</th><th scope="col"><span className="sr-only">Edit</span></th></tr></thead>
+            <tbody>{rows.map(({ m, c }) => {
+              const s = summary(m);
+              return (
+                <tr key={m.id} className={m.active ? '' : 'muted-row'}>
+                  <td><strong>{m.name}</strong>{!m.active && <span className="tag"> Off menu</span>}{m.category && <span className="muted small"> · {m.category}</span>}
+                    {!c.complete && c.issues.length > 0 && <ul className="line-flags">{[...new Set(c.issues.map(ISSUE_TEXT))].slice(0, 2).map((t) => <li key={t}>{t}</li>)}</ul>}
+                  </td>
+                  <td className="num tnum">{formatMoney(m.price)}</td>
+                  <td className="num tnum">{c.cost ? <>{formatMoney(c.cost)}{!c.complete && '+'}</> : '—'}</td>
+                  <td className="num tnum">{c.margin ? formatMoney(c.margin) : '—'}</td>
+                  <td className={`num tnum ${pctClass(c.foodCostPct, target)}`}>{c.foodCostPct ? <>{formatPct(c.foodCostPct)}{!c.complete && '+'}</> : '—'}</td>
+                  <td className="small">{s ? <Link className="inline-link" href={`/recipes/${m.recipe_id}`}>{s}</Link> : <span className="muted">Nothing added yet</span>}</td>
+                  <td className="actions"><MenuItemForm id={m.id} ingredients={partIngredients} recipes={partRecipes} canDelete={canDelete} initial={draftOf(m)} /></td>
+                </tr>
+              );
+            })}</tbody>
           </table>
         </div>
       )}
       {notOnMenu.length > 0 && (
-        <p className="muted small">Recipes not on the menu yet: {notOnMenu.slice(0, 8).map((r) => r.name).join(', ')}{notOnMenu.length > 8 ? ` and ${notOnMenu.length - 8} more` : ''}. Use “Add menu item” and pick the recipe.</p>
+        <p className="muted small">Recipes not on the menu yet: {notOnMenu.slice(0, 8).map((r) => r.name).join(', ')}{notOnMenu.length > 8 ? ` and ${notOnMenu.length - 8} more` : ''}. Use “Add menu item” and add the recipe as a part.</p>
       )}
-      <p className="fine">“+” means some ingredients can’t be costed yet (no price or missing amounts), so the real cost is higher. Open the recipe to see what’s missing.</p>
+      <p className="fine">“+” means some parts can’t be costed yet (no price or missing amounts), so the real cost is higher. Click “What goes in” to see the cost of each part.</p>
     </div>
   );
 }

@@ -36,7 +36,7 @@ export default async function RecipesPage({ searchParams }: { searchParams: Prom
   const sp = await searchParams;
   const supabase = await createClient();
   const [{ data: recipes }, costing, { count: pendingImports }] = await Promise.all([
-    supabase.from('recipes').select('id, name, is_prep, yield_qty, yield_unit, category, status, source').eq('org_id', ws.org.id).order('name'),
+    supabase.from('recipes').select('id, name, is_prep, yield_qty, yield_unit, category, status, source').eq('org_id', ws.org.id).eq('is_plate', false).order('name'),
     loadCosting(supabase, ws.org.id, today()),
     supabase.from('recipe_imports').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).in('status', ['queued', 'processing']),
   ]);

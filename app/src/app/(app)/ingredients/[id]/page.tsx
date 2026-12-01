@@ -4,7 +4,7 @@ import { notFound, redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
 import { ingredientPrices } from '@/core/display';
-import { formatDate, formatMoney } from '@/core/format';
+import { formatDate, formatMoney, formatQty } from '@/core/format';
 import type { Dimension } from '@/core/units';
 import type { CategoryId } from '@/core/categories';
 import { EditIngredient } from './EditIngredient';
@@ -20,10 +20,11 @@ export default async function IngredientPage({ params }: { params: Promise<{ id:
   const supabase = await createClient();
   const { data: ing } = await supabase.from('ingredients').select('*').eq('id', id).maybeSingle();
   if (!ing) notFound();
-  const [{ data: history }, { data: usedIn }, { data: linked }] = await Promise.all([
+  const [{ data: history }, { data: usedIn }, { data: linked }, { data: attached }] = await Promise.all([
     supabase.rpc('ingredient_price_history', { p_ingredient: id }),
-    supabase.from('recipe_lines').select('recipe_id, quantity, unit, recipes(name)').eq('ingredient_id', id),
+    supabase.from('recipe_lines').select('recipe_id, quantity, unit, recipes(name, is_plate)').eq('ingredient_id', id),
     supabase.from('invoice_lines').select('id, description, cost_per_base, pack_text, unit_price, quantity_unit, invoices(id, invoice_date, supplier_name, status)').eq('ingredient_id', id).limit(300),
+    supabase.from('ingredient_addons').select('addon_recipe_id, batches, covers_qty, covers_unit, recipes(name)').eq('ingredient_id', id),
   ]);
   const dim = ing.dimension as Dimension;
   const current = history?.[0];
@@ -72,10 +73,20 @@ export default async function IngredientPage({ params }: { params: Promise<{ id:
       </section>
 
       <section aria-labelledby="used-h">
-        <h2 id="used-h" className="h4">Used in recipes</h2>
-        {!usedIn?.length ? <p className="muted">Not used in any recipe yet.</p> : (
-          <ul className="plain-list">{usedIn.map((u, i) => (
-            <li key={i}><Link className="inline-link" href={`/recipes/${u.recipe_id}`}>{(u.recipes as unknown as { name: string })?.name}</Link> <span className="muted small">{u.quantity ?? '?'} {u.unit ?? ''}</span></li>
+        <h2 id="used-h" className="h4">Used in recipes and menu items</h2>
+        {!usedIn?.length ? <p className="muted">Not used in any recipe or menu item yet.</p> : (
+          <ul className="plain-list">{usedIn.map((u, i) => {
+            const r = u.recipes as unknown as { name: string; is_plate: boolean } | null;
+            return <li key={i}><Link className="inline-link" href={`/recipes/${u.recipe_id}`}>{r?.name}</Link>{r?.is_plate && <span className="tag"> Menu item</span>} <span className="muted small">{formatQty(u.quantity)} {u.unit === 'portion' ? 'portion' : u.unit ?? ''}</span></li>;
+          })}</ul>
+        )}
+      </section>
+
+      <section aria-labelledby="att-h">
+        <h2 id="att-h" className="h4">Attached costs (marinade, breading, brine)</h2>
+        {!attached?.length ? <p className="muted small">None. To add one, open the marinade or breading recipe and use “Attach to an ingredient”.</p> : (
+          <ul className="plain-list">{attached.map((a) => (
+            <li key={a.addon_recipe_id}><Link className="inline-link" href={`/recipes/${a.addon_recipe_id}`}>{(a.recipes as unknown as { name: string })?.name}</Link> <span className="muted small">{formatQty(a.batches)} batch{formatQty(a.batches) === '1' ? '' : 'es'} per {formatQty(a.covers_qty)} {a.covers_unit} of {ing.name}. Added automatically wherever {ing.name} is used.</span></li>
           ))}</ul>
         )}
       </section>

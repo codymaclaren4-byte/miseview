@@ -22,7 +22,12 @@ export const UNIT_LABELS: Record<YieldUnit, string> = {
   'fl oz': 'fl oz', cup: 'cup', pt: 'pint', qt: 'quart', gal: 'gallon', ea: 'each', dozen: 'dozen',
 };
 
-export type IngredientInfo = { id: string; name: string; dimension: Dimension; densityGPerMl: D | null; yieldPct: D; notFood?: boolean };
+/**
+ * Attached cost (marinade, breading, brine): `batches` of the add-on recipe per `coversQty coversUnit` of this ingredient,
+ * e.g. 1 batch of Chicken marinade per 40 lb of chicken breast. Charged on the raw (as-purchased) amount used.
+ */
+export type IngredientAddon = { recipeId: string; batches: D; coversQty: D; coversUnit: string };
+export type IngredientInfo = { id: string; name: string; dimension: Dimension; densityGPerMl: D | null; yieldPct: D; notFood?: boolean; addons?: IngredientAddon[] };
 
 export type CostIssue =
   | { kind: 'no_price'; ingredient: string }
@@ -78,7 +83,7 @@ export type RecipeLine = {
 };
 export type Recipe = { id: string; name: string; yieldQty: D; yieldUnit: string; lines: RecipeLine[] };
 
-export type LineCost = { lineId: string; cost: D | null; issue?: CostIssue };
+export type LineCost = { lineId: string; cost: D | null; issue?: CostIssue; addons?: { recipeId: string; name: string; cost: D }[] };
 export type RecipeCost = {
   recipeId: string;
   total: D;               // sum of costable lines
@@ -142,7 +147,28 @@ export function costRecipe(recipeId: string, ctx: CostContext, stack: string[] =
       }
       if (!price) { push(null, { kind: 'no_price', ingredient: ing.name }); continue; }
       const usable = ing.yieldPct.dividedBy(100);
-      push(base.value.times(price).dividedBy(usable));
+      const raw = base.value.dividedBy(usable); // as-purchased amount, in base units
+      let cost = raw.times(price);
+      // Attached costs: this line's share of each add-on batch (5 oz of chicken = 5/640 of a 40 lb marinade batch).
+      const addons: NonNullable<LineCost['addons']> = [];
+      const addonIssues: CostIssue[] = [];
+      for (const a of ing.addons ?? []) {
+        const addonRecipe = ctx.recipes.get(a.recipeId);
+        if (!addonRecipe) continue;
+        const covered = toIngredientBase(a.coversQty, a.coversUnit, ing);
+        if (!covered.ok || covered.value.isZero()) {
+          addonIssues.push({ kind: 'unit_mismatch', item: `${addonRecipe.name} on ${ing.name}`, from: a.coversUnit, to: BASE_UNIT[ing.dimension] });
+          continue;
+        }
+        const ac = costRecipe(a.recipeId, ctx, [...stack, recipeId], memo);
+        const share = ac.total.times(a.batches).times(raw).dividedBy(covered.value);
+        addons.push({ recipeId: a.recipeId, name: addonRecipe.name, cost: share });
+        cost = cost.plus(share);
+        if (!ac.complete) addonIssues.push(...ac.issues);
+      }
+      lines.push({ lineId: l.id, cost, issue: addonIssues[0], addons: addons.length ? addons : undefined });
+      total = total.plus(cost);
+      issues.push(...addonIssues);
     } else {
       const sub = ctx.recipes.get(l.subRecipeId!);
       if (!sub) { push(null, { kind: 'unlinked_line', text: l.rawText ?? '' }); continue; }

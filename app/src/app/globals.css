@@ -372,3 +372,17 @@ p { margin: 0; text-wrap: pretty; }
 .chat-input { display: flex; gap: 10px; align-items: flex-end; }
 .chat-input textarea { flex: 1; padding: 10px 12px; border: 1px solid var(--line-strong); border-radius: var(--r); font-size: 15px; resize: vertical; }
 .starters { display: grid; gap: 10px; }
+
+/* Menu item parts list ("what goes into one order") */
+.modal.modal-wide { width: min(820px, 100%); }
+.parts-head { margin: 4px 0 -8px; }
+.parts { display: grid; gap: 8px; }
+.part-row { display: grid; grid-template-columns: minmax(0, 1fr) 100px 140px auto; gap: 8px; align-items: center; }
+.part-row input, .part-row select { min-height: 40px; width: 100%; }
+.inline-panel { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 14px; display: grid; gap: 12px; background: var(--mist); }
+.addon-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.addon-note { display: block; font-size: 12.5px; color: var(--slate-500); }
+@media (max-width: 640px) {
+  .part-row { grid-template-columns: 1fr 1fr; }
+  .part-row .ing { grid-column: 1 / -1; }
+}

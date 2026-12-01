@@ -151,6 +151,15 @@ async function saveDrafts(orgId: string, importId: string, createdBy: string | n
       p_lines: lines,
     });
     if (error || !id) { console.error('save draft failed', error?.code, error?.message); continue; }
+    // "Enough for 40 lb chicken": kept as a hint for the cook to confirm; nothing is charged until they attach it.
+    if (r.covers) {
+      const cq = parseQuantity(r.covers.quantity);
+      await db.from('recipes').update({
+        covers_qty: cq && cq.greaterThan(0) && r.covers.unit ? cq.toFixed() as unknown as number : null,
+        covers_unit: cq && cq.greaterThan(0) && r.covers.unit ? r.covers.unit : null,
+        covers_note: r.covers.item.trim().slice(0, 200) || null,
+      }).eq('id', id);
+    }
     nameToId.set(keyOf(r.name), id);
     saved++;
   }

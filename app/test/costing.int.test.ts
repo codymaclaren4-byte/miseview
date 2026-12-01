@@ -83,6 +83,31 @@ describe('costing and weekly P&L on staging', () => {
     expect(d.notInFoodCost).toEqual({ alcohol: '0', nonFood: '64.99', taxAndFees: '0', unitemized: '5.2', billed: '110.19' });
   });
 
+  it('a menu item built from parts, with a marinade attached to the chicken', async () => {
+    // Oil $13/gal; marinade = 1 gal oil (batch $13.00), 1 batch per 40 lb of chicken.
+    // Plate: 1 bun ($1.00 today) + 4 oz chicken ($1.00) + marinade share 13 x 0.25 lb / 40 lb = $0.08125.
+    const oil = (await owner.client.from('ingredients').insert({ org_id: org, name: 'Oil', name_key: 'oil', dimension: 'volume' }).select('id').single()).data!.id;
+    await purchase('2026-10-01', oil, 'OIL 1GAL', '13.00', '1', 'GAL', '0.00343423');
+    const marinade = (await owner.client.rpc('save_recipe', { p_org: org, p_recipe: null as unknown as string,
+      p_header: { name: 'Int marinade', name_key: 'int marinade', is_prep: true, yield_qty: '1', yield_unit: 'gal' },
+      p_lines: [{ ingredient_id: oil, quantity: '1', unit: 'gal' }] })).data!;
+    const { error: aErr } = await owner.client.from('ingredient_addons').insert({ org_id: org, ingredient_id: chicken, addon_recipe_id: marinade, covers_qty: 40, covers_unit: 'lb' });
+    expect(aErr).toBeNull();
+    const { data: itemId, error } = await owner.client.rpc('save_menu_item', { p_org: org, p_item: null as unknown as string,
+      p_header: { name: 'Int chicken sandwich', name_key: 'int chicken sandwich', price: '9.00', category: '', active: true },
+      p_lines: [{ ingredient_id: bun, quantity: '1', unit: 'ea' }, { ingredient_id: chicken, quantity: '4', unit: 'oz' }] });
+    expect(error).toBeNull();
+    const { loadCosting } = await import('@/lib/costing/context');
+    const { costMenuItem, costRecipe } = await import('@/core/costing');
+    const c = await loadCosting(owner.client as never, org, '2026-12-01');
+    const mc = costMenuItem(c.menu.get(itemId!)!, c.ctx);
+    expect(mc.complete).toBe(true);
+    expect(mc.cost!.toFixed(2)).toBe('2.08');
+    const plate = costRecipe(c.menu.get(itemId!)!.recipeId!, c.ctx);
+    expect(plate.lines[1].addons![0].cost.toFixed(3)).toBe('0.081');
+    expect(mc.foodCostPct!.toFixed(1)).toBe('23.1'); // 2.08125 / 9.00
+  });
+
   it('a late invoice dated inside a frozen week is flagged as newer data', async () => {
     await purchase('2026-10-08', bun, 'BUN 60CT', '30.00', '60', 'EA', '0.50000000');
     const { getWeek } = await import('@/lib/pnl/freeze');

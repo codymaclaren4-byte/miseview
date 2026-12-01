@@ -3,6 +3,26 @@ import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
 
 export type SyntheticLine = { code: string; desc: string; pack: string; qty: string; unit: string; price: string; total: string };
 
+/** A SYNTHETIC recipe sheet: a marinade that states what it covers, and a sauce that doesn't. */
+export async function syntheticRecipePdf() {
+  const doc = await PDFDocument.create();
+  const page = doc.addPage([612, 792]);
+  const font = await doc.embedFont(StandardFonts.Helvetica);
+  const bold = await doc.embedFont(StandardFonts.HelveticaBold);
+  let y = 740;
+  const t = (s: string, f = font, size = 11) => { page.drawText(s, { x: 50, y, size, font: f, color: rgb(0, 0, 0) }); y -= size + 7; };
+  t('TEST KITCHEN PREP BOOK (SYNTHETIC TEST DATA)', bold, 14); y -= 8;
+  t('Chicken Marinade', bold, 13);
+  t('Enough for 40 lbs chicken breast');
+  t('1 gal canola oil'); t('2 cups lemon juice'); t('1/2 cup kosher salt'); t('1/4 cup garlic, minced');
+  t('Whisk together. Marinate chicken overnight.'); y -= 12;
+  t('Burger Sauce', bold, 13);
+  t('Makes 2 quarts');
+  t('6 cups mayonnaise'); t('1 1/2 cups ketchup'); t('1 cup pickle relish');
+  t('Mix well. Keeps 5 days.');
+  return Buffer.from(await doc.save());
+}
+
 export const SYNTHETIC_LINES: SyntheticLine[] = [
   { code: '10021', desc: 'CANOLA OIL CLEAR FRY', pack: '4/1 GAL', qty: '2', unit: 'CS', price: '52.00', total: '104.00' },
   { code: '20450', desc: 'FLOUR ALL PURPOSE', pack: '50 LB', qty: '1', unit: 'BAG', price: '31.60', total: '31.60' },

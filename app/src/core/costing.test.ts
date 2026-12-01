@@ -179,3 +179,50 @@ describe('weeks', () => {
     expect(addDays('2026-12-28', 7)).toBe('2027-01-04');
   });
 });
+
+describe('attached costs (marinade per 40 lb of chicken)', () => {
+  // Hand-checked: chicken $4.00/lb; marinade batch = 1 gal canola at $13/gal = $13.00, one batch per 40 lb of chicken.
+  const chickenBase = ing('chicken', 'mass');
+  const perG = (r: ReturnType<typeof costPerBase>) => { if (!r.ok) throw new Error('bad'); return r.value; };
+  const marinadeRecipe: Recipe = { id: 'marinade', name: 'Chicken marinade', yieldQty: d(1), yieldUnit: 'gal', lines: [line('m1', { ingredientId: 'canola', quantity: d(1), unit: 'gal' })] };
+  const plate = (qty: string): Recipe => ({ id: 'plate', name: 'Chicken sandwich', yieldQty: d(1), yieldUnit: 'portion', lines: [line('p1', { ingredientId: 'chicken', quantity: d(qty), unit: 'oz' })] });
+  const mk = (chicken: IngredientInfo, recipes: Recipe[]): CostContext => ({
+    recipes: new Map(recipes.map((r) => [r.id, r])),
+    ingredients: new Map([[chicken.id, chicken], [canola.id, canola]]),
+    prices: new Map([['chicken', perG(costPerBase(d(4), 'lb', chickenBase))], ['canola', perG(costPerBase(d(13), 'gal', canola))]]),
+  });
+  const withMarinade = (extra: Partial<IngredientInfo> = {}) => ({ ...chickenBase, ...extra, addons: [{ recipeId: 'marinade', batches: d(1), coversQty: d(40), coversUnit: 'lb' }] });
+
+  it('5 oz of chicken carries 5/640 of the $13 batch: $1.25 + $0.1015625', () => {
+    const rc = costRecipe('plate', mk(withMarinade(), [plate('5'), marinadeRecipe]));
+    expect(rc.total.toFixed(7)).toBe('1.3515625');
+    expect(rc.lines[0].addons![0].name).toBe('Chicken marinade');
+    expect(rc.lines[0].addons![0].cost.toFixed(7)).toBe('0.1015625');
+    expect(rc.complete).toBe(true);
+  });
+  it('with 80% usable chicken, both the chicken and its marinade scale to the raw 6.25 oz', () => {
+    const rc = costRecipe('plate', mk(withMarinade({ yieldPct: d(80) }), [plate('5'), marinadeRecipe]));
+    expect(rc.lines[0].addons![0].cost.toFixed(9)).toBe('0.126953125'); // 13 x (6.25/16) / 40
+    expect(rc.total.toFixed(9)).toBe('1.689453125');                    // 1.5625 + 0.126953125
+  });
+  it('2 batches per 40 lb doubles the share; same plate in any recipe that uses the chicken', () => {
+    const c = withMarinade(); c.addons![0].batches = d(2);
+    expect(costRecipe('plate', mk(c, [plate('5'), marinadeRecipe])).lines[0].addons![0].cost.toFixed(7)).toBe('0.2031250');
+  });
+  it('a unit that cannot convert (per 40 each, chicken by weight) is reported, not guessed', () => {
+    const c = withMarinade(); c.addons![0].coversUnit = 'ea';
+    const rc = costRecipe('plate', mk(c, [plate('5'), marinadeRecipe]));
+    expect(rc.total.toFixed(2)).toBe('1.25');
+    expect(rc.complete).toBe(false);
+    expect(rc.issues[0].kind).toBe('unit_mismatch');
+  });
+  it('a marinade that contains the chicken itself is a loop: reported, never infinite', () => {
+    const loopy: Recipe = { ...marinadeRecipe, lines: [...marinadeRecipe.lines, line('m2', { ingredientId: 'chicken', quantity: d(1), unit: 'oz' })] };
+    const rc = costRecipe('plate', mk(withMarinade(), [plate('5'), loopy]));
+    expect(rc.complete).toBe(false);
+    expect(rc.issues.some((i) => i.kind === 'cycle')).toBe(true);
+  });
+  it('without attached costs nothing changes', () => {
+    expect(costRecipe('plate', mk(chickenBase, [plate('5'), marinadeRecipe])).total.toFixed(2)).toBe('1.25');
+  });
+});

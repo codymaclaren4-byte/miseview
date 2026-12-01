@@ -10,7 +10,7 @@ Everything below runs against **staging** (Supabase `miseview-staging`, localhos
 - Sold to many restaurants: **sales import must work with any POS** → generic CSV importer with column detection + per-restaurant confirmation (2026-12-01).
 - **Costing:** current costs use the **latest approved invoice price**. Weekly P&L uses the prices in effect **that week**; finished weeks are **frozen** and never rewritten by later price or recipe changes (explicit, audited recalculation only) (2026-12-01).
 - Recipes: bulk import from PDFs/photos with AI; manual entry with **unit dropdowns**; AI-assisted setup asks where purchased items go (recipe, ongoing usage like fryer oil, not food, resold) (2026-12-01).
-- Founder approved up to **$5** of AI test spend for the overnight build (≈ $0.35 used; +≈ $0.40 receipt/category/button tests 2026-12-01 → ≈ $0.75 total).
+- Founder approved up to **$5** of AI test spend for the overnight build (≈ $0.35 used; +≈ $0.40 receipt/category/button tests, +≈ $0.05 menu/marinade tests 2026-12-01 → ≈ $0.80 total).
 - **Receipts** (restaurant supply store, warehouse club, grocery) go through the invoice scanner; **non-food items
   (pots, pans, cleaning, packaging) are flagged and kept out of food cost** (founder request 2026-12-01).
 - **What counts as food cost** (Claude's default, 2026-12-01; founder may change): food categories + non-alcoholic
@@ -90,6 +90,28 @@ cascade order.
 - Browser-tested every invoice button on a synthetic org: upload (single, multi-page incl. Up/Down order), add line
   (blocked without category), edit/category change, remove line, correct details, approve, reopen, delete, try again,
   list filters (status tabs, month).
+
+## 2026-12-01 (day) — menu items built from parts; marinades attached to ingredients
+Founder decisions: build menu items directly from parts; attach marinade-type costs to the ingredient; AI reads
+"enough for 40 lb" or the app asks, and suggests only when asked (never used until confirmed).
+- Migration `…0010`: `recipes.is_plate` (a menu item's hidden parts list), `covers_qty/unit/note` (what a batch is
+  enough for, read from imports, hint only), `ingredient_addons` (N batches of a prep recipe per X of an ingredient; RLS,
+  cross-org checks, audited), `save_menu_item` RPC (item + parts atomically), trigger: plates can't be sub-recipes.
+- Engine: attached costs charged on the raw amount of the ingredient used, wherever it's used (plates, recipes,
+  sub-recipes); loops reported, unconvertible units reported. Hand-checked: 5 oz chicken at $4/lb + 1/640 of a $13
+  marinade batch = $1.3515625.
+- Menu form: "What goes into one order" parts list (ingredients, prep recipes, recipes; amount + unit dropdown; new
+  ingredient inline). Older items linked to a whole recipe open with that recipe as the first part.
+- Prep recipe page: "Used on an ingredient" panel (prefilled from the import, "Suggest with AI" estimate clearly
+  labelled, not saved). Ingredient page lists attached costs. Plate page shows the breakdown incl. marinade share.
+- Setup assistant asks where unused prep recipes go. Recipe import reads "enough for 40 lbs chicken breast".
+- Fixed gap: setup "Suggest with AI" had no monthly allowance check; now shares the advisor allowance (fail-closed).
+- Tests: DB 62/62 both modes (new plates.test.mjs), unit 114 (attached-cost math), staging 15 (plate + marinade on real
+  DB: $2.08, 23.1%), live AI recipe "covers" read (sauce left null). Browser on synthetic org: item $2.25 → marinade
+  attached → $2.35 (= +5/16 lb x $0.325/lb), edit to 6 oz/no sauce → $2.57 (20.6%), unit required, setup question,
+  delete removes the hidden parts list, all pages 200.
+- Not verified: the coverage suggestion on real recipes (one synthetic run: estimated 32 lb vs 40 lb written, low
+  confidence — which is why it is never used automatically).
 
 ## Next (in order) — to launch ~Dec 15
 - [ ] **Founder review** of the new tabs with real data (see morning report in chat).

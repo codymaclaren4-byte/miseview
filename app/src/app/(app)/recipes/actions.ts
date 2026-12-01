@@ -45,6 +45,10 @@ export async function saveRecipe(id: string | null, input: RecipeInput): Promise
   if (!p.success) return { ok: false, error: p.error.issues[0]?.message ?? 'Check the recipe.' };
   const r = p.data;
   const supabase = await createClient();
+  if (id) {
+    const { data: existing } = await supabase.from('recipes').select('is_plate').eq('id', id).maybeSingle();
+    if (existing?.is_plate) return { ok: false, error: 'This is a menu item’s parts list. Edit it on the Menu page.' };
+  }
 
   // A recipe can't include itself, directly or through another recipe.
   if (r.lines.some((l) => l.sub_recipe_id)) {
@@ -78,7 +82,8 @@ export async function saveRecipe(id: string | null, input: RecipeInput): Promise
 export async function deleteRecipe(id: string): Promise<Result> {
   if (!uuid.safeParse(id).success) return { ok: false, error: 'Recipe not found.' };
   const supabase = await createClient();
-  const { data, error } = await supabase.from('recipes').delete().eq('id', id).select('id');
+  // A menu item's parts list is deleted with the menu item, not here.
+  const { data, error } = await supabase.from('recipes').delete().eq('id', id).eq('is_plate', false).select('id');
   if (error?.code === '23503') return { ok: false, error: 'This recipe is used inside another recipe. Remove it there first.' };
   if (error || !data?.length) return { ok: false, error: 'Could not delete the recipe.' };
   revalidatePath('/recipes');

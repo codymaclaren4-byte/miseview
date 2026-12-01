@@ -11,6 +11,7 @@ import { parseAmount } from '@/core/decimal';
 import { RECIPE_UNITS } from '@/core/costing';
 import { dbNum } from '@/lib/supabase/numeric';
 import { RECIPE_AI } from '@/lib/recipes/extract';
+import { aiHelperBlocked } from '@/lib/ai/allowance';
 
 type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string };
 const uuid = z.uuid();
@@ -92,13 +93,14 @@ export type Suggestion = Omit<z.infer<typeof SuggestionSchema>['suggestions'][nu
 export async function suggestPlacements(): Promise<Result<{ suggestions: Suggestion[] }>> {
   const ws = await requireWorkspace();
   if (ws.org.role === 'employee') return { ok: false, error: 'Not allowed.' };
-  if (!process.env.ANTHROPIC_API_KEY) return { ok: false, error: 'AI suggestions aren’t switched on yet.' };
+  const blocked = await aiHelperBlocked(ws.org.id);
+  if (blocked) return { ok: false, error: blocked };
   const supabase = await createClient();
   const [{ data: ings }, { data: used }, { data: answers }, { data: recipes }] = await Promise.all([
     supabase.from('ingredients').select('id, name, category').eq('org_id', ws.org.id).eq('archived', false),
     supabase.from('recipe_lines').select('ingredient_id').eq('org_id', ws.org.id).not('ingredient_id', 'is', null),
     supabase.from('ingredient_answers').select('ingredient_id').eq('org_id', ws.org.id),
-    supabase.from('recipes').select('name').eq('org_id', ws.org.id).limit(300),
+    supabase.from('recipes').select('name').eq('org_id', ws.org.id).eq('is_plate', false).limit(300),
   ]);
   const usedSet = new Set((used ?? []).map((u) => u.ingredient_id));
   const answered = new Set((answers ?? []).map((a) => a.ingredient_id));

@@ -19,18 +19,25 @@ const num = (v: unknown) => parseAmount(v as string);
  * Uses the caller's client, so row-level security applies.
  */
 export async function loadCosting(supabase: SupabaseClient<Database>, orgId: string, asOf: string): Promise<LoadedCosting> {
-  const [{ data: ings }, { data: recipes }, { data: lines }, { data: prices }, { data: menu }] = await Promise.all([
+  const [{ data: ings }, { data: recipes }, { data: lines }, { data: prices }, { data: menu }, { data: addons }] = await Promise.all([
     supabase.from('ingredients').select('id, name, dimension, density_g_per_ml, yield_pct, not_food').eq('org_id', orgId),
     supabase.from('recipes').select('id, name, yield_qty, yield_unit').eq('org_id', orgId),
     supabase.from('recipe_lines').select('id, recipe_id, position, ingredient_id, sub_recipe_id, raw_text, quantity, unit').eq('org_id', orgId).order('position'),
     supabase.rpc('ingredient_prices_as_of', { p_org: orgId, p_date: asOf }),
     supabase.from('menu_items').select('id, name, price, recipe_id, serving_qty, serving_unit').eq('org_id', orgId),
+    supabase.from('ingredient_addons').select('ingredient_id, addon_recipe_id, batches, covers_qty, covers_unit').eq('org_id', orgId),
   ]);
 
   const ingredients = new Map<string, IngredientInfo>((ings ?? []).map((i) => [i.id, {
     id: i.id, name: i.name, dimension: i.dimension as Dimension, densityGPerMl: num(i.density_g_per_ml), yieldPct: num(i.yield_pct) ?? new Decimal(100), notFood: i.not_food,
   }]));
-  const recipeMap = new Map<string, Recipe>((recipes ?? []).map((r) => [r.id, {
+  for (const a of addons ?? []) {
+    const ing = ingredients.get(a.ingredient_id);
+    const batches = num(a.batches), coversQty = num(a.covers_qty);
+    if (!ing || !batches || !coversQty) continue;
+    (ing.addons ??= []).push({ recipeId: a.addon_recipe_id, batches, coversQty, coversUnit: a.covers_unit });
+  }
+  const recipeMap =new Map<string, Recipe>((recipes ?? []).map((r) => [r.id, {
     id: r.id, name: r.name, yieldQty: num(r.yield_qty) ?? new Decimal(1), yieldUnit: r.yield_unit, lines: [],
   }]));
   for (const l of lines ?? []) {

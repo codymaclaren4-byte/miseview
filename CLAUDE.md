@@ -13,6 +13,10 @@ Founder has limited coding experience: explain external setup step by step, neve
 - `app/src/lib/pnl/` — weekly P&L compute + freeze. **Finished weeks are frozen snapshots** (`pnl_weeks`); never
   recompute them implicitly. Only `recalculateWeek` (explicit, audited) may overwrite one.
 - `app/src/lib/recipes/`, `app/src/lib/advisor/` — AI recipe import queue; advisor read-only tools.
+- Menu items are built from parts: each owns a hidden recipe with `is_plate = true` (saved only via `save_menu_item`).
+  Plates never appear in recipe lists/pickers and can't be sub-recipes. Marinades/breading are `ingredient_addons`
+  (batches of a prep recipe per X of an ingredient), charged by the engine wherever that ingredient is used.
+- `app/src/lib/ai/allowance.ts` — fail-closed allowance check for small AI helpers (suggest buttons).
 - Server-side writes with the service role must first verify access with the user's client (RLS) or role checks.
   Any SQL function the server calls must be granted to `service_role` explicitly (no default grants).
 - `app/test/` — staging integration tests (`npm run test:staging`; live AI only with `RUN_LIVE_AI=1`).

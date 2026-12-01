@@ -21,18 +21,22 @@ export default async function SetupPage() {
   const [{ data: ings }, { data: used }, { data: answers }, { data: ongoing }, { data: recipes }, { data: menu }, costing,
     { count: unmatchedPurchases }, { count: drafts }, unmatchedSales] = await Promise.all([
     supabase.from('ingredients').select('id, name, category, dimension, archived').eq('org_id', ws.org.id),
-    supabase.from('recipe_lines').select('ingredient_id').eq('org_id', ws.org.id).not('ingredient_id', 'is', null),
+    supabase.from('recipe_lines').select('ingredient_id, sub_recipe_id').eq('org_id', ws.org.id),
     supabase.from('ingredient_answers').select('ingredient_id, answer').eq('org_id', ws.org.id),
     supabase.from('ongoing_usage').select('id, ingredient_id, quantity, unit, active').eq('org_id', ws.org.id).order('created_at'),
-    supabase.from('recipes').select('id, name, status').eq('org_id', ws.org.id).order('name'),
+    supabase.from('recipes').select('id, name, status, is_prep, covers_qty, covers_unit, covers_note').eq('org_id', ws.org.id).eq('is_plate', false).order('name'),
     supabase.from('menu_items').select('id, recipe_id, active').eq('org_id', ws.org.id),
     loadCosting(supabase, ws.org.id, today()),
     supabase.from('invoice_lines').select('id, invoices!inner(status)', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('kind', 'product').neq('category', 'equipment').is('ingredient_id', null).in('invoices.status', ['needs_review', 'approved']),
     supabase.from('recipes').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('status', 'draft'),
     isManager ? supabase.from('sales_lines').select('item_key').eq('org_id', ws.org.id).is('menu_item_id', null).limit(5000) : Promise.resolve({ data: [] as { item_key: string }[] }),
   ]);
+  const { data: addons } = await supabase.from('ingredient_addons').select('addon_recipe_id').eq('org_id', ws.org.id);
 
-  const usedSet = new Set((used ?? []).map((u) => u.ingredient_id));
+  const usedSet = new Set((used ?? []).map((u) => u.ingredient_id).filter(Boolean));
+  // Prep recipes (sauces, marinades, breading) not used anywhere yet: ask where they go.
+  const placed = new Set<string>([...(used ?? []).map((u) => u.sub_recipe_id).filter((x): x is string => !!x), ...(addons ?? []).map((a) => a.addon_recipe_id)]);
+  const unplacedPreps = (recipes ?? []).filter((r) => r.is_prep && r.status === 'active' && !placed.has(r.id));
   const answered = new Set((answers ?? []).map((a) => a.ingredient_id));
   const ongoingSet = new Set((ongoing ?? []).map((o) => o.ingredient_id));
   const questions: Question[] = (ings ?? [])
@@ -65,7 +69,8 @@ export default async function SetupPage() {
     { done: (drafts ?? 0) === 0, text: 'Check imported recipe drafts', detail: `${drafts ?? 0} draft${drafts === 1 ? '' : 's'}`, href: '/recipes' },
     { done: questions.length === 0, text: 'Tell MiseView where purchased items go', detail: `${questions.length} questions`, href: '#q-h' },
     { done: incompleteRecipes === 0, text: 'Complete recipe costs', detail: `${incompleteRecipes} recipe${incompleteRecipes === 1 ? '' : 's'} missing prices or amounts`, href: '/recipes' },
-    { done: menuNoRecipe === 0, text: 'Link menu items to recipes', detail: `${menuNoRecipe} without a recipe`, href: '/menu' },
+    { done: unplacedPreps.length === 0, text: 'Tell MiseView where prep recipes go (sauces, marinades, breading)', detail: `${unplacedPreps.length} not used anywhere`, href: '#prep-h' },
+    { done: menuNoRecipe === 0, text: 'Add what goes into each menu item', detail: `${menuNoRecipe} with nothing added`, href: '/menu' },
     ...(isManager ? [{ done: unmatchedSalesItems === 0, text: 'Match sold items to the menu', detail: `${unmatchedSalesItems} not matched`, href: '/sales' }] : []),
   ];
 
@@ -83,6 +88,26 @@ export default async function SetupPage() {
           ))}
         </ol>
       </section>
+      {unplacedPreps.length > 0 && (
+        <section aria-labelledby="prep-h">
+          <h2 id="prep-h" className="h4">Where do these prep recipes go?</h2>
+          <p className="muted small">Each one isn’t used anywhere yet, so its cost isn’t counted. Sauces are usually a part of menu items; marinades, brines and breading are attached to the ingredient they’re used on.</p>
+          <ul className="match-list">
+            {unplacedPreps.map((r) => (
+              <li key={r.id} className="match-item">
+                <div>
+                  <strong>{r.name}</strong>
+                  {r.covers_note && <span className="addon-note">The recipe says it’s enough for {r.covers_qty !== null ? `${formatQty(r.covers_qty)} ${r.covers_unit} ` : ''}{r.covers_note}.</span>}
+                </div>
+                <div className="form-actions">
+                  <Link className="btn btn-sm btn-ghost" href={`/recipes/${r.id}#attach-h`}>Used on an ingredient (marinade, breading)</Link>
+                  <Link className="btn btn-sm btn-ghost" href="/menu">Part of menu items</Link>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {questions.length > 0 && <Questions questions={questions} recipes={(recipes ?? []).map((r) => ({ id: r.id, name: r.name }))} aiEnabled={!!process.env.ANTHROPIC_API_KEY} />}
       <section aria-labelledby="og-h">
         <h2 id="og-h" className="h4">Used up over time (per week)</h2>

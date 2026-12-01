@@ -1,63 +1,139 @@
 'use client';
 
 import { useState, useTransition } from 'react';
-import { deleteMenuItem, saveMenuItem, type MenuInput } from './actions';
+import { deleteMenuItem, saveMenuItem } from './actions';
+import { createIngredient } from '../ingredients/actions';
 import { UNIT_LABELS, type YieldUnit } from '@/core/costing';
 
-type RecipeOpt = { id: string; name: string; yieldUnit: string };
-type Draft = Required<Omit<MenuInput, 'serving_unit'>> & { serving_unit: YieldUnit };
+export type PartIngredient = { id: string; name: string; dimension: 'mass' | 'volume' | 'count' };
+export type PartRecipe = { id: string; name: string; yieldUnit: string; isPrep: boolean };
+/** ref: "i:<ingredient id>" or "r:<recipe id>" */
+export type Part = { ref: string; quantity: string; unit: YieldUnit | ''; note: string };
+export type MenuDraft = { name: string; price: string; category: string; active: boolean; parts: Part[] };
 
-export function MenuItemForm({ id, initial, recipes, label = 'Edit', canDelete = false }: {
-  id: string | null; initial?: Partial<Draft>; recipes: RecipeOpt[]; label?: string; canDelete?: boolean;
+const GROUPS: { label: string; units: YieldUnit[] }[] = [
+  { label: 'Weight', units: ['g', 'kg', 'oz', 'lb'] },
+  { label: 'Volume', units: ['ml', 'l', 'tsp', 'tbsp', 'fl oz', 'cup', 'pt', 'qt', 'gal'] },
+  { label: 'Count', units: ['ea', 'dozen'] },
+];
+const EMPTY_PART: Part = { ref: '', quantity: '', unit: '', note: '' };
+
+function unitChoices(ref: string, recipes: PartRecipe[]): { portionOnly: boolean; allowPortion: boolean } {
+  if (!ref.startsWith('r:')) return { portionOnly: false, allowPortion: false };
+  const r = recipes.find((x) => `r:${x.id}` === ref);
+  return { portionOnly: r?.yieldUnit === 'portion', allowPortion: r?.yieldUnit === 'portion' };
+}
+
+export function MenuItemForm({ id, initial, ingredients: initialIngredients, recipes, label = 'Edit', canDelete = false }: {
+  id: string | null; initial?: MenuDraft; ingredients: PartIngredient[]; recipes: PartRecipe[]; label?: string; canDelete?: boolean;
 }) {
-  const start0: Draft = { name: '', price: '', recipe_id: '', serving_qty: '1', serving_unit: 'portion', category: '', active: true, ...initial };
+  const start0: MenuDraft = initial ?? { name: '', price: '', category: '', active: true, parts: [{ ...EMPTY_PART }] };
   const [open, setOpen] = useState(false);
-  const [v, setV] = useState<Draft>(start0);
+  const [v, setV] = useState<MenuDraft>(start0);
+  const [ingredients, setIngredients] = useState(initialIngredients);
+  const [newIng, setNewIng] = useState<{ part: number; name: string; dimension: PartIngredient['dimension'] } | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [pending, start] = useTransition();
-  const recipe = recipes.find((r) => r.id === v.recipe_id);
-  const servingUnits: YieldUnit[] = !recipe || recipe.yieldUnit === 'portion' ? ['portion'] : (['g', 'kg', 'oz', 'lb', 'ml', 'l', 'tsp', 'tbsp', 'fl oz', 'cup', 'pt', 'qt', 'gal', 'ea', 'dozen'] as YieldUnit[]);
 
-  if (!open) return <button type="button" className={id ? 'link-btn' : 'btn'} onClick={() => { setV(start0); setOpen(true); }}>{label}</button>;
+  if (!open) return <button type="button" className={id ? 'link-btn' : 'btn'} onClick={() => { setV(start0); setError(null); setOpen(true); }}>{label}</button>;
+
+  const setPart = (i: number, patch: Partial<Part>) => setV({ ...v, parts: v.parts.map((p, k) => (k === i ? { ...p, ...patch } : p)) });
+  const pick = (i: number, ref: string) => {
+    if (ref === '__new') { setNewIng({ part: i, name: '', dimension: 'mass' }); return; }
+    const { portionOnly } = unitChoices(ref, recipes);
+    setPart(i, { ref, unit: portionOnly ? 'portion' : v.parts[i].unit === 'portion' ? '' : v.parts[i].unit });
+  };
+  const used = v.parts.filter((p) => p.ref || p.quantity);
   const save = () => start(async () => {
     setError(null);
-    const r = await saveMenuItem(id, v);
+    const r = await saveMenuItem(id, {
+      name: v.name, price: v.price, category: v.category, active: v.active,
+      parts: used.map((p) => ({
+        ingredient_id: p.ref.startsWith('i:') ? p.ref.slice(2) : '', sub_recipe_id: p.ref.startsWith('r:') ? p.ref.slice(2) : '',
+        quantity: p.quantity, unit: p.unit as YieldUnit, note: p.note,
+      })),
+    });
     if (!r.ok) setError(r.error); else setOpen(false);
   });
-  const pickRecipe = (rid: string) => {
-    const rec = recipes.find((r) => r.id === rid);
-    setV({ ...v, recipe_id: rid, name: v.name || rec?.name || '', serving_unit: !rec || rec.yieldUnit === 'portion' ? 'portion' : (rec.yieldUnit as YieldUnit) });
-  };
+  const createIng = () => newIng && start(async () => {
+    const res = await createIngredient({ name: newIng.name, category: 'other', dimension: newIng.dimension });
+    if (!res.ok) { setError(res.error); return; }
+    setIngredients([...ingredients, { id: res.id, name: newIng.name.trim(), dimension: newIng.dimension }].sort((a, b) => a.name.localeCompare(b.name)));
+    setPart(newIng.part, { ref: `i:${res.id}` });
+    setNewIng(null);
+  });
+  const preps = recipes.filter((r) => r.isPrep);
+  const dishes = recipes.filter((r) => !r.isPrep);
+
   return (
     <div className="modal-backdrop" role="dialog" aria-modal="true" aria-label={id ? 'Edit menu item' : 'New menu item'}>
-      <div className="modal">
+      <div className="modal modal-wide">
         <h2 className="h4">{id ? 'Edit menu item' : 'New menu item'}</h2>
         <div className="edit-grid">
-          <label className="f wide"><span>Recipe</span>
-            <select value={v.recipe_id} onChange={(e) => pickRecipe(e.target.value)}>
-              <option value="">No recipe yet</option>
-              {recipes.map((r) => <option key={r.id} value={r.id}>{r.name}</option>)}
-            </select>
-          </label>
-          <label className="f wide"><span>Name on the menu</span><input value={v.name} onChange={(e) => setV({ ...v, name: e.target.value })} maxLength={160} /></label>
+          <label className="f wide"><span>Name on the menu</span><input value={v.name} onChange={(e) => setV({ ...v, name: e.target.value })} maxLength={160} placeholder="e.g. Chicken sandwich" /></label>
           <label className="f"><span>Sell price ($)</span><input inputMode="decimal" value={v.price} onChange={(e) => setV({ ...v, price: e.target.value })} placeholder="e.g. 12.50" /></label>
-          <label className="f"><span>Serving</span><input inputMode="decimal" value={v.serving_qty} onChange={(e) => setV({ ...v, serving_qty: e.target.value })} /></label>
-          <label className="f"><span>Serving unit</span>
-            <select value={v.serving_unit} onChange={(e) => setV({ ...v, serving_unit: e.target.value as YieldUnit })}>
-              {servingUnits.map((u) => <option key={u} value={u}>{UNIT_LABELS[u]}</option>)}
-            </select>
-          </label>
           <label className="f"><span>Category (optional)</span><input value={v.category} onChange={(e) => setV({ ...v, category: e.target.value })} maxLength={60} /></label>
           <label className="check"><input type="checkbox" checked={v.active} onChange={(e) => setV({ ...v, active: e.target.checked })} /> On the menu now</label>
         </div>
-        <p className="muted small">Serving = how much of the recipe one sale uses. For a recipe that makes portions, that’s usually 1 portion.</p>
+
+        <h3 className="h4 parts-head">What goes into one order</h3>
+        <p className="muted small">Add each ingredient or prep recipe and how much one order uses, e.g. 1 each brioche bun, 5 oz chicken breast, 1 fl oz burger sauce. Marinades and breading attached to an ingredient are added automatically.</p>
+        <div className="parts">
+          {v.parts.map((p, i) => {
+            const { portionOnly, allowPortion } = unitChoices(p.ref, recipes);
+            return (
+              <div key={i} className="part-row">
+                <label className="f ing"><span className="sr-only">Ingredient or recipe</span>
+                  <select value={p.ref} onChange={(e) => pick(i, e.target.value)} aria-label={`Part ${i + 1}`}>
+                    <option value="">Choose ingredient or recipe…</option>
+                    <option value="__new">+ New ingredient…</option>
+                    {ingredients.length > 0 && <optgroup label="Ingredients">{ingredients.map((g) => <option key={g.id} value={`i:${g.id}`}>{g.name}</option>)}</optgroup>}
+                    {preps.length > 0 && <optgroup label="Prep recipes (sauces, doughs…)">{preps.map((r) => <option key={r.id} value={`r:${r.id}`}>{r.name}</option>)}</optgroup>}
+                    {dishes.length > 0 && <optgroup label="Recipes">{dishes.map((r) => <option key={r.id} value={`r:${r.id}`}>{r.name}</option>)}</optgroup>}
+                  </select>
+                </label>
+                <label className="f qty"><span className="sr-only">Amount</span>
+                  <input inputMode="decimal" value={p.quantity} onChange={(e) => setPart(i, { quantity: e.target.value })} placeholder="Amount" aria-label={`Amount for part ${i + 1}`} />
+                </label>
+                <label className="f unit"><span className="sr-only">Unit</span>
+                  <select value={p.unit} onChange={(e) => setPart(i, { unit: e.target.value as YieldUnit | '' })} aria-label={`Unit for part ${i + 1}`}>
+                    <option value="">Unit…</option>
+                    {allowPortion && <option value="portion">{UNIT_LABELS.portion}</option>}
+                    {!portionOnly && GROUPS.map((g) => <optgroup key={g.label} label={g.label}>{g.units.map((u) => <option key={u} value={u}>{UNIT_LABELS[u]}</option>)}</optgroup>)}
+                  </select>
+                </label>
+                <button type="button" className="link-btn danger" onClick={() => setV({ ...v, parts: v.parts.filter((_, k) => k !== i) })} aria-label={`Remove part ${i + 1}`}>Remove</button>
+              </div>
+            );
+          })}
+          <button type="button" className="link-btn add-line" onClick={() => setV({ ...v, parts: [...v.parts, { ...EMPTY_PART }] })}>+ Add a part</button>
+        </div>
+
         {error && <p className="form-status err" role="alert">{error}</p>}
         <div className="form-actions">
           <button type="button" className="btn btn-sm" onClick={save} disabled={pending}>{pending ? 'Saving…' : 'Save'}</button>
-          <button type="button" className="btn btn-sm btn-ghost" onClick={() => setOpen(false)}>Cancel</button>
+          <button type="button" className="btn btn-sm btn-ghost" onClick={() => setOpen(false)} disabled={pending}>Cancel</button>
           {id && canDelete && <button type="button" className="link-btn danger push-right" disabled={pending}
             onClick={() => { if (confirm('Remove this menu item? Past P&L weeks keep their numbers.')) start(async () => { const r = await deleteMenuItem(id); if (!r.ok) setError(r.error); else setOpen(false); }); }}>Delete</button>}
         </div>
+
+        {newIng && (
+          <div className="inline-panel" role="group" aria-label="New ingredient">
+            <h3 className="h4">New ingredient</h3>
+            <div className="edit-grid">
+              <label className="f wide"><span>Name</span><input value={newIng.name} onChange={(e) => setNewIng({ ...newIng, name: e.target.value })} maxLength={120} autoFocus /></label>
+              <label className="f"><span>Measured by</span>
+                <select value={newIng.dimension} onChange={(e) => setNewIng({ ...newIng, dimension: e.target.value as PartIngredient['dimension'] })}>
+                  <option value="mass">Weight</option><option value="volume">Volume</option><option value="count">Count</option>
+                </select>
+              </label>
+            </div>
+            <div className="form-actions">
+              <button type="button" className="btn btn-sm" onClick={createIng} disabled={pending || !newIng.name.trim()}>Create</button>
+              <button type="button" className="btn btn-sm btn-ghost" onClick={() => setNewIng(null)}>Cancel</button>
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );

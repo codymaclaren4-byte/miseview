@@ -2,12 +2,28 @@
 // Run: RUN_LIVE_AI=1 npm run test:staging -- test/live-extraction.int.test.ts
 import { describe, expect, it } from 'vitest';
 import { loadEnv } from './staging-env';
-import { SYNTHETIC_LINES, syntheticInvoicePdf, syntheticReceiptPdf } from './synthetic-invoice';
+import { SYNTHETIC_LINES, syntheticInvoicePdf, syntheticReceiptPdf, syntheticRecipePdf } from './synthetic-invoice';
 import { parseAmount } from '@/core/decimal';
 import { checkInvoice, checkLine, unitCost } from '@/core/invoice';
 
 loadEnv();
 const enabled = process.env.RUN_LIVE_AI === '1' && !!process.env.ANTHROPIC_API_KEY;
+
+describe.skipIf(!enabled)('live recipe extraction (synthetic PDF)', () => {
+  it('reads "enough for 40 lbs chicken breast" for the marinade, and nothing for the sauce', async () => {
+    const { extractRecipes } = await import('@/lib/recipes/extract');
+    const r = await extractRecipes({ contentType: 'application/pdf', data: await syntheticRecipePdf() });
+    console.log(`recipes cost=$${r.usage.costUsd.toFixed(4)}`);
+    const marinade = r.doc.recipes.find((x) => /marinade/i.test(x.name))!;
+    const sauce = r.doc.recipes.find((x) => /sauce/i.test(x.name))!;
+    expect(marinade.is_prep).toBe(true);
+    expect(marinade.covers).not.toBeNull();
+    expect([parseAmount(marinade.covers!.quantity)?.toString(), marinade.covers!.unit]).toEqual(['40', 'lb']);
+    expect(marinade.covers!.item.toLowerCase()).toContain('chicken');
+    expect(sauce.covers).toBeNull(); // never estimated when it isn't written
+    expect([sauce.yield_quantity, sauce.yield_unit]).toEqual(['2', 'qt']);
+  });
+});
 
 describe.skipIf(!enabled)('live invoice extraction (synthetic PDF)', () => {
   it('transcribes every line exactly and the engine finds no problems', async () => {
