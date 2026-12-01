@@ -1,0 +1,148 @@
+// Costing tables: isolation, roles, cross-org references, price-as-of-date. Synthetic data only.
+import { test, before } from 'node:test';
+import assert from 'node:assert/strict';
+import { freshDb, createUser, as, sha256 } from './harness.mjs';
+
+let db, owner, chef, employee, outsider, org, other, loc, otherLoc;
+const one = async (tx, sql, p) => (await tx.query(sql, p)).rows[0];
+const rows = async (tx, sql, p) => (await tx.query(sql, p)).rows;
+
+async function join(email, role, uid) {
+  const t = `tok-${email}`;
+  await as(db, owner, (tx) => tx.query('insert into public.invitations (org_id, email, role, token_hash, invited_by) values ($1, $2, $3, $4, $5)', [org, email, role, sha256(t), owner]));
+  await as(db, uid, (tx) => tx.query('select public.accept_invitation($1)', [t]));
+}
+const newIngredient = (who, o, name, dim = 'mass') => as(db, who, (tx) => one(tx,
+  'insert into public.ingredients (org_id, name, name_key, dimension) values ($1, $2, lower($2), $3) returning id', [o, name, dim]));
+
+before(async () => {
+  db = await freshDb();
+  owner = await createUser(db, 'owner@example.test');
+  chef = await createUser(db, 'chef@example.test');
+  employee = await createUser(db, 'emp@example.test');
+  outsider = await createUser(db, 'out@example.test');
+  org = (await as(db, owner, (tx) => one(tx, "select public.create_organization('Cost Cafe', 'Main') as id"))).id;
+  other = (await as(db, outsider, (tx) => one(tx, "select public.create_organization('Other', 'Main') as id"))).id;
+  loc = (await one(db, 'select id from public.locations where org_id = $1', [org])).id;
+  otherLoc = (await one(db, 'select id from public.locations where org_id = $1', [other])).id;
+  await join('chef@example.test', 'chef', chef);
+  await join('emp@example.test', 'employee', employee);
+});
+
+test('kitchen data: chefs can create; employees and outsiders see nothing', async () => {
+  const flour = (await newIngredient(chef, org, 'Flour')).id;
+  const recipe = (await as(db, chef, (tx) => one(tx, "insert into public.recipes (org_id, name, name_key) values ($1, 'Bread', 'bread') returning id", [org]))).id;
+  await as(db, chef, (tx) => tx.query("insert into public.recipe_lines (org_id, recipe_id, position, ingredient_id, quantity, unit) values ($1, $2, 0, $3, 500, 'g')", [org, recipe, flour]));
+  await as(db, chef, (tx) => tx.query("insert into public.menu_items (org_id, name, name_key, price, recipe_id) values ($1, 'Bread plate', 'bread plate', 6.00, $2)", [org, recipe]));
+  for (const who of [employee, outsider]) {
+    await as(db, who, async (tx) => {
+      for (const t of ['ingredients', 'recipes', 'recipe_lines', 'menu_items', 'ongoing_usage', 'supplier_items']) {
+        assert.equal((await one(tx, `select count(*)::int n from public.${t} where org_id = $1`, [org])).n, 0, `${t} visible`);
+      }
+    });
+  }
+  await assert.rejects(newIngredient(employee, org, 'Sneaky'), /row-level security/);
+  await assert.rejects(newIngredient(outsider, org, 'Sneaky'), /row-level security/);
+});
+
+test('no cross-org references (recipe line, menu item, ongoing usage, alias)', async () => {
+  const foreignIng = (await newIngredient(outsider, other, 'Their salt')).id;
+  const foreignRecipe = (await as(db, outsider, (tx) => one(tx, "insert into public.recipes (org_id, name, name_key) values ($1, 'Theirs', 'theirs') returning id", [other]))).id;
+  const mine = (await as(db, owner, (tx) => one(tx, "insert into public.recipes (org_id, name, name_key) values ($1, 'Mine', 'mine') returning id", [org]))).id;
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.recipe_lines (org_id, recipe_id, position, ingredient_id, quantity, unit) values ($1, $2, 0, $3, 1, 'g')", [org, mine, foreignIng])), /row-level security/);
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.recipe_lines (org_id, recipe_id, position, sub_recipe_id, quantity, unit) values ($1, $2, 0, $3, 1, 'portion')", [org, mine, foreignRecipe])), /row-level security/);
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.recipe_lines (org_id, recipe_id, position) values ($1, $2, 0)", [org, foreignRecipe])), /row-level security/);
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.menu_items (org_id, name, name_key, recipe_id) values ($1, 'X', 'x', $2)", [org, foreignRecipe])), /row-level security/);
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.ongoing_usage (org_id, ingredient_id, quantity, unit) values ($1, $2, 1, 'g')", [org, foreignIng])), /row-level security/);
+  const foreignMenu = (await as(db, outsider, (tx) => one(tx, "insert into public.menu_items (org_id, name, name_key) values ($1, 'Their item', 'their item') returning id", [other]))).id;
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.menu_item_aliases (org_id, alias_key, menu_item_id) values ($1, 'x', $2)", [org, foreignMenu])), /row-level security/);
+});
+
+test('recipe checks: unit list, no self-reference, quantity > 0', async () => {
+  const r = (await as(db, owner, (tx) => one(tx, "insert into public.recipes (org_id, name, name_key) values ($1, 'Checks', 'checks') returning id", [org]))).id;
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.recipe_lines (org_id, recipe_id, position, raw_text, quantity, unit) values ($1, $2, 0, 'x', 1, 'handful')", [org, r])), /check constraint/);
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.recipe_lines (org_id, recipe_id, position, sub_recipe_id, quantity, unit) values ($1, $2, 0, $2, 1, 'portion')", [org, r])), /check constraint/);
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.recipe_lines (org_id, recipe_id, position, raw_text, quantity, unit) values ($1, $2, 0, 'x', 0, 'g')", [org, r])), /check constraint/);
+});
+
+test('ingredients used in a recipe cannot be deleted', async () => {
+  const salt = (await newIngredient(owner, org, 'Salt')).id;
+  const r = (await as(db, owner, (tx) => one(tx, "insert into public.recipes (org_id, name, name_key) values ($1, 'Salty', 'salty') returning id", [org]))).id;
+  await as(db, owner, (tx) => tx.query("insert into public.recipe_lines (org_id, recipe_id, position, ingredient_id, quantity, unit) values ($1, $2, 0, $3, 2, 'g')", [org, r, salt]));
+  await assert.rejects(as(db, owner, (tx) => tx.query('delete from public.ingredients where id = $1', [salt])), /foreign key/);
+});
+
+test('price as of a date: latest approved, dated purchase on or before it', async () => {
+  const butter = (await newIngredient(owner, org, 'Butter')).id;
+  const inv = async (date, status, cost) => {
+    const id = (await one(db, `insert into public.invoices (org_id, location_id, uploaded_by, status, invoice_date, approved_at)
+      values ($1, $2, $3, $4, $5, now()) returning id`, [org, loc, owner, status, date])).id;
+    await db.query(`insert into public.invoice_lines (org_id, invoice_id, position, kind, description, ingredient_id, cost_per_base)
+      values ($1, $2, 0, 'product', 'BUTTER', $3, $4)`, [org, id, butter, cost]);
+  };
+  await inv('2026-10-01', 'approved', '0.01000000');
+  await inv('2026-11-01', 'approved', '0.01200000');
+  await inv('2026-11-15', 'needs_review', '0.99000000');   // not approved: ignored
+  await inv(null, 'approved', '0.88000000');               // undated: ignored
+  await inv('2026-12-20', 'approved', '0.01500000');       // after the date: ignored for November
+  const price = async (date) => (await as(db, owner, (tx) => rows(tx, 'select * from public.ingredient_prices_as_of($1, $2)', [org, date]))).find((r) => r.ingredient_id === butter);
+  assert.equal(await price('2026-09-30'), undefined);
+  assert.equal((await price('2026-10-20')).cost_per_base, '0.01000000');
+  assert.equal((await price('2026-11-30')).cost_per_base, '0.01200000');
+  assert.equal((await price('2026-12-31')).cost_per_base, '0.01500000');
+  // Outsiders get nothing
+  const leak = await as(db, outsider, (tx) => rows(tx, 'select * from public.ingredient_prices_as_of($1, $2)', [org, '2026-12-31']));
+  assert.deepEqual(leak, []);
+  const hist = await as(db, chef, (tx) => rows(tx, 'select * from public.ingredient_price_history($1)', [butter]));
+  assert.equal(hist.length, 3);
+});
+
+test('sales and P&L: owners/managers only; users cannot write snapshots or sales lines', async () => {
+  const imp = (await one(db, `insert into public.sales_imports (org_id, location_id, file_name, file_sha256, period_start, period_end, row_count, net_sales)
+    values ($1, $2, 'x.csv', $3, '2026-11-23', '2026-11-29', 1, 100) returning id`, [org, loc, sha256('file1')])).id;
+  await db.query(`insert into public.sales_lines (org_id, import_id, location_id, sale_date, item_name, item_key, quantity, net_sales)
+    values ($1, $2, $3, '2026-11-24', 'Burger', 'burger', 10, 100)`, [org, imp, loc]);
+  await db.query(`insert into public.pnl_weeks (org_id, location_key, week_start, data) values ($1, 'all', '2026-11-23', '{}')`, [org]);
+  for (const who of [chef, employee, outsider]) {
+    await as(db, who, async (tx) => {
+      for (const t of ['sales_imports', 'sales_lines', 'pnl_weeks']) {
+        assert.equal((await one(tx, `select count(*)::int n from public.${t} where org_id = $1`, [org])).n, 0, `${t} visible`);
+      }
+    });
+  }
+  await as(db, owner, async (tx) => {
+    assert.equal((await one(tx, 'select count(*)::int n from public.sales_lines where org_id = $1', [org])).n, 1);
+  });
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.pnl_weeks (org_id, location_key, week_start, data) values ($1, 'all', '2026-11-30', '{}')", [org])), /permission denied/);
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.sales_lines (org_id, import_id, location_id, sale_date, item_name, item_key, quantity, net_sales) values ($1, $2, $3, '2026-11-24', 'x', 'x', 1, 1)", [org, imp, loc])), /permission denied/);
+  await assert.rejects(as(db, owner, (tx) => tx.query('update public.sales_lines set net_sales = 1 where org_id = $1', [org])), /permission denied/);
+  // The same file can't be imported twice
+  await assert.rejects(db.query(`insert into public.sales_imports (org_id, location_id, file_name, file_sha256, period_start, period_end, row_count, net_sales)
+    values ($1, $2, 'x.csv', $3, '2026-11-23', '2026-11-29', 1, 100)`, [org, loc, sha256('file1')]), /duplicate key/);
+});
+
+test('recipe import files: own uploading import only', async () => {
+  const imp = (await as(db, chef, (tx) => one(tx, "insert into public.recipe_imports (org_id, created_by, status, file_name, content_type) values ($1, $2, 'uploading', 'r.pdf', 'application/pdf') returning id", [org, chef]))).id;
+  const put = (who, name) => as(db, who, (tx) => tx.query("insert into storage.objects (bucket_id, name) values ('imports', $1)", [name]));
+  await put(chef, `${org}/${imp}/0.pdf`);
+  await assert.rejects(put(owner, `${org}/${imp}/0.jpg`), /row-level security/);
+  await assert.rejects(put(outsider, `${org}/${imp}/0.png`), /row-level security/);
+  await assert.rejects(put(chef, `${org}/${imp}/1.pdf`), /row-level security/);
+  await assert.rejects(as(db, chef, (tx) => tx.query("insert into public.recipe_imports (org_id, created_by, status) values ($1, $2, 'done')", [org, chef])), /row-level security/);
+  await assert.rejects(as(db, employee, (tx) => tx.query("insert into public.recipe_imports (org_id, created_by, status) values ($1, $2, 'uploading')", [org, employee])), /row-level security/);
+});
+
+test('advisor log: readable only by its author (owner/manager)', async () => {
+  await db.query("insert into public.advisor_messages (org_id, user_id, role, content) values ($1, $2, 'user', 'synthetic question')", [org, owner]);
+  assert.equal((await as(db, owner, (tx) => rows(tx, 'select * from public.advisor_messages'))).length, 1);
+  assert.equal((await as(db, chef, (tx) => rows(tx, 'select * from public.advisor_messages'))).length, 0);
+  assert.equal((await as(db, outsider, (tx) => rows(tx, 'select * from public.advisor_messages'))).length, 0);
+  await assert.rejects(as(db, owner, (tx) => tx.query("insert into public.advisor_messages (org_id, user_id, role, content) values ($1, $2, 'assistant', 'forged')", [org, owner])), /permission denied/);
+});
+
+test('week start setting: owners/managers only', async () => {
+  await as(db, owner, (tx) => tx.query('update public.organizations set week_starts_on = 0 where id = $1', [org]));
+  const r = await as(db, chef, (tx) => tx.query('update public.organizations set week_starts_on = 3 where id = $1', [org]));
+  assert.equal(r.affectedRows, 0);
+  await assert.rejects(as(db, owner, (tx) => tx.query('update public.organizations set week_starts_on = 9 where id = $1', [org])), /check constraint/);
+});

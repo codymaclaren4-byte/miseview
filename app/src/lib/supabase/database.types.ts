@@ -14,6 +14,41 @@ export type Database = {
   }
   public: {
     Tables: {
+      advisor_messages: {
+        Row: {
+          content: string
+          created_at: string
+          id: number
+          org_id: string
+          role: string
+          user_id: string
+        }
+        Insert: {
+          content: string
+          created_at?: string
+          id?: never
+          org_id: string
+          role: string
+          user_id: string
+        }
+        Update: {
+          content?: string
+          created_at?: string
+          id?: never
+          org_id?: string
+          role?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "advisor_messages_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       ai_usage: {
         Row: {
           cost_usd: number
@@ -102,6 +137,101 @@ export type Database = {
         Relationships: [
           {
             foreignKeyName: "audit_log_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      ingredient_answers: {
+        Row: {
+          answer: string
+          answered_at: string
+          answered_by: string | null
+          ingredient_id: string
+          org_id: string
+        }
+        Insert: {
+          answer: string
+          answered_at?: string
+          answered_by?: string | null
+          ingredient_id: string
+          org_id: string
+        }
+        Update: {
+          answer?: string
+          answered_at?: string
+          answered_by?: string | null
+          ingredient_id?: string
+          org_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ingredient_answers_ingredient_id_fkey"
+            columns: ["ingredient_id"]
+            isOneToOne: true
+            referencedRelation: "ingredients"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "ingredient_answers_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      ingredients: {
+        Row: {
+          archived: boolean
+          category: string
+          created_at: string
+          density_g_per_ml: number | null
+          dimension: string
+          id: string
+          name: string
+          name_key: string
+          not_food: boolean
+          notes: string | null
+          org_id: string
+          updated_at: string
+          yield_pct: number
+        }
+        Insert: {
+          archived?: boolean
+          category?: string
+          created_at?: string
+          density_g_per_ml?: number | null
+          dimension: string
+          id?: string
+          name: string
+          name_key: string
+          not_food?: boolean
+          notes?: string | null
+          org_id: string
+          updated_at?: string
+          yield_pct?: number
+        }
+        Update: {
+          archived?: boolean
+          category?: string
+          created_at?: string
+          density_g_per_ml?: number | null
+          dimension?: string
+          id?: string
+          name?: string
+          name_key?: string
+          not_food?: boolean
+          notes?: string | null
+          org_id?: string
+          updated_at?: string
+          yield_pct?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ingredients_org_id_fkey"
             columns: ["org_id"]
             isOneToOne: false
             referencedRelation: "organizations"
@@ -218,15 +348,18 @@ export type Database = {
           catch_weight: boolean
           category: string
           confidence: string
+          cost_per_base: number | null
           created_at: string
           description: string
           edited: boolean
           flags: string[]
           id: string
+          ingredient_id: string | null
           invoice_id: string
           item_code: string | null
           kind: string
           line_total: number | null
+          match_source: string | null
           org_id: string
           pack_count: number | null
           pack_size: number | null
@@ -242,15 +375,18 @@ export type Database = {
           catch_weight?: boolean
           category?: string
           confidence?: string
+          cost_per_base?: number | null
           created_at?: string
           description: string
           edited?: boolean
           flags?: string[]
           id?: string
+          ingredient_id?: string | null
           invoice_id: string
           item_code?: string | null
           kind: string
           line_total?: number | null
+          match_source?: string | null
           org_id: string
           pack_count?: number | null
           pack_size?: number | null
@@ -266,15 +402,18 @@ export type Database = {
           catch_weight?: boolean
           category?: string
           confidence?: string
+          cost_per_base?: number | null
           created_at?: string
           description?: string
           edited?: boolean
           flags?: string[]
           id?: string
+          ingredient_id?: string | null
           invoice_id?: string
           item_code?: string | null
           kind?: string
           line_total?: number | null
+          match_source?: string | null
           org_id?: string
           pack_count?: number | null
           pack_size?: number | null
@@ -287,6 +426,13 @@ export type Database = {
           updated_at?: string
         }
         Relationships: [
+          {
+            foreignKeyName: "invoice_lines_ingredient_id_fkey"
+            columns: ["ingredient_id"]
+            isOneToOne: false
+            referencedRelation: "ingredients"
+            referencedColumns: ["id"]
+          },
           {
             foreignKeyName: "invoice_lines_invoice_id_fkey"
             columns: ["invoice_id"]
@@ -498,6 +644,153 @@ export type Database = {
           },
         ]
       }
+      menu_item_aliases: {
+        Row: {
+          alias_key: string
+          id: string
+          menu_item_id: string
+          org_id: string
+        }
+        Insert: {
+          alias_key: string
+          id?: string
+          menu_item_id: string
+          org_id: string
+        }
+        Update: {
+          alias_key?: string
+          id?: string
+          menu_item_id?: string
+          org_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "menu_item_aliases_menu_item_id_fkey"
+            columns: ["menu_item_id"]
+            isOneToOne: false
+            referencedRelation: "menu_items"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "menu_item_aliases_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      menu_items: {
+        Row: {
+          active: boolean
+          category: string | null
+          created_at: string
+          id: string
+          name: string
+          name_key: string
+          org_id: string
+          price: number | null
+          recipe_id: string | null
+          serving_qty: number
+          serving_unit: string
+          updated_at: string
+        }
+        Insert: {
+          active?: boolean
+          category?: string | null
+          created_at?: string
+          id?: string
+          name: string
+          name_key: string
+          org_id: string
+          price?: number | null
+          recipe_id?: string | null
+          serving_qty?: number
+          serving_unit?: string
+          updated_at?: string
+        }
+        Update: {
+          active?: boolean
+          category?: string | null
+          created_at?: string
+          id?: string
+          name?: string
+          name_key?: string
+          org_id?: string
+          price?: number | null
+          recipe_id?: string | null
+          serving_qty?: number
+          serving_unit?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "menu_items_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "menu_items_recipe_id_fkey"
+            columns: ["recipe_id"]
+            isOneToOne: false
+            referencedRelation: "recipes"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      ongoing_usage: {
+        Row: {
+          active: boolean
+          created_at: string
+          id: string
+          ingredient_id: string
+          note: string | null
+          org_id: string
+          quantity: number
+          unit: string
+          updated_at: string
+        }
+        Insert: {
+          active?: boolean
+          created_at?: string
+          id?: string
+          ingredient_id: string
+          note?: string | null
+          org_id: string
+          quantity: number
+          unit: string
+          updated_at?: string
+        }
+        Update: {
+          active?: boolean
+          created_at?: string
+          id?: string
+          ingredient_id?: string
+          note?: string | null
+          org_id?: string
+          quantity?: number
+          unit?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ongoing_usage_ingredient_id_fkey"
+            columns: ["ingredient_id"]
+            isOneToOne: false
+            referencedRelation: "ingredients"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "ongoing_usage_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       organizations: {
         Row: {
           created_at: string
@@ -508,6 +801,7 @@ export type Database = {
           target_food_cost_pct: number
           timezone: string
           updated_at: string
+          week_starts_on: number
         }
         Insert: {
           created_at?: string
@@ -518,6 +812,7 @@ export type Database = {
           target_food_cost_pct?: number
           timezone?: string
           updated_at?: string
+          week_starts_on?: number
         }
         Update: {
           created_at?: string
@@ -528,6 +823,7 @@ export type Database = {
           target_food_cost_pct?: number
           timezone?: string
           updated_at?: string
+          week_starts_on?: number
         }
         Relationships: []
       }
@@ -570,6 +866,44 @@ export type Database = {
         }
         Relationships: []
       }
+      pnl_weeks: {
+        Row: {
+          data: Json
+          frozen_at: string
+          frozen_by: string | null
+          id: string
+          location_key: string
+          org_id: string
+          week_start: string
+        }
+        Insert: {
+          data: Json
+          frozen_at?: string
+          frozen_by?: string | null
+          id?: string
+          location_key: string
+          org_id: string
+          week_start: string
+        }
+        Update: {
+          data?: Json
+          frozen_at?: string
+          frozen_by?: string | null
+          id?: string
+          location_key?: string
+          org_id?: string
+          week_start?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "pnl_weeks_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       profiles: {
         Row: {
           created_at: string
@@ -590,6 +924,333 @@ export type Database = {
           updated_at?: string
         }
         Relationships: []
+      }
+      recipe_imports: {
+        Row: {
+          attempts: number
+          batch_id: string | null
+          content_type: string | null
+          created_at: string
+          created_by: string | null
+          error: string | null
+          file_name: string | null
+          id: string
+          next_attempt_at: string | null
+          org_id: string
+          page_count: number | null
+          processing_started_at: string | null
+          recipe_count: number | null
+          status: string
+          updated_at: string
+        }
+        Insert: {
+          attempts?: number
+          batch_id?: string | null
+          content_type?: string | null
+          created_at?: string
+          created_by?: string | null
+          error?: string | null
+          file_name?: string | null
+          id?: string
+          next_attempt_at?: string | null
+          org_id: string
+          page_count?: number | null
+          processing_started_at?: string | null
+          recipe_count?: number | null
+          status?: string
+          updated_at?: string
+        }
+        Update: {
+          attempts?: number
+          batch_id?: string | null
+          content_type?: string | null
+          created_at?: string
+          created_by?: string | null
+          error?: string | null
+          file_name?: string | null
+          id?: string
+          next_attempt_at?: string | null
+          org_id?: string
+          page_count?: number | null
+          processing_started_at?: string | null
+          recipe_count?: number | null
+          status?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "recipe_imports_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      recipe_lines: {
+        Row: {
+          id: string
+          ingredient_id: string | null
+          note: string | null
+          org_id: string
+          position: number
+          quantity: number | null
+          raw_text: string | null
+          recipe_id: string
+          sub_recipe_id: string | null
+          unit: string | null
+        }
+        Insert: {
+          id?: string
+          ingredient_id?: string | null
+          note?: string | null
+          org_id: string
+          position: number
+          quantity?: number | null
+          raw_text?: string | null
+          recipe_id: string
+          sub_recipe_id?: string | null
+          unit?: string | null
+        }
+        Update: {
+          id?: string
+          ingredient_id?: string | null
+          note?: string | null
+          org_id?: string
+          position?: number
+          quantity?: number | null
+          raw_text?: string | null
+          recipe_id?: string
+          sub_recipe_id?: string | null
+          unit?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "recipe_lines_ingredient_id_fkey"
+            columns: ["ingredient_id"]
+            isOneToOne: false
+            referencedRelation: "ingredients"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "recipe_lines_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "recipe_lines_recipe_id_fkey"
+            columns: ["recipe_id"]
+            isOneToOne: false
+            referencedRelation: "recipes"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "recipe_lines_sub_recipe_id_fkey"
+            columns: ["sub_recipe_id"]
+            isOneToOne: false
+            referencedRelation: "recipes"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      recipes: {
+        Row: {
+          category: string | null
+          created_at: string
+          created_by: string | null
+          id: string
+          import_id: string | null
+          is_prep: boolean
+          name: string
+          name_key: string
+          notes: string | null
+          org_id: string
+          source: string
+          status: string
+          updated_at: string
+          yield_qty: number
+          yield_unit: string
+        }
+        Insert: {
+          category?: string | null
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          import_id?: string | null
+          is_prep?: boolean
+          name: string
+          name_key: string
+          notes?: string | null
+          org_id: string
+          source?: string
+          status?: string
+          updated_at?: string
+          yield_qty?: number
+          yield_unit?: string
+        }
+        Update: {
+          category?: string | null
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          import_id?: string | null
+          is_prep?: boolean
+          name?: string
+          name_key?: string
+          notes?: string | null
+          org_id?: string
+          source?: string
+          status?: string
+          updated_at?: string
+          yield_qty?: number
+          yield_unit?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "recipes_import_fk"
+            columns: ["import_id"]
+            isOneToOne: false
+            referencedRelation: "recipe_imports"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "recipes_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      sales_imports: {
+        Row: {
+          created_at: string
+          created_by: string | null
+          file_name: string
+          file_sha256: string
+          id: string
+          location_id: string
+          mapping: Json
+          net_sales: number
+          org_id: string
+          period_end: string
+          period_start: string
+          row_count: number
+        }
+        Insert: {
+          created_at?: string
+          created_by?: string | null
+          file_name: string
+          file_sha256: string
+          id?: string
+          location_id: string
+          mapping?: Json
+          net_sales: number
+          org_id: string
+          period_end: string
+          period_start: string
+          row_count: number
+        }
+        Update: {
+          created_at?: string
+          created_by?: string | null
+          file_name?: string
+          file_sha256?: string
+          id?: string
+          location_id?: string
+          mapping?: Json
+          net_sales?: number
+          org_id?: string
+          period_end?: string
+          period_start?: string
+          row_count?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "sales_imports_location_id_fkey"
+            columns: ["location_id"]
+            isOneToOne: false
+            referencedRelation: "locations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "sales_imports_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      sales_lines: {
+        Row: {
+          id: string
+          import_id: string
+          item_key: string
+          item_name: string
+          location_id: string
+          menu_item_id: string | null
+          net_sales: number
+          org_id: string
+          quantity: number
+          sale_date: string
+        }
+        Insert: {
+          id?: string
+          import_id: string
+          item_key: string
+          item_name: string
+          location_id: string
+          menu_item_id?: string | null
+          net_sales: number
+          org_id: string
+          quantity: number
+          sale_date: string
+        }
+        Update: {
+          id?: string
+          import_id?: string
+          item_key?: string
+          item_name?: string
+          location_id?: string
+          menu_item_id?: string | null
+          net_sales?: number
+          org_id?: string
+          quantity?: number
+          sale_date?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "sales_lines_import_id_fkey"
+            columns: ["import_id"]
+            isOneToOne: false
+            referencedRelation: "sales_imports"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "sales_lines_location_id_fkey"
+            columns: ["location_id"]
+            isOneToOne: false
+            referencedRelation: "locations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "sales_lines_menu_item_id_fkey"
+            columns: ["menu_item_id"]
+            isOneToOne: false
+            referencedRelation: "menu_items"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "sales_lines_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
       }
       subscriptions: {
         Row: {
@@ -645,6 +1306,48 @@ export type Database = {
           },
         ]
       }
+      supplier_items: {
+        Row: {
+          created_at: string
+          created_by: string | null
+          id: string
+          ingredient_id: string
+          item_key: string
+          org_id: string
+        }
+        Insert: {
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          ingredient_id: string
+          item_key: string
+          org_id: string
+        }
+        Update: {
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          ingredient_id?: string
+          item_key?: string
+          org_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "supplier_items_ingredient_id_fkey"
+            columns: ["ingredient_id"]
+            isOneToOne: false
+            referencedRelation: "ingredients"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "supplier_items_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       suppliers: {
         Row: {
           created_at: string
@@ -694,6 +1397,7 @@ export type Database = {
         }[]
       }
       approve_invoice: { Args: { p_invoice: string }; Returns: undefined }
+      can_manage: { Args: { p_org: string }; Returns: boolean }
       can_purchase: { Args: { p_org: string }; Returns: boolean }
       create_organization: {
         Args: { p_location_name: string; p_name: string; p_timezone?: string }
@@ -705,6 +1409,32 @@ export type Database = {
           p_roles?: Database["public"]["Enums"]["member_role"][]
         }
         Returns: boolean
+      }
+      import_object_access: {
+        Args: { p_for_upload: boolean; p_name: string }
+        Returns: boolean
+      }
+      ingredient_price_history: {
+        Args: { p_ingredient: string }
+        Returns: {
+          cost_per_base: string
+          description: string
+          invoice_date: string
+          invoice_id: string
+          quantity_unit: string
+          supplier_name: string
+          unit_price: string
+        }[]
+      }
+      ingredient_prices_as_of: {
+        Args: { p_date: string; p_org: string }
+        Returns: {
+          cost_per_base: string
+          ingredient_id: string
+          invoice_date: string
+          invoice_id: string
+          supplier_name: string
+        }[]
       }
       invoice_object_access: {
         Args: { p_for_upload: boolean; p_name: string }
