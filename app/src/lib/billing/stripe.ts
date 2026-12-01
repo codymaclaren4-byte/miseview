@@ -13,7 +13,7 @@ const PLAN: Record<Interval, { code: string; lookup: string; product: string }> 
   month: { code: 'standard', lookup: 'miseview_standard_monthly', product: 'MiseView (per location)' },
   year: { code: 'standard_annual', lookup: 'miseview_standard_annual', product: 'MiseView annual (per location)' },
 };
-/** Beta restaurants' promotion code: $300 off the annual plan, once, per RESTAURANT (founder 2026-12-01), not per location. */
+/** Beta restaurants' promotion code: $300 off the annual plan, first year only (duration once), per RESTAURANT (founder 2026-12-01), not per location. */
 export const BETA_CODE = 'BETA300';
 const BETA_COUPON = 'miseview-beta-annual-300';
 
