@@ -9,10 +9,12 @@ const ok = (given: string, secret: string) => secret.length >= 32 && given.lengt
 const handler = async (req: Request) => {
   const secret = process.env.CRON_SECRET ?? '';
   if (!ok(req.headers.get('x-mv-queue-secret') ?? '', secret)) return new Response('unauthorized', { status: 401 });
-  const more = await runQueues(13 * 60_000);
+  // Netlify stops a background run at 15 minutes; keep a minute in hand.
+  const more = await runQueues(14 * 60_000);
   // Still more to read: hand over to a fresh run (each run has its own 15-minute limit).
-  if (more && process.env.URL) {
-    await fetch(`${process.env.URL}/.netlify/functions/ai-queue-background`, { method: 'POST', headers: { 'x-mv-queue-secret': secret } }).catch(() => {});
+  const base = process.env.DEPLOY_PRIME_URL || process.env.URL;
+  if (more && base) {
+    await fetch(`${base}/.netlify/functions/ai-queue-background`, { method: 'POST', headers: { 'x-mv-queue-secret': secret }, signal: AbortSignal.timeout(10_000) }).catch(() => {});
   }
   return new Response('done');
 };

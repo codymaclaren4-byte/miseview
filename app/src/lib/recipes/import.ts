@@ -40,7 +40,7 @@ export async function registerImportFile(importId: string, orgId: string) {
   if (!data?.length) throw new Error('This file was already submitted.');
 }
 
-export async function drainRecipeImports(orgId: string) {
+export async function drainRecipeImports(orgId: string, limit = 30, claimUntil?: number): Promise<number> {
   const db = adminClient();
   // Longer than the longest read (2 tries x 280 s); stuck imports give up after the maximum attempts.
   const stale = new Date(Date.now() - 20 * 60_000).toISOString();
@@ -50,8 +50,14 @@ export async function drainRecipeImports(orgId: string) {
     .eq('org_id', orgId).eq('status', 'processing').lt('processing_started_at', stale).lt('attempts', MAX_ATTEMPTS);
   const now = new Date().toISOString();
   const { data: due } = await db.from('recipe_imports').select('id').eq('org_id', orgId).eq('status', 'queued')
-    .or(`next_attempt_at.is.null,next_attempt_at.lte.${now}`).order('created_at').limit(30);
-  await Promise.all((due ?? []).map((d) => withSlot(() => processImport(d.id))));
+    .or(`next_attempt_at.is.null,next_attempt_at.lte.${now}`).order('created_at').limit(limit);
+  let started = 0;
+  await Promise.all((due ?? []).map((d) => withSlot(async () => {
+    if (claimUntil && Date.now() > claimUntil) return;
+    started++;
+    await processImport(d.id);
+  })));
+  return started;
 }
 
 async function processImport(importId: string) {

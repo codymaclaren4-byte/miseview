@@ -1,5 +1,5 @@
-// Minimal ZIP writer (stored, no compression): enough for a handful of CSV files. Node only (zlib.crc32).
-import { crc32 } from 'node:zlib';
+// Minimal ZIP writer (deflate-compressed): enough for a handful of CSV files. Node only (zlib).
+import { crc32, deflateRawSync } from 'node:zlib';
 
 export function zip(files: { name: string; data: Buffer }[]): Buffer {
   const parts: Buffer[] = [];
@@ -8,17 +8,18 @@ export function zip(files: { name: string; data: Buffer }[]): Buffer {
   for (const f of files) {
     const name = Buffer.from(f.name, 'utf8');
     const crc = crc32(f.data) >>> 0;
+    const packed = deflateRawSync(f.data, { level: 6 });
     const local = Buffer.alloc(30);
-    local.writeUInt32LE(0x04034b50, 0); local.writeUInt16LE(20, 4); local.writeUInt16LE(0x0800, 6); local.writeUInt16LE(0, 8);
-    local.writeUInt32LE(0, 10); local.writeUInt32LE(crc, 14); local.writeUInt32LE(f.data.length, 18); local.writeUInt32LE(f.data.length, 22);
+    local.writeUInt32LE(0x04034b50, 0); local.writeUInt16LE(20, 4); local.writeUInt16LE(0x0800, 6); local.writeUInt16LE(8, 8);
+    local.writeUInt32LE(0, 10); local.writeUInt32LE(crc, 14); local.writeUInt32LE(packed.length, 18); local.writeUInt32LE(f.data.length, 22);
     local.writeUInt16LE(name.length, 26); local.writeUInt16LE(0, 28);
-    parts.push(local, name, f.data);
+    parts.push(local, name, packed);
     const c = Buffer.alloc(46);
-    c.writeUInt32LE(0x02014b50, 0); c.writeUInt16LE(20, 4); c.writeUInt16LE(20, 6); c.writeUInt16LE(0x0800, 8); c.writeUInt16LE(0, 10);
-    c.writeUInt32LE(0, 12); c.writeUInt32LE(crc, 16); c.writeUInt32LE(f.data.length, 20); c.writeUInt32LE(f.data.length, 24);
+    c.writeUInt32LE(0x02014b50, 0); c.writeUInt16LE(20, 4); c.writeUInt16LE(20, 6); c.writeUInt16LE(0x0800, 8); c.writeUInt16LE(8, 10);
+    c.writeUInt32LE(0, 12); c.writeUInt32LE(crc, 16); c.writeUInt32LE(packed.length, 20); c.writeUInt32LE(f.data.length, 24);
     c.writeUInt16LE(name.length, 28); c.writeUInt32LE(offset, 42);
     central.push(c, name);
-    offset += 30 + name.length + f.data.length;
+    offset += 30 + name.length + packed.length;
   }
   const cd = Buffer.concat(central);
   const end = Buffer.alloc(22);

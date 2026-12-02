@@ -26,7 +26,7 @@ export function PortalButton() {
 }
 
 /** Monthly / annual choice with the automatic-renewal terms shown, and agreed to, before checkout. */
-export function PlanChoices(p: { monthText: string; yearText: string; monthTotal: string; yearTotal: string; yearSaves: string; n: number; firstTrial: boolean; trialDays: number; firstCharge: string }) {
+export function PlanChoices(p: { monthText: string; yearText: string; monthTotal: string; yearTotal: string; yearSaves: string; n: number; firstTrial: boolean; trialDays: number; firstCharge: string; betaYearTotal?: string | null }) {
   const [consent, setConsent] = useState(false);
   const label = p.firstTrial ? `Start ${p.trialDays}-day free trial` : '';
   return (
@@ -49,7 +49,7 @@ export function PlanChoices(p: { monthText: string; yearText: string; monthTotal
         <div className="plan-choice">
           <p className="label-head">Annual</p>
           <p className="plan-price tnum">{p.yearText}<small> / location / year</small></p>
-          <p className="muted small">{p.n} location{p.n === 1 ? '' : 's'}: {p.yearTotal} a year, paid once. Saves {p.yearSaves} a year. Beta restaurants: enter your code at checkout to save more.</p>
+          <p className="muted small">{p.n} location{p.n === 1 ? '' : 's'}: {p.yearTotal} a year, paid once. Saves {p.yearSaves} a year.{p.betaYearTotal ? <> <strong>Beta restaurant:</strong> a further $100 off every year is applied automatically at checkout ({p.betaYearTotal} a year before tax).</> : null}</p>
           <SubscribeButton interval="year" ghost consent={consent} label={label || 'Subscribe yearly'} />
         </div>
       </div>

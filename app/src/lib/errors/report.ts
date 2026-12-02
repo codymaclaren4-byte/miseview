@@ -4,14 +4,14 @@ import 'server-only';
 import { createHash } from 'node:crypto';
 import { adminClient } from '@/lib/supabase/admin';
 import { sendEmail, escapeHtml } from '@/lib/email/send';
-import { scrub } from './scrub';
+import { scrub, scrubPath } from './scrub';
 export { scrub, isAdmin } from './scrub';
 
 export async function reportError(kind: string, route: string | null, err: unknown, digest?: string): Promise<void> {
   try {
     const raw = err instanceof Error ? `${err.name}: ${err.message}` : String(err ?? 'unknown');
     const message = scrub(raw.split('\n')[0] || 'unknown');
-    const path = route ? route.split('?')[0].replace(/[0-9a-f]{8}-[0-9a-f-]{27}/gi, ':id').slice(0, 200) : null;
+    const path = scrubPath(route);
     const signature = createHash('sha256').update(`${kind}|${path}|${message}`).digest('hex');
     const { data: alert } = await adminClient().rpc('record_app_error', { p_signature: signature, p_kind: kind, p_route: path ?? '', p_message: message, p_digest: digest ?? '' });
     const to = process.env.ALERT_EMAIL;

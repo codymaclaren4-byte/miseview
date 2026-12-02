@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { adminClient } from '@/lib/supabase/admin';
 import { formatDate, formatMoney } from '@/core/format';
@@ -18,7 +17,12 @@ const STATUS: Record<string, { label: string; cls: string }> = {
 
 export default async function BillingPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const ws = await requireWorkspace();
-  if (ws.org.role !== 'owner' && ws.org.role !== 'manager') redirect('/');
+  if (ws.org.role !== 'owner' && ws.org.role !== 'manager') {
+    return (
+      <div className="page narrow"><header className="page-head"><p className="eyebrow">Billing</p><h1 className="h3">Billing is handled by the owner</h1>
+        <p className="muted">{ws.org.hasAccess ? 'Your restaurant’s subscription is active.' : 'This restaurant’s MiseView access is paused. Please ask the owner to update billing.'}</p></header></div>
+    );
+  }
   const isOwner = ws.org.role === 'owner';
   const sp = await searchParams;
   const stripe = stripeClient();
@@ -30,15 +34,17 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
     try { await syncQuantity(stripe, ws.org.id); } catch { /* shown next time */ }
   }
   const db = adminClient();
-  const [{ data: sub }, { data: plan }, { count: locations }] = await Promise.all([
+  const [{ data: sub }, { data: plan }, { count: locations }, { data: me }, { data: orgRow }] = await Promise.all([
     db.from('subscriptions').select('status, plan_code, quantity, current_period_end, trial_ends_at, cancel_at, cancel_at_period_end, last_payment_error, stripe_subscription_id').eq('org_id', ws.org.id).single(),
     db.from('plans').select('code, price_cents_per_location, trial_days').in('code', ['standard', 'standard_annual']),
     db.from('locations').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('active', true),
+    db.from('profiles').select('trial_used_at').eq('id', ws.user.id).maybeSingle(),
+    db.from('organizations').select('beta_tester').eq('id', ws.org.id).single(),
   ]);
   const monthly = plan?.find((x) => x.code === 'standard');
   const annual = plan?.find((x) => x.code === 'standard_annual');
   const per = new Decimal(monthly?.price_cents_per_location ?? 17900).dividedBy(100);
-  const perYear = new Decimal(annual?.price_cents_per_location ?? 214800).dividedBy(100);
+  const perYear = new Decimal(annual?.price_cents_per_location ?? 194800).dividedBy(100);
   const isAnnual = sub?.plan_code === 'standard_annual';
   const trialDaysOffer = monthly?.trial_days ?? 14;
   const n = Math.max(1, locations ?? 1);
@@ -46,8 +52,10 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
   const daysLeft = sub?.trial_ends_at ? daysUntil(sub.trial_ends_at) : null;
   const trialOn = !!sub?.trial_ends_at && isFuture(sub.trial_ends_at);
   const hasStripeSub = !!sub?.stripe_subscription_id && sub.status !== 'canceled' && sub.status !== 'incomplete_expired';
-  // One free trial per restaurant (not again after a subscription existed).
-  const firstTrial = !sub?.stripe_subscription_id && sub?.status !== 'canceled';
+  // One free trial per restaurant and per person (and per card, checked by the server when it starts). Must match checkoutUrl.
+  const firstTrial = !sub?.stripe_subscription_id && sub?.status !== 'canceled' && !me?.trial_used_at;
+  // Beta restaurants: $100 off the annual price per restaurant, every year (coupon applied by the server).
+  const betaYearTotal = orgRow?.beta_tester ? formatMoney(Decimal.max(0, perYear.times(n).minus(100))) : null;
   const firstChargeText = formatDate(trialEndFromNow(trialDaysOffer));
 
   return (
@@ -84,7 +92,7 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
           <>
             {!hasStripeSub && (
               <PlanChoices monthText={formatMoney(per)} yearText={formatMoney(perYear)} monthTotal={formatMoney(per.times(n))} yearTotal={formatMoney(perYear.times(n))}
-                yearSaves={formatMoney(per.times(12).minus(perYear).times(n))} n={n} firstTrial={firstTrial} trialDays={trialDaysOffer} firstCharge={firstChargeText} />
+                yearSaves={formatMoney(per.times(12).minus(perYear).times(n))} n={n} firstTrial={firstTrial} trialDays={trialDaysOffer} firstCharge={firstChargeText} betaYearTotal={betaYearTotal} />
             )}
             {(hasStripeSub || sub?.status === 'canceled') && <div className="form-actions"><PortalButton /></div>}
           </>

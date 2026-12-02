@@ -275,6 +275,30 @@ commit f4ed743; part 2:
   footer. Accessibility: jsx-a11y check clean; contrast fixes to WCAG AA. Signup honeypot against bots.
 - Tests: unit 191, DB 87/87 both modes, staging (billing 8/8, POS, Toast, errors, concurrency, account) all pass.
 
+## 2026-12-02 — independent review: every finding fixed (migrations 0028–0029)
+- **Access is enforced on the server**, not only on screen: every page/action of a restaurant without access goes to
+  Billing (proxy passes the path; `requireWorkspace` checks `my_org_access`); Billing, Account & data, Team, export
+  and admin stay open. Staff see "access is paused, ask the owner" on Billing (no redirect loop).
+- **One free trial per person and per card**: `profiles.trial_used_at`; `trial_cards` (card fingerprint → first
+  subscription); a second trial with the same card is ended at once (bills normally). Billing page matches.
+- **Beta discount by the server only** (see pricing above); /admin/beta (ADMIN_EMAILS) marks up to 20.
+- **Deleting a restaurant** cancels every Stripe subscription of the customer and expires open checkouts, deletes
+  the data, then the files (errors reported); a webhook for a deleted restaurant cancels its subscription. The screen
+  says prepaid time isn't refunded.
+- **Locations**: only owners add/close/reopen (database trigger), max 50; closed locations refuse invoices and sales
+  files. Daily Stripe safety net (`/api/cron/billing-sync`, Netlify `billing-sync` 09:17 UTC) fixes a billed count
+  that drifted.
+- **Background reader**: no new read starts unless it can finish inside the 15-minute limit; restaurants take turns
+  (3 items each per round); work list from `orgs_with_queued_work`; preview deploys call their own worker.
+- **Invites**: only with access, 20 per restaurant per day, neutral subject; another owner can't be removed. Invited
+  staff tick the Terms box (recorded); a failed Terms record stops setup instead of being ignored.
+- **Export** compressed (deflate; opens in Windows) and fetched 5 tables at a time; P&L rows ordered by id.
+- **Error log** stores page addresses without invite tokens, ids or query strings.
+- **Invoice line edits**: the save itself checks the line wasn't changed since it was loaded.
+- Tests: unit 192, DB 90/90 both modes, staging 45 (+5 live-AI skipped) incl. billing 12/12 (trial per card, beta
+  coupon, deleted-restaurant cancel, daily safety net); production build OK; browser: blocked synthetic restaurant
+  redirected from /, /invoices, /equipment; /team, /billing (paused message), /account open; /admin/beta renders.
+
 ## Next (in order) — to launch ~Dec 15
 - [ ] **Founder**: business entity (LLC) + legal name/state/address for Terms/Privacy; lawyer review of branch
   `legal-drafts`; E&O + cyber insurance; Postmark account + domain DNS; publish the Google app; rotate leaked
@@ -308,9 +332,11 @@ commit f4ed743; part 2:
   payment_method_collection always; one trial per restaurant); new restaurants have no access until they start it
   (onboarding → Billing); monthly $179/location or annual $2,148/location (12×); beta restaurants pay the same
   monthly. Pricing (founder, 2026-12-01, migration 0024): monthly $179/location; annual $1,948/location
-  (12 × $179 − $200 per location); beta restaurants: promotion code BETA300 = a further $100 off the annual invoice per
-  restaurant, EVERY year (coupon miseview-beta-annual-100-yearly, forever, annual product only) → $1,848/yr for one
-  location (saves $300 in total); BETA300 limited to 20 uses (founder). Founder's own orgs stay 'beta' (complimentary).
+  (12 × $179 − $200 per location); beta restaurants: a further $100 off the annual invoice per restaurant, EVERY year
+  (coupon miseview-beta-annual-100-yearly, forever, annual product only) → $1,848/yr for one location (saves $300 in
+  total); at most 20 beta restaurants (founder). Since the review (migration 0028) the coupon is applied by the server
+  to restaurants the founder marks at /admin/beta; the public BETA300 code is switched off (anyone could type it).
+  Founder's own orgs stay 'beta' (complimentary).
   Sandbox tests 7/7.
 - [ ] Stripe before launch: business details + bank account; activate the Customer portal (Settings → Billing →
   Customer portal); Managed Payments chosen (founder, 2026-12-01: Stripe handles sales tax; checkout requests it
@@ -356,7 +382,7 @@ commit f4ed743; part 2:
 | Postmark | Not set up | Needed for invites + customer sign-ups |
 | Stripe | Sandbox connected | Test key in `app/.env.local`; billing tested end to end in the sandbox |
 
-## Test results (latest run 2026-12-01, evening)
+## Test results (latest run 2026-12-02; see the session notes above for counts, the table below is from 2026-12-01)
 | Suite | Command | Result |
 |---|---|---|
 | Unit: engine (decimal, units, invoice checks, costing, quantities, CSV, POS sync), image prep, token sealing | `cd app; npm test` | 187/187 pass |

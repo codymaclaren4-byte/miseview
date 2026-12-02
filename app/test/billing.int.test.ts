@@ -47,15 +47,14 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     expect(await access()).toBe(false);
   });
 
-  it('annual is $1,948 per location; BETA300 takes a further $100 off the annual plan, every year', async () => {
-    const { planPriceId, ensureBetaCode } = await import('@/lib/billing/stripe');
+  it('annual is $1,948 per location; beta restaurants get a further $100 off annual, every year (no public code)', async () => {
+    const { planPriceId, ensureBetaCoupon } = await import('@/lib/billing/stripe');
     const [m, y] = await Promise.all([stripe.prices.retrieve(await planPriceId(stripe, 'month')), stripe.prices.retrieve(await planPriceId(stripe, 'year'))]);
     expect([m.unit_amount, m.recurring?.interval, y.unit_amount, y.recurring?.interval]).toEqual([17900, 'month', 194800, 'year']);
-    const promo = await stripe.promotionCodes.retrieve(await ensureBetaCode(stripe), { expand: ['promotion.coupon.applies_to'] });
-    expect(promo.code).toBe('BETA300');
-    expect(promo.max_redemptions).toBe(20); // at most 20 beta restaurants
-    const coupon = (promo.promotion as unknown as { coupon: Stripe.Coupon }).coupon;
+    const coupon = await stripe.coupons.retrieve(await ensureBetaCoupon(stripe), { expand: ['applies_to'] });
     expect([coupon.amount_off, coupon.duration, coupon.applies_to?.products]).toEqual([10000, 'forever', [typeof y.product === 'string' ? y.product : y.product.id]]);
+    // The old public BETA300 code is switched off: only restaurants the founder marks get the discount.
+    expect((await stripe.promotionCodes.list({ code: 'BETA300', active: true, limit: 10 })).data).toEqual([]);
     // The old $2,148 annual price is no longer offered.
     const old = (await stripe.prices.list({ product: typeof y.product === 'string' ? y.product : y.product.id, limit: 10 })).data.filter((p) => p.unit_amount === 214800);
     expect(old.every((p) => !p.active)).toBe(true);
@@ -63,7 +62,7 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
 
   it('opens Stripe Checkout at $179 × locations with a 14-day trial and a card required', async () => {
     const { checkoutUrl } = await import('@/lib/billing/stripe');
-    const url = await checkoutUrl(stripe, { id: org, name: 'Billing Int (synthetic)' }, null);
+    const url = await checkoutUrl(stripe, { id: org, name: 'Billing Int (synthetic)' }, { id: owner.id, email: null });
     expect(url).toMatch(/^https:\/\/checkout\.stripe\.com\//);
     const { data: row } = await (await admin()).from('subscriptions').select('stripe_customer_id').eq('org_id', org).single();
     customers.push(row!.stripe_customer_id!);
@@ -75,6 +74,25 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     expect(s.client_reference_id).toBe(org);
     expect(s.managed_payments?.enabled).toBe(true); // Stripe handles sales tax
     expect(s.payment_method_collection).toBe('always'); // card required to start the trial
+    expect(s.discounts ?? []).toEqual([]); // not a beta restaurant
+  });
+
+  it('a marked beta restaurant gets the $100 coupon on annual checkout; a person who used a trial gets no second one', async () => {
+    const db = await admin();
+    const { checkoutUrl } = await import('@/lib/billing/stripe');
+    await db.from('organizations').update({ beta_tester: true }).eq('id', org);
+    await db.from('profiles').update({ trial_used_at: new Date().toISOString() }).eq('id', owner.id);
+    try {
+      await checkoutUrl(stripe, { id: org, name: 'Billing Int (synthetic)' }, { id: owner.id, email: null }, 'year');
+      const { data: row } = await db.from('subscriptions').select('stripe_customer_id').eq('org_id', org).single();
+      const s = (await stripe.checkout.sessions.list({ customer: row!.stripe_customer_id!, limit: 1, expand: ['data.line_items'] })).data[0];
+      expect(s.discounts?.map((d) => (typeof d.coupon === 'string' ? d.coupon : d.coupon?.id))).toEqual(['miseview-beta-annual-100-yearly']);
+      expect(s.line_items!.data[0].price!.unit_amount).toBe(194800);
+      expect(s.line_items!.data[0].amount_total).toBeGreaterThan(0); // no free trial this time: charged today
+    } finally {
+      await db.from('organizations').update({ beta_tester: false }).eq('id', org);
+      await db.from('profiles').update({ trial_used_at: null }).eq('id', owner.id);
+    }
   });
 
   it('a paid subscription (test card) shows as active via the webhook', async () => {
@@ -106,6 +124,25 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     expect((await stripe.subscriptions.retrieve(s1.id)).items.data[0].quantity).toBe(1);
   });
 
+  it('the daily safety net corrects a billed location count that got out of step', async () => {
+    const db = await admin();
+    const { data: loc2 } = await db.from('locations').insert({ org_id: org, name: 'Missed (synthetic)' }).select('id').single();
+    try {
+      process.env.CRON_SECRET = randomBytes(24).toString('hex');
+      const { POST } = await import('@/app/api/cron/billing-sync/route');
+      const denied = await POST(new Request('http://localhost/api/cron/billing-sync', { method: 'POST' }) as never);
+      expect(denied.status).toBe(401);
+      const res = await POST(new Request('http://localhost/api/cron/billing-sync', { method: 'POST', headers: { authorization: `Bearer ${process.env.CRON_SECRET}` } }) as never);
+      expect(res.status).toBe(200);
+      expect((await res.json()).fixed).toBeGreaterThanOrEqual(1);
+      expect((await stripe.subscriptions.retrieve((await sub()).stripe_subscription_id!)).items.data[0].quantity).toBe(2);
+    } finally {
+      await db.from('locations').delete().eq('id', loc2!.id);
+      const { syncQuantity } = await import('@/lib/billing/stripe');
+      await syncQuantity(stripe, org);
+    }
+  });
+
   it('rejects webhooks without a valid Stripe signature, and handles a repeated event once', async () => {
     const { POST } = await import('@/app/api/stripe/webhook/route');
     const bad = await POST(new Request('http://localhost/api/stripe/webhook', { method: 'POST', body: '{"id":"evt_x","type":"customer.subscription.deleted"}', headers: { 'stripe-signature': 't=1,v1=forged' } }) as never);
@@ -118,6 +155,50 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     await postWebhook('customer.subscription.deleted', { id: s0.stripe_subscription_id! });
     expect((await sub()).status).toBe('canceled');
     expect(await access()).toBe(false);
+  });
+
+  it('one free trial per card: a second trial with the same card is ended at once', async () => {
+    const db = await admin();
+    const { planPriceId, syncSubscription } = await import('@/lib/billing/stripe');
+    const price = await planPriceId(stripe);
+    const trial = async () => {
+      const c = await stripe.customers.create({ name: 'Trial card (synthetic)', metadata: { org_id: org } });
+      customers.push(c.id);
+      const pm = await stripe.paymentMethods.attach('pm_card_visa', { customer: c.id });
+      return { pm, s: await stripe.subscriptions.create({ customer: c.id, items: [{ price }], default_payment_method: pm.id, trial_period_days: 14, metadata: { org_id: org } }) };
+    };
+    const a = await trial();
+    const fp = a.pm.card!.fingerprint!;
+    // Leave any existing record for this test card as it was (put back afterwards).
+    const { data: before } = await db.from('trial_cards').select('*').eq('fingerprint', fp).maybeSingle();
+    await db.from('trial_cards').delete().eq('fingerprint', fp);
+    try {
+      await syncSubscription(stripe, a.s.id);
+      expect((await stripe.subscriptions.retrieve(a.s.id)).status).toBe('trialing');
+      expect((await db.from('profiles').select('trial_used_at').eq('id', owner.id).single()).data!.trial_used_at).not.toBeNull();
+      const b = await trial();
+      await syncSubscription(stripe, b.s.id);
+      const after = await stripe.subscriptions.retrieve(b.s.id);
+      expect(after.status).toBe('active'); // trial ended, first payment taken
+      expect((await stripe.subscriptions.retrieve(a.s.id)).status).toBe('trialing'); // the first one keeps its trial
+      await stripe.subscriptions.cancel(a.s.id);
+      await stripe.subscriptions.cancel(b.s.id);
+    } finally {
+      await db.from('trial_cards').delete().eq('fingerprint', fp);
+      if (before) await db.from('trial_cards').insert(before);
+      await db.from('profiles').update({ trial_used_at: null }).eq('id', owner.id);
+    }
+  });
+
+  it('a subscription for a deleted restaurant is cancelled, not kept billing', async () => {
+    const { planPriceId, syncSubscription } = await import('@/lib/billing/stripe');
+    const c = await stripe.customers.create({ name: 'Deleted org (synthetic)' });
+    customers.push(c.id);
+    const pm = await stripe.paymentMethods.attach('pm_card_visa', { customer: c.id });
+    const gone = '00000000-0000-4000-8000-000000000000';
+    const s = await stripe.subscriptions.create({ customer: c.id, items: [{ price: await planPriceId(stripe) }], default_payment_method: pm.id, trial_period_days: 14, metadata: { org_id: gone } });
+    expect(await syncSubscription(stripe, s.id)).toBeNull();
+    expect((await stripe.subscriptions.retrieve(s.id)).status).toBe('canceled');
   });
 
   it('a declined test card doesn’t start a paid subscription', async () => {

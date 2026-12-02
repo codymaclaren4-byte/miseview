@@ -21,8 +21,13 @@ export async function startCheckout(interval: Interval = 'month', renewalConsent
   if (sub?.stripe_subscription_id && ['active', 'trialing', 'past_due', 'unpaid', 'paused'].includes(sub.status)) {
     return { ok: false, error: 'You already have a subscription. Use Manage billing to change it.' };
   }
+  // A checkout whose first payment never finished leaves an 'incomplete' subscription for ~a day: cancel it so a
+  // new checkout can't end up with two subscriptions.
+  if (sub?.stripe_subscription_id && sub.status === 'incomplete') {
+    try { await stripe.subscriptions.cancel(sub.stripe_subscription_id); } catch { /* already gone */ }
+  }
   let url: string;
-  try { url = await checkoutUrl(stripe, ws.org, ws.user.email, interval); } catch (e) {
+  try { url = await checkoutUrl(stripe, ws.org, { id: ws.user.id, email: ws.user.email }, interval); } catch (e) {
     console.error('checkout failed', e instanceof Error ? e.message : '');
     return { ok: false, error: 'Couldn’t open checkout. Please try again.' };
   }

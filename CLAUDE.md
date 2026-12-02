@@ -34,6 +34,9 @@ Founder has limited coding experience: explain external setup step by step, neve
   (`syncMenu`) as incomplete; never re-add keys in `pos_menu_seen`; never add items marked not_sales.
   Sync work must fit serverless limits: chunked + time budget (`syncOrg({ budgetMs })`); `/api/cron/` is public in the
   proxy and checks `CRON_SECRET` itself.
+- Billing access is enforced on the server: `requireWorkspace` sends a restaurant without access (`my_org_access`) to
+  /billing except for `OPEN_WITHOUT_ACCESS` paths (the proxy passes the path in `x-mv-path`). Free trial: once per
+  restaurant, person (`profiles.trial_used_at`) and card (`trial_cards`). Beta discount only via /admin/beta.
 - Server-side writes with the service role must first verify access with the user's client (RLS) or role checks.
   Any SQL function the server calls must be granted to `service_role` explicitly (no default grants).
 - `app/test/` — staging integration tests (`npm run test:staging`; live AI only with `RUN_LIVE_AI=1`).

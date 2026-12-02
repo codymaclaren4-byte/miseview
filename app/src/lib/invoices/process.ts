@@ -127,7 +127,7 @@ export const retryDelaySeconds = (attempt: number) => Math.min(600, QUEUE.baseDe
  * Reads every invoice of the organization that is due, a few at a time.
  * Also puts back invoices stuck in 'processing' (e.g. the server restarted mid-read).
  */
-export async function drainQueue(orgId: string, limit = 50) {
+export async function drainQueue(orgId: string, limit = 50, claimUntil?: number): Promise<number> {
   const db = adminClient();
   const staleBefore = new Date(Date.now() - QUEUE.staleProcessingMinutes * 60_000).toISOString();
   // Stuck reads: give up after the maximum attempts, otherwise put back in the queue.
@@ -140,7 +140,14 @@ export async function drainQueue(orgId: string, limit = 50) {
     .eq('org_id', orgId).eq('status', 'queued')
     .or(`next_attempt_at.is.null,next_attempt_at.lte.${now}`)
     .order('created_at').limit(limit);
-  await Promise.all((due ?? []).map((d) => withSlot(() => processInvoice(d.id))));
+  // claimUntil: a time-limited worker stops starting new reads (an item not started stays queued for the next run).
+  let started = 0;
+  await Promise.all((due ?? []).map((d) => withSlot(async () => {
+    if (claimUntil && Date.now() > claimUntil) return;
+    started++;
+    await processInvoice(d.id);
+  })));
+  return started;
 }
 
 /**

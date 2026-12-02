@@ -17,6 +17,7 @@ const ROLE_NAME: Record<string, string> = { manager: 'manager', chef: 'chef', em
 export async function invite(email: string, role: string): Promise<Result> {
   const ws = await requireWorkspace();
   if (ws.org.role !== 'owner' && ws.org.role !== 'manager') return { ok: false, error: 'Only owners and managers can invite people.' };
+  if (!ws.org.hasAccess) return { ok: false, error: 'Start your free trial (Billing) before inviting your team.' };
   const e = emailSchema.safeParse(email);
   const r = ROLE.safeParse(role);
   if (!e.success) return { ok: false, error: 'Enter a valid email address.' };
@@ -27,6 +28,9 @@ export async function invite(email: string, role: string): Promise<Result> {
   // Already on the team, or already invited and waiting?
   const { data: pending } = await supabase.from('invitations').select('id').eq('org_id', ws.org.id).eq('email', addr).is('accepted_at', null).is('revoked_at', null).gt('expires_at', new Date().toISOString()).limit(1);
   if (pending?.length) return { ok: false, error: 'That email already has an invitation waiting. Revoke it to send a new one.' };
+  // At most 20 invitations a day per restaurant (stops the invite email being used for spam).
+  const { count: today } = await supabase.from('invitations').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).gt('created_at', new Date(Date.now() - 86_400_000).toISOString());
+  if ((today ?? 0) >= 20) return { ok: false, error: 'That’s 20 invitations today. Please try again tomorrow, or contact support@miseview.com.' };
   const token = randomBytes(32).toString('base64url');
   const { error } = await supabase.from('invitations').insert({
     org_id: ws.org.id, email: addr, role: r.data, token_hash: createHash('sha256').update(token).digest('hex'), invited_by: ws.user.id,
@@ -34,7 +38,8 @@ export async function invite(email: string, role: string): Promise<Result> {
   if (error) return { ok: false, error: error.code === '42501' ? 'You can’t invite that role.' : 'Could not create the invitation.' };
   const link = `${publicEnv.appUrl}/invite/${token}`;
   const org = escapeHtml(ws.org.name);
-  const emailed = await sendEmail(addr, `You’re invited to ${ws.org.name} on MiseView`,
+  // The subject never contains the (user-chosen) restaurant name.
+  const emailed = await sendEmail(addr, 'You’re invited to join a team on MiseView',
     `${ws.user.fullName ?? 'Your team'} invited you to join ${ws.org.name} on MiseView as ${ROLE_NAME[r.data]}.\n\nAccept: ${link}\n\nThe link works for 7 days. If you weren’t expecting this, you can ignore it.`,
     `<p>${escapeHtml(ws.user.fullName ?? 'Your team')} invited you to join <strong>${org}</strong> on MiseView as ${ROLE_NAME[r.data]}.</p><p><a href="${link}">Accept the invitation</a></p><p style="color:#5d6878">The link works for 7 days. If you weren’t expecting this, you can ignore it.</p>`);
   revalidatePath('/team');
@@ -72,6 +77,11 @@ export async function removeMember(userId: string): Promise<Result> {
   const self = userId === ws.user.id;
   if (!self && ws.org.role !== 'owner') return { ok: false, error: 'Only the owner can remove people.' };
   const supabase = await createClient();
+  if (!self) {
+    // Owners can't remove another owner here (ownership changes go through support).
+    const { data: target } = await supabase.from('memberships').select('role').eq('org_id', ws.org.id).eq('user_id', userId).maybeSingle();
+    if (target?.role === 'owner') return { ok: false, error: 'Another owner can’t be removed here. Contact support@miseview.com to change ownership.' };
+  }
   if (self && ws.org.role === 'owner') {
     const { count } = await supabase.from('memberships').select('user_id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('role', 'owner');
     if ((count ?? 0) <= 1) return { ok: false, error: 'You’re the only owner, so you can’t leave. Delete the restaurant instead (Billing → Delete restaurant).' };

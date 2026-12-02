@@ -45,8 +45,10 @@ Supabase → Authentication → SMTP settings.
    `checkout.session.completed`, `customer.subscription.*`, `invoice.paid`, `invoice.payment_failed`.
    Copy the signing secret into Netlify as STRIPE_WEBHOOK_SECRET.
 3. Going live: business details + bank account in Stripe; swap to the live key; set STRIPE_LIVE_APPROVED=yes;
-   the app creates the live prices and you run the BETA300 setup once (ask Claude).
+   the app creates the live prices and the beta coupon by itself.
+4. Beta restaurants: set ADMIN_EMAILS (your email) in Netlify, then open app.miseview.com/admin/beta and mark up to
+   20 restaurants BEFORE they check out. They get $100 off the annual plan every year automatically (no code to type).
 
 ## 5. After the first deploy: check
 Sign up (email + Google), start a trial with a test card (sandbox), upload an invoice, the hourly POS sync runs
-(Netlify → Functions → pos-sync logs), Stripe webhook deliveries succeed.
+(Netlify → Functions → pos-sync logs), the daily billing-sync runs, Stripe webhook deliveries succeed.

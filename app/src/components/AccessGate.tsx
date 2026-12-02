@@ -6,7 +6,8 @@ import { usePathname } from 'next/navigation';
 /** When a trial or subscription has ended, every page except Billing shows how to continue. Data is kept. */
 export function AccessGate({ blocked, isOwner, notStarted = false, children }: { blocked: boolean; isOwner: boolean; notStarted?: boolean; children: React.ReactNode }) {
   const path = usePathname();
-  if (!blocked || path.startsWith('/billing')) return <>{children}</>;
+  // Billing (to pay) and Account & data (to download or delete your data) always stay reachable.
+  if (!blocked || path.startsWith('/billing') || path.startsWith('/account')) return <>{children}</>;
   return (
     <div className="page narrow">
       {notStarted ? (

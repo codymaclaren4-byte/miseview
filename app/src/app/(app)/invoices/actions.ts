@@ -33,6 +33,10 @@ export async function startInvoice(locationId: string, batchId?: string): Promis
   if (!user || !uuid.safeParse(locationId).success) return { ok: false, error: 'Choose a location.' };
   if (batchId !== undefined && !uuid.safeParse(batchId).success) return { ok: false, error: 'Invalid upload batch.' };
   const supabase = await createClient();
+  // Closed locations aren't billed, so they don't take new invoices (reopen under Locations).
+  const { data: loc } = await supabase.from('locations').select('active').eq('id', locationId).eq('org_id', ws.org.id).maybeSingle();
+  if (!loc) return { ok: false, error: 'Choose a location.' };
+  if (!loc.active) return { ok: false, error: 'This location is closed. The owner can reopen it under Locations.' };
   const { data, error } = await supabase.from('invoices')
     .insert({ org_id: ws.org.id, location_id: locationId, uploaded_by: user.id, status: 'uploading', batch_id: batchId ?? null })
     .select('id').single();
@@ -130,8 +134,12 @@ export async function updateLine(lineId: string, invoiceId: string, input: LineE
   const supabase = await createClient();
   if (await changedSince(supabase as never, 'invoice_lines', lineId, loadedAt)) return { ok: false, error: CONFLICT };
   // pack_text is the AI's printed pack; after a person edits the line, the Pack column shows the corrected fields.
-  const { data, error } = await supabase.from('invoice_lines').update({ ...lineRow(p.value), pack_text: null })
-    .eq('id', lineId).eq('invoice_id', invoiceId).select('id');
+  // The save itself also requires the line to be unchanged since it was loaded (no gap between check and write).
+  const loaded = loadedAt && !Number.isNaN(Date.parse(loadedAt)) ? loadedAt : null;
+  let q = supabase.from('invoice_lines').update({ ...lineRow(p.value), pack_text: null }).eq('id', lineId).eq('invoice_id', invoiceId);
+  if (loaded) q = q.lte('updated_at', loaded);
+  const { data, error } = await q.select('id');
+  if (!error && !data?.length && loaded && await changedSince(supabase as never, 'invoice_lines', lineId, loaded)) return { ok: false, error: CONFLICT };
   if (error || !data?.length) return { ok: false, error: 'This line can’t be edited (the invoice may already be approved).' };
   await recheckInvoice(invoiceId);
   revalidatePath(`/invoices/${invoiceId}`);

@@ -15,7 +15,13 @@ const matches = (path: string, list: string[]) =>
 // redirect for signed-out users. Real authorization is enforced by the server
 // pages (getClaims) and by row-level security in the database.
 export async function updateSession(request: NextRequest) {
-  let response = NextResponse.next({ request });
+  // Pass the page address to the server so it can enforce billing access per page (set here, so a browser can't fake it).
+  const forward = () => {
+    const headers = new Headers(request.headers);
+    headers.set('x-mv-path', request.nextUrl.pathname);
+    return NextResponse.next({ request: { headers } });
+  };
+  let response = forward();
 
   const supabase = createServerClient<Database>(publicEnv.supabaseUrl, publicEnv.supabaseKey, {
     cookies: {
@@ -24,7 +30,7 @@ export async function updateSession(request: NextRequest) {
       },
       setAll(cookiesToSet, headers) {
         cookiesToSet.forEach(({ name, value }) => request.cookies.set(name, value));
-        response = NextResponse.next({ request });
+        response = forward();
         cookiesToSet.forEach(({ name, value, options }) => response.cookies.set(name, value, options));
         Object.entries(headers ?? {}).forEach(([k, v]) => response.headers.set(k, v));
       },

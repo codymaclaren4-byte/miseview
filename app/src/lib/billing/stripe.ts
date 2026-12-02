@@ -14,13 +14,14 @@ const PLAN: Record<Interval, { code: string; lookup: string; product: string }> 
   year: { code: 'standard_annual', lookup: 'miseview_standard_annual', product: 'MiseView annual (per location)' },
 };
 /**
- * Beta restaurants' promotion code (founder, 2026-12-01): a further $100 off the annual plan per RESTAURANT, every year,
- * so beta saves $300/yr in total for one location (annual already saves $200 per location vs monthly).
+ * Beta restaurants (founder, 2026-12-01): a further $100 off the annual plan per RESTAURANT, every year, so beta saves
+ * $300/yr in total for one location (annual already saves $200 per location vs monthly). Applied by the server only to
+ * restaurants the founder marked as beta (organizations.beta_tester), never by a public code anyone could type.
  */
-export const BETA_CODE = 'BETA300';
-const BETA_COUPON = 'miseview-beta-annual-100-yearly';
-/** BETA300 can be used by at most this many restaurants (founder, 2026-12-01). */
-export const BETA_MAX_USES = 20;
+const OLD_PUBLIC_CODE = 'BETA300';
+export const BETA_COUPON = 'miseview-beta-annual-100-yearly';
+/** At most this many restaurants can be marked as beta (founder, 2026-12-01). */
+export const BETA_MAX_RESTAURANTS = 20;
 
 /**
  * Stripe client, or null when billing isn't set up. A LIVE key (real money) is refused unless going live was
@@ -67,29 +68,57 @@ export async function planPriceId(stripe: Stripe, interval: Interval = 'month'):
   return price.id;
 }
 
-/** The BETA300 promotion code ($300 off the annual plan, once, per restaurant). Created if missing; safe to run again. */
-export async function ensureBetaCode(stripe: Stripe): Promise<string> {
+/**
+ * The beta coupon ($100 off the annual plan, every year), created if missing. Any public BETA300 promotion code from
+ * before is switched off: the discount is now given only by the server to marked beta restaurants. Safe to run again.
+ */
+export async function ensureBetaCoupon(stripe: Stripe): Promise<string> {
   const annualPrice = await stripe.prices.retrieve(await planPriceId(stripe, 'year'));
   const annualProduct = typeof annualPrice.product === 'string' ? annualPrice.product : annualPrice.product.id;
   try { await stripe.coupons.retrieve(BETA_COUPON); } catch {
     await stripe.coupons.create({ id: BETA_COUPON, name: 'Beta: extra $100 off annual, every year', amount_off: 10000, currency: 'usd', duration: 'forever', applies_to: { products: [annualProduct] } });
   }
-  // An existing BETA300 with an older discount or use limit is switched off and replaced.
-  const existing = (await stripe.promotionCodes.list({ code: BETA_CODE, active: true, limit: 10, expand: ['data.promotion.coupon'] })).data;
-  for (const pc of existing) {
-    const coupon = (pc.promotion as unknown as { coupon?: { id?: string } | string }).coupon;
-    const couponId = typeof coupon === 'string' ? coupon : coupon?.id;
-    if (couponId === BETA_COUPON && pc.max_redemptions === BETA_MAX_USES) return pc.id;
-    await stripe.promotionCodes.update(pc.id, { active: false });
+  const publicCodes = (await stripe.promotionCodes.list({ code: OLD_PUBLIC_CODE, active: true, limit: 10 })).data;
+  for (const pc of publicCodes) await stripe.promotionCodes.update(pc.id, { active: false });
+  return BETA_COUPON;
+}
+
+/** The card's fingerprint (same card = same fingerprint, whoever's account it's on), or null if there's no card. */
+async function cardFingerprint(stripe: Stripe, sub: Stripe.Subscription): Promise<string | null> {
+  let pm: string | Stripe.PaymentMethod | null = sub.default_payment_method;
+  if (!pm) {
+    const c = await stripe.customers.retrieve(typeof sub.customer === 'string' ? sub.customer : sub.customer.id);
+    pm = 'deleted' in c && c.deleted ? null : (c as Stripe.Customer).invoice_settings?.default_payment_method ?? null;
   }
-  return (await stripe.promotionCodes.create({ promotion: { type: 'coupon', coupon: BETA_COUPON }, code: BETA_CODE, max_redemptions: BETA_MAX_USES, restrictions: { first_time_transaction: false } })).id;
+  if (!pm) return null;
+  const obj = typeof pm === 'string' ? await stripe.paymentMethods.retrieve(pm) : pm;
+  return obj.card?.fingerprint ?? null;
+}
+
+/**
+ * One free trial per card: the first subscription to trial with a card owns it; a later trial with the same card
+ * (e.g. a second account) is ended at once, so it bills normally. Also records that the owners used their trial.
+ */
+async function oneTrialPerCard(stripe: Stripe, sub: Stripe.Subscription, orgId: string): Promise<Stripe.Subscription> {
+  const db = adminClient();
+  const { data: owners } = await db.from('memberships').select('user_id').eq('org_id', orgId).eq('role', 'owner');
+  const ids = (owners ?? []).map((o) => o.user_id);
+  if (ids.length) await db.from('profiles').update({ trial_used_at: new Date().toISOString() }).in('id', ids).is('trial_used_at', null);
+  const fp = await cardFingerprint(stripe, sub);
+  if (!fp || fp.length < 8 || fp.length > 64) return sub;
+  const { error } = await db.from('trial_cards').upsert({ fingerprint: fp, subscription_id: sub.id }, { onConflict: 'fingerprint', ignoreDuplicates: true });
+  if (error) throw new Error(`trial card check failed (${error.code})`);
+  const { data: seen } = await db.from('trial_cards').select('subscription_id').eq('fingerprint', fp).single();
+  if (!seen?.subscription_id || seen.subscription_id === sub.id) return sub;
+  console.warn('stripe: card already used for a free trial; ending this trial now');
+  return stripe.subscriptions.update(sub.id, { trial_end: 'now', proration_behavior: 'none' });
 }
 
 const ts = (s: number | null | undefined) => (s ? new Date(s * 1000).toISOString() : null);
 
 /** Copy a Stripe subscription's state onto the organization (always re-read from Stripe, so event order can't matter). */
 export async function syncSubscription(stripe: Stripe, subscriptionId: string): Promise<string | null> {
-  const sub = await stripe.subscriptions.retrieve(subscriptionId);
+  let sub: Stripe.Subscription = await stripe.subscriptions.retrieve(subscriptionId);
   const customerId = typeof sub.customer === 'string' ? sub.customer : sub.customer.id;
   const db = adminClient();
   let orgId: string | null = sub.metadata?.org_id ?? null;
@@ -98,6 +127,16 @@ export async function syncSubscription(stripe: Stripe, subscriptionId: string): 
     orgId = data?.org_id ?? null;
   }
   if (!orgId) { console.error('stripe sync: no organization for subscription'); return null; }
+  // The restaurant was deleted: make sure nothing keeps billing for it.
+  const { data: org } = await db.from('organizations').select('id').eq('id', orgId).maybeSingle();
+  if (!org) {
+    if (!['canceled', 'incomplete_expired'].includes(sub.status)) {
+      console.warn('stripe sync: subscription for a deleted restaurant; cancelling it');
+      await stripe.subscriptions.cancel(sub.id);
+    }
+    return null;
+  }
+  if (sub.status === 'trialing') sub = await oneTrialPerCard(stripe, sub, orgId);
   const item = sub.items.data[0];
   const interval = item?.price?.recurring?.interval === 'year' ? 'year' : 'month';
   const { error } = await db.from('subscriptions').update({
@@ -111,15 +150,19 @@ export async function syncSubscription(stripe: Stripe, subscriptionId: string): 
 }
 
 /**
- * Stripe Checkout: $179 × active locations monthly, or 12 × that yearly. A restaurant that has never had a
- * subscription gets the 14-day free trial; a card is always collected (no charge until the trial ends).
+ * Stripe Checkout: $179 × active locations monthly, or the annual price × locations yearly. The 14-day free trial is
+ * once per restaurant AND once per person (and once per card, checked when the subscription starts); a card is always
+ * collected (no charge until the trial ends). Beta restaurants on the annual plan get the beta discount automatically.
  */
-export async function checkoutUrl(stripe: Stripe, org: { id: string; name: string }, email: string | null, interval: Interval = 'month'): Promise<string> {
+export async function checkoutUrl(stripe: Stripe, org: { id: string; name: string }, user: { id: string; email: string | null }, interval: Interval = 'month'): Promise<string> {
   const db = adminClient();
-  const [{ data: sub }, { count }, { data: plan }] = await Promise.all([
+  const email = user.email;
+  const [{ data: sub }, { count }, { data: plan }, { data: profile }, { data: orgRow }] = await Promise.all([
     db.from('subscriptions').select('status, stripe_customer_id, stripe_subscription_id').eq('org_id', org.id).single(),
     db.from('locations').select('id', { count: 'exact', head: true }).eq('org_id', org.id).eq('active', true),
     db.from('plans').select('trial_days').eq('code', PLAN[interval].code).single(),
+    db.from('profiles').select('trial_used_at').eq('id', user.id).maybeSingle(),
+    db.from('organizations').select('beta_tester').eq('id', org.id).single(),
   ]);
   let customer = sub?.stripe_customer_id ?? null;
   if (!customer) {
@@ -127,14 +170,15 @@ export async function checkoutUrl(stripe: Stripe, org: { id: string; name: strin
     await db.from('subscriptions').update({ stripe_customer_id: customer }).eq('org_id', org.id);
   }
   // One free trial per restaurant: not again after a subscription existed (e.g. cancelled and coming back).
-  const firstTime = !sub?.stripe_subscription_id && sub?.status !== 'canceled';
+  const firstTime = !sub?.stripe_subscription_id && sub?.status !== 'canceled' && !profile?.trial_used_at;
+  const beta = interval === 'year' && orgRow?.beta_tester === true;
   const trialDays = firstTime ? plan?.trial_days ?? 14 : 0;
   const session = await stripe.checkout.sessions.create({
     mode: 'subscription', customer, client_reference_id: org.id,
     line_items: [{ price: await planPriceId(stripe, interval), quantity: Math.max(1, count ?? 1) }],
     subscription_data: { metadata: { org_id: org.id }, ...(trialDays > 0 ? { trial_period_days: trialDays } : {}) },
     payment_method_collection: 'always', // card required, even during the free trial
-    allow_promotion_codes: true,         // e.g. BETA300 for beta restaurants on the annual plan
+    ...(beta ? { discounts: [{ coupon: await ensureBetaCoupon(stripe) }] } : {}),
     // Founder's decision (2026-12-01): Stripe is the seller of record and handles sales tax (Managed Payments).
     managed_payments: { enabled: true },
     success_url: `${publicEnv.appUrl}/billing?checkout=done&session_id={CHECKOUT_SESSION_ID}`,

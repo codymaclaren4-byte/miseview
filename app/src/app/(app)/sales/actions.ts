@@ -40,10 +40,11 @@ export async function importSales(input: ImportInput): Promise<Result<{ importId
   }
   const supabase = await createClient();
   const [{ data: loc }, { data: org }] = await Promise.all([
-    supabase.from('locations').select('id').eq('id', locationId).eq('org_id', ws.org.id).maybeSingle(),
+    supabase.from('locations').select('id, active').eq('id', locationId).eq('org_id', ws.org.id).maybeSingle(),
     supabase.from('organizations').select('week_starts_on, timezone').eq('id', ws.org.id).single(),
   ]);
   if (!loc) return { ok: false, error: 'Choose a location.' };
+  if (!loc.active) return { ok: false, error: 'This location is closed. The owner can reopen it under Locations.' };
 
   // Dates: the order confirmed on screen (or the region's usual one); zoned timestamps go to the restaurant's local day.
   const parsed = extractSales(parseCsv(text), mapping as Mapping, { order: p.data.dateOrder ?? regionDateOrder(org?.timezone), timeZone: org?.timezone });

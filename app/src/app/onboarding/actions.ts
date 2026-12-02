@@ -7,8 +7,7 @@ import { createClient, getUserClaims } from '@/lib/supabase/server';
 import { ORG_COOKIE } from '@/lib/workspace';
 import { TIMEZONES } from '@/lib/timezones';
 import type { FormState } from '@/app/(auth)/actions';
-import { adminClient } from '@/lib/supabase/admin';
-import { TERMS_VERSION } from '@/lib/legal';
+import { recordTermsAccepted } from '@/lib/legal-record';
 
 const schema = z.object({
   name: z.string().trim().min(1, 'Enter your restaurant’s name.').max(120, 'Use 120 characters or fewer.'),
@@ -28,6 +27,8 @@ export async function createRestaurant(_: FormState, fd: FormData): Promise<Form
 
   const claims = await getUserClaims();
   if (!claims) redirect('/login');
+  // Record the agreement (which version, when) before anything is created.
+  if (!(await recordTermsAccepted(claims.id))) return { error: 'We couldn’t save your agreement. Please try again.', values: raw };
   const supabase = await createClient();
   const { data: orgId, error } = await supabase.rpc('create_organization', {
     p_name: parsed.data.name,
@@ -39,8 +40,6 @@ export async function createRestaurant(_: FormState, fd: FormData): Promise<Form
     const limit = error?.message?.includes('limit reached');
     return { error: limit ? 'You’ve reached the limit of 5 restaurants. Contact support to add more.' : 'We couldn’t create your restaurant. Please try again.', values: raw };
   }
-  // Record the agreement (which version, when).
-  await adminClient().from('profiles').update({ terms_accepted_at: new Date().toISOString(), terms_version: TERMS_VERSION }).eq('id', claims.id);
   (await cookies()).set(ORG_COOKIE, orgId, { httpOnly: true, sameSite: 'lax', secure: process.env.NODE_ENV === 'production', path: '/', maxAge: 60 * 60 * 24 * 365 });
   // Next: start the 14-day free trial (card required) on the Billing page.
   redirect('/billing');

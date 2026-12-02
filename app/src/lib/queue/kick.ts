@@ -7,10 +7,11 @@ import { after } from 'next/server';
  */
 export function kickQueue(local: () => Promise<unknown>) {
   const secret = process.env.CRON_SECRET ?? '';
-  if (process.env.NETLIFY === 'true' && process.env.URL && secret.length >= 32) {
+  const base = process.env.DEPLOY_PRIME_URL || process.env.URL;
+  if (process.env.NETLIFY === 'true' && base && secret.length >= 32) {
     after(async () => {
       try {
-        await fetch(`${process.env.URL}/.netlify/functions/ai-queue-background`, { method: 'POST', headers: { 'x-mv-queue-secret': secret }, signal: AbortSignal.timeout(10_000) });
+        await fetch(`${base}/.netlify/functions/ai-queue-background`, { method: 'POST', headers: { 'x-mv-queue-secret': secret }, signal: AbortSignal.timeout(10_000) });
       } catch (e) { console.error('could not start the reader; the 5-minute sweep will', e instanceof Error ? e.message : ''); }
     });
     return;

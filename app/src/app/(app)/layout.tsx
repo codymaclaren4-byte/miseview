@@ -29,10 +29,8 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const role = ws.org.role;
   // Runs alongside the page's own data loading (layout and page render together), so it adds no wait.
   const supabase = await createClient();
-  const [{ data: hasAccess }, { data: sub }] = await Promise.all([
-    supabase.rpc('org_has_access', { p_org: ws.org.id }),
-    role === 'owner' ? supabase.from('subscriptions').select('status, trial_ends_at, stripe_subscription_id').eq('org_id', ws.org.id).maybeSingle() : Promise.resolve({ data: null }),
-  ]);
+  const hasAccess = ws.org.hasAccess;
+  const { data: sub } = role === 'owner' ? await supabase.from('subscriptions').select('status, trial_ends_at, stripe_subscription_id').eq('org_id', ws.org.id).maybeSingle() : { data: null };
   // Trial countdown for the owner (the card is already on file; Stripe charges when it ends).
   const trialDays = sub?.status === 'trialing' && sub.trial_ends_at && isFuture(sub.trial_ends_at) ? daysUntil(sub.trial_ends_at) : null;
   const notStarted = sub?.status === 'incomplete' && !sub.stripe_subscription_id;

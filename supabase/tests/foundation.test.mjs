@@ -59,7 +59,7 @@ test('tenant isolation: Bob cannot see or change anything in Alice\'s organizati
     assert.equal(d.affectedRows, 0);
   });
   await rejects(as(db, bob, (tx) =>
-    tx.query("insert into public.locations (org_id, name) values ($1, 'Sneaky')", [orgA])), /row-level security/);
+    tx.query("insert into public.locations (org_id, name) values ($1, 'Sneaky')", [orgA])), /row-level security|Only the owner/); // blocked either way
   await rejects(as(db, bob, (tx) =>
     tx.query('insert into public.invitations (org_id, email, role, token_hash, invited_by) values ($1, $2, $3, $4, $5)',
       [orgA, 'x@example.test', 'manager', sha256('t-bob'), bob])), /row-level security/);

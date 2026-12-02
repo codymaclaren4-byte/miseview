@@ -1219,6 +1219,7 @@ export type Database = {
       }
       organizations: {
         Row: {
+          beta_tester: boolean
           created_at: string
           created_by: string | null
           currency: string
@@ -1231,6 +1232,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          beta_tester?: boolean
           created_at?: string
           created_by?: string | null
           currency?: string
@@ -1242,6 +1244,7 @@ export type Database = {
           week_starts_on?: number
         }
         Update: {
+          beta_tester?: boolean
           created_at?: string
           created_by?: string | null
           currency?: string
@@ -1531,6 +1534,7 @@ export type Database = {
           id: string
           terms_accepted_at: string | null
           terms_version: string | null
+          trial_used_at: string | null
           updated_at: string
         }
         ComputedFields: never
@@ -1540,6 +1544,7 @@ export type Database = {
           id: string
           terms_accepted_at?: string | null
           terms_version?: string | null
+          trial_used_at?: string | null
           updated_at?: string
         }
         Update: {
@@ -1548,6 +1553,7 @@ export type Database = {
           id?: string
           terms_accepted_at?: string | null
           terms_version?: string | null
+          trial_used_at?: string | null
           updated_at?: string
         }
         Relationships: []
@@ -2100,6 +2106,25 @@ export type Database = {
           },
         ]
       }
+      trial_cards: {
+        Row: {
+          fingerprint: string
+          first_used_at: string
+          subscription_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          fingerprint: string
+          first_used_at?: string
+          subscription_id?: string | null
+        }
+        Update: {
+          fingerprint?: string
+          first_used_at?: string
+          subscription_id?: string | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
@@ -2196,7 +2221,20 @@ export type Database = {
         Returns: boolean
       }
       match_sales_to_menu: { Args: { p_org: string }; Returns: number }
+      my_org_access: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          has_access: boolean
+          org_id: string
+        }[]
+      }
       org_has_access: { Args: { p_org: string }; Returns: boolean }
+      orgs_with_queued_work: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          org_id: string
+        }[]
+      }
       price_changes_since: {
         Args: { p_org: string; p_since: string }
         Returns: {
