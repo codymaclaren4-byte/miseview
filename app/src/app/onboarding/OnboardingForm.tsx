@@ -22,6 +22,10 @@ export function OnboardingForm() {
         </select>
         {tzErr && <span className="err-msg" role="alert">{tzErr[0]}</span>}
       </label>
+      <label className="check small">
+        <input type="checkbox" name="agree" required />
+        <span>I agree to the <a className="inline-link" href="https://miseview.com/terms" target="_blank" rel="noopener">Terms of Service</a> and <a className="inline-link" href="https://miseview.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+      </label>
       <FormError message={state?.error} />
       <button className="btn btn-block" type="submit" disabled={pending}>{pending ? 'Setting up…' : 'Create restaurant'}</button>
     </form>

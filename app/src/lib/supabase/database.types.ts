@@ -1529,6 +1529,8 @@ export type Database = {
           created_at: string
           full_name: string | null
           id: string
+          terms_accepted_at: string | null
+          terms_version: string | null
           updated_at: string
         }
         ComputedFields: never
@@ -1536,12 +1538,16 @@ export type Database = {
           created_at?: string
           full_name?: string | null
           id: string
+          terms_accepted_at?: string | null
+          terms_version?: string | null
           updated_at?: string
         }
         Update: {
           created_at?: string
           full_name?: string | null
           id?: string
+          terms_accepted_at?: string | null
+          terms_version?: string | null
           updated_at?: string
         }
         Relationships: []
@@ -1958,6 +1964,7 @@ export type Database = {
           org_id: string
           plan_code: string
           quantity: number | null
+          renewal_consent_at: string | null
           status: string
           stripe_customer_id: string | null
           stripe_subscription_id: string | null
@@ -1974,6 +1981,7 @@ export type Database = {
           org_id: string
           plan_code: string
           quantity?: number | null
+          renewal_consent_at?: string | null
           status?: string
           stripe_customer_id?: string | null
           stripe_subscription_id?: string | null
@@ -1989,6 +1997,7 @@ export type Database = {
           org_id?: string
           plan_code?: string
           quantity?: number | null
+          renewal_consent_at?: string | null
           status?: string
           stripe_customer_id?: string | null
           stripe_subscription_id?: string | null

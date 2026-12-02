@@ -17,7 +17,7 @@ export default async function AdvisorPage() {
       <header className="page-head">
         <p className="eyebrow">Advisor</p>
         <h1 className="h3">Ask about your numbers</h1>
-        <p className="muted small">Read-only: the advisor looks at your MiseView data (P&amp;L, menu, prices, spending) and can’t change anything. Check important decisions against the source pages.</p>
+        <p className="muted small">Read-only: the advisor looks at your MiseView data (P&amp;L, menu, prices, spending) and can’t change anything. AI answers can be wrong: check the numbers it cites against the source pages before making decisions.</p>
       </header>
       <Chat initial={(data ?? []).map((m) => ({ role: m.role as 'user' | 'assistant', content: m.content }))} />
     </div>

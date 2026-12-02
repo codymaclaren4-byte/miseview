@@ -65,6 +65,10 @@ export default async function AppLayout({ children }: { children: React.ReactNod
           <p className="trial-bar">Free trial: <strong>{trialDays === 0 ? 'last day' : `${trialDays} day${trialDays === 1 ? '' : 's'} left`}</strong>. Your first charge is when it ends. <a className="inline-link" href="/billing">Billing</a></p>
         )}
         <AccessGate blocked={hasAccess === false} isOwner={role === 'owner'} notStarted={notStarted}>{children}</AccessGate>
+        <footer className="app-foot">
+          <p>Figures are estimates based on the data you enter and connect; AI-read invoices can contain mistakes, so review before approving. MiseView isn’t accounting, tax or financial advice.</p>
+          <p><a href="https://miseview.com/terms">Terms</a> · <a href="https://miseview.com/privacy">Privacy</a> · <a href="mailto:support@miseview.com">support@miseview.com</a></p>
+        </footer>
       </main>
     </div>
   );

@@ -5,8 +5,8 @@ import { adminClient } from '@/lib/supabase/admin';
 import { formatDate, formatMoney } from '@/core/format';
 import { Decimal } from '@/core/decimal';
 import { finishCheckout, stripeClient, stripeIsTest, syncQuantity } from '@/lib/billing/stripe';
-import { PortalButton, SubscribeButton } from './BillingButtons';
-import { daysUntil, isFuture } from '@/lib/billing/days';
+import { PlanChoices, PortalButton } from './BillingButtons';
+import { daysUntil, isFuture, trialEndFromNow } from '@/lib/billing/days';
 
 export const metadata: Metadata = { title: 'Billing' };
 
@@ -48,6 +48,7 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
   const hasStripeSub = !!sub?.stripe_subscription_id && sub.status !== 'canceled' && sub.status !== 'incomplete_expired';
   // One free trial per restaurant (not again after a subscription existed).
   const firstTrial = !sub?.stripe_subscription_id && sub?.status !== 'canceled';
+  const firstChargeText = formatDate(trialEndFromNow(trialDaysOffer));
 
   return (
     <div className="page narrow-wide">
@@ -82,20 +83,8 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
         {!stripe ? <p className="muted small">Billing isn’t set up on this MiseView server yet.</p> : !isOwner ? <p className="muted small">Only the owner can change billing.</p> : sub?.status === 'beta' ? null : (
           <>
             {!hasStripeSub && (
-              <div className="plan-choices">
-                <div className="plan-choice">
-                  <p className="label-head">Monthly</p>
-                  <p className="plan-price tnum">{formatMoney(per)}<small> / location / month</small></p>
-                  <p className="muted small">{n} location{n === 1 ? '' : 's'}: {formatMoney(per.times(n))} a month.</p>
-                  <SubscribeButton interval="month" label={firstTrial ? `Start ${trialDaysOffer}-day free trial` : 'Subscribe monthly'} />
-                </div>
-                <div className="plan-choice">
-                  <p className="label-head">Annual</p>
-                  <p className="plan-price tnum">{formatMoney(perYear)}<small> / location / year</small></p>
-                  <p className="muted small">{n} location{n === 1 ? '' : 's'}: {formatMoney(perYear.times(n))} a year, paid once. Saves {formatMoney(per.times(12).minus(perYear).times(n))} a year. Beta restaurants: enter your code at checkout to save more.</p>
-                  <SubscribeButton interval="year" ghost label={firstTrial ? `Start ${trialDaysOffer}-day free trial` : 'Subscribe yearly'} />
-                </div>
-              </div>
+              <PlanChoices monthText={formatMoney(per)} yearText={formatMoney(perYear)} monthTotal={formatMoney(per.times(n))} yearTotal={formatMoney(perYear.times(n))}
+                yearSaves={formatMoney(per.times(12).minus(perYear).times(n))} n={n} firstTrial={firstTrial} trialDays={trialDaysOffer} firstCharge={firstChargeText} />
             )}
             {(hasStripeSub || sub?.status === 'canceled') && <div className="form-actions"><PortalButton /></div>}
           </>

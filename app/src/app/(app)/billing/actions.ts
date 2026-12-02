@@ -10,8 +10,9 @@ import { auditPos as audit } from '@/lib/pos/audit';
 type Result = { ok: false; error: string } | undefined;
 
 /** Owner only: open Stripe Checkout to subscribe, monthly or annual. */
-export async function startCheckout(interval: Interval = 'month'): Promise<Result> {
+export async function startCheckout(interval: Interval = 'month', renewalConsent = false): Promise<Result> {
   if (interval !== 'month' && interval !== 'year') return { ok: false, error: 'Choose monthly or annual.' };
+  if (renewalConsent !== true) return { ok: false, error: 'Please confirm you understand the subscription renews automatically.' };
   const ws = await requireWorkspace();
   if (ws.org.role !== 'owner') return { ok: false, error: 'Only the owner can set up billing.' };
   const stripe = stripeClient();
@@ -25,7 +26,8 @@ export async function startCheckout(interval: Interval = 'month'): Promise<Resul
     console.error('checkout failed', e instanceof Error ? e.message : '');
     return { ok: false, error: 'Couldn’t open checkout. Please try again.' };
   }
-  await audit(ws.org.id, ws.user.id, 'billing.checkout_started', { interval });
+  await adminClient().from('subscriptions').update({ renewal_consent_at: new Date().toISOString() }).eq('org_id', ws.org.id);
+  await audit(ws.org.id, ws.user.id, 'billing.checkout_started', { interval, renewal_consent: true });
   redirect(url);
 }
 

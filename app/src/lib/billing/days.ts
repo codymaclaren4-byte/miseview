@@ -7,3 +7,8 @@ export function daysUntil(iso: string): number {
 export function isFuture(iso: string): boolean {
   return new Date(iso).getTime() > Date.now();
 }
+
+/** The date a free trial started now would end (shown as the first charge date). */
+export function trialEndFromNow(days: number): string {
+  return new Date(Date.now() + days * 86_400_000).toISOString();
+}
