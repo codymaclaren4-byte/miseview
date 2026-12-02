@@ -8,7 +8,7 @@
   --slate-700: #3a4453; --slate-600: #4a5566; --slate-500: #5d6878; --slate-400: #8994a4; --slate-300: #b6bec9;
   --line: #e3e7ed; --line-soft: #edf0f4; --line-strong: #cfd5de; --mist: #f5f7fa; --paper: #ffffff;
   --blue: #1f5bff; --blue-600: #1748d4; --blue-050: #eef3ff; --blue-100: #dde7ff;
-  --green: #0b7f57; --green-050: #e7f5ee;
+  --green: #0a7652; --green-050: #e7f5ee;
   --red: #b93a26; --red-050: #fbece8;
   --amber: #9a6208; --amber-050: #fbf1de;
   --sans: "Geist", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
@@ -451,7 +451,7 @@ p { margin: 0; text-wrap: pretty; }
 .org-chip { background: rgba(255, 255, 255, .06); border-color: var(--navy-line); backdrop-filter: blur(8px); }
 .org-name { color: #fff; }
 .org-role { color: var(--blue-on-dark); }
-.app-nav .group { color: rgba(255, 255, 255, .38); }
+.app-nav .group { color: rgba(255, 255, 255, .55); }
 .nav-item { color: rgba(255, 255, 255, .66); min-height: 38px; transition: background-color .2s, color .2s; }
 .nav-label { display: inline-flex; align-items: center; gap: 11px; }
 .nav-icon { flex: none; opacity: .8; }
@@ -612,7 +612,7 @@ p { margin: 0; text-wrap: pretty; }
 .trend-svg { width: 100%; height: auto; overflow: visible; display: block; }
 .trend-svg .grid { stroke: #edf0f4; stroke-width: 1; }
 .trend-svg .zero { stroke: var(--line-strong); stroke-width: 1; }
-.trend-svg .axis { font-family: var(--mono); font-size: 11px; fill: var(--slate-400); }
+.trend-svg .axis { font-family: var(--mono); font-size: 11px; fill: var(--slate-500); }
 .trend-svg .axis.sel { fill: var(--blue); font-weight: 600; }
 .trend-svg .crosshair { stroke: var(--slate-300); stroke-width: 1; stroke-dasharray: 3 3; }
 .trend-svg .end-label { font-size: 12px; font-weight: 600; }
@@ -668,3 +668,4 @@ p { margin: 0; text-wrap: pretty; }
 .app-foot a { color: var(--slate-500); text-decoration: underline; text-underline-offset: 2px; }
 .app-foot a:hover { color: var(--ink); }
 .renewal-consent { margin: 0 0 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--mist); }
+/* Accessibility (WCAG AA contrast): text colors adjusted Dec 2026 — green #0a7652 (5.0:1 on its badge), sidebar labels, chart axes. */
