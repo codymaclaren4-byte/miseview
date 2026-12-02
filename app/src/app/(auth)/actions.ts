@@ -25,6 +25,8 @@ function friendly(message: string | undefined, fallback: string) {
 }
 
 export async function signUp(_: FormState, fd: FormData): Promise<FormState> {
+  // Honeypot filled in: almost certainly a bot. Pretend it worked; create nothing.
+  if (field(fd, 'hp_leave_empty')) redirect('/check-email?reason=signup');
   const parsed = z
     .object({ fullName: nameSchema, email: emailSchema, password: passwordSchema })
     .safeParse({ fullName: field(fd, 'fullName'), email: field(fd, 'email'), password: field(fd, 'password') });

@@ -9,6 +9,8 @@ export function SignupForm({ next }: { next: string }) {
   return (
     <form action={action} className="auth-form" noValidate>
       <input type="hidden" name="next" value={next} />
+      {/* Honeypot: hidden from people (and screen readers); bots that fill every field are turned away. */}
+      <div className="hp" aria-hidden="true"><label>Leave this empty<input name="hp_leave_empty" tabIndex={-1} autoComplete="off" /></label></div>
       <Field label="Your name" name="fullName" autoComplete="name" required maxLength={120}
         defaultValue={state?.values?.fullName} errors={state?.fieldErrors?.fullName} />
       <Field label="Work email" name="email" type="email" autoComplete="email" required

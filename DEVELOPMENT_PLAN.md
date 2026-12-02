@@ -258,7 +258,28 @@ commit f4ed743; part 2:
 - Overview "Needs attention" lists menu items that need details. Team list in a card. Sidebar fits short windows.
 - Tests: unit 187, DB 80/80 both modes, staging 29/29, build + lint pass.
 
+## 2026-12-01 → 02 (overnight) — launch blockers and legal protection
+- **Locations** page: add / edit / close / reopen; Stripe quantity follows open locations (sandbox test 1→2→1).
+- **AI reading on Netlify**: background function (15 min) + 5-minute sweep (see above); smoke-tested locally.
+- **Team invites** (migration 0025): invite by email (Postmark when set) or copyable 7-day link; roles; revoke;
+  remove; leave; sign-up/log-in from an invite returns to it. Owners invite managers; managers invite chefs/employees.
+- **Error alerts** (migration 0026): server errors (instrumentation.ts) + failed POS syncs, webhooks and invoice
+  reads → app_errors (scrubbed, grouped) → email to ALERT_EMAIL hourly at most; /admin/errors for ADMIN_EMAILS.
+- **Edit conflicts**: recipes, menu items, invoice lines refuse a save from an older copy (no silent overwrite).
+- **Account & data**: ZIP export of all tables (formula-safe CSV); delete restaurant (cancels Stripe first, removes
+  files, cascades); delete login (blocked while sole owner).
+- **Approval**: price jumps require "I've checked" on the server too. Readable not-found pages. Restaurant switcher.
+- **Legal**: full Terms + Privacy drafts on branch `legal-drafts` (NOT published: placeholders for company name,
+  state, county, address; needs lawyer review). In app: terms agreement recorded at restaurant setup (migration 0027),
+  auto-renewal consent tick-box with first charge date before checkout (recorded), estimates / AI / not-advice
+  footer. Accessibility: jsx-a11y check clean; contrast fixes to WCAG AA. Signup honeypot against bots.
+- Tests: unit 191, DB 87/87 both modes, staging (billing 8/8, POS, Toast, errors, concurrency, account) all pass.
+
 ## Next (in order) — to launch ~Dec 15
+- [ ] **Founder**: business entity (LLC) + legal name/state/address for Terms/Privacy; lawyer review of branch
+  `legal-drafts`; E&O + cyber insurance; Postmark account + domain DNS; publish the Google app; rotate leaked
+  secrets (Google M-JQ, Supabase staging key); Anthropic spending limit; Stripe renewal reminder emails on.
+- [ ] Website copy at launch: pricing/trial/annual text on miseview.com still says early access (accurate today).
 - [ ] **Toast with one real restaurant**: confirm the price reading MiseView picks, page numbering (we start at 1), and
   that the location GUID check works; compare one day with Toast's own sales summary.
 - [ ] **Square developer app** (free): create it, put sandbox credentials in `.env.local`, add the redirect URL, test

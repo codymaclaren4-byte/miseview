@@ -669,3 +669,4 @@ p { margin: 0; text-wrap: pretty; }
 .app-foot a:hover { color: var(--ink); }
 .renewal-consent { margin: 0 0 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--mist); }
 /* Accessibility (WCAG AA contrast): text colors adjusted Dec 2026 — green #0a7652 (5.0:1 on its badge), sidebar labels, chart axes. */
+.hp { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
