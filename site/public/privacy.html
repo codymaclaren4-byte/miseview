@@ -54,30 +54,68 @@
   <div class="container">
     <p class="eyebrow">Legal</p>
     <h1>Privacy policy</h1>
-    <p class="lede">Last updated November 29, 2026.</p>
+    <p class="lede">Last updated December 1, 2026.</p>
     
   </div>
 </section>
 <section class="section-tight"><div class="container"><div class="prose">
-<p class="notice"><b>Draft for review.</b> This document is a draft and has not been reviewed by a lawyer. It will be finalized, including the legal entity operating MiseView, before customer accounts or payments are introduced.</p>
-<h2>What this policy covers</h2>
-<p>This policy describes how MiseView handles information on this website, including the forms, the savings calculators and the live invoice scanner. Customer accounts are not available yet; this policy will be updated before they are.</p>
-<h2>Information you give us</h2>
-<ul><li><b>Forms.</b> When you request access, subscribe to updates, or send a contact or enquiry form, we receive the details you enter, such as your name, email, phone number, restaurant and message.</li><li><b>Campaign information.</b> If you arrive from a link with campaign tags (for example utm_source), those tags, and the page where you first landed, are kept in your browser for up to 30 days and included with any form you submit, so we know which outreach reached you.</li></ul>
-<h2>Invoices you scan</h2>
-<p>Invoices you scan with the live scanner are sent over an encrypted connection to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView does not save the file or the results. Please avoid scanning documents that contain personal information or payment card details.</p>
-<h2>Calculators</h2>
-<p>The savings and break-even calculators run entirely in your browser. The values you enter are not sent to us or to anyone else.</p>
-<h2>Analytics</h2>
-<p>We may use privacy-conscious website analytics to understand page visits and which features are used. Analytics never receive invoice contents, recipes, calculator values or form entries.</p>
-<h2>Who processes information</h2>
-<ul><li>Netlify, our hosting provider, which serves the website, stores form submissions and routes scanner requests.</li><li>Anthropic, the AI model provider used to read invoices, accessed through Netlify’s AI Gateway.</li><li>Google Analytics, only if it is enabled on this site.</li></ul>
-<h2>How we use information</h2>
-<p>We use form details to reply to you, to manage early access and to send the updates you asked for. We do not sell personal information.</p>
-<h2>Retention and your choices</h2>
-<p>Form submissions are kept until we no longer need them to respond to you or manage early access. You can ask us to access, correct or delete the information you submitted, or to stop sending updates, by using the <a href="/contact">contact form</a>.</p>
+<p class="notice"><b>Draft for lawyer review.</b> This policy is written to be complete but has not yet been reviewed by a lawyer. Items in [brackets] will be filled in before launch.</p>
+<p>This policy explains how [Company legal name], doing business as MiseView (“MiseView”, “we”), handles information on miseview.com (the website) and in the MiseView app at app.miseview.com (the app). Questions: <a href="mailto:support@miseview.com">support@miseview.com</a>.</p>
+
+<h2>The short version</h2>
+<ul>
+<li>Your restaurant’s data (invoices, recipes, menus, sales) belongs to you. We use it only to run MiseView for you.</li>
+<li>We don’t sell personal information, don’t share it for advertising, and don’t use advertising cookies.</li>
+<li>Invoices and recipe documents are read by an AI service (Anthropic) on our behalf; it may not use them to train its models.</li>
+<li>You can download everything or delete it at any time from <em>Account &amp; data</em> in the app.</li>
+</ul>
+
+<h2>Information we collect in the app</h2>
+<p><strong>Account details:</strong> your name, email address and login (or your Google account’s name and email if you sign in with Google), your role, and the restaurants you belong to. <strong>Restaurant data you provide:</strong> invoices and receipts (images and PDFs), what MiseView reads from them, suppliers, ingredients, recipes, menus, prices, inventory counts, equipment and sales imports. <strong>Connected systems:</strong> if you connect Square or Toast, item sales and menu items from them, plus encrypted access tokens or keys. <strong>Billing:</strong> handled by Stripe; we receive your subscription status, plan, billing contact and the last digits of your card, never the full number. <strong>Technical data:</strong> sign-in records, error reports (with personal details removed) and basic security logs.</p>
+<p>Invoices can contain names and contact details of supplier staff, and sales exports can contain staff names. Please don’t upload payment card numbers, bank details, government ID numbers or health information; MiseView doesn’t need them.</p>
+
+<h2>How we use it</h2>
+<p>To provide the app (read documents, calculate costs and margins, show reports), to sign you in and keep accounts secure, to process payments, to send service emails (invitations, sign-in links, billing notices, renewal reminders), to provide support, to find and fix problems, and to meet legal obligations. We don’t use your restaurant data for advertising or sell it, and we don’t make automated decisions about you with legal or similarly significant effects.</p>
+
+<h2>AI processing</h2>
+<p>When you upload an invoice or recipe, or ask the Advisor a question, the relevant content is sent over an encrypted connection to Anthropic, the AI provider that reads it for us. Under Anthropic’s commercial terms, it may not use this content to train its models. AI can make mistakes, which is why MiseView asks you to review what it read before it’s used.</p>
+
+<h2>Service providers we use</h2>
+<p>We share information only with providers that help us run MiseView, under contracts that limit their use of it:</p>
+<ul>
+<li><strong>Supabase</strong>: database, file storage and sign-in (United States).</li>
+<li><strong>Netlify</strong>: hosting of the website and app, and website forms.</li>
+<li><strong>Anthropic</strong>: AI reading of invoices and recipes and the Advisor.</li>
+<li><strong>Stripe</strong>: payments, invoicing and sales tax (Stripe may be the seller of record for your subscription).</li>
+<li><strong>Postmark</strong>: sending service emails.</li>
+<li><strong>Google</strong>: only if you choose “Continue with Google”.</li>
+<li><strong>Square, Toast</strong>: only if you connect them; data flows from them to us, read-only.</li>
+</ul>
+<p>We may also disclose information if required by law or valid legal process, to protect the rights and safety of our users or the public, or as part of a merger or sale of our business (with notice to you).</p>
+
+<h2>Cookies</h2>
+<p>The app uses only essential cookies: to keep you signed in, remember which restaurant you’re viewing and protect against misuse. They aren’t used for advertising or cross-site tracking.</p>
+
+<h2>How long we keep it</h2>
+<p>We keep your data while your account is active. When you delete a restaurant or your login, we delete it from the live service right away; encrypted backups are overwritten as they expire, normally within 30 days. If a subscription ends without deletion, we keep the data at least 90 days so you can return or download it, then may delete it after notice. We keep billing records as long as tax and accounting laws require.</p>
+
+<h2>Your choices and rights</h2>
+<p>You can see, correct, download and delete your data in the app (<em>Account &amp; data</em>), or ask us by email. Depending on where you live (for example California under the CCPA/CPRA, or other U.S. states), you may have rights to know what personal information we hold, to get a copy, to correct or delete it, and to not be discriminated against for using these rights. We don’t sell or “share” personal information as those laws define it. To make a request, email <a href="mailto:support@miseview.com">support@miseview.com</a>; we’ll verify the request and respond within the time the law requires. If you use MiseView as a restaurant’s team member, the restaurant controls its data, and we may refer your request to it.</p>
+
+<h2>Security</h2>
+<p>Data is encrypted in transit and at rest; each restaurant’s data is isolated so other customers can’t see it; POS keys are encrypted; access is limited by role. See our <a href="/security">Security</a> page. No system is perfectly secure; if a breach affects your information, we’ll notify you as the law requires.</p>
+
+<h2>Children</h2>
+<p>MiseView is a business service and isn’t meant for anyone under 18.</p>
+
+<h2>On this website</h2>
+<p><strong>Forms.</strong> When you request access, subscribe to updates, or send a contact or enquiry form, we receive the details you enter, such as your name, email, phone number, restaurant and message. If you arrive from a link with campaign tags (for example utm_source), those tags, and the page where you first landed, are kept in your browser for up to 30 days and included with any form you submit. <strong>Live invoice scanner.</strong> Invoices you scan with the website’s scanner are sent over an encrypted connection to the AI provider, through our hosting provider, only to read their line items and prices; the website doesn’t save the file or the results. <strong>Calculators</strong> run entirely in your browser; the values you enter are not sent to us. <strong>Analytics.</strong> We may use privacy-conscious website analytics to understand page visits; analytics never receive invoice contents, recipes, calculator values or form entries.</p>
+
 <h2>Changes</h2>
-<p>We’ll update this page when our practices change, including before customer accounts and payments launch.</p>
+<p>We’ll update this policy when our practices change and show the date above. For important changes we’ll notify account holders by email or in the app before they take effect.</p>
+
+<h2>Contact</h2>
+<p>[Company legal name], [Mailing address]. Email: <a href="mailto:support@miseview.com">support@miseview.com</a>.</p>
 </div></div></section>
 </main>
 <footer class="site-footer">
