@@ -661,3 +661,6 @@ p { margin: 0; text-wrap: pretty; }
 .danger-zone .f input { max-width: 320px; }
 .btn.danger:not(.btn-ghost) { --bg: var(--red); --bd: var(--red); --fg: #fff; justify-self: start; }
 .btn.danger:not(.btn-ghost):hover { --bg: #9c2f1e; --bd: #9c2f1e; box-shadow: none; }
+.org-switch { cursor: pointer; }
+.org-switch select { appearance: none; background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 2px center; border: 0; color: #fff; font-weight: 600; font-size: 14.5px; padding: 0 18px 0 0; width: 100%; cursor: pointer; }
+.org-switch select option { color: var(--ink); }

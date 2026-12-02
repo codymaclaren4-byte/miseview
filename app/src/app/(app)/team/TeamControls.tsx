@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useTransition } from 'react';
+import { useRouter } from 'next/navigation';
 import { changeRole, invite, removeMember, revokeInvite } from './actions';
 
 type Msg = { ok: boolean; text: string } | null;
@@ -53,6 +54,7 @@ export function RevokeInvite({ id }: { id: string }) {
 }
 
 export function MemberControls({ userId, role, isSelf, isOwner }: { userId: string; role: string; isSelf: boolean; isOwner: boolean }) {
+  const router = useRouter();
   const [msg, setMsg] = useState<Msg>(null);
   const [pending, start] = useTransition();
   return (
@@ -65,7 +67,7 @@ export function MemberControls({ userId, role, isSelf, isOwner }: { userId: stri
       {((isOwner && !isSelf && role !== 'owner') || (isSelf && role !== 'owner')) && (
         <button type="button" className="link-btn danger" disabled={pending} onClick={() => {
           if (confirm(isSelf ? 'Leave this restaurant? You’ll lose access until someone invites you again.' : 'Remove this person? They lose access right away. Their past work stays.')) {
-            start(async () => { const r = await removeMember(userId); setMsg(r.ok ? null : { ok: false, text: r.error }); if (r.ok && isSelf) window.location.href = '/'; });
+            start(async () => { const r = await removeMember(userId); setMsg(r.ok ? null : { ok: false, text: r.error }); if (r.ok && isSelf) router.push('/'); });
           }
         }}>{isSelf ? 'Leave' : 'Remove'}</button>
       )}

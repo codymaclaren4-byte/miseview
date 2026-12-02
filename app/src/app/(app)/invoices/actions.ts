@@ -1,6 +1,7 @@
 'use server';
 
 import { changedSince, CONFLICT } from '@/lib/concurrency';
+import { jumpFor, lastPrices } from '@/lib/invoices/price-jumps';
 import { kickQueue as startReading } from '@/lib/queue/kick';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
@@ -217,9 +218,12 @@ export async function approveInvoice(invoiceId: string, acknowledgedWarnings: bo
   const supabase = await createClient();
   const [{ data: head }, { data: lineFlags }] = await Promise.all([
     supabase.from('invoices').select('flags').eq('id', invoiceId).single(),
-    supabase.from('invoice_lines').select('flags').eq('invoice_id', invoiceId),
+    supabase.from('invoice_lines').select('flags, ingredient_id, cost_per_base::text').eq('invoice_id', invoiceId),
   ]);
-  const hasWarnings = (head?.flags?.length ?? 0) > 0 || (lineFlags ?? []).some((l) => l.flags.length > 0);
+  // Price jumps count as warnings too (a $45.00 typo for $4.50 must not be approved unseen).
+  const last = await lastPrices(supabase as never, invoiceId, lineFlags ?? []);
+  const hasJump = (lineFlags ?? []).some((l) => jumpFor(l, last));
+  const hasWarnings = (head?.flags?.length ?? 0) > 0 || (lineFlags ?? []).some((l) => l.flags.length > 0) || hasJump;
   if (hasWarnings && !acknowledgedWarnings) return { ok: false, error: 'Please confirm you’ve checked the flagged items.' };
   const { error } = await supabase.rpc('approve_invoice', { p_invoice: invoiceId });
   if (error) return { ok: false, error: error.message.includes('waiting for review') ? 'Only invoices waiting for review can be approved.' : 'Could not approve this invoice.' };

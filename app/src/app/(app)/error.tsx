@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect } from 'react';
 
 // Shown instead of a broken page. The server already recorded the error (see instrumentation.ts).
@@ -11,7 +12,7 @@ export default function AppError({ error, reset }: { error: Error & { digest?: s
         <p className="muted">We’ve been notified. Your data is safe. Try again, or go back to the overview.</p></header>
       <div className="form-actions">
         <button type="button" className="btn" onClick={() => reset()}>Try again</button>
-        <a className="btn btn-ghost" href="/">Overview</a>
+        <Link className="btn btn-ghost" href="/">Overview</Link>
       </div>
       {error.digest && <p className="fine">Reference: {error.digest}</p>}
     </div>

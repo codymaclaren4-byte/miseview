@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { requireWorkspace, ROLE_LABELS, type Role } from '@/lib/workspace';
 import { NavLink } from '@/components/NavLink';
 import { AccessGate } from '@/components/AccessGate';
+import { OrgSwitcher } from '@/components/OrgSwitcher';
 import { createClient } from '@/lib/supabase/server';
 import { daysUntil, isFuture } from '@/lib/billing/days';
 
@@ -41,10 +42,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         <Link href="/" className="app-brand" aria-label="MiseView overview">
           <Image src="/logo-wordmark.png" alt="MiseView" width={1079} height={169} priority />
         </Link>
-        <div className="org-chip" title={ws.org.name}>
-          <span className="org-name">{ws.org.name}</span>
-          <span className="org-role">{ROLE_LABELS[role]}</span>
-        </div>
+        <OrgSwitcher current={ws.org.id} orgs={ws.orgs.map((o) => ({ id: o.id, name: o.name }))} roleLabel={ROLE_LABELS[role]} />
         <nav className="app-nav">
           {NAV.filter((n) => n.roles.includes(role)).map((n) => <NavLink key={n.href} href={n.href}>{n.label}</NavLink>)}
           <p className="group">Workspace</p>

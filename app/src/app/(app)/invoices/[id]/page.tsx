@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
 import { formatDate, formatMoney, formatQty } from '@/core/format';
-import { priceJump, unitCost, INVOICE_FLAG_TEXT, LINE_FLAG_TEXT, type InvoiceFlag, type LineFlag } from '@/core/invoice';
+import { unitCost, INVOICE_FLAG_TEXT, LINE_FLAG_TEXT, type InvoiceFlag, type LineFlag } from '@/core/invoice';
 import { toLineInput } from '@/lib/invoices/process';
 import { numStr } from '@/lib/supabase/numeric';
 import { categoryLabel, checkCategory, isNonFood } from '@/core/categories';
@@ -14,6 +14,7 @@ import { QueuePoller } from '../QueuePoller';
 import { AddLineForm } from './AddLineForm';
 import { HeaderForm } from './HeaderForm';
 import { LineRow, type LineView } from './LineRow';
+import { jumpFor, lastPrices } from '@/lib/invoices/price-jumps';
 import { InvoiceActions } from './InvoiceActions';
 
 export const metadata: Metadata = { title: 'Invoice' };
@@ -37,25 +38,11 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
     : { data: [] };
 
   // Last price paid for each linked ingredient on another approved invoice, to catch typos before they set prices.
-  const linkedIds = [...new Set((lines ?? []).filter((l) => l.ingredient_id && l.cost_per_base !== null).map((l) => l.ingredient_id!))];
-  const lastPrice = new Map<string, { cost: Decimal; date: string | null; supplier: string | null; name: string }>();
-  if (linkedIds.length) {
-    const { data: prev } = await supabase.from('invoice_lines')
-      .select('ingredient_id, cost_per_base::text, ingredients(name), invoices!inner(invoice_date, supplier_name, status)')
-      .in('ingredient_id', linkedIds.slice(0, 200)).neq('invoice_id', id).eq('kind', 'product').not('cost_per_base', 'is', null)
-      .eq('invoices.status', 'approved').order('invoice_date', { ascending: false, referencedTable: 'invoices' }).limit(2000);
-    // Newest first per ingredient (sorted here; ordering by a joined column isn't guaranteed across the whole list).
-    const sorted = (prev ?? []).slice().sort((a, b) => (b.invoices?.invoice_date ?? '').localeCompare(a.invoices?.invoice_date ?? ''));
-    for (const r of sorted) {
-      const c = parseAmount(r.cost_per_base);
-      if (!r.ingredient_id || !c || lastPrice.has(r.ingredient_id)) continue;
-      lastPrice.set(r.ingredient_id, { cost: c, date: r.invoices?.invoice_date ?? null, supplier: r.invoices?.supplier_name ?? null, name: r.ingredients?.name ?? 'this ingredient' });
-    }
-  }
+  const lastPrice = await lastPrices(supabase as never, id, lines ?? []);
   const jumpText = (l: NonNullable<typeof lines>[number]) => {
-    const prev = l.ingredient_id ? lastPrice.get(l.ingredient_id) : undefined;
-    const j = prev ? priceJump(parseAmount(l.cost_per_base), prev.cost) : null;
-    if (!j || !prev) return [];
+    const j = jumpFor(l, lastPrice);
+    if (!j) return [];
+    const prev = j.prev;
     const times = j.times.greaterThanOrEqualTo(10) ? j.times.toFixed(0) : j.times.toFixed(1);
     return [`This works out to ${times}× ${j.direction === 'up' ? 'more' : 'less'} than the last price paid for ${prev.name}${prev.date ? ` (${formatDate(prev.date)}${prev.supplier ? `, ${prev.supplier}` : ''})` : ''}. Check for a typo in the price, the wrong unit, or the pack size.`];
   };
