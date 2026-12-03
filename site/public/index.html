@@ -58,21 +58,24 @@
     <div class="h-photo">
       <div class="h-frame">
         <img class="h-img" src="/img/hero-tickets.webp" srcset="/img/hero-tickets-1100.webp 1100w, /img/hero-tickets.webp 2000w" sizes="(max-aspect-ratio: 1/1) 100vw, 60vw" width="2000" height="2500" alt="Order tickets hanging from the ticket rail in a restaurant kitchen" fetchpriority="high" decoding="async">
-        <div class="h-lock" aria-hidden="true" data-box="12.4,39.4,15.8,7.6"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i></div>
       </div>
       <div class="h-shade" aria-hidden="true"></div>
+      <div class="h-dim" aria-hidden="true"></div>
     </div>
-    <div class="h-card" aria-hidden="true">
-      <span class="h-tag-k">Sample · supplier invoice line</span>
-      <strong>CHKN BRST BNLS 4/10LB</strong>
-      <div class="h-row" data-at=".30"><span>Chicken breast · 40 lb</span><b class="tnum">$2.35/lb</b></div>
-      <div class="h-row" data-at=".42"><span>Since Nov 17 ($2.12/lb)</span><b class="tnum">up 10.8%</b></div>
-      <div class="h-row h-sub" data-at=".54"><span>Re-costed</span><b>3 dishes</b></div>
-      <div class="h-row" data-at=".58"><span>Chicken sandwich</span><b class="tnum">75.8% margin</b></div>
-      <div class="h-row" data-at=".62"><span>Chicken tenders</span><b class="tnum">78.3%</b></div>
-      <div class="h-row" data-at=".66"><span>Grilled chicken salad</span><b class="tnum">79.4%</b></div>
-      <span class="h-card-note">Sample data · fictional supplier</span>
-    </div>
+    <figure class="h-chart" aria-labelledby="hc-cap">
+      <div class="hc-head">
+        <div><span class="hc-k">Kept after food cost · before labor &amp; rent</span><strong class="tnum" data-kept>$0</strong></div>
+        <div class="hc-fc"><span class="hc-k">Food cost this week</span><strong class="tnum" data-fc>&mdash;</strong></div>
+      </div>
+      <div class="hc-plot">
+        <svg viewBox="0 0 640 260" preserveAspectRatio="none" aria-hidden="true" data-plot></svg>
+        <div class="hc-note" data-note="5"><b>Week 6 · chicken up 10.8%</b><span>Food cost jumps to 31.4%</span></div>
+        <div class="hc-note" data-note="7"><b>Week 8 · flagged, re-priced</b><span>Back under 30% and falling</span></div>
+        <div class="hc-tip" role="status" aria-live="polite" hidden></div>
+      </div>
+      <div class="hc-legend" aria-hidden="true"><span><i class="lg-kept"></i>Kept</span><span><i class="lg-fc"></i>Food cost</span><span><i class="lg-spike"></i>Over 30%</span><span class="hc-weeks">12 weeks</span></div>
+      <figcaption id="hc-cap" class="hc-foot">Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.</figcaption>
+    </figure>
     <a class="h-credit" href="https://unsplash.com/photos/torn-receipts-hanging-from-a-metal-dispenser-s26Waan4roY" rel="noopener" target="_blank">Photo: mediha ekici / Unsplash</a>
     <div class="container h-copy">
       <h1 id="hero-h" class="mega"><span class="line"><span>Know your costs.</span></span><span class="line"><span>Keep your profits.</span></span></h1>

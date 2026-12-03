@@ -89,32 +89,12 @@ html:not(.fx) .scene-stage{ position: relative; top: 0; height: auto; min-height
 .h-specs dt { font-size: 12px; color: var(--text-dim); letter-spacing: .04em; }
 .h-specs dd { margin: 4px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
 
-/* the detail only MiseView has: a viewfinder locked on one invoice line, and a tag that grows into a card */
-.h-lock { --lx: 12.4%; --ly: 39.4%; --lw: 15.8%; --lh: 7.6%; position: absolute; left: var(--lx); top: var(--ly); width: var(--lw); height: var(--lh); pointer-events: none; }
-.h-lock .c { position: absolute; width: 14px; height: 14px; border: 2px solid var(--light); filter: drop-shadow(0 0 6px rgba(0, 0, 0, .6)); }
-.h-lock .tl { left: -6px; top: -6px; border-right: 0; border-bottom: 0; } .h-lock .tr { right: -6px; top: -6px; border-left: 0; border-bottom: 0; }
-.h-lock .bl { left: -6px; bottom: -6px; border-right: 0; border-top: 0; } .h-lock .br { right: -6px; bottom: -6px; border-left: 0; border-top: 0; }
-.fx .h-lock .c { animation: lock 1s var(--ease) .9s both; }
-@keyframes lock { from { transform: scale(2.2); opacity: 0; } to { transform: none; opacity: 1; } }
-.h-card { position: absolute; z-index: 2; left: 0; top: 0; width: 290px; padding: 12px 14px; border-radius: 14px; background: rgba(15, 14, 12, .8); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(236, 234, 230, .18); display: grid; gap: 2px; font-size: 13px; color: var(--text-mid); transform: translate3d(var(--cx, 0), var(--cy, 0), 0); will-change: transform; }
-.fx .h-card { animation: fadeOnly .7s var(--ease) 1.4s both; }
-@keyframes fadeOnly { from { opacity: 0; } to { opacity: 1; } }
-@media (max-aspect-ratio: 1/1) { .fx .h-card { animation: none; opacity: 0; } }
-.h-card strong { color: var(--light); font-size: 14px; font-weight: 800; }
-.h-tag-k { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #8fb0ff; }
-.h-row { display: flex; justify-content: space-between; gap: 12px; padding: 0; max-height: 0; opacity: 0; overflow: hidden; transition: max-height .45s var(--ease), opacity .35s, padding .45s var(--ease); border-top: 1px solid transparent; }
-.h-row.on { max-height: 40px; opacity: 1; padding: 6px 0 0; }
-.h-row b { color: var(--light); font-weight: 800; white-space: nowrap; }
-.h-row.h-sub.on { margin-top: 6px; padding-top: 8px; border-top-color: rgba(236, 234, 230, .16); }
-.h-card-note { font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-dim); margin-top: 6px; }
-html:not(.fx) .h-row { max-height: none; opacity: 1; padding-top: 6px; }
 html:not(.fx) .s-hero .scene-stage { position: sticky; height: calc(100svh - var(--header-h)); padding: 0; }
 @media (max-width: 760px) {
   .h-specs { grid-template-columns: repeat(2, auto); row-gap: 12px; } .h-specs div:nth-child(3) { border-left: 0; padding-left: 0; }
   .h-specs dd { font-size: 18px; }
   .s-hero .lede-xl { font-size: 15.5px; margin: 14px 0 20px; }
   .pill-cta { font-size: 15px; padding: 0 20px; }
-  .h-card { width: 250px; font-size: 12px; }
   .s-hero .h-specs { display: none; }
   .s-hero .pl { display: none; }
 }
@@ -324,6 +304,44 @@ html:not(.fx) .xchip{ opacity: 1; transform: none; }
 .h-credit:hover { color: var(--light); text-decoration: underline; }
 /* wide screens: the portrait photo sits on the right at full height; its black wall runs into the page */
 .h-frame .h-img { object-fit: fill; }
+
+/* hero chart: 12 weeks of sales split into food cost (blue) and what was kept (light). Built and driven by scenes.js. */
 .h-frame::before { content: ""; position: absolute; z-index: 1; inset: 0 auto 0 0; width: 9%; pointer-events: none; background: linear-gradient(90deg, var(--deep), rgba(14, 12, 8, 0)); }
 .h-frame::after { content: ""; position: absolute; z-index: 1; inset: auto 0 0 0; height: 18%; pointer-events: none; background: linear-gradient(0deg, var(--deep), rgba(14, 12, 8, 0)); }
-.h-lock { z-index: 2; }
+.h-dim { position: absolute; inset: 0; background: var(--deep); opacity: 0; pointer-events: none; }
+.h-chart { position: absolute; z-index: 2; margin: 0; left: max(var(--gutter), calc((100% - var(--max)) / 2 + var(--gutter))); top: 50%; width: min(600px, 46%); transform: translate3d(0, calc(-50% + var(--cy, 40px)), 0); opacity: 0; visibility: hidden; display: grid; gap: 14px; will-change: transform, opacity; }
+.h-chart.on { visibility: visible; }
+.hc-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; }
+.hc-k { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 6px; }
+.hc-head strong { font-size: clamp(40px, 5vw, 72px); font-weight: 800; letter-spacing: -.04em; line-height: .95; }
+.hc-fc { text-align: right; }
+.hc-fc strong { font-size: clamp(22px, 2.2vw, 30px); letter-spacing: -.02em; }
+.hc-fc strong.hot { color: #8fb0ff; }
+.hc-plot { position: relative; height: clamp(180px, 30vh, 280px); }
+.hc-plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hc-plot .grid line { stroke: rgba(236, 235, 232, .1); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.hc-plot .kept { fill: var(--light); }
+.hc-plot .fc { fill: var(--accent); }
+.hc-plot .wk { transition: opacity .2s; }
+.hc-plot.hovering .wk:not(.hover) { opacity: .45; }
+.hc-plot .hit { fill: transparent; cursor: default; }
+.hc-note { position: absolute; bottom: calc(var(--h, 0%) + 10px); left: var(--x, 0%); transform: translateX(-50%) translateY(8px); padding: 8px 10px; border-radius: 10px; background: rgba(14, 12, 8, .86); border: 1px solid rgba(236, 235, 232, .18); font-size: 12px; line-height: 1.35; white-space: nowrap; opacity: 0; transition: opacity .35s, transform .35s var(--ease); pointer-events: none; display: grid; }
+.hc-note.on { opacity: 1; transform: translateX(-50%); }
+.hc-note b { font-weight: 800; color: var(--light); }
+.hc-note span { color: var(--text-dim); }
+.hc-tip { position: absolute; z-index: 3; left: var(--x, 0); top: 0; transform: translateX(-50%); padding: 8px 10px; border-radius: 10px; background: var(--light); color: var(--deep); font-size: 12px; line-height: 1.4; white-space: nowrap; pointer-events: none; display: grid; }
+.hc-tip b { font-weight: 800; }
+.hc-legend { display: flex; gap: 18px; font-size: 12.5px; color: var(--text-mid); align-items: center; }
+.hc-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
+.lg-kept { background: var(--light); } .lg-fc { background: var(--accent); }
+.hc-weeks { margin-left: auto; color: var(--text-dim); }
+.hc-foot { margin: 0; font-size: 11.5px; color: var(--text-dim); line-height: 1.4; }
+html:not(.fx) .h-chart { display: none; }   /* without motion the hero is the photo and headline; the chart's story is in the sections below */
+@media (max-aspect-ratio: 1/1) {
+  .h-chart { left: 16px; right: 16px; width: auto; top: 46%; }
+  .hc-plot { height: 30vh; }
+  .hc-note { font-size: 11px; }
+}
+.hc-tip[hidden] { display: none; }
+.hc-plot .wk.spike .fc { fill: #8fb0ff; }
+.lg-spike { background: #8fb0ff; }

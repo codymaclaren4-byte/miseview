@@ -567,3 +567,9 @@ scanning with on-device cropping, push notifications for the Monday recap) to be
   mediha ekici (Unsplash License, free; credited on the hero). Portrait 2000×2500 (+1100w for phones) in
   site/public/img. Wide screens: photo on the right at full height, its black wall fading into the page; tall
   screens: full bleed. The viewfinder locks on ticket B13; the card is labeled sample data. AI images removed.
+- Founder: the viewfinder on an order ticket that doesn't say "chicken" didn't make sense. Replaced (branch
+  feature/hero-profit-chart): the hero keeps the real photo; on scroll the headline steps aside, the photo settles and
+  dims, and a 12-week chart builds bar by bar over the dark side: each week's sales split into food cost (blue; weeks
+  over 30% lighter blue) and what was kept, a counter of "kept after food cost · before labor & rent", notes at week 6
+  (chicken up 10.8%) and week 8 (flagged, re-priced), and a hover tooltip per week. One axis, legend, illustrative
+  caption. Without motion the hero is photo + headline only.
