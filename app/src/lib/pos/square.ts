@@ -7,12 +7,20 @@ const VERSION = '2026-11-18';
 export const SQUARE_STATE_COOKIE = 'mv_sq_oauth';
 export const SQUARE_SCOPES = ['MERCHANT_PROFILE_READ', 'ORDERS_READ', 'ITEMS_READ'];
 
+let warnedEnv = false;
+/** Square settings, or null when Square isn't set up. SQUARE_ENVIRONMENT must say exactly "sandbox" or "production":
+ *  a missing or mistyped value turns Square off (with a log line) instead of quietly using the test environment. */
 export function squareConfig() {
   const appId = process.env.SQUARE_APPLICATION_ID;
   const secret = process.env.SQUARE_APPLICATION_SECRET;
-  const env = process.env.SQUARE_ENVIRONMENT === 'production' ? 'production' : 'sandbox';
+  const rawEnv = process.env.SQUARE_ENVIRONMENT;
   const keyOk = Buffer.from(process.env.POS_TOKEN_KEY ?? '', 'base64').length === 32;
   if (!appId || !secret || !keyOk) return null;
+  if (rawEnv !== 'production' && rawEnv !== 'sandbox') {
+    if (!warnedEnv) { warnedEnv = true; console.error('Square: SQUARE_ENVIRONMENT must be "sandbox" or "production"; Square is off until it is.'); }
+    return null;
+  }
+  const env = rawEnv;
   return { appId, secret, env, host: env === 'production' ? 'https://connect.squareup.com' : 'https://connect.squareupsandbox.com' } as const;
 }
 export type SquareConfig = NonNullable<ReturnType<typeof squareConfig>>;

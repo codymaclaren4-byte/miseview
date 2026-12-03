@@ -36,16 +36,16 @@
     <a class="brand" href="/" aria-label="MiseView home"><img class="brand-logo" src="/logo-wordmark.png" width="1079" height="169" alt=""></a>
     <nav class="nav-links" aria-label="Primary"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#savings">Savings</a><a href="/pricing">Pricing</a><a href="/about">About</a></nav>
     <div class="nav-actions">
-      <a class="nav-login" href="/login">Log In</a>
-      <a class="btn btn-sm" href="/signup" data-track="cta_click" data-track-location="header">Get Started</a>
+      <a class="nav-login" href="https://app.miseview.com/login">Log In</a>
+      <a class="btn btn-sm" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="header">Get Started</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 <div class="mobile-nav" id="mobile-nav">
-  <nav aria-label="Mobile"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#savings">Savings</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/demo">Live invoice scanner</a><a href="/login">Log In</a></nav>
+  <nav aria-label="Mobile"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#savings">Savings</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/demo">Live invoice scanner</a><a href="https://app.miseview.com/login">Log In</a></nav>
   <div class="mobile-actions">
-    <a class="btn" href="/signup" data-track="cta_click" data-track-location="mobile-nav">Get Started</a>
+    <a class="btn" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="mobile-nav">Get Started</a>
     <a class="btn btn-ghost" href="/#calculator">Calculate Your Savings</a>
   </div>
 </div>
@@ -54,7 +54,7 @@
   <div class="container">
     <p class="eyebrow">Contact</p>
     <h1>Talk to us.</h1>
-    <p class="lede">Questions, a demo request, support, or a kitchen that wants to be an early tester.</p>
+    <p class="lede">Questions, a demo request or support.</p>
     
   </div>
 </section>
@@ -76,7 +76,7 @@
             <label class="f" for="f-email"><span>Email</span><input id="f-email" name="email" type="email" required autocomplete="email" data-required="Enter your email address."><span class="err-msg" aria-live="polite"></span></label>
             <label class="f" for="f-phone"><span>Phone <small>(optional)</small></span><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"><span class="err-msg" aria-live="polite"></span></label>
             <label class="f" for="f-restaurant"><span>Restaurant</span><input id="f-restaurant" name="restaurant" type="text" required autocomplete="organization" data-required="Enter your restaurant or company name."><span class="err-msg" aria-live="polite"></span></label>
-            <label class="f full" for="f-topic"><span>What’s it about?</span><select id="f-topic" name="topic"><option value="general">A general question</option><option value="demo">Request a demo</option><option value="support">Support with the scanner or website</option><option value="pricing">Pricing or billing</option><option value="other">Something else</option></select><span class="err-msg" aria-live="polite"></span></label>
+            <label class="f full" for="f-topic"><span>What’s it about?</span><select id="f-topic" name="topic"><option value="general">A general question</option><option value="demo">Request a demo</option><option value="support">Support with the MiseView app</option><option value="pricing">Pricing or billing</option><option value="other">Something else</option></select><span class="err-msg" aria-live="polite"></span></label>
             <label class="f full" for="f-message"><span>Message</span><textarea id="f-message" name="message" rows="4" required data-required="Write a short message so we know how to help."></textarea><span class="err-msg" aria-live="polite"></span></label>
           </div>
           <div class="form-actions"><button class="btn" type="submit">Send message</button><p class="form-status" role="status" aria-live="polite"></p></div>
@@ -94,10 +94,10 @@
       <div class="foot-about">
         <a class="brand" href="/" aria-label="MiseView home"><img class="brand-logo" src="/logo-wordmark.png" width="1079" height="169" alt=""></a>
         <p>Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.</p>
-        <form class="updates" name="waitlist" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" data-ajax novalidate data-event="newsletter_signup" data-success="You’re on the list. We’ll email you product updates and launch news.">
+        <form class="updates" name="waitlist" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" data-ajax novalidate data-event="newsletter_signup" data-success="You’re on the list. We’ll email you product updates.">
           <input type="hidden" name="form-name" value="waitlist"><input type="hidden" name="subject" value="MiseView · New product updates signup (%{submissionId})"><p class="hp" aria-hidden="true"><label>Leave this empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="gclid"><input type="hidden" name="landing_page"><input type="hidden" name="page">
           <div class="f">
-            <label for="updates-email">Product updates and launch news</label>
+            <label for="updates-email">Product updates</label>
             <div class="updates-row"><input id="updates-email" name="email" type="email" required autocomplete="email" placeholder="you@restaurant.com" data-required="Enter your email address."><button class="btn btn-sm" type="submit">Subscribe</button></div>
             <span class="err-msg" aria-live="polite"></span>
           </div>
@@ -135,7 +135,7 @@
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 MiseView. All rights reserved.</span>
+      <span>© <span data-year>2026</span> MiseView. All rights reserved.</span>
       <nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a></nav>
     </div>
   </div>

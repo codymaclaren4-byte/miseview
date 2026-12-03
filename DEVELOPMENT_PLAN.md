@@ -433,14 +433,14 @@ Founder: "a way to take away product from invoices... we sell 2 cases of chicken
 - Recipe import links ingredients only on an exact name match; otherwise the line is a draft with a one-click suggestion.
 - Theoretical cost excludes sold items not matched to the menu (shown as a warning with the $ amount).
 - Deleting a sales import or invoice after a week is frozen does not trigger the "new data" warning (only additions do).
-- A sole owner can't delete their account while the organization exists (by design; deletion flow pending).
+- A sole owner can't delete their login while the restaurant exists (by design): they delete the restaurant first (Account & data).
 - Audit-log rows of deleted organizations keep `org_id = null` until the deletion procedure purges them.
 
 ## External setup status
 | Service | Status | Notes |
 |---|---|---|
 | GitHub | Done | Private repo `codymaclaren4-byte/miseview` |
-| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0024` |
+| Supabase | Staging live | `miseview-staging` (ref `hgtvtyyaluwgdvzaxylo`), free tier, migrations through `…0035` |
 | Anthropic | Working | Key in `app/.env.local`; Opus 5.5; invoice ≈ 3 ¢/page, recipe ≈ 3.5 ¢/page, advisor ≈ 2–6 ¢/question |
 | Netlify | Existing site only | App not deployed |
 | Postmark | Not set up | Needed for invites + customer sign-ups |
@@ -456,3 +456,24 @@ Founder: "a way to take away product from invoices... we sell 2 cases of chicken
 | Public scanner (offline) | `cd site; npm test` | 13/13 pass |
 | Build / typecheck / lint | `cd app; npm run build; npm run typecheck; npm run lint` | pass |
 | Browser (localhost → staging, synthetic org, deleted after) | manual | Match purchases (grouping, unit costs, latest price), recipe ($3.03 hand-checked), menu (24.2%), sales import ($530, net not gross, total row skipped), P&L (43.0% / 22.9% hand-checked; frozen after price rise; late invoice → warning → recalc 50.9%), recipe import (live AI, 1 ½ cup → 1.5, sub-recipe link), setup (AI suggestions, gloves $6.00/wk), advisor (all cited numbers correct), dashboard |
+
+## 2026-12-03 — launch readiness (branch feature/launch-readiness, migration 0035)
+Three independent read-only audits (app journey, marketing site, deployment/security); every verified finding fixed:
+- Website (`site/`): Log In / Get Started go to app.miseview.com (links + 301 redirects); pricing, 14-day trial (card
+  required), annual $1,948 and cancellation copy match the app everywhere incl. FAQ JSON-LD; built features marked
+  available, "Also in the app" list on product.html; security page reflects what exists; calculator charges one
+  subscription per location; contrast and copyright-year fixes; Node 24 for the site build. Terms/Privacy untouched
+  (lawyer; launch blocker in `LAUNCH_CHECKLIST.md`).
+- Billing: 7-day grace after a failed payment now counts from the first failure (`past_due_since`, 0035; before, it ran
+  from the moved-forward period end). Webhook always processes (idempotent re-read from Stripe); a refused live key logs.
+- App: Square/Toast labelled Beta; SQUARE_ENVIRONMENT must be exact; onboarding has Sign out; client gate matches the
+  server's open pages (Team); managers see "not started" correctly; trial length from `plans`; browser crashes reported
+  (signed-in only); sales CSV limit 4 MB (request size); content security policy in production (tested with a local
+  production build: no violations, Supabase allowed, other hosts blocked).
+- Ops: pos-sync secret length + timeout; reader warns when CRON_SECRET is missing on Netlify; `EMAIL_LINK_SECRET`;
+  `.env.example` complete; DEPLOY.md rewritten (Supabase auth settings and email templates, Postmark approval/SMTP/DNS,
+  Google consent screen, Stripe live-mode repeat steps, preview-scope secrets, marketing site, Square); new
+  `LAUNCH_CHECKLIST.md`; GitHub Actions CI (build verified with placeholder values only).
+- Tests: unit 226, DB 102/102 both modes (grace 3), staging 55 + 5 skipped, site 13/13, lint/tsc clean, build OK.
+- Not verified: Google sign-in and Stripe redirects under the CSP (would sign the founder out locally); first CI run
+  on GitHub (runs on push).

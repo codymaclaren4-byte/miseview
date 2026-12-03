@@ -14,7 +14,8 @@ import { dbNum } from '@/lib/supabase/numeric';
 
 type Result<T = object> = ({ ok: true } & T) | { ok: false; error: string; overlap?: boolean };
 const uuid = z.uuid();
-const MAX_BYTES = 5 * 1024 * 1024;
+// 4 MB: the file travels as text inside the request, and hosting caps a request at about 6 MB.
+const MAX_BYTES = 4 * 1024 * 1024;
 const col = z.number().int().min(0).max(500).nullable();
 
 const ImportSchema = z.object({

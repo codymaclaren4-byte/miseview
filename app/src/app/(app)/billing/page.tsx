@@ -35,7 +35,7 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
   }
   const db = adminClient();
   const [{ data: sub }, { data: plan }, { count: locations }, { data: me }, { data: orgRow }] = await Promise.all([
-    db.from('subscriptions').select('status, plan_code, quantity, current_period_end, trial_ends_at, cancel_at, cancel_at_period_end, last_payment_error, stripe_subscription_id').eq('org_id', ws.org.id).single(),
+    db.from('subscriptions').select('status, plan_code, quantity, current_period_end, trial_ends_at, cancel_at, cancel_at_period_end, last_payment_error, stripe_subscription_id, past_due_since').eq('org_id', ws.org.id).single(),
     db.from('plans').select('code, price_cents_per_location, trial_days').in('code', ['standard', 'standard_annual']),
     db.from('locations').select('id', { count: 'exact', head: true }).eq('org_id', ws.org.id).eq('active', true),
     db.from('profiles').select('trial_used_at').eq('id', ws.user.id).maybeSingle(),
@@ -85,7 +85,7 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
           {sub?.status === 'active' && sub.current_period_end && (sub.cancel_at_period_end || sub.cancel_at
             ? `Cancelled: MiseView stays on until ${formatDate(sub.cancel_at ?? sub.current_period_end)}. You can undo this in Manage billing.`
             : `Next charge on ${formatDate(sub.current_period_end)}.`)}
-          {sub?.status === 'past_due' && 'The last payment didn’t go through. Update your card in Manage billing; MiseView stays on for 7 days.'}
+          {sub?.status === 'past_due' && `The last payment didn’t go through. Update your card in Manage billing; MiseView stays on ${sub.past_due_since ? `until ${formatDate(new Date(new Date(sub.past_due_since).getTime() + 7 * 86_400_000).toISOString())}` : 'for 7 days'}.`}
           {(sub?.status === 'canceled' || sub?.status === 'unpaid' || sub?.status === 'incomplete_expired') && 'Your subscription isn’t active. Subscribe again to keep using MiseView; your data is kept.'}
         </p>
         {!stripe ? <p className="muted small">Billing isn’t set up on this MiseView server yet.</p> : !isOwner ? <p className="muted small">Only the owner can change billing.</p> : sub?.status === 'beta' ? null : (

@@ -104,7 +104,8 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
       {notice && <p className={notice.ok ? 'notice ok' : 'notice'} role="status">{notice.text}</p>}
 
       <section aria-labelledby="toast-h" className="equip-card pos-card">
-        <h2 id="toast-h" className="h4">Toast</h2>
+        <h2 id="toast-h" className="h4">Toast <span className="badge badge-info">Beta</span></h2>
+        <p className="muted small">New: after connecting, compare one day with Toast’s own sales summary and tell us at support@miseview.com if anything differs.</p>
         {toast && statusLine(toast, 'Toast')}
         {toast?.last_error && <p className="err-msg small">{toast.last_error}</p>}
         {toast?.status === 'active' && (<>{locationTable(toast, 'toast')}{after(toast, 'Toast')}</>)}
@@ -132,7 +133,7 @@ export default async function ConnectPage({ searchParams }: { searchParams: Prom
       </section>
 
       <section aria-labelledby="sq-h" className="equip-card pos-card">
-        <h2 id="sq-h" className="h4">Square</h2>
+        <h2 id="sq-h" className="h4">Square <span className="badge badge-info">Beta</span></h2>
         {!cfg && square ? (
           <>
             {statusLine(square, 'Square')}

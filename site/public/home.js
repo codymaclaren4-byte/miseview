@@ -134,7 +134,7 @@
       const annualRev = st.rev * 12 * (st.basis === 'per' ? locs : 1);
       const food = annualRev * (red / 100);
       const gross = labor + food;
-      const subYr = annualPrice;
+      const subYr = annualPrice * locs; // one subscription per location
       const netCash = payroll + food - subYr;
       const netEcon = netCash + realloc;
       const roi = (netCash / subYr) * 100;

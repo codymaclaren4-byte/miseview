@@ -24,6 +24,10 @@ export default async function OnboardingPage({ searchParams }: { searchParams: P
           <h1 className="h3">{firstName ? `Welcome, ${firstName}.` : 'Welcome.'} Tell us about your restaurant.</h1>
           <p className="muted auth-sub">{sp.deleted ? 'Your restaurant was deleted. ' : ''}You can add more locations and invite your team afterwards.</p>
           <OnboardingForm />
+          <form action="/auth/signout" method="post" className="auth-alt">
+            <span className="muted small">Signed in as {m.user.email ?? 'this account'}. Not you?</span>{' '}
+            <button type="submit" className="link-btn">Sign out</button>
+          </form>
         </div>
       </main>
     </div>

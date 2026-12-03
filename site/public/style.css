@@ -289,7 +289,7 @@ html.nav-locked, html.nav-locked body { overflow: hidden; }
 .dash-side .nav-item { padding: 7px 10px; border-radius: var(--r-sm); color: var(--slate-600); display: flex; justify-content: space-between; }
 .dash-side .nav-item.active { background: var(--blue-050); color: var(--blue); font-weight: 550; }
 .dash-side .nav-item em { font-style: normal; font-family: var(--mono); font-size: 11px; color: var(--slate-400); }
-.dash-side .group { margin: 14px 10px 6px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--slate-400); }
+.dash-side .group { margin: 14px 10px 6px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--slate-500); }
 .dash-main { min-width: 0; padding: 18px 22px 22px; display: grid; gap: 16px; }
 .dash-top { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 .dash-top h3 { font-size: 17px; letter-spacing: -.02em; }
@@ -364,7 +364,7 @@ html.nav-locked, html.nav-locked body { overflow: hidden; }
 .story-progress i { flex: 1; height: 2px; background: var(--line); border-radius: 2px; overflow: hidden; position: relative; }
 .story-progress i::after { content: ""; position: absolute; inset: 0; background: var(--blue); transform: scaleX(var(--f, 0)); transform-origin: left; }
 .story-labels { position: absolute; left: 20px; right: 20px; top: 30px; display: flex; z-index: 3; }
-.story-labels span { flex: 1; font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--slate-400); transition: color .3s; }
+.story-labels span { flex: 1; font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--slate-500); transition: color .3s; }
 .story-labels span.on { color: var(--ink); }
 .stage {
   --k: 1;
@@ -606,7 +606,7 @@ html.nav-locked, html.nav-locked body { overflow: hidden; }
 .ib-fill.labor { background: var(--blue); }
 .fx .impact-chart:not(.is-in) .ib-fill { transform: scaleX(0); }
 .ib-val { position: absolute; top: 50%; transform: translateY(-50%); left: calc(var(--v) * 1% + 12px); font-weight: 600; font-size: 17px; letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.ib-axis { display: flex; justify-content: space-between; margin: 10px 0 0 170px; font-family: var(--mono); font-size: 10.5px; color: var(--slate-400); }
+.ib-axis { display: flex; justify-content: space-between; margin: 10px 0 0 170px; font-family: var(--mono); font-size: 10.5px; color: var(--slate-500); }
 .ib-sep { margin: 6px 0; border-top: 1px dashed var(--line-strong); }
 
 /* ---------- ROI calculator ---------- */
@@ -1000,7 +1000,7 @@ form.is-sent .form-success { display: block; }
 .itable .price b { font-weight: 600; }
 .itable .price span { color: var(--slate-500); margin-left: 3px; }
 .itable .price em { display: block; font-style: normal; font-size: 11.5px; color: var(--amber); }
-.itable .muted { color: var(--slate-400); }
+.itable .muted { color: var(--slate-500); }
 .fx .result.in tbody tr { animation: rise .4s var(--ease) both; animation-delay: calc(var(--i) * .04s); }
 .r-foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 16px; }
 #r-totals { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; color: var(--slate-600); }

@@ -30,9 +30,13 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   // Runs alongside the page's own data loading (layout and page render together), so it adds no wait.
   const supabase = await createClient();
   const hasAccess = ws.org.hasAccess;
-  const { data: sub } = role === 'owner' ? await supabase.from('subscriptions').select('status, trial_ends_at, stripe_subscription_id').eq('org_id', ws.org.id).maybeSingle() : { data: null };
+  // Owners and managers can read the subscription (managers then see "not started yet", not "ended").
+  const [{ data: sub }, { data: plan }] = await Promise.all([
+    role === 'owner' || role === 'manager' ? supabase.from('subscriptions').select('status, trial_ends_at, stripe_subscription_id').eq('org_id', ws.org.id).maybeSingle() : Promise.resolve({ data: null }),
+    hasAccess ? Promise.resolve({ data: null }) : supabase.from('plans').select('trial_days').eq('code', 'standard').maybeSingle(),
+  ]);
   // Trial countdown for the owner (the card is already on file; Stripe charges when it ends).
-  const trialDays = sub?.status === 'trialing' && sub.trial_ends_at && isFuture(sub.trial_ends_at) ? daysUntil(sub.trial_ends_at) : null;
+  const trialDays = role === 'owner' && sub?.status === 'trialing' && sub.trial_ends_at && isFuture(sub.trial_ends_at) ? daysUntil(sub.trial_ends_at) : null;
   const notStarted = sub?.status === 'incomplete' && !sub.stripe_subscription_id;
   return (
     <div className="app-shell">
@@ -62,7 +66,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         {trialDays !== null && (
           <p className="trial-bar">Free trial: <strong>{trialDays === 0 ? 'last day' : `${trialDays} day${trialDays === 1 ? '' : 's'} left`}</strong>. Your first charge is when it ends. <a className="inline-link" href="/billing">Billing</a></p>
         )}
-        <AccessGate blocked={hasAccess === false} isOwner={role === 'owner'} notStarted={notStarted}>{children}</AccessGate>
+        <AccessGate blocked={hasAccess === false} isOwner={role === 'owner'} notStarted={notStarted} trialDays={plan?.trial_days ?? 14}>{children}</AccessGate>
         <footer className="app-foot">
           <p>Figures are estimates based on the data you enter and connect; AI-read invoices can contain mistakes, so review before approving. MiseView isn’t accounting, tax or financial advice.</p>
           <p><a href="https://miseview.com/terms">Terms</a> · <a href="https://miseview.com/privacy">Privacy</a> · <a href="mailto:support@miseview.com">support@miseview.com</a></p>

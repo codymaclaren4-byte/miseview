@@ -2087,6 +2087,7 @@ export type Database = {
           current_period_end: string | null
           last_payment_error: string | null
           org_id: string
+          past_due_since: string | null
           plan_code: string
           quantity: number | null
           renewal_consent_at: string | null
@@ -2104,6 +2105,7 @@ export type Database = {
           current_period_end?: string | null
           last_payment_error?: string | null
           org_id: string
+          past_due_since?: string | null
           plan_code: string
           quantity?: number | null
           renewal_consent_at?: string | null
@@ -2120,6 +2122,7 @@ export type Database = {
           current_period_end?: string | null
           last_payment_error?: string | null
           org_id?: string
+          past_due_since?: string | null
           plan_code?: string
           quantity?: number | null
           renewal_consent_at?: string | null

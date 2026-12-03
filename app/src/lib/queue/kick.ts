@@ -16,5 +16,7 @@ export function kickQueue(local: () => Promise<unknown>) {
     });
     return;
   }
+  // On Netlify this fallback is cut off after ~60 s: say why reading may stall (the fix is setting CRON_SECRET).
+  if (process.env.NETLIFY === 'true') console.error('Reading runs inside the request because CRON_SECRET is missing or under 32 characters; set it on Netlify.');
   after(local);
 }

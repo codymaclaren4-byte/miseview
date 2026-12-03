@@ -36,7 +36,7 @@ export function SalesImporter({ locations, timeZone }: { locations: { id: string
   async function pick(f: File | undefined) {
     setError(null);
     if (!f) return;
-    if (f.size > 5 * 1024 * 1024) { setError({ text: 'That file is larger than 5 MB. Export a shorter date range.' }); return; }
+    if (f.size > 4 * 1024 * 1024) { setError({ text: 'That file is larger than 4 MB. Export a shorter date range.' }); return; }
     if (!/\.(csv|txt|tsv)$/i.test(f.name)) { setError({ text: 'Export your sales as a CSV file (most POS systems have “Export CSV”).' }); return; }
     const text = await f.text();
     const parsed = parseCsv(text);

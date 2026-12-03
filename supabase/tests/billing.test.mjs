@@ -33,8 +33,8 @@ test('monthly and annual plans: annual is 12 × monthly minus $200 per location'
 test('access by status: beta and active yes; past_due for a 7-day grace; canceled/unpaid/incomplete no', async () => {
   for (const [st, extra, expected] of [
     ['beta', '', true], ['active', '', true],
-    ['past_due', ", current_period_end = now() - interval '3 days'", true],
-    ['past_due', ", current_period_end = now() - interval '8 days'", false],
+    ['past_due', ", past_due_since = now() - interval '3 days'", true], // 7 days from the first failed payment (0035)
+    ['past_due', ", past_due_since = now() - interval '8 days'", false],
     ['canceled', '', false], ['unpaid', '', false], ['incomplete', '', false], ['incomplete_expired', '', false],
   ]) {
     await set(`status = '${st}'${extra}`);

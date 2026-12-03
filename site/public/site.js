@@ -4,6 +4,9 @@
 (() => {
   'use strict';
 
+  /* Footer copyright year: the HTML carries a static fallback year. */
+  document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
+
   /* ---------------- Analytics ----------------
      Set GA_MEASUREMENT_ID to a GA4 ID (G-XXXXXXX) to enable Google Analytics.
      Events are also pushed to window.dataLayer so Google Tag Manager or an

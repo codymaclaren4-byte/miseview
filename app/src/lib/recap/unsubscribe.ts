@@ -5,9 +5,10 @@ import { createHmac, timingSafeEqual } from 'node:crypto';
 // email off needs no sign-in (as email rules expect). It can only ever turn this one email off.
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
+// EMAIL_LINK_SECRET (optional) keeps old links working when the Supabase secret key is rotated.
 function sign(userId: string): string {
-  const key = process.env.SUPABASE_SECRET_KEY;
-  if (!key) throw new Error('SUPABASE_SECRET_KEY is not set.');
+  const key = process.env.EMAIL_LINK_SECRET || process.env.SUPABASE_SECRET_KEY;
+  if (!key) throw new Error('EMAIL_LINK_SECRET or SUPABASE_SECRET_KEY must be set.');
   return createHmac('sha256', key).update(`recap-email-off:${userId}`).digest('base64url');
 }
 

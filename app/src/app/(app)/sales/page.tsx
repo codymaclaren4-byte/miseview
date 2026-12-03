@@ -9,6 +9,7 @@ import { Decimal, parseAmount } from '@/core/decimal';
 import { SalesImporter } from './SalesImporter';
 import { ItemMapper, DeleteImport, UnmarkItem } from './SalesControls';
 import { autoSyncIfStale } from '@/lib/pos/auto';
+import { squareConfig } from '@/lib/pos/square';
 
 export const metadata: Metadata = { title: 'Sales' };
 
@@ -44,7 +45,7 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
         <div>
           <p className="eyebrow">Sales</p>
           <h1 className="h3">Sales imports</h1>
-          <p className="muted small">Connect Square or Toast, or upload an item sales export from any POS. Sales feed the weekly P&amp;L.</p>
+          <p className="muted small">Connect {squareConfig() ? 'Square or Toast' : 'Toast'} (beta), or upload an item sales export from any POS. Sales feed the weekly P&amp;L.</p>
         </div>
         <div className="head-actions">
           <Link className="btn btn-ghost" href="/sales/connect">{posList?.length ? 'POS connection' : 'Connect your POS'}</Link>

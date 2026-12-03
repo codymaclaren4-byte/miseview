@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("fx")</script>
 <title>Security &amp; Customer Data | MiseView</title>
-<meta name="description" content="How MiseView handles invoices, recipes and restaurant financial data today, and the security work planned before customer accounts open.">
+<meta name="description" content="How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.">
 <link rel="canonical" href="https://miseview.com/security">
 <meta name="theme-color" content="#081426">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MiseView">
 <meta property="og:title" content="Security &amp; Customer Data | MiseView">
-<meta property="og:description" content="How MiseView handles invoices, recipes and restaurant financial data today, and the security work planned before customer accounts open.">
+<meta property="og:description" content="How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.">
 <meta property="og:url" content="https://miseview.com/security">
 <meta property="og:image" content="https://miseview.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="MiseView. Know your costs. Keep your profits.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Security &amp; Customer Data | MiseView">
-<meta name="twitter:description" content="How MiseView handles invoices, recipes and restaurant financial data today, and the security work planned before customer accounts open.">
+<meta name="twitter:description" content="How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.">
 <meta name="twitter:image" content="https://miseview.com/og-image.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MiseView","url":"https://miseview.com/","logo":"https://miseview.com/apple-touch-icon.png","description":"Restaurant financial intelligence software for invoice processing, recipe costing, ingredient price tracking and menu profitability."}</script>
 </head>
@@ -36,16 +36,16 @@
     <a class="brand" href="/" aria-label="MiseView home"><img class="brand-logo" src="/logo-wordmark.png" width="1079" height="169" alt=""></a>
     <nav class="nav-links" aria-label="Primary"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#savings">Savings</a><a href="/pricing">Pricing</a><a href="/about">About</a></nav>
     <div class="nav-actions">
-      <a class="nav-login" href="/login">Log In</a>
-      <a class="btn btn-sm" href="/signup" data-track="cta_click" data-track-location="header">Get Started</a>
+      <a class="nav-login" href="https://app.miseview.com/login">Log In</a>
+      <a class="btn btn-sm" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="header">Get Started</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 <div class="mobile-nav" id="mobile-nav">
-  <nav aria-label="Mobile"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#savings">Savings</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/demo">Live invoice scanner</a><a href="/login">Log In</a></nav>
+  <nav aria-label="Mobile"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#savings">Savings</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/demo">Live invoice scanner</a><a href="https://app.miseview.com/login">Log In</a></nav>
   <div class="mobile-actions">
-    <a class="btn" href="/signup" data-track="cta_click" data-track-location="mobile-nav">Get Started</a>
+    <a class="btn" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="mobile-nav">Get Started</a>
     <a class="btn btn-ghost" href="/#calculator">Calculate Your Savings</a>
   </div>
 </div>
@@ -54,7 +54,7 @@
   <div class="container">
     <p class="eyebrow">Security</p>
     <h1>Your numbers are your business.</h1>
-    <p class="lede">Restaurant financial data deserves care. Here’s exactly what’s in place today, what we’re building before accounts open, and what we don’t claim.</p>
+    <p class="lede">Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.</p>
     
   </div>
 </section>
@@ -74,14 +74,13 @@
 </section>
 <section class="section bg-mist">
   <div class="container">
-    <div class="section-head split-head"><p class="eyebrow">Before accounts open</p><h2 class="h2">What we’re building next.</h2><p class="lede">These protections are requirements for launch, not features we have today.</p></div>
+    <div class="section-head split-head"><p class="eyebrow">In place today</p><h2 class="h2">Your MiseView account.</h2></div>
     <div class="rows">
-      <div><h3>Secure sign-in</h3><p>Account sign-in with email verification and password recovery.</p></div>
-      <div><h3>Customer data isolation</h3><p>Every request authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.</p></div>
-      <div><h3>Access control</h3><p>Roles within a restaurant, so owners decide who can see financial data.</p></div>
-      <div><h3>Secure file storage</h3><p>Stored invoices and recipe photos kept in access-controlled storage tied to your account.</p></div>
-      <div><h3>Payments</h3><p>Subscriptions handled by an established payment processor. MiseView will not store card numbers.</p></div>
-      <div><h3>Export and deletion</h3><p>Export your data and request account deletion, with the process published before launch.</p></div>
+      <div><h3>Secure sign-in</h3><p>Sign in with email and password, with email verification and password recovery, or with Google.</p></div>
+      <div><h3>Customer data isolation</h3><p>Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.</p></div>
+      <div><h3>Access control</h3><p>Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.</p></div>
+      <div><h3>Payments</h3><p>Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.</p></div>
+      <div><h3>Export and deletion</h3><p>Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.</p></div>
     </div>
   </div>
 </section>
@@ -100,10 +99,10 @@
       <div class="foot-about">
         <a class="brand" href="/" aria-label="MiseView home"><img class="brand-logo" src="/logo-wordmark.png" width="1079" height="169" alt=""></a>
         <p>Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.</p>
-        <form class="updates" name="waitlist" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" data-ajax novalidate data-event="newsletter_signup" data-success="You’re on the list. We’ll email you product updates and launch news.">
+        <form class="updates" name="waitlist" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" data-ajax novalidate data-event="newsletter_signup" data-success="You’re on the list. We’ll email you product updates.">
           <input type="hidden" name="form-name" value="waitlist"><input type="hidden" name="subject" value="MiseView · New product updates signup (%{submissionId})"><p class="hp" aria-hidden="true"><label>Leave this empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="gclid"><input type="hidden" name="landing_page"><input type="hidden" name="page">
           <div class="f">
-            <label for="updates-email">Product updates and launch news</label>
+            <label for="updates-email">Product updates</label>
             <div class="updates-row"><input id="updates-email" name="email" type="email" required autocomplete="email" placeholder="you@restaurant.com" data-required="Enter your email address."><button class="btn btn-sm" type="submit">Subscribe</button></div>
             <span class="err-msg" aria-live="polite"></span>
           </div>
@@ -141,7 +140,7 @@
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 MiseView. All rights reserved.</span>
+      <span>© <span data-year>2026</span> MiseView. All rights reserved.</span>
       <nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a></nav>
     </div>
   </div>

@@ -262,7 +262,7 @@ function signatureMatches(mediaType, b64) {
 
 const LIMIT_MESSAGES = {
   client_hour: 'You have scanned a lot of invoices in a short time. Please wait a while and try again.',
-  client_day: 'You have reached today’s limit for the free scanner. Create a MiseView account to scan more.',
+  client_day: 'You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.',
   global_budget: 'The free scanner has reached its daily limit. Please try again tomorrow.',
   global_scans: 'The free scanner has reached its daily limit. Please try again tomorrow.',
   disabled: 'The free scanner is temporarily unavailable. Please try again later.',

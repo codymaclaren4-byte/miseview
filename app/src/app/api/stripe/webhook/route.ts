@@ -5,7 +5,8 @@ import { stripeClient, syncSubscription } from '@/lib/billing/stripe';
 import { reportError } from '@/lib/errors/report';
 
 // Stripe → MiseView: subscription and payment updates. Every request must carry Stripe's signature
-// (STRIPE_WEBHOOK_SECRET); each event is handled once.
+// (STRIPE_WEBHOOK_SECRET). Handling is idempotent: each event re-reads the subscription's current state from Stripe,
+// so a repeat (Stripe retries, or a run cut off part-way) is simply processed again. stripe_events keeps a record.
 export const dynamic = 'force-dynamic';
 
 const SUB_EVENTS = new Set(['customer.subscription.created', 'customer.subscription.updated', 'customer.subscription.deleted', 'customer.subscription.paused', 'customer.subscription.resumed', 'customer.subscription.trial_will_end']);
@@ -22,8 +23,8 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: 'bad signature' }, { status: 400 });
   }
   const db = adminClient();
-  const { error: dup } = await db.from('stripe_events').insert({ id: event.id, type: event.type });
-  if (dup?.code === '23505') return NextResponse.json({ received: true, duplicate: true });
+  const { error: logErr } = await db.from('stripe_events').upsert({ id: event.id, type: event.type }, { onConflict: 'id', ignoreDuplicates: true });
+  if (logErr) await reportError('stripe-webhook', 'event-log', logErr); // a log failure never blocks billing updates
 
   try {
     const obj = event.data.object as { id?: string; subscription?: string | { id: string } | null; parent?: { subscription_details?: { subscription?: string | { id: string } | null } | null } | null; last_finalization_error?: unknown };
@@ -44,8 +45,7 @@ export async function POST(request: NextRequest) {
     }
     return NextResponse.json({ received: true });
   } catch (e) {
-    // Let Stripe retry later: forget we saw it.
-    await db.from('stripe_events').delete().eq('id', event.id);
+    // Stripe retries later (500); the retry is processed again.
     console.error('stripe webhook failed', event.type, e instanceof Error ? e.message : '');
     await reportError('stripe-webhook', event.type, e);
     return NextResponse.json({ error: 'try again' }, { status: 500 });

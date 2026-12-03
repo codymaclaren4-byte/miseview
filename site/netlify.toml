@@ -1,6 +1,32 @@
 [build]
   publish = "public"
 
+[build.environment]
+  NODE_VERSION = "24" # package.json needs Node 24+ for the scanner function
+
+# Log in and sign up happen in the customer app. force = true because login.html/signup.html still exist.
+[[redirects]]
+  from = "/login"
+  to = "https://app.miseview.com/login"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/signup"
+  to = "https://app.miseview.com/signup"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/login.html"
+  to = "https://app.miseview.com/login"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/signup.html"
+  to = "https://app.miseview.com/signup"
+  status = 301
+  force = true
+
 # Retired URLs from the previous site structure.
 [[redirects]]
   from = "/features"
@@ -20,15 +46,15 @@
   status = 301
 [[redirects]]
   from = "/early-access"
-  to = "/signup"
+  to = "https://app.miseview.com/signup"
   status = 301
 [[redirects]]
   from = "/early-access.html"
-  to = "/signup"
+  to = "https://app.miseview.com/signup"
   status = 301
 [[redirects]]
   from = "/get-started"
-  to = "/signup"
+  to = "https://app.miseview.com/signup"
   status = 301
 
 [[headers]]

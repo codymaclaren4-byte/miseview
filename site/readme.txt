@@ -8,8 +8,8 @@ Required Netlify environment variables for the scanner: SUPABASE_URL, SUPABASE_S
 
 This folder is the marketing site inside the MiseView monorepo; set the Netlify base directory to "site". The customer application lives in ../app (app.miseview.com).
 
-Forms (Netlify Forms): waitlist (footer product updates), early-access (/signup), contact, enquiry. Each form carries hidden UTM/landing-page fields filled by site.js.
+Forms (Netlify Forms): waitlist (footer product updates), contact, enquiry. Each form carries hidden UTM/landing-page fields filled by site.js.
 
 Analytics: set GA_MEASUREMENT_ID at the top of public/site.js to enable GA4. Events are also pushed to window.dataLayer. No invoice, recipe, calculator or form values are ever sent.
 
-Not built yet: customer accounts, login, password recovery, payments, saved invoice history, recipe-book extraction, menu profitability on real data. Legal pages are drafts. MiseView has one plan at $179 per month and does not collect payment during early access. Production domain: miseview.com.
+The customer app is live at app.miseview.com: Log In and Get Started link there, and netlify.toml redirects /login and /signup to it (login.html and signup.html are only fallbacks). Pricing: 14-day free trial (card required), then $179 per location per month or $1,948 per location per year (saves $200); sales tax added at checkout. Not built (do not claim): POS integrations beyond Square and Toast (other POS by CSV upload), accounting integrations (QuickBooks/Xero), labor costing, a native mobile app, inventory depletion from POS, ordering from suppliers. Legal pages (terms.html, privacy.html) are drafts under legal review. Production domain: miseview.com.

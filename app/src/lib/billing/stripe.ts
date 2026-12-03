@@ -27,10 +27,14 @@ export const BETA_MAX_RESTAURANTS = 20;
  * Stripe client, or null when billing isn't set up. A LIVE key (real money) is refused unless going live was
  * explicitly approved with STRIPE_LIVE_APPROVED=yes.
  */
+let warnedLive = false;
 export function stripeClient(): Stripe | null {
   const key = process.env.STRIPE_SECRET_KEY ?? '';
   if (!/^(sk|rk)_(test|live)_/.test(key)) return null;
-  if (/_live_/.test(key) && process.env.STRIPE_LIVE_APPROVED !== 'yes') return null;
+  if (/_live_/.test(key) && process.env.STRIPE_LIVE_APPROVED !== 'yes') {
+    if (!warnedLive) { warnedLive = true; console.error('Stripe: a LIVE key is set but STRIPE_LIVE_APPROVED is not "yes", so billing is off. Set it to go live.'); }
+    return null;
+  }
   return new Stripe(key, { maxNetworkRetries: 2, timeout: 20_000, appInfo: { name: 'MiseView' } });
 }
 export const stripeIsTest = () => /_(test)_/.test(process.env.STRIPE_SECRET_KEY ?? '');
@@ -139,7 +143,11 @@ export async function syncSubscription(stripe: Stripe, subscriptionId: string): 
   if (sub.status === 'trialing') sub = await oneTrialPerCard(stripe, sub, orgId);
   const item = sub.items.data[0];
   const interval = item?.price?.recurring?.interval === 'year' ? 'year' : 'month';
+  // The 7-day grace after a failed payment counts from when it first failed (kept while it stays past due).
+  const { data: prev } = await db.from('subscriptions').select('status, past_due_since').eq('org_id', orgId).maybeSingle();
+  const pastDueSince = sub.status === 'past_due' ? (prev?.status === 'past_due' && prev.past_due_since ? prev.past_due_since : new Date().toISOString()) : null;
   const { error } = await db.from('subscriptions').update({
+    past_due_since: pastDueSince,
     status: sub.status, plan_code: PLAN[interval].code, stripe_customer_id: customerId, stripe_subscription_id: sub.id,
     quantity: item?.quantity ?? 1, current_period_end: ts(item?.current_period_end), trial_ends_at: ts(sub.trial_end),
     cancel_at: ts(sub.cancel_at), cancel_at_period_end: sub.cancel_at_period_end,
