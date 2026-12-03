@@ -488,3 +488,20 @@ signed out, icons 200, tags present, tip hidden on desktop. Not verified on a re
 A native App Store app needs the founder's Apple Developer account ($99/year) and a Mac (or a cloud build service), and
 Apple rejects apps that are only a website in a frame (guideline 4.2): it would need native features (e.g. camera
 scanning with on-device cropping, push notifications for the Monday recap) to be worth building.
+
+## 2026-12-03 — pressure test (app/test/pressure.int.test.ts) and immediate location charges
+- Pressure test on staging: PRESSURE_N restaurants across 10 business models (burger bar, fine dining with nested
+  preps, pizzeria with a prep inside a prep, coffee shop with non-food cups, bar-heavy gastropub, 3-location taqueria,
+  diner selling chicken to a food truck incl. an unpriced item, bakery with density/each-weight conversions, catering at
+  8x volume with supplier credits, vegan bowls with high trim loss), 6 weeks each: invoices with fees/credits and one left
+  in review, daily sales per location, stock out. An independent answer key (own decimal math, no app code) checks the
+  weekly P&L (sales, purchases, theoretical, %), per-location P&L, Spending month-to-date, stock-out values, recap rules,
+  tenant isolation, and (PRESSURE_PAGES=1) that 19 pages render per owner. PRESSURE_SELFTEST=1 plants a 1% error in the
+  key: verified the test then fails.
+- Results: N=5, N=10 and N=20 all passed. N=20: 480 P&L figures, 12 per-location, 20 month-to-date, 14 stock-out
+  values, 20 recaps (60 items), 200 isolation probes, 380 page loads, 0 mismatches; built and checked in 603 s.
+  Under 20 restaurants in parallel: weekly P&L 0.9 s average (max 2.3 s), recap 4.0 s, pages 0.38 s average (8.3 s
+  max = first compile in dev). All test data removed afterwards.
+- Founder decision: adding a location charges right away (prorated, `always_invoice`), closing one leaves a credit
+  (no refund), nothing during the trial; failed card → past due with the 7-day grace. Locations page says so. Stripe
+  sandbox test: invoice `subscription_update` paid at once, customer credit after closing, no refund (billing 12/12).

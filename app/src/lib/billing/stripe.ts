@@ -205,7 +205,12 @@ export async function finishCheckout(stripe: Stripe, sessionId: string, orgId: s
   return true;
 }
 
-/** Keep the billed number of locations equal to the active locations (prorated by Stripe). */
+/**
+ * Keep the billed number of locations equal to the active locations. Founder's decision (2026-12-03): the change is
+ * charged right away, prorated for the rest of the current month or billing year (an invoice paid now with the card on
+ * file); closing a location leaves a credit for the next invoice, never a refund. During the free trial nothing is
+ * charged. If the card fails, the subscription goes past due and the usual 7-day grace applies.
+ */
 export async function syncQuantity(stripe: Stripe, orgId: string): Promise<void> {
   const db = adminClient();
   const [{ data: sub }, { count }] = await Promise.all([
@@ -217,6 +222,6 @@ export async function syncQuantity(stripe: Stripe, orgId: string): Promise<void>
   const s = await stripe.subscriptions.retrieve(sub.stripe_subscription_id);
   const item = s.items.data[0];
   if (!item || item.quantity === want) return;
-  await stripe.subscriptions.update(s.id, { items: [{ id: item.id, quantity: want }], proration_behavior: 'create_prorations' });
+  await stripe.subscriptions.update(s.id, { items: [{ id: item.id, quantity: want }], proration_behavior: s.status === 'trialing' ? 'none' : 'always_invoice' });
   await syncSubscription(stripe, s.id);
 }

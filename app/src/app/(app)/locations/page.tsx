@@ -19,8 +19,8 @@ export default async function LocationsPage() {
   const isOwner = ws.org.role === 'owner';
   const open = (locs ?? []).filter((l) => l.active).length;
   const priceNote = sub?.status === 'beta' ? '' : sub?.plan_code === 'standard_annual'
-    ? 'Each open location adds $1,948 a year; Stripe charges the difference for the rest of your billing year.'
-    : 'Each open location adds $179 a month; Stripe charges the difference for the rest of this month.';
+    ? 'Each open location adds $1,948 a year. Adding one charges your card now for the rest of your billing year (prorated); closing one leaves a credit on your next invoice. Nothing is charged during the free trial.'
+    : 'Each open location adds $179 a month. Adding one charges your card now for the rest of this month (prorated); closing one leaves a credit on your next invoice. Nothing is charged during the free trial.';
   return (
     <div className="page">
       <header className="page-head row">

@@ -119,9 +119,21 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     const s1 = await stripe.subscriptions.retrieve((await sub()).stripe_subscription_id!);
     expect(s1.items.data[0].quantity).toBe(2);
     expect((await sub()).quantity).toBe(2);
+    // Charged right away: an invoice for the change, paid now with the test card, for at most one month of $179.
+    const added = (await stripe.invoices.list({ subscription: s1.id, limit: 1 })).data[0];
+    expect(added.billing_reason).toBe('subscription_update');
+    expect(added.status).toBe('paid');
+    expect(added.amount_paid).toBeGreaterThan(0);
+    expect(added.amount_paid).toBeLessThanOrEqual(17900 * 1.15); // prorated part of one location (sales tax, if any, on top)
+    const { data: row } = await db.from('subscriptions').select('stripe_customer_id').eq('org_id', org).single();
+    const balanceBefore = (await stripe.customers.retrieve(row!.stripe_customer_id!) as { balance: number }).balance;
     await db.from('locations').update({ active: false }).eq('id', loc2!.id);
     await syncQuantity(stripe, org);
     expect((await stripe.subscriptions.retrieve(s1.id)).items.data[0].quantity).toBe(1);
+    // Closing leaves a credit for the next invoice (a more negative customer balance), not a refund.
+    const balanceAfter = (await stripe.customers.retrieve(row!.stripe_customer_id!) as { balance: number }).balance;
+    expect(balanceAfter).toBeLessThan(balanceBefore);
+    expect((await stripe.refunds.list({ limit: 5, created: { gte: Math.floor(Date.now() / 1000) - 600 } })).data).toHaveLength(0); // nothing refunded in the sandbox during this test
   });
 
   it('the daily safety net corrects a billed location count that got out of step', async () => {
