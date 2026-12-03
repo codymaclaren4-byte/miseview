@@ -396,6 +396,21 @@ Founder: "a way to take away product from invoices... we sell 2 cases of chicken
   recap reconcile to the cent; invoice impact card; no horizontal scroll at 952 px or phone width (a wide-table fix).
 - Sample restaurant got 5 weeks of food-truck chicken (extra cases on the invoices + matching stock out) and a cheaper
   second supplier (Restaurant Depot, sample) for butter and cheddar.
+- Later (founder): all 208 sample invoices deleted, with the sample's saved P&L weeks and recap. Skips untouched.
+
+## 2026-12-02 — Spending to date, iPhone HEIC (branch feature/spending-to-date)
+- Spending: "So far" cards for week, month and year to date (restaurant's week start and time zone): food sales, food
+  cost, left after food cost, food cost % (`core/periods.ts`). Same rules as the monthly table.
+- Fixed (older): Spending showed $0 food cost and 0% for months with sales but no approved invoices. No invoices now
+  means unknown ("—"); year % and "left" use months with both sales and invoices.
+- iPhone HEIC (`lib/uploads/photo.ts`, invoices and recipe import): pickers ask for `image/*`, so iPhones convert HEIC
+  to JPEG when uploading; HEIC that still arrives is opened by the browser where possible (Safari) and saved as JPEG,
+  recognised by type, name or file bytes; other browsers get clear steps. Any other image the browser can open (GIF,
+  AVIF) and photos over 10 MB become JPEG. No HEIC decoder is bundled: the available ones are LGPL and HEVC decoding has
+  patent licensing, so not worth the legal risk. The server still accepts only JPEG/PNG/WebP/PDF.
+- Not verified on a real iPhone (no device here): the automatic HEIC→JPEG conversion is iOS behaviour for
+  `accept="image/*"`; tested in Chromium with a HEIC header (steps shown), GIF (→ JPEG) and JPEG (unchanged).
+- Tests: unit 226, staging 55 + 5 skipped, lint/tsc clean, build OK.
 
 ## Not yet verified
 - Anything on Netlify (nothing deployed). Background processing after the response (`after()`) on serverless.

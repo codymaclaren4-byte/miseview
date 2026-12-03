@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { browserClient } from '@/lib/supabase/client';
 import { EXT_BY_TYPE, MAX_FILE_BYTES, isAllowedType, signatureMatches } from '@/lib/invoices/files';
+import { PHOTO_ACCEPT, preparePhoto } from '@/lib/uploads/photo';
 import { kickRecipeImports, startImport, submitImport } from './actions';
 
 type Item = { file: File; state: 'ready' | 'uploading' | 'done' | 'error'; message?: string };
@@ -19,7 +20,11 @@ export function RecipeUploader() {
     setError(null);
     if (!list) return;
     const next = [...items];
-    for (const f of Array.from(list)) {
+    for (const original of Array.from(list)) {
+      // iPhone HEIC, other image types and big phone photos become a JPEG here instead of being refused.
+      const ready = await preparePhoto(original);
+      if ('error' in ready) { setError(ready.error); continue; }
+      const f = ready.file;
       if (!isAllowedType(f.type)) { setError(`“${f.name}” isn’t a photo or PDF.`); continue; }
       if (f.size > MAX_FILE_BYTES) { setError(`“${f.name}” is larger than 10 MB.`); continue; }
       if (!signatureMatches(f.type, new Uint8Array(await f.slice(0, 12).arrayBuffer()))) { setError(`“${f.name}” doesn’t look like a valid file.`); continue; }
@@ -59,7 +64,7 @@ export function RecipeUploader() {
   return (
     <div className="uploader">
       <label className={`dropzone${busy ? ' disabled' : ''}`} onDragOver={(e) => e.preventDefault()} onDrop={(e) => { e.preventDefault(); if (!busy) void add(e.dataTransfer.files); }}>
-        <input ref={inputRef} type="file" multiple accept="image/jpeg,image/png,image/webp,application/pdf" className="sr-only" onChange={(e) => void add(e.target.files)} disabled={busy} />
+        <input ref={inputRef} type="file" multiple accept={PHOTO_ACCEPT} className="sr-only" onChange={(e) => void add(e.target.files)} disabled={busy} />
         <strong>Choose recipe photos or PDFs</strong>
         <span className="muted">One file can hold many recipes (e.g. a binder PDF). Up to 50 files, 10 MB each.</span>
       </label>
