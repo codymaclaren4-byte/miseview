@@ -11,6 +11,7 @@
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -30,12 +31,12 @@
 <meta name="twitter:image" content="https://miseview.com/og-image.png">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","name":"MiseView","url":"https://miseview.com/","logo":"https://miseview.com/apple-touch-icon.png","description":"Restaurant financial intelligence software for invoice processing, recipe costing, ingredient price tracking and menu profitability."},{"@context":"https://schema.org","@type":"WebSite","name":"MiseView","url":"https://miseview.com/"},{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MiseView","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://miseview.com/","description":"Restaurant financial intelligence: invoice scanning, automated recipe costing, ingredient price tracking and menu profitability analysis."}]</script>
 </head>
-<body>
+<body class="home">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" data-theme="dark">
   <div class="container nav">
     <a class="brand" href="/" aria-label="MiseView home"><img class="brand-logo" src="/logo-wordmark.png" width="1079" height="169" alt=""></a>
-    <nav class="nav-links" aria-label="Primary"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#savings">Savings</a><a href="/pricing">Pricing</a><a href="/about">About</a></nav>
+    <nav class="nav-links" aria-label="Primary"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#try">Try It</a><a href="/pricing">Pricing</a><a href="/demo">Scanner</a><a href="/about">About</a></nav>
     <div class="nav-actions">
       <a class="nav-login" href="https://app.miseview.com/login">Log In</a>
       <a class="btn btn-sm" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="header">Get Started</a>
@@ -44,304 +45,243 @@
   </div>
 </header>
 <div class="mobile-nav" id="mobile-nav">
-  <nav aria-label="Mobile"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#savings">Savings</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/demo">Live invoice scanner</a><a href="https://app.miseview.com/login">Log In</a></nav>
+  <nav aria-label="Mobile"><a href="/product">Product</a><a href="/#how-it-works">How It Works</a><a href="/#try">Try It</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/demo">Live invoice scanner</a><a href="https://app.miseview.com/login">Log In</a></nav>
   <div class="mobile-actions">
     <a class="btn" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="mobile-nav">Get Started</a>
     <a class="btn btn-ghost" href="/#calculator">Calculate Your Savings</a>
   </div>
 </div>
 <main id="main">
-<section class="hero-home on-dark" aria-labelledby="hero-h">
-  <div class="container">
-    <div class="hero-grid">
-      <div class="reveal">
-        <p class="eyebrow">Restaurant financial intelligence</p>
-        <h1 id="hero-h">Know your costs.<span class="line2">Keep your profits.</span></h1>
+<div class="read-progress" aria-hidden="true"></div>
+<section class="cine h-hero" aria-labelledby="hero-h">
+  <div class="container h-hero-grid">
+    <div>
+      <p class="kicker fade-in">Restaurant financial intelligence</p>
+      <h1 id="hero-h" class="mega"><span class="line"><span>Know your costs.</span></span><span class="line"><span class="grad">Keep your profits.</span></span></h1>
+      <p class="lede-xl fade-in">Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.</p>
+      <div class="ctas fade-in d2">
+        <a class="pill-cta blue" data-magnetic href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="hero">Start free for 14 days <span class="arr" aria-hidden="true">→</span></a>
+        <a class="pill-cta ghost" data-magnetic href="/demo#scan" data-track="cta_click" data-track-location="hero-scanner">Scan a real invoice, free</a>
       </div>
-      <div class="hero-side reveal" style="--rd:.12s">
-        <p class="lede">Turn invoices, recipes, and ingredient prices into actionable restaurant intelligence. Reduce administrative labor, protect your margins, and spend more time running your restaurant.</p>
-        <div class="actions">
-          <a class="btn" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="hero">Get Started</a>
-          <a class="btn btn-ghost" href="#how-it-works">See How It Works</a>
-        </div>
-        <a class="link" href="#calculator">Or calculate your savings <span class="arr">→</span></a>
-      </div>
+      <p class="micro fade-in d2"><span>No typing</span><span>Every line checked against the total</span><span>Cancel any time</span></p>
     </div>
-    <figure class="hero-product reveal" style="--rd:.25s;margin-inline:0;margin-bottom:0">
-      <div class="dash" data-inview role="img" aria-label="MiseView dashboard preview with illustrative data. Food cost 28.4 percent, ingredient margin 71.6 percent, potential monthly savings $1,860, administrative time recovered 9.3 hours a week. Chicken breast price up 10.8 percent over 12 weeks. Menu item margins, recent invoices and supplier price changes.">
-  <div class="dash-side">
-    <span class="brand"><img class="brand-logo" src="/logo-wordmark.png" width="1079" height="169" alt="MiseView"></span>
-    <div class="loc"><span>Harbor Street Kitchen<small>Sample restaurant</small></span><span aria-hidden="true">⌄</span></div>
-    <span class="nav-item active">Overview</span>
-    <span class="nav-item">Invoices <em>12</em></span>
-    <span class="nav-item">Recipes <em>48</em></span>
-    <span class="nav-item">Ingredients</span>
-    <span class="nav-item">Suppliers <em>4</em></span>
-    <span class="nav-item">Menu</span>
-    <span class="group">Reports</span>
-    <span class="nav-item">Spending</span>
-    <span class="nav-item">Food cost</span>
-  </div>
-  <div class="dash-main">
-    <div class="dash-top"><h3>Kitchen overview</h3><div class="meta"><span class="pill">Nov 1 – Nov 28</span><span class="pill">All categories</span><span class="status status-sample">Illustrative data</span></div></div>
-    <div class="dash-kpis">
-      <div class="dash-kpi"><span class="k-label">Food cost</span><span class="k-val">28.4<small>%</small></span><span class="k-note"><b class="pos">▼ 1.6 pts</b> vs. October</span></div>
-      <div class="dash-kpi"><span class="k-label">Ingredient margin</span><span class="k-val">71.6<small>%</small></span><span class="k-note"><b class="pos">▲ 1.6 pts</b> gross, before other costs</span></div>
-      <div class="dash-kpi"><span class="k-label">Potential monthly savings</span><span class="k-val pos">$1,860</span><span class="k-note">4 opportunities found</span></div>
-      <div class="dash-kpi"><span class="k-label">Admin hours recovered</span><span class="k-val">9.3<small>h/wk</small></span><span class="k-note">vs. manual invoice entry</span></div>
-    </div>
-    <div class="dash-row">
-      <div class="panel">
-        <div class="panel-head"><b>Ingredient price index</b><span>12 weeks · week 1 = 100</span></div>
-        <div class="legend"><span><i class="l-blue"></i>Chicken breast <b class="neg">+10.8%</b></span><span><i class="l-ink"></i>Canola oil +2.6%</span><span><i></i>Romaine <b class="pos">−4.2%</b></span></div>
-        <svg class="chart-svg" viewBox="0 0 500 172" aria-hidden="true">
-          <defs><linearGradient id="dashArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5bff" stop-opacity=".16"/><stop offset="1" stop-color="#1f5bff" stop-opacity="0"/></linearGradient></defs>
-          <g class="grid"><line x1="34" x2="470" y1="130.3" y2="130.3"/><text x="0" y="133.8" class="axis-label">90</text><line x1="34" x2="470" y1="81.0" y2="81.0"/><text x="0" y="84.5" class="axis-label">100</text><line x1="34" x2="470" y1="31.7" y2="31.7"/><text x="0" y="35.2" class="axis-label">110</text></g>
-          <text x="34.0" y="168" text-anchor="middle" class="axis-label">W1</text><text x="152.9" y="168" text-anchor="middle" class="axis-label">W4</text><text x="311.5" y="168" text-anchor="middle" class="axis-label">W8</text><text x="470.0" y="168" text-anchor="middle" class="axis-label">W12</text>
-          <path class="fade-area" d="M34.0 81.0 L73.6 85.4 L113.3 76.6 L152.9 78.5 L192.5 67.2 L232.2 71.6 L271.8 57.8 L311.5 50.9 L351.1 52.9 L390.7 41.6 L430.4 36.6 L470.0 27.8 L470 150 L34 150 Z" fill="url(#dashArea)" style="--delay:1.2s"/>
-          <path class="draw" d="M34.0 81.0 L73.6 63.3 L113.3 93.8 L152.9 111.6 L192.5 104.7 L232.2 87.4 L271.8 100.2 L311.5 117.5 L351.1 109.1 L390.7 126.3 L430.4 122.4 L470.0 101.7" fill="none" stroke="#b6bec9" stroke-width="1.5" stroke-linejoin="round" style="--delay:.5s"/>
-          <path class="draw" d="M34.0 81.0 L73.6 79.0 L113.3 83.0 L152.9 76.6 L192.5 72.6 L232.2 75.1 L271.8 77.1 L311.5 73.6 L351.1 69.7 L390.7 71.6 L430.4 68.2 L470.0 68.2" fill="none" stroke="#262d38" stroke-width="1.5" stroke-linejoin="round" style="--delay:.65s"/>
-          <path class="draw" d="M34.0 81.0 L73.6 85.4 L113.3 76.6 L152.9 78.5 L192.5 67.2 L232.2 71.6 L271.8 57.8 L311.5 50.9 L351.1 52.9 L390.7 41.6 L430.4 36.6 L470.0 27.8" fill="none" stroke="#1f5bff" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" style="--delay:.8s"/>
-          <circle cx="470.0" cy="27.8" r="4" fill="#fff" stroke="#1f5bff" stroke-width="2"/>
-          <text x="478.0" y="31.8" style="fill:#1f5bff;font-weight:600">$2.35/lb</text>
-        </svg>
-      </div>
-      <div class="panel">
-        <div class="panel-head"><b>Menu item margin</b><span>Ingredient-level</span></div>
-        <div class="menu-bars">
-          <div class="menu-bar"><span>Grilled chicken salad</span><b>79.4%</b><div class="mb-track"><div class="mb-fill hi" style="--v:0.794;--d:0.60s"></div></div></div><div class="menu-bar"><span>Chicken tenders</span><b>78.3%</b><div class="mb-track"><div class="mb-fill hi" style="--v:0.783;--d:0.68s"></div></div></div><div class="menu-bar"><span>Chicken sandwich</span><b>75.8%</b><div class="mb-track"><div class="mb-fill hi" style="--v:0.758;--d:0.76s"></div></div></div><div class="menu-bar"><span>Smash burger</span><b>71.8%</b><div class="mb-track"><div class="mb-fill " style="--v:0.718;--d:0.84s"></div></div></div><div class="menu-bar"><span>Loaded fries</span><b>68.0%</b><div class="mb-track"><div class="mb-fill lo" style="--v:0.680;--d:0.92s"></div></div></div><div class="menu-bar"><span>Fish tacos</span><b>66.2%</b><div class="mb-track"><div class="mb-fill lo" style="--v:0.662;--d:1.00s"></div></div></div>
-        </div>
-      </div>
-    </div>
-    <div class="dash-row">
-      <div class="panel">
-        <div class="panel-head"><b>Recent invoices</b><span>Processed automatically</span></div>
-        <table class="mini-table"><thead><tr><th>Supplier</th><th class="dash-hide-sm">Received</th><th class="r">Total</th><th class="r">Status</th></tr></thead><tbody>
-          <tr><td class="name">Harbor Foodservice</td><td class="dash-hide-sm">Today</td><td class="r">$236.60</td><td class="r"><span class="dot-ok"></span>6 lines</td></tr>
-          <tr><td class="name">Green Valley Produce</td><td class="dash-hide-sm">Yesterday</td><td class="r">$184.12</td><td class="r"><span class="dot-ok"></span>11 lines</td></tr>
-          <tr><td class="name">Northside Dairy</td><td class="dash-hide-sm">Thu</td><td class="r">$96.40</td><td class="r"><span class="dot-ok dot-review"></span>1 to review</td></tr>
-          <tr class="dash-hide-sm"><td class="name">Coastal Bakery</td><td>Wed</td><td class="r">$72.00</td><td class="r"><span class="dot-ok"></span>3 lines</td></tr>
+    <div class="h-object" aria-hidden="true">
+      <div class="h-receipt">
+        <b>Harbor Foodservice</b><span class="muted">INVOICE #10482 · NOV 24</span>
+        <table><tbody>
+          <tr><td>CHKN BRST BNLS</td><td>94.00</td></tr>
+          <tr><td>BUN BRIOCHE 4IN</td><td>28.80</td></tr>
+          <tr><td>MAYO HVY DTY</td><td>49.20</td></tr>
+          <tr><td>FLOUR AP 50LB</td><td>21.50</td></tr>
+          <tr><td>OIL CANOLA FRY</td><td>38.15</td></tr>
+          <tr><td>FUEL SURCHARGE</td><td>4.95</td></tr>
         </tbody></table>
+        <div class="tot"><span>TOTAL</span><span>$236.60</span></div>
+        <i class="scanline"></i>
       </div>
-      <div class="panel">
-        <div class="panel-head"><b>Supplier price changes</b><span>Since last invoice</span></div>
-        <table class="mini-table"><tbody>
-          <tr><td class="name">Chicken breast</td><td class="r">$2.12 → $2.35/lb</td><td class="r"><span class="tag up">+10.8%</span></td></tr>
-          <tr><td class="name">Mayonnaise</td><td class="r">$11.40 → $12.30/gal</td><td class="r"><span class="tag up">+7.9%</span></td></tr>
-          <tr><td class="name">Brioche buns</td><td class="r">$0.56 → $0.60/ea</td><td class="r"><span class="tag up">+7.1%</span></td></tr>
-          <tr><td class="name">Romaine hearts</td><td class="r">$2.38 → $2.28/ea</td><td class="r"><span class="tag down">−4.2%</span></td></tr>
-        </tbody></table>
+      <div class="h-phone">
+        <div class="notch"></div>
+        <div class="cap">Chicken sandwich · margin</div>
+        <div class="big tnum">75.8%</div>
+        <div class="cap" style="margin-bottom:8px">plate cost $3.21</div>
+        <div class="row"><span>Chicken breast</span><em class="tnum">$2.35/lb <span class="up">+10.8%</span></em></div>
+        <div class="row"><span>Brioche buns</span><em class="tnum">$0.60/ea <span class="up">+7.1%</span></em></div>
+        <div class="row"><span>Mayonnaise</span><em class="tnum">$12.30/gal <span class="up">+7.9%</span></em></div>
+        <div class="row"><span>Canola fry oil</span><em class="tnum">$1.09/lb</em></div>
+        <div class="row"><span>Romaine hearts</span><em class="tnum">$2.28/ea <span class="down">−4.2%</span></em></div>
       </div>
+      <span class="tag-illustrative">Illustrative · fictional restaurant</span>
     </div>
   </div>
-</div>
-      <figcaption class="hero-caption">Product preview. All figures are illustrative data for a fictional restaurant, not customer results.</figcaption>
-    </figure>
-  </div>
+  <div class="scroll-cue" aria-hidden="true">Scroll<i></i></div>
 </section>
-<section class="story" id="how-it-works" aria-labelledby="story-h">
+
+<nav class="chapter-bar" aria-label="On this page">
   <div class="container">
-    <div class="section-head split-head">
-      <p class="eyebrow">How it works</p>
-      <h2 class="h2" id="story-h">From invoice<br>to intelligence.</h2>
-      <p class="lede">Follow one delivery from the back door to a decision about your menu.</p>
-    </div>
-    <div class="story-wrap" data-story>
-      <div class="story-steps">
-        <article class="story-step is-active" data-step="1">
-          <p class="step-k">01 <span>Capture</span></p>
-          <h3>One photograph.</h3>
-          <p>Upload a supplier invoice directly from your phone or computer.</p>
-          <p class="step-value">No typing. <b>Seconds of your time</b> instead of minutes of data entry.</p>
-        </article><article class="story-step" data-step="2">
-          <p class="step-k">02 <span>Extract</span></p>
-          <h3>Every line, understood.</h3>
-          <p>MiseView identifies the supplier, invoice number, date, ingredients, pack sizes, quantities and prices, then works out what you actually pay per pound, gallon or each.</p>
-          <p class="step-value">Line totals are checked against the invoice, so errors surface before they spread.</p>
-        </article><article class="story-step" data-step="3">
-          <p class="step-k">03 <span>Connect</span></p>
-          <h3>Prices flow into recipes.</h3>
-          <p>New prices connect to the recipes that use them. When chicken goes up on Tuesday’s invoice, your chicken sandwich is re-costed on Tuesday.</p>
-          <p class="step-value">Recipe cost <b>$3.04 → $3.21</b>, updated from one invoice.</p>
-        </article><article class="story-step" data-step="4">
-          <p class="step-k">04 <span>Understand</span></p>
-          <h3>Know what every plate earns.</h3>
-          <p>Each recipe becomes a financial picture: menu price, ingredient cost, gross profit and margin for every item you sell.</p>
-          <p class="step-value">Ingredient-level gross margin: <b>75.8%</b>.</p>
-        </article><article class="story-step" data-step="5">
-          <p class="step-k">05 <span>Act</span></p>
-          <h3>Decide, don’t just discover.</h3>
-          <p>When a price rises, MiseView shows what it costs you and which options are worth weighing: a better-priced supplier, or a menu price review.</p>
-          <p class="step-value"><b>$187 a month</b> of margin at stake on a single menu item.</p>
-        </article>
+    <strong>MiseView</strong>
+    <a href="#how-it-works">How it works</a>
+    <a href="#ripple">Price changes</a>
+    <a href="#try">Try it</a>
+    <a href="#product">What’s included</a>
+    <a href="#calculator">Savings</a>
+    <a href="#pricing">Pricing</a>
+    <a class="cta" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="chapter-bar">Get Started</a>
+  </div>
+</nav>
+
+<section class="cine scene statement" data-scene="statement" style="--len:220vh" aria-label="The problem">
+  <div class="scene-stage"><div class="container">
+    <p><span class="w">A</span> <span class="w">few</span> <span class="w">cents</span> <span class="w">a</span> <span class="w">pound.</span> <span class="w">Invoice</span> <span class="w">after</span> <span class="w">invoice.</span> <span class="w">The</span> <span class="w">menu</span> <span class="w">price</span> <span class="w">stays</span> <span class="w">the</span> <span class="w">same,</span> <span class="w">and</span> <span class="w">your</span> <span class="w">margin</span> <span class="w hot">quietly</span> <span class="w hot">walks</span> <span class="w hot">out</span> <span class="w hot">the</span> <span class="w hot">back</span> <span class="w hot">door.</span></p>
+  </div></div>
+</section>
+
+<section class="cine scene s-scan" id="how-it-works" data-scene="scan" style="--len:320vh" aria-labelledby="scan-h">
+  <div class="scene-stage"><div class="container">
+    <div class="s-copy">
+      <p class="kicker">01 · Capture &amp; extract</p>
+      <h2 id="scan-h" class="huge">One photo.<br>Every line, understood.</h2>
+      <p class="lede-xl">MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.</p>
+      <div class="s-meter">
+        <div><strong class="tnum"><span data-lines>0</span>/6</strong><span>lines read</span></div>
+        <div><strong data-secs>Ready</strong><span>no typing</span></div>
       </div>
-      <div class="story-sticky">
-        <div class="stage" data-stage="1" aria-hidden="true">
-          <div class="story-progress"><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="story-labels"><span class="on">Capture</span><span>Extract</span><span>Connect</span><span>Understand</span><span>Act</span></div>
-          <div class="flash"></div>
-          <div class="layer l-invoice">
-            <div class="viewfinder"><i></i><i></i><i></i><i></i></div>
-            <div class="upload-toast"><span class="dot-ok"></span>Invoice uploaded · 1 photo</div>
-            <div class="paper" role="img" aria-label="Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60">
-  <span class="scanline" aria-hidden="true"></span>
-  <div class="p-top"><div class="p-sup "><span class="hl" style="--hd:.3s">Harbor Foodservice</span><small>Broadline distribution · Route 14</small></div><div class="p-meta"><b>INVOICE</b><span class="hl" style="--hd:.45s">#10482</span><br><span class="hl" style="--hd:.6s">Nov 24, 2026</span></div></div>
-  <table aria-hidden="true">
-    <thead><tr><th>Item</th><th>Pack</th><th class="r">Qty</th><th class="r">Ext.</th></tr></thead>
-    <tbody><tr class="line-hl" data-line="0"><td><span class="hl" style="--hd:0.80s">CHKN BRST BNLS SKLS</span></td><td>4/10 LB</td><td class="r">1</td><td class="r">94.00</td></tr><tr class="line-hl" data-line="1"><td><span class="hl" style="--hd:0.95s">BUN BRIOCHE 4IN</span></td><td>4/12 CT</td><td class="r">1</td><td class="r">28.80</td></tr><tr class="line-hl" data-line="2"><td><span class="hl" style="--hd:1.10s">MAYO HVY DTY</span></td><td>4/1 GAL</td><td class="r">1</td><td class="r">49.20</td></tr><tr class="line-hl" data-line="3"><td><span class="hl" style="--hd:1.25s">FLOUR AP BLEACHED</span></td><td>50 LB</td><td class="r">1</td><td class="r">21.50</td></tr><tr class="line-hl" data-line="4"><td><span class="hl" style="--hd:1.40s">OIL CANOLA FRY</span></td><td>35 LB</td><td class="r">1</td><td class="r">38.15</td></tr>
-    <tr><td>FUEL SURCHARGE</td><td></td><td></td><td class="r">4.95</td></tr></tbody>
-  </table>
-  <div class="p-tot"><span>Subtotal 231.65</span><b><span class="hl" style="--hd:1.6s">Total $236.60</span></b></div>
-</div>
-            <div class="shutter"></div>
-          </div>
-          <div class="layer l-extract">
-            <div class="card-ui extract">
-              <div class="cu-head"><b>Extracted data</b><span class="tag blue">Structured</span></div>
-              <div class="fields">
-                <div><small>Supplier</small>Harbor Foodservice</div>
-                <div><small>Invoice</small>#10482</div>
-                <div><small>Date</small>Nov 24, 2026</div>
-                <div><small>Total</small>$236.60</div>
-              </div>
-              <div class="x-rows">
-                <div class="x-row" style="--i:0"><b>Chicken breast<span class="link-dot"></span></b><span class="q">40 lb</span><span class="amt">$94.00<span class="unit">$2.35/lb</span></span></div>
-                <div class="x-row" style="--i:1"><b>Brioche buns<span class="link-dot"></span></b><span class="q">48 count</span><span class="amt">$28.80<span class="unit">$0.60/ea</span></span></div>
-                <div class="x-row" style="--i:2"><b>Mayonnaise<span class="link-dot"></span></b><span class="q">4 gallons</span><span class="amt">$49.20<span class="unit">$12.30/gal</span></span></div>
-              </div>
-            </div>
-          </div>
-          <div class="layer l-recipe">
-            <div class="card-ui recipe">
-              <div class="cu-head"><b>Chicken sandwich</b><span class="tag">Recipe · 1 portion</span></div>
-              <div class="r-rows">
-                <div class="r-row upd" style="--rd:0.3s"><span>Brioche bun</span><span class="rq">1 ea</span><span class="rc"><span class="old">$0.56</span><span class="new">$0.60</span></span></div><div class="r-row upd" style="--rd:0.5s"><span>Chicken breast</span><span class="rq">8 oz</span><span class="rc"><span class="old">$1.06</span><span class="new">$1.18</span></span></div><div class="r-row upd" style="--rd:0.7s"><span>Mayonnaise</span><span class="rq">1.5 fl oz</span><span class="rc"><span class="old">$0.13</span><span class="new">$0.14</span></span></div><div class="r-row" style="--rd:0s"><span>Pickles</span><span class="rq">2 oz</span><span class="rc"><span>$0.36</span></span></div><div class="r-row" style="--rd:0s"><span>Seasoning</span><span class="rq">0.4 oz</span><span class="rc"><span>$0.21</span></span></div><div class="r-row" style="--rd:0s"><span>Breading</span><span class="rq">flour, buttermilk, oil</span><span class="rc"><span>$0.72</span></span></div>
-              </div>
-              <p class="r-src">3 costs updated from invoice #10482</p>
-              <div class="r-total"><span>Recipe cost</span><span class="swap"><span class="old">$3.04</span><span class="new">$3.21</span></span></div>
-            </div>
-          </div>
-          <div class="layer l-breakdown">
-            <div class="card-ui breakdown">
-              <div class="cu-head"><b>Chicken sandwich · financials</b><span class="tag">Per plate</span></div>
-              <div class="bd-price"><small>Menu price</small><strong>$13.25</strong></div>
-              <div class="bd-bar"><i class="c"></i><i class="p"></i></div>
-              <div class="bd-legend"><span>Ingredient cost 24.2%</span><span class="pos">Gross profit 75.8%</span></div>
-              <div class="bd-lines">
-                <div><span>Ingredient cost</span><b>$3.21</b></div>
-                <div><span>Gross profit before other expenses</span><b class="pos">$10.04</b></div>
-                <div class="big"><span>Ingredient-level gross margin</span><b>75.8%</b></div>
-              </div>
-            </div>
-          </div>
-          <div class="layer l-alert">
-            <div class="card-ui alert-card">
-              <div class="cu-head"><div class="al-title"><span class="bar"></span><div><b>Chicken sandwich margin down 1.3 pts</b><small>Driven by chicken breast, up 10.8% at Harbor Foodservice</small></div></div></div>
-              <div class="al-spark"><svg class="chart-svg" viewBox="0 0 312 50"><path d="M2.0 36.4 L30.0 38.6 L58.0 34.2 L86.0 35.3 L114.0 29.9 L142.0 32.1 L170.0 25.5 L198.0 22.3 L226.0 23.4 L254.0 17.9 L282.0 15.8 L310.0 11.4" fill="none" stroke="#d7a24a" stroke-width="2" stroke-linejoin="round"/></svg></div>
-              <div class="al-impact"><div><small>Per sandwich</small><b class="neg">+$0.17</b></div><div><small>Per month</small><b class="neg">−$187</b></div></div>
-              <div class="al-actions">
-                <span class="al-k">Options to consider</span>
-                <div class="al-action primary" style="--i:0"><b>Compare suppliers</b><small>Valley Provisions: $2.18/lb, same spec</small><span class="gain">76.5%</span></div>
-                <div class="al-action" style="--i:1"><b>Review menu price</b><small>At $13.75, margin would be</small><span class="gain">76.7%</span></div>
-              </div>
-            </div>
-          </div>
-          <p class="stage-note">Illustrative product demonstration · sample data</p>
+    </div>
+    <div>
+      <div class="scan-board">
+        <div class="paper" aria-label="Sample invoice from Harbor Foodservice, total $236.60">
+          <b>Harbor Foodservice</b><span>#10482 · Nov 24</span>
+          <div class="ln"><span>CHKN BRST BNLS 4/10LB</span><span>94.00</span></div>
+          <div class="ln"><span>BUN BRIOCHE 4/12CT</span><span>28.80</span></div>
+          <div class="ln"><span>MAYO HVY DTY 4/1GAL</span><span>49.20</span></div>
+          <div class="ln"><span>FLOUR AP 50LB</span><span>21.50</span></div>
+          <div class="ln"><span>OIL CANOLA FRY 35LB</span><span>38.15</span></div>
+          <div class="ln"><span>FUEL SURCHARGE</span><span>4.95</span></div>
+          <i class="beam" aria-hidden="true"></i>
+        </div>
+        <div class="data-col">
+          <div class="xchip"><strong>Chicken breast</strong><em class="tnum">$2.35/lb</em><span>40 lb</span><span class="delta">+10.8%</span></div>
+          <div class="xchip"><strong>Brioche buns</strong><em class="tnum">$0.60/ea</em><span>48 ct</span><span class="delta">+7.1%</span></div>
+          <div class="xchip"><strong>Mayonnaise</strong><em class="tnum">$12.30/gal</em><span>4 gal</span><span class="delta">+7.9%</span></div>
+          <div class="xchip"><strong>All-purpose flour</strong><em class="tnum">$0.43/lb</em><span>50 lb</span><span></span></div>
+          <div class="xchip"><strong>Canola fry oil</strong><em class="tnum">$1.09/lb</em><span>35 lb</span><span></span></div>
+          <div class="xchip"><strong>Fuel surcharge</strong><em class="tnum">$4.95</em><span>fee</span><span></span></div>
+          <div class="xchip check"><strong>✓ Totals match</strong><em class="tnum">$236.60</em><span>lines + fees = invoice total</span><span></span></div>
         </div>
       </div>
+      <p class="tag-illustrative" style="margin-top:12px">Illustrative · sample invoice, fictional supplier</p>
     </div>
-  </div>
+  </div></div>
 </section>
-<section class="section pain" aria-labelledby="pain-h">
-  <div class="container">
-    <p class="eyebrow">The problem</p>
-    <h2 class="h2" id="pain-h">Profit shouldn’t disappear between the invoice and the plate.</h2>
-    <div class="pain-grid">
-      <ol class="pain-list"><li><span><b>Ingredient prices rise without anyone noticing.</b> A few cents a pound, invoice after invoice.</span></li><li><span><b>Menu prices stay the same while margins shrink.</b> The menu was priced against last year’s costs.</span></li><li><span><b>Managers enter invoices instead of managing people.</b> Hours at a desk that belong on the floor.</span></li><li><span><b>Recipe spreadsheets fall out of date.</b> Costed once, then rarely touched again.</span></li><li><span><b>Owners don’t know the true cost of their dishes.</b> Margins are estimated, not measured.</span></li><li><span><b>Purchasing happens without price history.</b> Orders go out without knowing what you paid last month.</span></li><li><span><b>Administrative work creates overtime.</b> Paperwork gets finished after the shift, often at overtime rates.</span></li><li><span><b>Small inefficiencies add up.</b> Pennies per plate become thousands of dollars a year.</span></li></ol>
-      <div class="pain-chart">
-        <div class="chart-frame" data-inview>
-          <h3>One menu item, twelve months, no price review</h3>
-          <p class="fine">Chicken sandwich plate cost against the cost when the menu was last priced. Illustrative.</p>
-          <svg class="chart-svg" viewBox="0 0 520 228" role="img" aria-label="Illustrative chart: plate cost rises from $3.04 in January to $3.61 in December while the menu price stays at $13.25">
-            <g class="grid"><line x1="44" x2="500" y1="176.8" y2="176.8"/><text x="0" y="180.3" class="axis-label">$3.00</text><line x1="44" x2="500" y1="130.2" y2="130.2"/><text x="0" y="133.7" class="axis-label">$3.20</text><line x1="44" x2="500" y1="83.8" y2="83.8"/><text x="0" y="87.3" class="axis-label">$3.40</text><line x1="44" x2="500" y1="37.3" y2="37.3"/><text x="0" y="40.8" class="axis-label">$3.60</text></g>
-            <text x="44.0" y="222" text-anchor="middle" class="axis-label">J</text><text x="85.5" y="222" text-anchor="middle" class="axis-label">F</text><text x="126.9" y="222" text-anchor="middle" class="axis-label">M</text><text x="168.4" y="222" text-anchor="middle" class="axis-label">A</text><text x="209.8" y="222" text-anchor="middle" class="axis-label">M</text><text x="251.3" y="222" text-anchor="middle" class="axis-label">J</text><text x="292.7" y="222" text-anchor="middle" class="axis-label">J</text><text x="334.2" y="222" text-anchor="middle" class="axis-label">A</text><text x="375.6" y="222" text-anchor="middle" class="axis-label">S</text><text x="417.1" y="222" text-anchor="middle" class="axis-label">O</text><text x="458.5" y="222" text-anchor="middle" class="axis-label">N</text><text x="500.0" y="222" text-anchor="middle" class="axis-label">D</text>
-            <path class="fade-area" d="M44.0 167.4 L85.5 162.8 L126.9 151.2 L168.4 153.5 L209.8 137.2 L251.3 127.9 L292.7 116.3 L334.2 107.0 L375.6 90.7 L417.1 81.4 L458.5 55.9 L500.0 34.9 L500 167.4 L44 167.4 Z" fill="#ff8a73" fill-opacity=".14" style="--delay:1.4s"/>
-            <line x1="44" x2="500" y1="167.4" y2="167.4" stroke="rgba(255,255,255,.45)" stroke-dasharray="4 4"/>
-            <text x="500" y="183.4" text-anchor="end" style="fill:rgba(255,255,255,.6)">Cost when the menu was priced · $3.04</text>
-            <path class="draw" d="M44.0 167.4 L85.5 162.8 L126.9 151.2 L168.4 153.5 L209.8 137.2 L251.3 127.9 L292.7 116.3 L334.2 107.0 L375.6 90.7 L417.1 81.4 L458.5 55.9 L500.0 34.9" fill="none" stroke="#ff8a73" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" style="--delay:.3s"/>
-            <circle cx="500.0" cy="34.9" r="4.5" fill="#081426" stroke="#ff8a73" stroke-width="2"/>
-            <text x="490.0" y="32.9" text-anchor="end" style="fill:#fff;font-weight:600">$3.61</text>
-          </svg>
-          <div class="stats">
-            <div><small>Plate cost</small><b class="neg">+18.8%</b></div>
-            <div><small>Menu price</small><b>$13.25</b></div>
-            <div><small>Margin</small><b>77.1% → 72.8%</b></div>
-          </div>
-        </div>
-        <p class="pain-close">By December, this one item gives back <b>$627 a month</b> in margin. <span>Across a full menu, the leak is rarely one item.</span></p>
-        <p class="fine" style="margin-top:12px">Illustrative example: 1,100 sandwiches a month, fictional prices.</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="section" id="savings" aria-labelledby="labor-h">
-  <div class="container">
-    <div class="section-head split-head">
-      <p class="eyebrow">Administrative labor</p>
-      <h2 class="h2" id="labor-h">Stop paying for work that software can do.</h2>
-      <p class="lede">Your managers belong in your restaurant. Not behind a spreadsheet.</p>
-    </div>
-    <div class="labor-compare" data-inview role="table" aria-label="Illustrative weekly administrative time, traditional method compared with MiseView">
-      <div class="lc-head" role="row"><span role="columnheader">Weekly task</span><span role="columnheader" aria-hidden="true"></span><span class="r" role="columnheader">Traditional</span><span class="r" role="columnheader">With MiseView</span></div>
-      <div class="lc-row" role="row"><span class="task" role="rowheader">Entering invoices</span><div class="lc-bars" aria-hidden="true"><span class="lc-bar trad" style="--t:1.000"></span><span class="lc-bar mv" style="--t:1.000;--m:0.083;--i:0"></span></div><span class="t r" role="cell">3 hrs</span><span class="m r" role="cell">15 min</span></div><div class="lc-row" role="row"><span class="task" role="rowheader">Updating ingredient prices</span><div class="lc-bars" aria-hidden="true"><span class="lc-bar trad" style="--t:0.667"></span><span class="lc-bar mv" style="--t:0.667;--m:0.056;--i:1"></span></div><span class="t r" role="cell">2 hrs</span><span class="m r" role="cell">10 min</span></div><div class="lc-row" role="row"><span class="task" role="rowheader">Recalculating recipe costs</span><div class="lc-bars" aria-hidden="true"><span class="lc-bar trad" style="--t:0.667"></span><span class="lc-bar mv" style="--t:0.667;--m:0.056;--i:2"></span></div><span class="t r" role="cell">2 hrs</span><span class="m r" role="cell">10 min</span></div><div class="lc-row" role="row"><span class="task" role="rowheader">Comparing supplier prices</span><div class="lc-bars" aria-hidden="true"><span class="lc-bar trad" style="--t:0.500"></span><span class="lc-bar mv" style="--t:0.500;--m:0.083;--i:3"></span></div><span class="t r" role="cell">1.5 hrs</span><span class="m r" role="cell">15 min</span></div><div class="lc-row" role="row"><span class="task" role="rowheader">Reviewing menu profitability</span><div class="lc-bars" aria-hidden="true"><span class="lc-bar trad" style="--t:0.333"></span><span class="lc-bar mv" style="--t:0.333;--m:0.083;--i:4"></span></div><span class="t r" role="cell">1 hr</span><span class="m r" role="cell">15 min</span></div><div class="lc-row" role="row"><span class="task" role="rowheader">Creating cost reports</span><div class="lc-bars" aria-hidden="true"><span class="lc-bar trad" style="--t:0.333"></span><span class="lc-bar mv" style="--t:0.333;--m:0.056;--i:5"></span></div><span class="t r" role="cell">1 hr</span><span class="m r" role="cell">10 min</span></div>
-      <div class="lc-row total" role="row"><span class="task" role="rowheader">Total per week</span><span aria-hidden="true"></span><span class="t r" role="cell">10.5 hrs</span><span class="m r" role="cell">1.25 hrs</span></div>
-    </div>
-    <div class="lc-legend" aria-hidden="true"><span><i style="background:var(--slate-300)"></i>Traditional method</span><span><i style="background:var(--blue)"></i>With MiseView</span></div>
-    <div class="stat-row">
-      <div class="stat"><span class="v" data-count="9.25" data-format="dec2">9.25</span><span class="l">hours recovered every week</span></div>
-      <div class="stat"><span class="v" data-count="88" data-suffix="%">88%</span><span class="l">less administrative time</span></div>
-      <div class="stat"><span class="v" data-count="481">481</span><span class="l">hours recovered a year</span></div>
-      <div class="stat"><span class="v" data-count="12025" data-format="money">$12,025</span><span class="l">annual labor value at $25 per hour</span></div>
-      <div class="stat"><span class="v pos" data-count="9877" data-format="money">$9,877</span><span class="l">potential net labor benefit after a $179 monthly subscription</span></div>
-    </div>
-    <div style="margin-top:clamp(56px,7vw,88px)">
-      <h3 class="h4">MiseView is designed to reduce the time spent on</h3>
-      <ul class="task-list"><li>Manually entering invoices</li><li>Updating ingredient prices</li><li>Recalculating recipe costs</li><li>Comparing supplier prices</li><li>Reviewing menu profitability</li><li>Creating financial reports</li><li>Maintaining spreadsheets</li><li>Digitizing recipe books</li><li>Investigating ingredient price increases</li></ul>
-    </div>
-    <div class="labor-foot">
+
+<section class="cine scene s-ripple" id="ripple" data-scene="ripple" style="--len:300vh" aria-labelledby="ripple-h">
+  <div class="scene-stage"><div class="container">
+    <div class="ripple-head">
       <div>
-        <h3 class="h3">Recovered time isn’t always cash.</h3>
-        <p class="muted" style="margin-top:14px">Saving an hour only lowers payroll when someone works, and is paid for, one hour less. When that hour goes to the floor, training or ordering instead, it’s still valuable, just not a cash saving. The calculator below keeps the two apart.</p>
+        <p class="kicker">02 · Connect</p>
+        <h2 id="ripple-h" class="huge">Chicken goes up on Tuesday. Your menu knows on Tuesday.</h2>
       </div>
-      <div class="def-pair">
-        <div><h3><i style="background:var(--green-500)"></i>Payroll savings</h3><p>Cash you keep when recovered hours reduce paid hours or management overtime.</p></div>
-        <div><h3><i style="background:var(--blue)"></i>Productivity value</h3><p>Time reallocated to other responsibilities. Real value to the business, but not a guaranteed cash saving.</p></div>
+      <div class="price-dial" aria-live="off">
+        <span class="cap">Chicken breast, per lb</span>
+        <strong class="tnum" data-price>$2.12</strong>
+        <small data-price-delta>last invoice</small>
       </div>
     </div>
-    <p class="disclaimer">Illustrative estimates for a hypothetical restaurant, not results from MiseView customers. These figures will be validated through real customer testing. Your results depend on invoice volume, menu size and how your team works today.</p>
+    <div class="plates">
+      <article class="plate"><i class="ping"></i><h3>Chicken sandwich</h3><dl><dt>Menu price</dt><dd class="tnum">$13.25</dd><dt>Plate cost</dt><dd class="tnum" data-cost>$3.10</dd><dt>Margin</dt><dd class="tnum" data-margin>76.6%</dd></dl><div class="bar"><i></i></div></article>
+      <article class="plate"><i class="ping"></i><h3>Chicken tenders</h3><dl><dt>Menu price</dt><dd class="tnum">$12.00</dd><dt>Plate cost</dt><dd class="tnum" data-cost>$2.47</dd><dt>Margin</dt><dd class="tnum" data-margin>79.4%</dd></dl><div class="bar"><i></i></div></article>
+      <article class="plate"><i class="ping"></i><h3>Grilled chicken salad</h3><dl><dt>Menu price</dt><dd class="tnum">$14.50</dd><dt>Plate cost</dt><dd class="tnum" data-cost>$2.89</dd><dt>Margin</dt><dd class="tnum" data-margin>80.1%</dd></dl><div class="bar"><i></i></div></article>
+    </div>
+    <div class="ripple-foot">
+      <p class="lede-xl" style="margin:0">Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.</p>
+      <div><span class="tag-illustrative">Gross profit, per month</span><br><strong class="tnum" data-month>$0</strong></div>
+    </div>
+    <p class="tag-illustrative">Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month</p>
+  </div></div>
+</section>
+
+<section class="cine scene s-margin" data-scene="margin" style="--len:240vh" aria-labelledby="margin-h">
+  <div class="scene-stage"><div class="container">
+    <div class="ring-wrap">
+      <svg viewBox="-220 -220 440 440" aria-hidden="true">
+        <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fd39c"/><stop offset="1" stop-color="#9df0c9"/></linearGradient></defs>
+        <circle class="track" r="200"/>
+        <circle class="cost" r="200" style="stroke-dasharray:0 2000"/>
+        <circle class="profit" r="200" style="stroke-dasharray:0 2000"/>
+      </svg>
+      <div class="ring-center"><strong class="tnum" data-ring>75.8%</strong><span>ingredient-level margin</span></div>
+    </div>
+    <div>
+      <p class="kicker">03 · Understand</p>
+      <h2 id="margin-h" class="huge">Know what every plate earns.</h2>
+      <p class="lede-xl" style="margin-top:18px">Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.</p>
+      <ul class="legend-xl">
+        <li><span style="--c:#fff">Menu price</span><strong class="tnum">$13.25</strong></li>
+        <li><span style="--c:var(--ember)">Ingredient cost</span><strong class="tnum">$3.21 · 24.2%</strong></li>
+        <li><span style="--c:var(--mint)">Gross profit before other costs</span><strong class="tnum" data-gp>$10.04</strong></li>
+      </ul>
+      <p class="tag-illustrative" style="margin-top:14px">Illustrative · chicken sandwich, fictional restaurant</p>
+    </div>
+  </div></div>
+</section>
+
+<section class="cine scene s-leak" data-scene="leak" style="--len:280vh" aria-labelledby="leak-h">
+  <div class="scene-stage">
+    <div class="container leak-head">
+      <div><p class="kicker">Where profit leaks</p><h2 id="leak-h" class="huge">Small leaks.<br>Every single week.</h2></div>
+      <p class="lede-xl" style="margin:0;max-width:24em">Pennies per plate become thousands of dollars a year. Here’s where they go.</p>
+    </div>
+    <div class="leak-track">
+      <article class="leak-card"><span class="n">01</span><div><h3>Prices rise without anyone noticing.</h3><p>A few cents a pound, invoice after invoice.</p></div></article>
+      <article class="leak-card"><span class="n">02</span><div><h3>Menu prices stay put.</h3><p>The menu was priced against last year’s costs.</p></div></article>
+      <article class="leak-card"><span class="n">03</span><div><h3>Managers type invoices.</h3><p>Hours at a desk that belong on the floor.</p></div></article>
+      <article class="leak-card"><span class="n">04</span><div><h3>Recipe spreadsheets go stale.</h3><p>Costed once, then rarely touched again.</p></div></article>
+      <article class="leak-card"><span class="n">05</span><div><h3>Plate costs are guesses.</h3><p>Margins are estimated, not measured.</p></div></article>
+      <article class="leak-card"><span class="n">06</span><div><h3>Orders go out blind.</h3><p>No idea what you paid for it last month.</p></div></article>
+      <article class="leak-card"><span class="n">07</span><div><h3>Paperwork becomes overtime.</h3><p>Finished after the shift, often at overtime rates.</p></div></article>
+      <article class="leak-card fix"><span class="n">THE FIX</span><div><h3>See it the day it happens.</h3><p>MiseView turns every invoice into current costs, current margins and a clear next step.</p></div></article>
+    </div>
   </div>
 </section>
-<section class="section bg-mist" aria-labelledby="impact-h">
+
+<section class="cine specs" id="savings" aria-labelledby="specs-h">
   <div class="container">
-    <div class="impact-grid">
-      <div>
-        <p class="eyebrow">Full-year impact</p>
-        <h2 class="h2" id="impact-h">Small improvements. A full year of difference.</h2>
-        <p class="lede" style="margin-top:22px">At $80,000 in monthly revenue, every percentage point of food cost is worth $9,600 a year. Recovered admin time adds to that.</p>
-        <div class="impact-big"><small>Annual revenue at $80,000 a month</small><strong data-count="960000" data-format="money">$960,000</strong></div>
-        <a class="link" href="#calculator">Run your own numbers <span class="arr">→</span></a>
-      </div>
-      <div class="impact-chart" data-inview>
-        <div class="panel-head" style="margin-bottom:6px"><b style="font-size:15px">Annual value of small improvements</b><span class="status status-sample">Illustrative</span></div>
-        <div class="ib-row"><span class="ib-label"><b>1 point</b>food cost reduction</span><div class="ib-track"><span class="ib-fill" style="--v:24.7;--d:0.00s"></span><span class="ib-val" style="--v:24.7">$9,600</span></div></div><div class="ib-row"><span class="ib-label"><b>2 points</b>food cost reduction</span><div class="ib-track"><span class="ib-fill" style="--v:49.3;--d:0.15s"></span><span class="ib-val" style="--v:49.3">$19,200</span></div></div><div class="ib-row"><span class="ib-label"><b>3 points</b>food cost reduction</span><div class="ib-track"><span class="ib-fill" style="--v:74.0;--d:0.30s"></span><span class="ib-val" style="--v:74.0">$28,800</span></div></div>
-        <div class="ib-sep"></div>
-        <div class="ib-row"><span class="ib-label"><b>8 hours a week</b>admin time at $25/hour</span><div class="ib-track"><span class="ib-fill labor" style="--v:26.7;--d:.5s"></span><span class="ib-val" style="--v:26.7">$10,400</span></div></div>
-        <div class="legend" style="margin-top:18px"><span><i style="background:var(--green-500);height:6px"></i>Food cost savings (cash)</span><span><i style="background:var(--blue);height:6px"></i>Labor value (cash only if paid hours fall)</span></div>
-        <p class="disclaimer" style="margin-top:16px">Annual revenue × percentage points of food cost reduced. MiseView does not guarantee any of these improvements.</p>
-      </div>
+    <p class="kicker" data-reveal>By the numbers</p>
+    <h2 id="specs-h" class="huge" data-reveal style="--d:.08s">Built to give you time back.</h2>
+    <div class="spec-grid" data-count-group>
+      <div class="spec" data-reveal><strong><span data-count="1">1</span><small>photo</small></strong><span>to capture an invoice, from your phone or computer.</span></div>
+      <div class="spec" data-reveal style="--d:.08s"><strong>Every<small>line</small></strong><span>checked against the invoice total before it reaches your costs.</span></div>
+      <div class="spec" data-reveal style="--d:.16s"><strong>1<small>hr</small> <span data-count="39">39</span><small>min</small></strong><span>of saved paid time a week covers the plan, at $25 an hour.</span></div>
+      <div class="spec" data-reveal style="--d:.24s"><strong><span data-count="14">14</span><small>days</small></strong><span>free trial. A card is needed to start; cancel any time.</span></div>
     </div>
   </div>
 </section>
+
+<section class="cine toy" id="try" aria-labelledby="toy-h" data-toy>
+  <div class="container">
+    <div class="toy-head">
+      <p class="kicker" data-reveal>Try it</p>
+      <h2 id="toy-h" class="huge" data-reveal style="--d:.08s">Drag the price of chicken.</h2>
+      <p class="lede-xl" data-reveal style="--d:.16s">Watch three dishes react. This is the question MiseView answers every time an invoice arrives.</p>
+    </div>
+    <div class="toy-console" data-reveal style="--d:.2s">
+      <div class="toy-price">
+        <div><span class="tag-illustrative">Chicken breast, per lb</span><br><output class="tnum" data-toy-price for="toy-range">$2.35</output></div>
+        <span class="was">last invoice $2.12 · target food cost 28%</span>
+      </div>
+      <label class="sr-only" for="toy-range">Chicken breast price per pound</label>
+      <input class="toy-range" id="toy-range" type="range" min="1.50" max="4.50" step="0.01" value="2.35">
+      <div class="toy-scale" aria-hidden="true"><span>$1.50</span><span>$3.00</span><span>$4.50</span></div>
+      <div class="toy-grid">
+        <div class="toy-dish"><div><h3>Chicken sandwich</h3><span class="s">$13.25</span></div><div><div class="m tnum">75.8%</div><span class="st">Healthy</span></div></div>
+        <div class="toy-dish"><div><h3>Chicken tenders</h3><span class="s">$12.00</span></div><div><div class="m tnum">78.3%</div><span class="st">Healthy</span></div></div>
+        <div class="toy-dish"><div><h3>Grilled chicken salad</h3><span class="s">$14.50</span></div><div><div class="m tnum">79.4%</div><span class="st">Healthy</span></div></div>
+      </div>
+      <div class="toy-total" aria-live="polite">
+        <span>Monthly gross profit change vs. $2.12/lb</span>
+        <strong class="tnum" data-toy-total>−$276</strong>
+      </div>
+    </div>
+    <p class="toy-foot">Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.</p>
+  </div>
+</section>
+
+<section class="tiles" id="product" aria-labelledby="tiles-h">
+  <div class="container">
+    <p class="kicker" data-reveal>In the app today</p>
+    <h2 id="tiles-h" class="huge" data-reveal style="--d:.08s">Everything between the invoice and the plate.</h2>
+    <div class="tiles-grid">
+      <article class="tile wide dark" data-reveal><span class="badge-now">Available now</span><div><h3>Invoice scanning</h3><p>Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.</p></div></article>
+      <article class="tile wide" data-reveal style="--d:.06s"><span class="badge-now">Available now</span><div><h3>Recipe import &amp; costing</h3><p>Bring recipes in, and portion costs stay current from the prices on your invoices.</p></div></article>
+      <article class="tile" data-reveal><span class="badge-now">Available now</span><div><h3>Menu profitability</h3><p>Plate cost, food cost % and margin for every item.</p></div></article>
+      <article class="tile blue" data-reveal style="--d:.06s"><span class="badge-now">Available now</span><div><h3>Supplier price alerts</h3><p>See every increase, and compare vendors for the same item.</p></div></article>
+      <article class="tile" data-reveal style="--d:.12s"><span class="badge-now">Available now</span><div><h3>Weekly recap</h3><p>Last week’s food cost and where the money went, every Monday.</p></div></article>
+      <article class="tile wide" data-reveal><span class="badge-now">Available now</span><div><h3>Inventory counts &amp; reporting</h3><p>Spending, food cost and a weekly P&amp;L, from what you bought and what you sold.</p></div></article>
+      <article class="tile wide dark" data-reveal style="--d:.06s"><span class="badge-now">Available now</span><div><h3>Square &amp; Toast sales</h3><p>Connect your POS for daily sales, or upload a CSV from any other system.</p></div></article>
+    </div>
+    <p class="not-yet">Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <a class="inline-link" href="/product">See the full platform →</a></p>
+  </div>
+</section>
+<div class="after-cine">
 <section class="section border-top" id="calculator" aria-labelledby="roi-h">
   <div class="container">
     <div class="section-head split-head">
@@ -459,210 +399,6 @@
     </div>
   </div>
 </section>
-<section class="section border-top" id="product" aria-labelledby="features-h">
-  <div class="container">
-    <div class="section-head split-head">
-      <p class="eyebrow">The platform</p>
-      <h2 class="h2" id="features-h">Five tools. One view of your numbers.</h2>
-      <p class="lede">Each part of MiseView connects a task your team already does to a number that affects your profit. Here’s exactly what works today and what’s planned.</p>
-    </div>
-    <div class="explorer" data-explorer>
-    <div class="ex-tabs" role="tablist" aria-label="MiseView capabilities"><button class="ex-tab" role="tab" id="tab-invoices" aria-controls="panel-invoices" aria-selected="true" tabindex="0"><span class="t-n">01</span><span class="t-t">Intelligent invoice processing</span></button><button class="ex-tab" role="tab" id="tab-recipes" aria-controls="panel-recipes" aria-selected="false" tabindex="-1"><span class="t-n">02</span><span class="t-t">Automatic recipe costing</span></button><button class="ex-tab" role="tab" id="tab-prices" aria-controls="panel-prices" aria-selected="false" tabindex="-1"><span class="t-n">03</span><span class="t-t">Ingredient price intelligence</span></button><button class="ex-tab" role="tab" id="tab-menu" aria-controls="panel-menu" aria-selected="false" tabindex="-1"><span class="t-n">04</span><span class="t-t">Menu profitability</span></button><button class="ex-tab" role="tab" id="tab-reports" aria-controls="panel-reports" aria-selected="false" tabindex="-1"><span class="t-n">05</span><span class="t-t">Financial reporting</span></button></div>
-    <div><div class="ex-panel" role="tabpanel" id="panel-invoices" aria-labelledby="tab-invoices" tabindex="0">
-      <div>
-        <span class="status status-live">Available now</span>
-        <h3>Intelligent invoice processing</h3>
-        <p>Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.</p>
-        <ul class="cap-list"><li><span>Photograph or upload invoices (photo or PDF)</span><span class="status status-live">Available now</span></li><li><span>Extract supplier, invoice number and date</span><span class="status status-live">Available now</span></li><li><span>Identify ingredient names</span><span class="status status-live">Available now</span></li><li><span>Extract quantities, pack sizes and units</span><span class="status status-live">Available now</span></li><li><span>Extract pricing and price per base unit</span><span class="status status-live">Available now</span></li><li><span>Flag lines that need review</span><span class="status status-live">Available now</span></li><li><span>Correct extracted values in place</span><span class="status status-live">Available now</span></li><li><span>Save purchasing history to your account</span><span class="status status-live">Available now</span></li></ul>
-        <p class="benefit"><small>Financial benefit</small><b>Reduce paid data-entry hours.</b></p>
-      </div>
-      <div class="ex-visual" data-inview><div class="card-ui">
-    <div class="cu-head"><div><b>Harbor Foodservice</b><br><small class="muted" style="font-size:12px">Invoice #10482 · 6 lines</small></div><span class="tag down">Totals match</span></div>
-    <div class="cu-body" style="padding-top:4px">
-      <table class="mini-table"><thead><tr><th>Ingredient</th><th>Pack</th><th class="r">Your price</th></tr></thead><tbody>
-      <tr><td class="name"><span class="dot-ok"></span>Chicken breast</td><td>4/10 LB</td><td class="r"><b>$2.35</b>/lb</td></tr>
-      <tr><td class="name"><span class="dot-ok"></span>Brioche buns</td><td>4/12 CT</td><td class="r"><b>$0.60</b>/ea</td></tr>
-      <tr><td class="name"><span class="dot-ok"></span>Mayonnaise</td><td>4/1 GAL</td><td class="r"><b>$12.30</b>/gal</td></tr>
-      <tr><td class="name"><span class="dot-ok"></span>All-purpose flour</td><td>50 LB</td><td class="r"><b>$0.43</b>/lb</td></tr>
-      <tr><td class="name"><span class="dot-ok dot-review"></span>Canola fry oil</td><td>35 LB</td><td class="r"><b>$1.09</b>/lb</td></tr>
-      </tbody></table>
-      <p class="fine" style="margin-top:10px">One line flagged for a quick review. Illustrative output.</p>
-    </div></div></div>
-    </div><div class="ex-panel" role="tabpanel" id="panel-recipes" aria-labelledby="tab-recipes" tabindex="0" hidden>
-      <div>
-        <span class="status status-live">Available now</span>
-        <h3>Automatic recipe costing</h3>
-        <p>Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.</p>
-        <ul class="cap-list"><li><span>Photograph existing recipe books</span><span class="status status-live">Available now</span></li><li><span>Digitize handwritten or printed recipes</span><span class="status status-live">Available now</span></li><li><span>Enter ingredients and quantities</span><span class="status status-live">Available now</span></li><li><span>Calculate recipe and batch costs</span><span class="status status-live">Available now</span></li><li><span>Update costs automatically when prices change</span><span class="status status-live">Available now</span></li><li><span>Calculate cost per portion</span><span class="status status-live">Available now</span></li></ul>
-        <p class="benefit"><small>Financial benefit</small><b>Reduce repetitive management work and see true plate costs.</b></p>
-      </div>
-      <div class="ex-visual" data-inview><div class="card-ui">
-    <div class="cu-head"><div><b>Chicken sandwich</b><br><small class="muted" style="font-size:12px">From recipe book, page 14 · 1 portion</small></div><span class="status status-live">Available now</span></div>
-    <div class="cu-body" style="padding-top:4px">
-      <table class="mini-table"><thead><tr><th>Ingredient</th><th>Qty</th><th class="r">Cost</th></tr></thead><tbody>
-      <tr><td class="name">Chicken breast</td><td>8 oz</td><td class="r">$1.18</td></tr>
-      <tr><td class="name">Brioche bun</td><td>1 ea</td><td class="r">$0.60</td></tr>
-      <tr><td class="name">Breading <small class="muted">flour, buttermilk, fry oil</small></td><td>batch</td><td class="r">$0.72</td></tr>
-      <tr><td class="name">Pickles</td><td>2 oz</td><td class="r">$0.36</td></tr>
-      <tr><td class="name">Seasoning</td><td>0.4 oz</td><td class="r">$0.21</td></tr>
-      <tr><td class="name">Mayonnaise</td><td>1.5 fl oz</td><td class="r">$0.14</td></tr>
-      </tbody></table>
-      <div class="kv" style="margin-top:10px;border-top:1px solid var(--line)"><div><dt>Cost per portion</dt><dd>$3.21</dd></div><div><dt>Food cost at $13.25</dt><dd>24.2%</dd></div></div>
-    </div></div></div>
-    </div><div class="ex-panel" role="tabpanel" id="panel-prices" aria-labelledby="tab-prices" tabindex="0" hidden>
-      <div>
-        <span class="status status-live">Available now</span>
-        <h3>Ingredient price intelligence</h3>
-        <p>Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.</p>
-        <ul class="cap-list"><li><span>Compare prices across invoices scanned in one session</span><span class="status status-live">Available now</span></li><li><span>Normalize pack sizes to price per lb, gal or each</span><span class="status status-live">Available now</span></li><li><span>Track historical ingredient prices</span><span class="status status-live">Available now</span></li><li><span>Identify price increases automatically</span><span class="status status-live">Available now</span></li><li><span>Compare normalized supplier prices</span><span class="status status-live">Available now</span></li><li><span>Alerts when important ingredient costs change</span><span class="status status-live">Available now</span></li></ul>
-        <p class="benefit"><small>Financial benefit</small><b>Find opportunities to reduce purchasing costs.</b></p>
-      </div>
-      <div class="ex-visual" data-inview><div class="card-ui">
-    <div class="cu-head"><div><b>Chicken breast, boneless</b><br><small class="muted" style="font-size:12px">Price per lb · last 12 weeks</small></div><span class="tag up">+10.8%</span></div>
-    <div class="cu-body">
-      <svg class="chart-svg" viewBox="0 0 320 80" role="img" aria-label="Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks"><path d="M4.0 57.6 L32.4 61.1 L60.7 54.1 L89.1 55.8 L117.5 47.0 L145.8 50.5 L174.2 39.9 L202.5 34.6 L230.9 36.3 L259.3 27.5 L287.6 23.9 L316.0 16.9" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="316.0" cy="16.9" r="3.5" fill="var(--blue)"/></svg>
-      <table class="mini-table" style="margin-top:12px"><thead><tr><th>Supplier · pack</th><th class="r">Case</th><th class="r">Per lb</th></tr></thead><tbody>
-      <tr><td class="name">Harbor Foodservice · 4/10 lb</td><td class="r">$94.00</td><td class="r">$2.35</td></tr>
-      <tr><td class="name">Valley Provisions · 2/20 lb</td><td class="r">$87.20</td><td class="r"><b class="pos">$2.18</b> <span class="tag down">Lowest</span></td></tr>
-      <tr><td class="name">Metro Wholesale · 10 lb</td><td class="r">$24.10</td><td class="r">$2.41</td></tr>
-      </tbody></table>
-    </div></div></div>
-    </div><div class="ex-panel" role="tabpanel" id="panel-menu" aria-labelledby="tab-menu" tabindex="0" hidden>
-      <div>
-        <span class="status status-live">Available now</span>
-        <h3>Menu profitability</h3>
-        <p>Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.</p>
-        <ul class="cap-list"><li><span>Track menu prices</span><span class="status status-live">Available now</span></li><li><span>Calculate ingredient-level gross profit</span><span class="status status-live">Available now</span></li><li><span>Calculate food cost percentages</span><span class="status status-live">Available now</span></li><li><span>Identify high- and low-margin items</span><span class="status status-live">Available now</span></li><li><span>See the effect of supplier price changes</span><span class="status status-live">Available now</span></li><li><span>Evaluate menu price adjustments</span><span class="status status-live">Available now</span></li></ul>
-        <p class="benefit"><small>Financial benefit</small><b>Make menu decisions with the numbers in front of you.</b></p>
-      </div>
-      <div class="ex-visual" data-inview><div class="card-ui">
-    <div class="cu-head"><div><b>Menu profitability</b><br><small class="muted" style="font-size:12px">Ingredient-level margin · sample menu</small></div><span class="status status-live">Available now</span></div>
-    <div class="cu-body"><div class="menu-bars"><div class="menu-bar"><span>Grilled chicken salad <span class="muted">· $14.50</span></span><b>79.4%</b><div class="mb-track"><div class="mb-fill hi" style="--v:0.794"></div></div></div><div class="menu-bar"><span>Chicken tenders <span class="muted">· $12.00</span></span><b>78.3%</b><div class="mb-track"><div class="mb-fill hi" style="--v:0.783"></div></div></div><div class="menu-bar"><span>Chicken sandwich <span class="muted">· $13.25</span></span><b>75.8%</b><div class="mb-track"><div class="mb-fill hi" style="--v:0.758"></div></div></div><div class="menu-bar"><span>Smash burger <span class="muted">· $14.00</span></span><b>71.8%</b><div class="mb-track"><div class="mb-fill " style="--v:0.718"></div></div></div><div class="menu-bar"><span>Loaded fries <span class="muted">· $13.00</span></span><b>68.0%</b><div class="mb-track"><div class="mb-fill lo" style="--v:0.680"></div></div></div></div>
-    <p class="fine" style="margin-top:12px">Loaded fries is below the 70% margin line: review the price or portion.</p></div></div></div>
-    </div><div class="ex-panel" role="tabpanel" id="panel-reports" aria-labelledby="tab-reports" tabindex="0" hidden>
-      <div>
-        <span class="status status-live">Available now</span>
-        <h3>Financial reporting</h3>
-        <p>Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.</p>
-        <ul class="cap-list"><li><span>Export scanned invoice data to CSV</span><span class="status status-live">Available now</span></li><li><span>View purchasing trends</span><span class="status status-live">Available now</span></li><li><span>Track ingredient expenses</span><span class="status status-live">Available now</span></li><li><span>Export all your data (ZIP of CSVs)</span><span class="status status-live">Available now</span></li><li><span>Export to Excel</span><span class="status status-planned">Planned</span></li><li><span>Location-specific performance</span><span class="status status-planned">Planned</span></li></ul>
-        <p class="benefit"><small>Financial benefit</small><b>Spend less time compiling spreadsheets and reports.</b></p>
-      </div>
-      <div class="ex-visual" data-inview><div class="card-ui">
-    <div class="cu-head"><div><b>Purchasing by category</b><br><small class="muted" style="font-size:12px">Last 4 weeks · sample data</small></div></div>
-    <div class="cu-body">
-      <svg class="chart-svg" viewBox="0 0 320 120" role="img" aria-label="Illustrative weekly purchasing: protein is the largest category every week">
-        <rect x="18" y="52.6" width="44" height="50.4" fill="var(--charcoal)"/><rect x="18" y="35.4" width="44" height="16.2" fill="#5c6b80"/><rect x="18" y="23.2" width="44" height="11.1" fill="#9aa6b6"/><rect x="18" y="15.9" width="44" height="6.3" fill="#cdd3dc"/><text x="40" y="117" text-anchor="middle">W1</text><rect x="96" y="50.1" width="44" height="52.9" fill="var(--charcoal)"/><rect x="96" y="33.4" width="44" height="15.7" fill="#5c6b80"/><rect x="96" y="20.7" width="44" height="11.7" fill="#9aa6b6"/><rect x="96" y="13.9" width="44" height="5.8" fill="#cdd3dc"/><text x="118" y="117" text-anchor="middle">W2</text><rect x="174" y="54.3" width="44" height="48.7" fill="var(--charcoal)"/><rect x="174" y="36.2" width="44" height="17.1" fill="#5c6b80"/><rect x="174" y="24.7" width="44" height="10.6" fill="#9aa6b6"/><rect x="174" y="16.8" width="44" height="6.9" fill="#cdd3dc"/><text x="196" y="117" text-anchor="middle">W3</text><rect x="252" y="47.2" width="44" height="55.8" fill="var(--charcoal)"/><rect x="252" y="30.3" width="44" height="15.9" fill="#5c6b80"/><rect x="252" y="17.0" width="44" height="12.3" fill="#9aa6b6"/><rect x="252" y="10.0" width="44" height="6.1" fill="#cdd3dc"/><text x="274" y="117" text-anchor="middle">W4</text>
-      </svg>
-      <div class="legend" style="margin-top:8px"><span><i class="l-ink"></i>Protein</span><span><i style="background:#5c6b80"></i>Bakery &amp; dry</span><span><i style="background:#9aa6b6"></i>Dairy</span><span><i style="background:#cdd3dc"></i>Produce</span></div>
-      <div class="kv" style="margin-top:8px;border-top:1px solid var(--line)"><div><dt>Data export (ZIP of CSVs)</dt><dd><span class="status status-live">Available</span></dd></div><div><dt>Excel export</dt><dd><span class="status status-planned">Planned</span></dd></div></div>
-    </div></div></div>
-    </div></div>
-  </div>
-  <div class="status-legend"><span class="status status-live">Available now</span><span>In the app today</span><span class="status status-planned">Planned</span><span>On the roadmap</span></div>
-    <div class="actions" style="margin-top:40px"><a class="link" href="/product">Explore the Platform <span class="arr">→</span></a></div>
-  </div>
-</section>
-<section class="section bg-mist" id="demo" aria-labelledby="demo-h">
-  <div class="container">
-    <div class="section-head split-head">
-      <p class="eyebrow">See MiseView in action</p>
-      <h2 class="h2" id="demo-h">Watch one price change ripple through your menu.</h2>
-      <p class="lede">A hands-on walkthrough with a sample invoice: extraction, recipe costing and menu profitability. No account, no upload.</p>
-    </div>
-    <div class="demo-shell" data-demo data-track-location="home">
-  <div class="demo-bar">
-    <ol class="demo-steps" aria-label="Demonstration steps">
-      <li class="on" data-step="1"><b>1</b><span>Sample invoice</span></li>
-      <li data-step="2"><b>2</b><span>Extracted data</span></li>
-      <li data-step="3"><b>3</b><span>Recipe cost</span></li>
-      <li data-step="4"><b>4</b><span>Menu impact</span></li>
-    </ol>
-    <span class="status status-sample">Sample data · no AI processing</span>
-  </div>
-  <div class="demo-grid">
-    <div class="demo-left">
-      <div class="paper" id="home-paper" role="img" aria-label="Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60">
-  <span class="scanline" aria-hidden="true"></span>
-  <div class="p-top"><div class="p-sup "><span class="hl" style="--hd:.3s">Harbor Foodservice</span><small>Broadline distribution · Route 14</small></div><div class="p-meta"><b>INVOICE</b><span class="hl" style="--hd:.45s">#10482</span><br><span class="hl" style="--hd:.6s">Nov 24, 2026</span></div></div>
-  <table aria-hidden="true">
-    <thead><tr><th>Item</th><th>Pack</th><th class="r">Qty</th><th class="r">Ext.</th></tr></thead>
-    <tbody><tr class="line-hl" data-line="0"><td><span class="hl" style="--hd:0.80s">CHKN BRST BNLS SKLS</span></td><td>4/10 LB</td><td class="r">1</td><td class="r">94.00</td></tr><tr class="line-hl" data-line="1"><td><span class="hl" style="--hd:0.95s">BUN BRIOCHE 4IN</span></td><td>4/12 CT</td><td class="r">1</td><td class="r">28.80</td></tr><tr class="line-hl" data-line="2"><td><span class="hl" style="--hd:1.10s">MAYO HVY DTY</span></td><td>4/1 GAL</td><td class="r">1</td><td class="r">49.20</td></tr><tr class="line-hl" data-line="3"><td><span class="hl" style="--hd:1.25s">FLOUR AP BLEACHED</span></td><td>50 LB</td><td class="r">1</td><td class="r">21.50</td></tr><tr class="line-hl" data-line="4"><td><span class="hl" style="--hd:1.40s">OIL CANOLA FRY</span></td><td>35 LB</td><td class="r">1</td><td class="r">38.15</td></tr>
-    <tr><td>FUEL SURCHARGE</td><td></td><td></td><td class="r">4.95</td></tr></tbody>
-  </table>
-  <div class="p-tot"><span>Subtotal 231.65</span><b><span class="hl" style="--hd:1.6s">Total $236.60</span></b></div>
-</div>
-      <div class="actions" style="justify-content:center">
-        <button type="button" class="btn" data-demo-run>Run sample extraction</button>
-        <button type="button" class="btn btn-ghost" data-demo-reset hidden>Reset</button>
-      </div>
-      <p class="fine" style="text-align:center;max-width:42ch">This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.</p>
-    </div>
-    <div class="demo-right" aria-live="polite">
-      <div class="demo-empty" data-demo-empty><b>Start with the sample invoice.</b>Run the extraction to see each printed line become structured, priced ingredient data.</div>
-      <div data-demo-extract hidden>
-        <div class="d-block-head"><h3>Extracted from invoice #10482</h3><span class="tag down">Math checked</span></div>
-        <div class="scroll"><table class="d-table">
-          <thead><tr><th>Ingredient</th><th>Pack</th><th class="r">Line total</th><th class="r">Your price</th><th class="r">vs #10391</th></tr></thead>
-          <tbody data-demo-rows></tbody>
-        </table></div>
-        <div class="actions" style="margin-top:16px"><button type="button" class="btn" data-demo-apply>Update recipe costs</button><span class="fine">3 price changes affect 4 menu items.</span></div>
-      </div>
-      <div data-demo-recipe hidden>
-        <div class="d-block-head"><h3>Chicken sandwich · per portion</h3><span class="tag blue">Recipe re-costed</span></div>
-        <div class="scroll"><table class="d-table">
-          <thead><tr><th>Ingredient</th><th>Qty</th><th class="r">Before</th><th class="r">Now</th></tr></thead>
-          <tbody data-demo-recipe-rows></tbody>
-        </table></div>
-        <div class="d-summary" style="margin-top:16px">
-          <div><small>Ingredient cost</small><b data-demo-cost>$3.21</b></div>
-          <div><small>Gross profit</small><b data-demo-gp>$10.04</b></div>
-          <div><small>Ingredient margin</small><b data-demo-margin>75.8%</b></div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="menu-lab" data-demo-menu>
-    <div>
-      <p class="eyebrow">Menu profitability</p>
-      <h3>What if chicken keeps climbing?</h3>
-      <p class="muted" style="font-size:15px">Move the price to see how a single ingredient changes the margin on every dish that uses it.</p>
-      <div class="field">
-        <label for="home-chk">Chicken breast price<small>Per lb · last invoice $2.12</small></label>
-        <span class="num-input"><span>$</span><input id="home-chk-n" type="number" inputmode="decimal" min="1" max="6" step="0.01" value="2.35" aria-label="Chicken breast price per pound"><span>/lb</span></span>
-        <input class="range" id="home-chk" type="range" min="1.80" max="3.40" step="0.01" value="2.35" aria-label="Chicken breast price slider">
-      </div>
-      <div class="ml-impact"><span>Monthly gross profit change vs. $2.12/lb</span><strong data-demo-impact>−$276</strong><span class="fine">Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</span></div>
-    </div>
-    <div class="scroll">
-      <table class="d-table">
-        <caption class="sr-only">Sample menu profitability</caption>
-        <thead><tr><th>Menu item</th><th class="r">Price</th><th class="r">Cost</th><th class="r">Food cost</th><th class="r">Margin</th><th class="r">Status</th></tr></thead>
-        <tbody data-demo-menu-rows></tbody>
-      </table>
-      <p class="fine" style="margin-top:12px">Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.</p>
-    </div>
-  </div>
-  <div class="demo-foot">
-    <span class="fine">Have a real invoice? The live scanner reads your own file.</span>
-    <a class="link" href="/demo#scan" data-track="cta_click" data-track-location="home-demo">Scan your own invoice <span class="arr">→</span></a>
-  </div>
-</div>
-  </div>
-</section>
-<section class="section" aria-labelledby="cmp-h">
-  <div class="container">
-    <div class="section-head split-head">
-      <p class="eyebrow">Traditional vs. MiseView</p>
-      <h2 class="h2" id="cmp-h">From retyping to reviewing.</h2>
-      <p class="lede">Spreadsheets got restaurants this far. Automation takes over the repetitive parts, so the numbers stay current without the extra hours.</p>
-    </div>
-    <div class="compare" role="table" aria-label="Traditional cost management compared with MiseView">
-      <div class="cmp-head" role="row"><span role="columnheader">Traditional method</span><span aria-hidden="true"></span><span class="mv" role="columnheader">With MiseView</span></div>
-      <div class="cmp-row" role="row"><span class="old" role="cell">Manually type invoice information</span><span class="arrow" aria-hidden="true">→</span><span class="new" role="cell">Photograph or upload invoices</span></div><div class="cmp-row" role="row"><span class="old" role="cell">Update ingredient prices one by one</span><span class="arrow" aria-hidden="true">→</span><span class="new" role="cell">New pricing extracted automatically</span></div><div class="cmp-row" role="row"><span class="old" role="cell">Recalculate every affected recipe</span><span class="arrow" aria-hidden="true">→</span><span class="new" role="cell">Connected recipe cost updates</span></div><div class="cmp-row" role="row"><span class="old" role="cell">Search through old invoices</span><span class="arrow" aria-hidden="true">→</span><span class="new" role="cell">Organized purchasing history</span></div><div class="cmp-row" role="row"><span class="old" role="cell">Discover price increases by chance</span><span class="arrow" aria-hidden="true">→</span><span class="new" role="cell">Ingredient price monitoring</span></div><div class="cmp-row" role="row"><span class="old" role="cell">Spend hours building reports</span><span class="arrow" aria-hidden="true">→</span><span class="new" role="cell">Automated reporting where supported</span></div><div class="cmp-row" role="row"><span class="old" role="cell">Maintain several spreadsheets</span><span class="arrow" aria-hidden="true">→</span><span class="new" role="cell">Centralized financial visibility</span></div><div class="cmp-row" role="row"><span class="old" role="cell">Pay for repetitive administrative work</span><span class="arrow" aria-hidden="true">→</span><span class="new" role="cell">Recover valuable employee time</span></div>
-    </div>
-    <p class="fine" style="margin-top:20px">See <a class="inline-link" href="/product">the platform</a> for exactly what’s available today and what’s planned.</p>
-  </div>
-</section>
 <section class="section breakeven dark" id="break-even" aria-labelledby="be-headline">
   <div class="container">
     <div class="be-grid">
@@ -776,6 +512,7 @@
     <div class="final-ticks" aria-hidden="true"><span>Invoices</span><span>Recipes</span><span>Ingredient prices</span><span>Menu margins</span></div>
   </div>
 </section>
+</div>
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -831,6 +568,6 @@
 </footer>
 <script src="/site.js" defer></script>
 <script src="/home.js" defer></script>
-<script src="/demo.js" defer></script>
+<script src="/scenes.js" defer></script>
 </body>
 </html>

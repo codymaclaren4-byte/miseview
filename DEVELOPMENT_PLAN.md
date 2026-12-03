@@ -542,3 +542,17 @@ scanning with on-device cropping, push notifications for the Monday recap) to be
   the monthly table, P&L and recap stay real-data only.
 - Tests: 5 new engine tests; DB test that chefs/other restaurants can't set the opening date. Checked in the browser on
   the staging sample restaurant (opening date set to 2025-03-01 there).
+
+## 2026-12-03 — Marketing site: homepage redesign (founder: "professional but addictive", ref. dji.com/flip)
+- New homepage (site/public/index.html + home.css + scenes.js): dark cinematic hero (pointer spotlight, tilting
+  invoice + phone), sticky chapter bar and reading progress, and scroll-pinned scenes driven by normal scrolling:
+  words light up (the problem), the invoice is scanned line by line into priced data with "totals match", chicken
+  $2.12 → $2.35 re-costs three plates and the monthly profit, a margin ring fills, and a sideways "where profit leaks"
+  gallery. Then a numbers band, a "drag the price of chicken" toy, and "in the app today" tiles (with what isn't built).
+- Kept as they were: savings calculator, break-even, pricing, founder, FAQ, final CTA, footer, forms, analytics.
+  Removed from the homepage: old story, pain list, labor table, feature tabs and the sample demo (the demo page and
+  live scanner are unchanged at /demo). /#savings now points at the numbers band.
+- Honest: every number is the same fictional sample as before, labeled illustrative; no testimonials or results.
+- Reduced motion / no JS: finished states, no pinning. A scene that doesn't fit the screen (short phones) unpins.
+  Checked in the browser at 1440×900, 1280×720, 375×812 and 375×667; no sideways scroll; site tests 13/13.
+- Other pages still use the previous look (shared style.css untouched).
