@@ -8,7 +8,7 @@
 <meta name="description" content="MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.">
 <link rel="canonical" href="https://miseview.com/">
 <meta name="theme-color" content="#081426">
-<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/home.css">
@@ -54,46 +54,25 @@
 <main id="main">
 <div class="read-progress" aria-hidden="true"></div>
 <section class="cine h-hero" aria-labelledby="hero-h">
-  <div class="container h-hero-grid">
-    <div>
-      <p class="kicker fade-in">Restaurant financial intelligence</p>
-      <h1 id="hero-h" class="mega"><span class="line"><span>Know your costs.</span></span><span class="line"><span class="grad">Keep your profits.</span></span></h1>
-      <p class="lede-xl fade-in">Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.</p>
-      <div class="ctas fade-in d2">
-        <a class="pill-cta blue" data-magnetic href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="hero">Start free for 14 days <span class="arr" aria-hidden="true">→</span></a>
-        <a class="pill-cta ghost" data-magnetic href="/demo#scan" data-track="cta_click" data-track-location="hero-scanner">Scan a real invoice, free</a>
-      </div>
-      <p class="micro fade-in d2"><span>No typing</span><span>Every line checked against the total</span><span>Cancel any time</span></p>
-    </div>
-    <div class="h-object" aria-hidden="true">
-      <div class="h-receipt">
-        <b>Harbor Foodservice</b><span class="muted">INVOICE #10482 · NOV 24</span>
-        <table><tbody>
-          <tr><td>CHKN BRST BNLS</td><td>94.00</td></tr>
-          <tr><td>BUN BRIOCHE 4IN</td><td>28.80</td></tr>
-          <tr><td>MAYO HVY DTY</td><td>49.20</td></tr>
-          <tr><td>FLOUR AP 50LB</td><td>21.50</td></tr>
-          <tr><td>OIL CANOLA FRY</td><td>38.15</td></tr>
-          <tr><td>FUEL SURCHARGE</td><td>4.95</td></tr>
-        </tbody></table>
-        <div class="tot"><span>TOTAL</span><span>$236.60</span></div>
-        <i class="scanline"></i>
-      </div>
-      <div class="h-phone">
-        <div class="notch"></div>
-        <div class="cap">Chicken sandwich · margin</div>
-        <div class="big tnum">75.8%</div>
-        <div class="cap" style="margin-bottom:8px">plate cost $3.21</div>
-        <div class="row"><span>Chicken breast</span><em class="tnum">$2.35/lb <span class="up">+10.8%</span></em></div>
-        <div class="row"><span>Brioche buns</span><em class="tnum">$0.60/ea <span class="up">+7.1%</span></em></div>
-        <div class="row"><span>Mayonnaise</span><em class="tnum">$12.30/gal <span class="up">+7.9%</span></em></div>
-        <div class="row"><span>Canola fry oil</span><em class="tnum">$1.09/lb</em></div>
-        <div class="row"><span>Romaine hearts</span><em class="tnum">$2.28/ea <span class="down">−4.2%</span></em></div>
-      </div>
-      <span class="tag-illustrative">Illustrative · fictional restaurant</span>
-    </div>
+  <div class="h-photo" aria-hidden="true"><div class="h-photo-slot"><span>Hero photograph goes here</span></div></div>
+  <div class="h-lock" aria-hidden="true">
+    <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+    <div class="h-tag"><span class="h-tag-k">Read just now</span><strong>CHKN BRST BNLS 4/10LB</strong><span class="tnum">$2.35/lb · up 10.8% since Nov 17</span><span>3 dishes re-costed</span></div>
   </div>
-  <div class="scroll-cue" aria-hidden="true">Scroll<i></i></div>
+  <div class="container h-copy">
+    <h1 id="hero-h" class="mega"><span class="line"><span>Know your costs.</span></span><span class="line"><span>Keep your profits.</span></span></h1>
+    <p class="lede-xl fade-in">Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.</p>
+    <div class="h-foot fade-in d2">
+      <a class="pill-cta blue" data-magnetic href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="hero">Start free · then $179/mo per location <span class="arr" aria-hidden="true">→</span></a>
+      <dl class="h-specs">
+        <div><dt>Per invoice</dt><dd>1 photo</dd></div>
+        <div><dt>Checked</dt><dd>Every line</dd></div>
+        <div><dt>Free trial</dt><dd>14 days</dd></div>
+        <div><dt>Breaks even at</dt><dd class="tnum">1 h 39 m/wk</dd></div>
+      </dl>
+    </div>
+    <p class="tag-illustrative h-note">Tag shows sample data · fictional supplier</p>
+  </div>
 </section>
 
 <nav class="chapter-bar" aria-label="On this page">
@@ -183,7 +162,7 @@
   <div class="scene-stage"><div class="container">
     <div class="ring-wrap">
       <svg viewBox="-220 -220 440 440" aria-hidden="true">
-        <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fd39c"/><stop offset="1" stop-color="#9df0c9"/></linearGradient></defs>
+        <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef1f2"/><stop offset="1" stop-color="#eef1f2"/></linearGradient></defs>
         <circle class="track" r="200"/>
         <circle class="cost" r="200" style="stroke-dasharray:0 2000"/>
         <circle class="profit" r="200" style="stroke-dasharray:0 2000"/>
@@ -196,8 +175,8 @@
       <p class="lede-xl" style="margin-top:18px">Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.</p>
       <ul class="legend-xl">
         <li><span style="--c:#fff">Menu price</span><strong class="tnum">$13.25</strong></li>
-        <li><span style="--c:var(--ember)">Ingredient cost</span><strong class="tnum">$3.21 · 24.2%</strong></li>
-        <li><span style="--c:var(--mint)">Gross profit before other costs</span><strong class="tnum" data-gp>$10.04</strong></li>
+        <li><span style="--c:rgba(238,241,242,.35)">Ingredient cost</span><strong class="tnum">$3.21 · 24.2%</strong></li>
+        <li><span style="--c:var(--light)">Gross profit before other costs</span><strong class="tnum" data-gp>$10.04</strong></li>
       </ul>
       <p class="tag-illustrative" style="margin-top:14px">Illustrative · chicken sandwich, fictional restaurant</p>
     </div>

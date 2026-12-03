@@ -2,6 +2,7 @@
    Palette: deep navy, white, electric blue, charcoal, neutral grays.
    Green is reserved for positive financial values. */
 
+@font-face { font-family: "Bricolage Grotesque"; src: url("/fonts/bricolage-grotesque.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
 @font-face { font-family: "Geist"; src: url("/fonts/geist.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 @font-face { font-family: "Geist Mono"; src: url("/fonts/geist-mono.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 
@@ -39,7 +40,7 @@
   --red-on-dark: #ff8a73;
   --amber: #9a6208;
   --amber-050: #fbf1de;
-  --sans: "Geist", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Bricolage Grotesque", "Geist", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
   --mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --r-sm: 4px;
   --r: 6px;
