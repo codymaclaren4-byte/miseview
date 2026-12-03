@@ -35,54 +35,50 @@
 
   /* ---------- scenes ---------- */
   const renderers = {
-    /* Hero: one continuous shot. p 0→0.7 the camera pushes into the invoice line under the viewfinder while the
-       headline steps aside; the tag grows into a card (what was read, then what it re-costed); p 0.72→0.9 match cut
-       to the close-up of the same line, which hands over to the line-by-line scan below. */
+    /* Hero: one continuous shot on one real photograph. p 0→0.75 the camera pushes into the ticket under the
+       viewfinder while the headline steps aside, and the tag grows into a card (what was read, then what it re-costed);
+       the push ends on white paper, which cuts to the paper invoice of the scan below. */
     hero(el, p) {
-      const photo = el._ph || (el._ph = $('.h-photo', el));
-      const frameEl = $('.h-frame', el), lock = $('.h-lock', el), card = $('.h-card', el), copy = $('.h-copy', el), close = $('.h-close', el);
+      const photo = el._ph || (el._ph = $(".h-photo", el));
+      const frameEl = $(".h-frame", el), lock = $(".h-lock", el), card = $(".h-card", el), copy = $(".h-copy", el);
       const cw = photo.clientWidth, ch = photo.clientHeight;
       if (!el._g || el._g.cw !== cw || el._g.ch !== ch) {
-        const tall = matchMedia('(max-aspect-ratio: 4/5)').matches;          // same rule as the <picture> source
-        const ar = tall ? 941 / 1672 : 1672 / 941;
-        const W = Math.max(cw, ch * ar), H = W / ar;                          // "cover", done here so the lock can follow
-        const [lx, ly, lw, lh] = lock.dataset[tall ? 'tall' : 'wide'].split(',').map(Number);
-        lock.style.setProperty('--lx', lx + '%'); lock.style.setProperty('--ly', ly + '%');
-        lock.style.setProperty('--lw', lw + '%'); lock.style.setProperty('--lh', lh + '%');
-        frameEl.style.width = W + 'px'; frameEl.style.height = H + 'px';
-        el._g = { cw, ch, tall, ox: (cw - W) / 2, oy: (ch - H) / 2, lx: W * lx / 100, ly: H * ly / 100, lw: W * lw / 100, lh: H * lh / 100 };
-        el._rows = $$('.h-row', el);
+        const AR = 2000 / 2500;                                                  // the photo is portrait
+        const tall = cw / ch < 1;
+        let W, H, ox, oy;
+        if (tall) { W = Math.max(cw, ch * AR); H = W / AR; ox = (cw - W) / 2; oy = (ch - H) * 0.3; }      // fills the screen
+        else { H = ch * 1.12; W = H * AR; ox = cw - W * 0.97; oy = -(H - ch) * 0.4; }                // sits right, full height
+        const [lx, ly, lw, lh] = lock.dataset.box.split(",").map(Number);
+        lock.style.setProperty("--lx", lx + "%"); lock.style.setProperty("--ly", ly + "%");
+        lock.style.setProperty("--lw", lw + "%"); lock.style.setProperty("--lh", lh + "%");
+        frameEl.style.width = W + "px"; frameEl.style.height = H + "px";
+        el._g = { cw, ch, tall, ox, oy, lx: W * lx / 100, ly: H * ly / 100, lw: W * lw / 100, lh: H * lh / 100 };
+        el._rows = $$(".h-row", el);
       }
       const g = el._g;
-      const z = ease(seg(p, 0.08, 0.7));
-      const s = lerp(1, Math.min(4, (g.tall ? 0.86 : 0.6) * g.cw / g.lw), z);
+      const z = ease(seg(p, 0.08, 0.75));
+      const s = lerp(1, Math.min(3.2, (g.tall ? 0.86 : 0.5) * g.cw / g.lw), z);       // capped so the photo stays sharp
       const lcx = g.lx + g.lw / 2, lcy = g.ly + g.lh / 2;
       const tx = lerp(g.ox + lcx, g.cw * 0.5, z) - s * lcx;
       const ty = lerp(g.oy + lcy, g.ch * (g.tall ? 0.34 : 0.4), z) - s * lcy;
       frameEl.style.transform = `translate3d(${tx.toFixed(1)}px, ${ty.toFixed(1)}px, 0) scale(${s.toFixed(4)})`;
-      // the card hangs under the viewfinder wherever the camera puts it
-      const cardW = card.offsetWidth || 280;
-      // at rest it waits in the dark beside the paper (wide) or under the line (tall); then slides under the line
+      // the card hangs off the viewfinder: at rest beside it (wide) or under it (tall), then under it, then lower left
+      const cardW = card.offsetWidth || 280, cardH = card.offsetHeight || 200;
       const leftOf = !g.tall && tx + s * g.lx - cardW - 28 > 16;
       const k = leftOf ? ease(seg(p, 0.12, 0.5)) : 1;
-      // during the match cut it glides to the lower left, clear of the close-up's chicken line
-      const mc = ease(seg(p, 0.7, 0.9)), cardH = card.offsetHeight || 200;
-      const cx = lerp(clamp(lerp(tx + s * g.lx - cardW - 28, tx + s * g.lx, k), 16, g.cw - cardW - 16), Math.max(16, g.cw * 0.06), mc);
-      const cy = lerp(Math.min(lerp(ty + s * g.ly - 6, ty + s * (g.ly + g.lh) + 16, k), g.ch - cardH - 16), g.ch - cardH - 28, mc);
-      card.style.setProperty('--cx', cx.toFixed(1) + 'px');
-      card.style.setProperty('--cy', cy.toFixed(1) + 'px');
+      const mc = ease(seg(p, 0.74, 0.92));
+      const cx = lerp(clamp(lerp(tx + s * g.lx - cardW - 28, tx + s * g.lx, k), 16, g.cw - cardW - 16), Math.max(16, g.cw * 0.04), mc);
+      const cy = lerp(Math.min(lerp(ty + s * g.ly - (leftOf ? cardH * 0.6 : 6), ty + s * (g.ly + g.lh) + 16, k), g.ch - cardH - 16), 24, mc);
+      card.style.setProperty("--cx", cx.toFixed(1) + "px");
+      card.style.setProperty("--cy", cy.toFixed(1) + "px");
       if (g.tall) card.style.opacity = seg(p, 0.03, 0.12).toFixed(3);    // on phones the tag appears once you scroll
-      el._rows.forEach((r) => r.classList.toggle('on', p >= Number(r.dataset.at)));
+      el._rows.forEach((r) => r.classList.toggle("on", p >= Number(r.dataset.at)));
       // the headline steps aside as the camera moves in (one motion, not a cut)
       const out = seg(p, 0.06, 0.34);
       copy.style.transform = `translate3d(0, ${(ease(out) * g.ch * 0.3).toFixed(1)}px, 0)`;
       copy.style.opacity = (1 - out).toFixed(3);
-      copy.style.visibility = out >= 1 ? 'hidden' : '';
-      // match cut: the same line, close up
-      const m = seg(p, 0.72, 0.9);
-      close.style.opacity = m.toFixed(3);
-      close.style.setProperty('--cs', lerp(1.14, 1, seg(p, 0.72, 1)).toFixed(4));
-      if (p > 0.9) once('hero', () => track('story_progress', { step: 'hero' }));
+      copy.style.visibility = out >= 1 ? "hidden" : "";
+      if (p > 0.9) once("hero", () => track("story_progress", { step: "hero" }));
     },
     statement(el, p) {
       const words = el._w || (el._w = $$('.w', el));

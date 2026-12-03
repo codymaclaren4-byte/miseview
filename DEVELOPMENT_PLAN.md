@@ -562,4 +562,8 @@ scanning with on-device cropping, push notifications for the Monday recap) to be
   site/public/img); headline bottom left; one priced button; four specs; a viewfinder locked on the CHKN BRST line.
   The hero is one pinned shot (scenes.js `hero`): camera pushes into that line, the tag grows into a card (read →
   re-costed dishes, sample data), then a match cut to the close-up before the scan scene. Statement scene moved after
-  the margin ring. Known: the photo's invoice shows four lines but the $236.60 total of all six.
+  the margin ring.
+- Founder didn't like the AI look: hero is now a real photograph, "Torn receipts hanging from a metal dispenser" by
+  mediha ekici (Unsplash License, free; credited on the hero). Portrait 2000×2500 (+1100w for phones) in
+  site/public/img. Wide screens: photo on the right at full height, its black wall fading into the page; tall
+  screens: full bleed. The viewfinder locks on ticket B13; the card is labeled sample data. AI images removed.
