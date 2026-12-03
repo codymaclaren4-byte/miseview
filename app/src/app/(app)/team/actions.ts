@@ -48,9 +48,13 @@ export async function invite(email: string, role: string): Promise<Result> {
 
 export async function revokeInvite(id: string): Promise<Result> {
   const ws = await requireWorkspace();
+  if (ws.org.role !== 'owner' && ws.org.role !== 'manager') return { ok: false, error: 'Only owners and managers can cancel invitations.' };
   if (!z.uuid().safeParse(id).success) return { ok: false, error: 'Invitation not found.' };
   const supabase = await createClient();
-  const { data, error } = await supabase.from('invitations').update({ revoked_at: new Date().toISOString() }).eq('id', id).eq('org_id', ws.org.id).is('accepted_at', null).select('id');
+  // Managers cancel only what they could send: chef and employee invitations (the database enforces this too).
+  let q = supabase.from('invitations').update({ revoked_at: new Date().toISOString() }).eq('id', id).eq('org_id', ws.org.id).is('accepted_at', null);
+  if (ws.org.role === 'manager') q = q.in('role', ['chef', 'employee']);
+  const { data, error } = await q.select('id');
   if (error || !data?.length) return { ok: false, error: 'Could not revoke it.' };
   revalidatePath('/team');
   return { ok: true };

@@ -15,6 +15,10 @@ click-by-click details for each technical step. Claude can run anything that's c
 3. **Insurance** – errors & omissions (professional liability) and cyber liability.
 4. **Rotate the leaked keys** – the Google client secret pasted in chat (ends M-JQ) and the staging Supabase secret key
    pasted in chat. Make new ones; delete the old ones.
+   **Make the code private**: the GitHub repository `miseview` is public, so anyone can read and copy the whole
+   app. No keys are in it (checked the full history on 2026-12-03), but it's your product. GitHub → the repository →
+   Settings → General → Danger Zone → Change visibility → Private. Netlify keeps deploying from it after you
+   reconnect it if asked; CI keeps running (private repositories get 2,000 free CI minutes a month).
 5. **Live database** – approve the Supabase Pro project (~$25/month). DEPLOY.md §1.
 6. **Email** – Postmark account, request approval, verify the miseview.com domain. DEPLOY.md §4. Without this, real
    customers can't receive the sign-up confirmation email.

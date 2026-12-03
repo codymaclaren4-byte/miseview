@@ -34,8 +34,8 @@ export default async function InvitePage({ params }: { params: Promise<{ token: 
               {user ? (
                 user.email?.toLowerCase() === inv.email
                   ? <AcceptInvite token={token} />
-                  : (<><p className="err-msg">You’re signed in as {user.email}. To accept, sign out, then open this invitation link again and sign in as {inv.email}.</p>
-                    <form action="/auth/signout" method="post"><button type="submit" className="btn btn-ghost">Sign out</button></form></>)
+                  : (<><p className="err-msg">You’re signed in as {user.email}. To accept, sign out, then sign in as {inv.email}; you’ll come straight back here.</p>
+                    <form action="/auth/signout" method="post"><input type="hidden" name="next" value={`/invite/${token}`} /><button type="submit" className="btn btn-ghost">Sign out</button></form></>)
               ) : (
                 <div className="form-actions">
                   <Link className="btn" href={`/signup?next=${next}`}>Create an account</Link>

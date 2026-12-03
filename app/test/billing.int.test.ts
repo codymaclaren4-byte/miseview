@@ -14,6 +14,7 @@ process.env.STRIPE_WEBHOOK_SECRET = `whsec_${randomBytes(24).toString('hex')}`; 
 
 let owner: { id: string; client: SupabaseClient };
 let org: string;
+let org2: string | undefined; // a second restaurant (same owner) for the one-trial-per-card test
 let stripe: Stripe;
 const customers: string[] = [];
 
@@ -38,7 +39,7 @@ beforeAll(async () => {
 afterAll(async () => {
   if (!run) return;
   for (const c of customers) { try { await stripe.customers.del(c); } catch { /* already gone */ } }
-  await cleanup([org].filter(Boolean), [owner?.id].filter(Boolean));
+  await cleanup([org, org2].filter(Boolean) as string[], [owner?.id].filter(Boolean));
 });
 
 describe.skipIf(!run)('Stripe billing (sandbox)', () => {
@@ -173,13 +174,16 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
     const db = await admin();
     const { planPriceId, syncSubscription } = await import('@/lib/billing/stripe');
     const price = await planPriceId(stripe);
-    const trial = async () => {
-      const c = await stripe.customers.create({ name: 'Trial card (synthetic)', metadata: { org_id: org } });
+    // The same card used for a trial at a second restaurant (a second trial at the SAME restaurant is a duplicate
+    // checkout, handled by the next test).
+    org2 = (await owner.client.rpc('create_organization', { p_name: 'Billing Int 2 (synthetic)', p_location_name: 'Main' })).data;
+    const trial = async (orgId: string) => {
+      const c = await stripe.customers.create({ name: 'Trial card (synthetic)', metadata: { org_id: orgId } });
       customers.push(c.id);
       const pm = await stripe.paymentMethods.attach('pm_card_visa', { customer: c.id });
-      return { pm, s: await stripe.subscriptions.create({ customer: c.id, items: [{ price }], default_payment_method: pm.id, trial_period_days: 14, metadata: { org_id: org } }) };
+      return { pm, s: await stripe.subscriptions.create({ customer: c.id, items: [{ price }], default_payment_method: pm.id, trial_period_days: 14, metadata: { org_id: orgId } }) };
     };
-    const a = await trial();
+    const a = await trial(org);
     const fp = a.pm.card!.fingerprint!;
     // Leave any existing record for this test card as it was (put back afterwards).
     const { data: before } = await db.from('trial_cards').select('*').eq('fingerprint', fp).maybeSingle();
@@ -188,7 +192,7 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
       await syncSubscription(stripe, a.s.id);
       expect((await stripe.subscriptions.retrieve(a.s.id)).status).toBe('trialing');
       expect((await db.from('profiles').select('trial_used_at').eq('id', owner.id).single()).data!.trial_used_at).not.toBeNull();
-      const b = await trial();
+      const b = await trial(org2!);
       await syncSubscription(stripe, b.s.id);
       const after = await stripe.subscriptions.retrieve(b.s.id);
       expect(after.status).toBe('active'); // trial ended, first payment taken
@@ -221,5 +225,53 @@ describe.skipIf(!run)('Stripe billing (sandbox)', () => {
       const s = await stripe.subscriptions.create({ customer: c.id, items: [{ price: await planPriceId(stripe) }], default_payment_method: pm.id, payment_behavior: 'error_if_incomplete' });
       return s.status;
     })).rejects.toThrow();
+  });
+
+  it('a late event for an old subscription never replaces the live one; a duplicate trial is cancelled', async () => {
+    const db = await admin();
+    const { planPriceId, syncSubscription } = await import('@/lib/billing/stripe');
+    const { data: row } = await db.from('subscriptions').select('stripe_customer_id').eq('org_id', org).single();
+    const customer = row!.stripe_customer_id!;
+    const price = await planPriceId(stripe);
+    const pm = await stripe.paymentMethods.attach('pm_card_visa', { customer });
+    const old = await stripe.subscriptions.create({ customer, items: [{ price }], default_payment_method: pm.id, metadata: { org_id: org } });
+    await syncSubscription(stripe, old.id);
+    await stripe.subscriptions.cancel(old.id);
+    await syncSubscription(stripe, old.id);
+    const live = await stripe.subscriptions.create({ customer, items: [{ price }], default_payment_method: pm.id, metadata: { org_id: org } });
+    await syncSubscription(stripe, live.id);
+    expect((await sub()).stripe_subscription_id).toBe(live.id);
+    // Stripe re-sends the old subscription's cancellation after the new one is on file.
+    expect((await postWebhook('customer.subscription.deleted', { id: old.id })).status).toBe(200);
+    expect(await sub()).toMatchObject({ status: 'active', stripe_subscription_id: live.id });
+    expect(await access()).toBe(true);
+    // A second checkout finished with a trial: cancelled before it can ever bill; the live one stays on file.
+    const dup = await stripe.subscriptions.create({ customer, items: [{ price }], default_payment_method: pm.id, trial_period_days: 14, metadata: { org_id: org } });
+    await syncSubscription(stripe, dup.id);
+    expect((await stripe.subscriptions.retrieve(dup.id)).status).toBe('canceled');
+    expect((await sub()).stripe_subscription_id).toBe(live.id);
+  });
+
+  it('checkout is refused while Stripe has a live subscription, even before the webhook arrives', async () => {
+    const db = await admin();
+    const { checkoutUrl, AlreadySubscribedError } = await import('@/lib/billing/stripe');
+    // Our copy lags behind Stripe (the webhook hasn't arrived yet).
+    await db.from('subscriptions').update({ status: 'incomplete', stripe_subscription_id: null }).eq('org_id', org);
+    await expect(checkoutUrl(stripe, { id: org, name: 'Billing Int (synthetic)' }, { id: owner.id, email: null })).rejects.toBeInstanceOf(AlreadySubscribedError);
+    expect((await sub()).status).toBe('active'); // and our copy caught up
+  });
+
+  it('a new checkout closes older checkout pages still open', async () => {
+    const { checkoutUrl } = await import('@/lib/billing/stripe');
+    const s = await sub();
+    await stripe.subscriptions.cancel(s.stripe_subscription_id!);
+    await postWebhook('customer.subscription.deleted', { id: s.stripe_subscription_id! });
+    const { data: row } = await (await admin()).from('subscriptions').select('stripe_customer_id').eq('org_id', org).single();
+    const o = { id: org, name: 'Billing Int (synthetic)' };
+    const u = { id: owner.id, email: null };
+    await checkoutUrl(stripe, o, u);
+    await checkoutUrl(stripe, o, u);
+    const open = await stripe.checkout.sessions.list({ customer: row!.stripe_customer_id!, status: 'open', limit: 10 });
+    expect(open.data.length).toBe(1);
   });
 });

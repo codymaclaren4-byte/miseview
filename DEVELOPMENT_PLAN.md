@@ -505,3 +505,26 @@ scanning with on-device cropping, push notifications for the Monday recap) to be
 - Founder decision: adding a location charges right away (prorated, `always_invoice`), closing one leaves a credit
   (no refund), nothing during the trial; failed card → past due with the 7-day grace. Locations page says so. Stripe
   sandbox test: invoice `subscription_update` paid at once, customer credit after closing, no refund (billing 12/12).
+
+## 2026-12-03 — launch-risk sweep (after merging launch readiness)
+- First GitHub CI run on main: all green (type check, lint, unit tests, Netlify build, database tests both modes).
+- Repository is PUBLIC. Full git history scanned for keys: only fake test strings. Founder item added to
+  LAUNCH_CHECKLIST (make it private).
+- Production build checked in the browser: CSP blocks nothing on 17 app pages; Supabase → Google sign-in hand-off works.
+- Billing fixes (Stripe sandbox, 15/15; the 3 new tests fail on the old code):
+  - `syncSubscription` never lets a different subscription replace the restaurant's current one while that one is
+    live in Stripe (late `customer.subscription.deleted` for an old subscription used to lock a paying restaurant out).
+    A duplicate that is still in its trial is cancelled before it can bill; a paid duplicate is logged for a refund.
+  - `checkoutUrl` asks Stripe (not our copy) whether a live subscription exists, closes older open checkout pages,
+    and creates the Stripe customer with an idempotency key (two quick clicks → one customer).
+  - One-trial-per-card test now uses a second restaurant (a second trial at the same restaurant is a duplicate).
+  - Billing page wording now matches the charge-right-away decision.
+- Team: managers can cancel only chef/employee invitations (migration 0036 + action check; DB test fails without it).
+- Sign-in: signing out from an invitation returns to it after signing in; a signed-in visit to /login?next=… goes to
+  that page (safeNext still blocks outside addresses).
+- Netlify: the invoice reader detects Netlify by SITE_ID too (NETLIFY may only exist at build time), and logs why if it
+  falls back. Website scanner AI timeout 50 s, no retry (Netlify cuts functions at ~60 s). App `engines`: Node ≥ 22.
+- DEPLOY.md: variable scopes vs deploy contexts, secrets-scanning note, wait for DNS before testing sign-in, a check
+  of the background jobs after the first deploy.
+- Reviewed and fine: password-reset/confirm emails use token_hash links (work across devices); AI spend is blocked in
+  the database once access lapses; open-redirect guard; last-owner protection; role changes.

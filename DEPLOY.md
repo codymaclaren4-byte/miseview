@@ -29,9 +29,15 @@ for the order of the whole launch.
    Build command and functions come from `app/netlify.toml`.
 2. **Plan check**: AI reading runs in a Background Function (up to 15 minutes). Make sure your Netlify plan includes
    Background Functions; without them uploaded invoices wait forever.
-3. **Environment variables** (Site configuration → Environment variables). Set every secret's scope to
-   **Production only** (not Deploy Previews/Branch deploys), or turn Deploy Previews off: otherwise unreviewed code
-   in a pull request would run against the live database and live Stripe.
+3. **Environment variables** (Site configuration → Environment variables). Netlify asks two things per variable:
+   - **Scopes**: leave **All scopes** (Builds, Functions, Runtime) for every variable, including the `NEXT_PUBLIC_`
+     ones: the background invoice reader needs them while it runs, and fails if they're limited to Builds.
+   - **Deploy contexts**: choose **Production** only (not Deploy Previews/Branch deploys), or turn Deploy Previews
+     off: otherwise unreviewed code in a pull request would run against the live database and live Stripe. (Preview
+     builds then stop with a "missing NEXT_PUBLIC_SUPABASE_URL" error; that's expected and harmless.)
+   - Don't tick "Contains secret values" for the three `NEXT_PUBLIC_` variables: they're public by design (they're
+     in every page), and Netlify's secret scanner would fail the build. If a build ever fails with "secrets
+     scanning", add a variable `SECRETS_SCAN_OMIT_KEYS` = `NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY,NEXT_PUBLIC_APP_URL`.
    | Name | Value |
    |---|---|
    | NEXT_PUBLIC_SUPABASE_URL | production project URL (public) |
@@ -55,6 +61,12 @@ for the order of the whole launch.
    Optional AI settings (`INVOICE_MODEL` etc.) are described in `app/.env.example`; the defaults are fine.
 4. **Functions region**: Site configuration → Functions → same region as Supabase (US East).
 5. **Domain**: add `app.miseview.com` (DNS: CNAME `app` → the Netlify site address). HTTPS is automatic.
+   Wait until https://app.miseview.com opens before testing sign-in: every sign-in and email link points to
+   app.miseview.com, so testing on the `….netlify.app` address sends you to a page that doesn't exist yet.
+6. **Check the background jobs** (after the first deploy): Netlify → Logs → Functions. Open `queue-sweep`,
+   `pos-sync` and `billing-sync`: each should show recent runs without "not configured". Then upload one invoice in
+   the app: `ai-queue-background` should show a run within a few seconds and the invoice should be read within a
+   minute. If the app's logs say "Reading runs inside the request", CRON_SECRET is missing or too short.
 
 ## 3. Netlify: the marketing site (miseview.com)
 1. A second Netlify site from the same repository, **Base directory: `site`** (`site/netlify.toml` sets the rest).

@@ -2,6 +2,7 @@ import { createServerClient } from '@supabase/ssr';
 import { NextResponse, type NextRequest } from 'next/server';
 import { publicEnv } from '@/lib/env';
 import type { Database } from './database.types';
+import { safeNext } from '@/lib/auth/validation';
 
 // Paths anyone can open. Everything else requires a signed-in user.
 const PUBLIC_PATHS = ['/login', '/signup', '/forgot-password', '/check-email', '/auth/', '/api/cron/', '/api/stripe/', '/invite/', '/api/recap/unsubscribe'];  // /api/cron/ and /api/stripe/ check their own secret / signature; the unsubscribe link its own signature
@@ -57,7 +58,9 @@ export async function updateSession(request: NextRequest) {
     return redirectTo('/login', path === '/' ? {} : { next: path + request.nextUrl.search });
   }
   if (signedIn && matches(path, GUEST_ONLY)) {
-    return redirectTo('/');
+    // Already signed in: go where the link meant to send them (e.g. an invitation), not always the Overview.
+    const next = new URL(safeNext(request.nextUrl.searchParams.get('next')), request.nextUrl.origin);
+    return redirectTo(next.pathname, Object.fromEntries(next.searchParams));
   }
   return response;
 }

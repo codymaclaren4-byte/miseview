@@ -36,7 +36,8 @@ const CONFIG = {
   extraOrigins: env('SCANNER_ALLOWED_ORIGINS', '').split(',').map((s) => s.trim()).filter(Boolean),
 };
 
-const anthropic = new Anthropic({ timeout: 110_000, maxRetries: 1 });
+// Netlify stops a function after about 60 s: finish (or fail with the friendly message) well before that.
+const anthropic = new Anthropic({ timeout: 50_000, maxRetries: 0 });
 
 const MEDIA_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp', 'application/pdf']);
 const MAX_FILE_BYTES = 7 * 1024 * 1024;

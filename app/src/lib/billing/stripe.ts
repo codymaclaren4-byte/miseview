@@ -120,6 +120,19 @@ async function oneTrialPerCard(stripe: Stripe, sub: Stripe.Subscription, orgId: 
 
 const ts = (s: number | null | undefined) => (s ? new Date(s * 1000).toISOString() : null);
 
+/** Subscription states that still bill or can come back without a new checkout. */
+const LIVE = new Set<string>(['active', 'trialing', 'past_due', 'unpaid', 'paused']);
+export const isLive = (status: string) => LIVE.has(status);
+
+/** Thrown by checkoutUrl when Stripe already holds a live subscription for this restaurant's customer. */
+export class AlreadySubscribedError extends Error { constructor() { super('already subscribed'); } }
+
+/** The customer's live subscription in Stripe itself (not our copy, which a slow webhook can leave behind), or null. */
+export async function liveSubscriptionFor(stripe: Stripe, customerId: string): Promise<Stripe.Subscription | null> {
+  const list = await stripe.subscriptions.list({ customer: customerId, status: 'all', limit: 20 });
+  return list.data.find((x) => isLive(x.status)) ?? null;
+}
+
 /** Copy a Stripe subscription's state onto the organization (always re-read from Stripe, so event order can't matter). */
 export async function syncSubscription(stripe: Stripe, subscriptionId: string): Promise<string | null> {
   let sub: Stripe.Subscription = await stripe.subscriptions.retrieve(subscriptionId);
@@ -140,11 +153,29 @@ export async function syncSubscription(stripe: Stripe, subscriptionId: string): 
     }
     return null;
   }
+  const { data: prev } = await db.from('subscriptions').select('status, past_due_since, stripe_subscription_id').eq('org_id', orgId).maybeSingle();
+  // A different subscription than the one on file (a late event for an old, cancelled one, or a duplicate checkout)
+  // never replaces the restaurant's current subscription while that one is still live in Stripe.
+  if (prev?.stripe_subscription_id && prev.stripe_subscription_id !== sub.id) {
+    let current: Stripe.Subscription | null = null;
+    try { current = await stripe.subscriptions.retrieve(prev.stripe_subscription_id); } catch { current = null; }
+    if (current && isLive(current.status)) {
+      if (isLive(sub.status)) {
+        if (sub.status === 'trialing') {
+          // Nothing has been charged on a trial: cancel the duplicate so it never bills.
+          console.warn('stripe sync: second subscription for one restaurant during its trial; cancelling the duplicate');
+          await stripe.subscriptions.cancel(sub.id);
+        } else {
+          console.error('stripe sync: second PAID subscription for one restaurant; cancel and refund it in Stripe', { org: orgId, subscription: sub.id });
+        }
+      }
+      return orgId;
+    }
+  }
   if (sub.status === 'trialing') sub = await oneTrialPerCard(stripe, sub, orgId);
   const item = sub.items.data[0];
   const interval = item?.price?.recurring?.interval === 'year' ? 'year' : 'month';
   // The 7-day grace after a failed payment counts from when it first failed (kept while it stays past due).
-  const { data: prev } = await db.from('subscriptions').select('status, past_due_since').eq('org_id', orgId).maybeSingle();
   const pastDueSince = sub.status === 'past_due' ? (prev?.status === 'past_due' && prev.past_due_since ? prev.past_due_since : new Date().toISOString()) : null;
   const { error } = await db.from('subscriptions').update({
     past_due_since: pastDueSince,
@@ -174,8 +205,16 @@ export async function checkoutUrl(stripe: Stripe, org: { id: string; name: strin
   ]);
   let customer = sub?.stripe_customer_id ?? null;
   if (!customer) {
-    customer = (await stripe.customers.create({ name: org.name.slice(0, 200), ...(email ? { email } : {}), metadata: { org_id: org.id } })).id;
+    // Same key for the same restaurant: two quick clicks get one Stripe customer, not two.
+    customer = (await stripe.customers.create({ name: org.name.slice(0, 200), ...(email ? { email } : {}), metadata: { org_id: org.id } }, { idempotencyKey: `mv-customer-${org.id}` })).id;
     await db.from('subscriptions').update({ stripe_customer_id: customer }).eq('org_id', org.id);
+  } else {
+    // Ask Stripe, not our copy: right after a checkout the webhook may not have arrived yet.
+    const live = await liveSubscriptionFor(stripe, customer);
+    if (live) { await syncSubscription(stripe, live.id); throw new AlreadySubscribedError(); }
+    // Close any checkout page still open from an earlier click, so only the newest one can start a subscription.
+    const open = await stripe.checkout.sessions.list({ customer, status: 'open', limit: 20 });
+    for (const o of open.data) { try { await stripe.checkout.sessions.expire(o.id); } catch { /* finished meanwhile */ } }
   }
   // One free trial per restaurant: not again after a subscription existed (e.g. cancelled and coming back).
   const firstTime = !sub?.stripe_subscription_id && sub?.status !== 'canceled' && !profile?.trial_used_at;

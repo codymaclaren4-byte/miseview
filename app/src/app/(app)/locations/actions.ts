@@ -15,7 +15,7 @@ const Loc = z.object({
   timezone: z.enum(TIMEZONES.map((t) => t.id) as [string, ...string[]], { message: 'Choose a time zone.' }),
 });
 
-/** Billing follows the number of open locations (Stripe prorates). Never blocks the change itself. */
+/** Billing follows the number of open locations: an added one is invoiced and charged now (prorated), a closed one leaves a credit. Never blocks the change itself. */
 async function rebill(orgId: string): Promise<string> {
   const stripe = stripeClient();
   if (!stripe) return '';

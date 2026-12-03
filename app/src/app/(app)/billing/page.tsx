@@ -98,7 +98,7 @@ export default async function BillingPage({ searchParams }: { searchParams: Prom
           </>
         )}
       </section>
-      <p className="fine">Adding or closing a location changes the total from the next bill (Stripe prorates the difference). You can switch between monthly and annual in Manage billing. Sales tax, where it applies, is calculated and added by Stripe at checkout.</p>
+      <p className="fine">Adding a location charges your card right away for the rest of the current billing period (prorated); closing one leaves a credit on your next invoice. Nothing is charged during the free trial. You can switch between monthly and annual in Manage billing. Sales tax, where it applies, is calculated and added by Stripe at checkout.</p>
     </div>
   );
 }

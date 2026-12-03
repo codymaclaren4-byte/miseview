@@ -4,7 +4,7 @@ import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { adminClient } from '@/lib/supabase/admin';
 import { publicEnv } from '@/lib/env';
-import { checkoutUrl, stripeClient, type Interval } from '@/lib/billing/stripe';
+import { AlreadySubscribedError, checkoutUrl, stripeClient, type Interval } from '@/lib/billing/stripe';
 import { auditPos as audit } from '@/lib/pos/audit';
 
 type Result = { ok: false; error: string } | undefined;
@@ -28,6 +28,7 @@ export async function startCheckout(interval: Interval = 'month', renewalConsent
   }
   let url: string;
   try { url = await checkoutUrl(stripe, ws.org, { id: ws.user.id, email: ws.user.email }, interval); } catch (e) {
+    if (e instanceof AlreadySubscribedError) return { ok: false, error: 'You’re already subscribed (it can take a moment to show here). Refresh this page, or use Manage billing to change it.' };
     console.error('checkout failed', e instanceof Error ? e.message : '');
     return { ok: false, error: 'Couldn’t open checkout. Please try again.' };
   }
