@@ -556,3 +556,10 @@ scanning with on-device cropping, push notifications for the Monday recap) to be
 - Reduced motion / no JS: finished states, no pinning. A scene that doesn't fit the screen (short phones) unpins.
   Checked in the browser at 1440×900, 1280×720, 375×812 and 375×667; no sideways scroll; site tests 13/13.
 - Other pages still use the previous look (shared style.css untouched).
+- Hero rework (founder's nine-pass guide), same branch: Bricolage Grotesque (self-hosted, OFL) in two weights site-wide;
+  homepage palette from the hero photo (deep #0F0E0C, light #ECEAE6, MiseView blue as the rare accent; orange/cream
+  removed); fake invoice/phone UI replaced by one AI-generated photo (founder-supplied: wide, tall and close-up in
+  site/public/img); headline bottom left; one priced button; four specs; a viewfinder locked on the CHKN BRST line.
+  The hero is one pinned shot (scenes.js `hero`): camera pushes into that line, the tag grows into a card (read →
+  re-costed dishes, sample data), then a match cut to the close-up before the scan scene. Statement scene moved after
+  the margin ring. Known: the photo's invoice shows four lines but the $236.60 total of all six.
