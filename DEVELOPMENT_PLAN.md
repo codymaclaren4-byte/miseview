@@ -542,3 +542,14 @@ scanning with on-device cropping, push notifications for the Monday recap) to be
   the monthly table, P&L and recap stay real-data only.
 - Tests: 5 new engine tests; DB test that chefs/other restaurants can't set the opening date. Checked in the browser on
   the staging sample restaurant (opening date set to 2025-03-01 there).
+
+## 2026-12-03 — Password: change it from Account & data (founder asked for forgot/reset)
+- "Forgot your password?" (login → email link → /reset-password) already existed; tested end to end on staging with a
+  synthetic login: reset link signs in, mismatched confirmation is refused, new password works, old one is rejected.
+- New: Account & data → Password. Change password needs the current one (checked with a throwaway sign-in that never
+  touches the session; Supabase's sign-in rate limits apply), then signs out other devices. "Email me a reset link"
+  sends the same reset email; Google-only logins see "Email me a link to set a password" instead.
+  Tested on staging: wrong current password refused, correct one changes it (old rejected, new works), still signed in.
+  The email button wasn't clicked (it would send to a fake address); it uses the same call as the forgot page.
+- Small known gap: after a reset, a restaurant without access lands on Billing, where the "password updated" note
+  isn't shown.
