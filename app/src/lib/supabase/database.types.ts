@@ -1565,6 +1565,7 @@ export type Database = {
         Row: {
           org_id: string
           sent_at: string
+          status: string
           user_id: string
           week_start: string
         }
@@ -1572,12 +1573,14 @@ export type Database = {
         Insert: {
           org_id: string
           sent_at?: string
+          status?: string
           user_id: string
           week_start: string
         }
         Update: {
           org_id?: string
           sent_at?: string
+          status?: string
           user_id?: string
           week_start?: string
         }
@@ -1967,6 +1970,89 @@ export type Database = {
           },
           {
             foreignKeyName: "sales_lines_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      stock_out: {
+        Row: {
+          base_qty: number
+          created_at: string
+          created_by: string | null
+          deleted_at: string | null
+          entered_value: number | null
+          id: string
+          ingredient_id: string
+          location_id: string
+          note: string | null
+          org_id: string
+          out_date: string
+          pack_text: string | null
+          quantity: number
+          reason: string
+          received: number | null
+          unit: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          base_qty: number
+          created_at?: string
+          created_by?: string | null
+          deleted_at?: string | null
+          entered_value?: number | null
+          id?: string
+          ingredient_id: string
+          location_id: string
+          note?: string | null
+          org_id: string
+          out_date: string
+          pack_text?: string | null
+          quantity: number
+          reason?: string
+          received?: number | null
+          unit: string
+          updated_at?: string
+        }
+        Update: {
+          base_qty?: number
+          created_at?: string
+          created_by?: string | null
+          deleted_at?: string | null
+          entered_value?: number | null
+          id?: string
+          ingredient_id?: string
+          location_id?: string
+          note?: string | null
+          org_id?: string
+          out_date?: string
+          pack_text?: string | null
+          quantity?: number
+          reason?: string
+          received?: number | null
+          unit?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "stock_out_ingredient_id_fkey"
+            columns: ["ingredient_id"]
+            isOneToOne: false
+            referencedRelation: "ingredients"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "stock_out_location_id_fkey"
+            columns: ["location_id"]
+            isOneToOne: false
+            referencedRelation: "locations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "stock_out_org_id_fkey"
             columns: ["org_id"]
             isOneToOne: false
             referencedRelation: "organizations"
@@ -2419,6 +2505,30 @@ export type Database = {
           amount: string
           invoice_count: number
           reason: string
+        }[]
+      }
+      stock_out_valued: {
+        Args: { p_from: string; p_org: string; p_to: string }
+        Returns: {
+          base_qty: string
+          category: string
+          created_at: string
+          id: string
+          ingredient_id: string
+          ingredient_name: string
+          location_id: string
+          not_food: boolean
+          note: string
+          out_date: string
+          pack_text: string
+          price_date: string
+          quantity: string
+          reason: string
+          received: string
+          unit: string
+          updated_at: string
+          value: string
+          value_source: string
         }[]
       }
     }

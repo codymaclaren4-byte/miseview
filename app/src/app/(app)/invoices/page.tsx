@@ -89,6 +89,7 @@ export default async function InvoicesPage({ searchParams }: { searchParams: Pro
         </div>
         <div className="head-actions">
           <Link className="btn btn-ghost" href="/spending">Spending history</Link>
+          <Link className="btn btn-ghost" href="/invoices/out">Sold or moved out</Link>
           <Link className="btn" href="/invoices/new">Upload invoices</Link>
         </div>
       </header>

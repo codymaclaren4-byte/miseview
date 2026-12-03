@@ -5,7 +5,7 @@ import { formatDate, formatMoney, formatPct } from '@/core/format';
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 const short = (iso: string) => formatDate(iso, { month: 'short', day: 'numeric' });
-const DISCLAIMER = 'Figures are estimates based on the invoices, recipes and sales in MiseView. MiseView isn’t accounting, tax or financial advice.';
+const DISCLAIMER = 'Figures are estimates based on the invoices, recipes and sales in MiseView when this was sent; if more come in for that week, the Overview updates. MiseView isn’t accounting, tax or financial advice.';
 
 /** Subject, plain text and HTML for one restaurant's recap. `appUrl` has no trailing slash. */
 export function recapEmail(r: Recap, orgName: string, appUrl: string, unsubscribeUrl: string) {

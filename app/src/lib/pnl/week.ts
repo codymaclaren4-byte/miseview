@@ -4,6 +4,7 @@ import type { Database } from '@/lib/supabase/database.types';
 import { Decimal, parseAmount } from '@/core/decimal';
 import { addDays, computeWeek, costMenuItem, toIngredientBase, type RecipeCost, type SalesCategory } from '@/core/costing';
 import { splitPurchases } from '@/core/categories';
+import { splitStockOut } from '@/core/stockout';
 import { loadCosting } from '@/lib/costing/context';
 import { fetchAll } from '@/lib/supabase/paging';
 
@@ -36,6 +37,9 @@ export type WeekData = {
   incomplete: string[];
   ongoing: { ingredient: string; quantity: string; unit: string; cost: string | null; notFood?: boolean }[];
   purchasesBySupplier: { supplier: string; total: string; invoices: number }[];
+  /** Stock sold or moved out this week, at what was paid for it; already taken out of purchases (food) and
+   *  notInFoodCost (bar, non-food). Missing on weeks calculated before this existed. */
+  stockOut?: { food: string; alcohol: string; nonFood: string; count: number; unpriced: number };
 };
 
 const s = (d: Decimal) => d.toFixed();
@@ -43,7 +47,7 @@ const s = (d: Decimal) => d.toFixed();
 export async function computeWeekData(supabase: SupabaseClient<Database>, orgId: string, weekStart: string, locationId: string | null): Promise<WeekData> {
   const weekEnd = addDays(weekStart, 6);
   // Sales are summed per item in the database and every list is paged (the API returns at most 1,000 rows per request).
-  const [sales, invoices, ongoingAll, { count: locationCount }, costing] = await Promise.all([
+  const [sales, invoices, ongoingAll, { count: locationCount }, costing, stockOutAll] = await Promise.all([
     fetchAll((a, b) => supabase.rpc('sales_by_item', { p_org: orgId, p_from: weekStart, p_to: weekEnd, p_location: (locationId ?? undefined) as string }).range(a, b)),
     fetchAll((a, b) => {
       let q = supabase.from('invoices').select('id, total, supplier_name, invoice_lines(kind, category, line_total)').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd);
@@ -53,6 +57,7 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
     fetchAll((a, b) => supabase.from('ongoing_usage').select('ingredient_id, quantity, unit, location_id').eq('org_id', orgId).eq('active', true).order('id').range(a, b)),
     supabase.from('locations').select('id', { count: 'exact', head: true }).eq('org_id', orgId).eq('active', true),
     loadCosting(supabase, orgId, weekEnd), // prices as they were at the end of this week
+    fetchAll((a, b) => supabase.rpc('stock_out_valued', { p_org: orgId, p_from: weekStart, p_to: weekEnd }).range(a, b)),
   ]);
   // Weekly usage for one location: its own rows, plus unassigned rows only when there's a single location.
   const ongoing = ongoingAll.filter((o) => !locationId || o.location_id === locationId || (!o.location_id && (locationCount ?? 1) <= 1));
@@ -67,7 +72,9 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
     total: i.total,
     lines: (i.invoice_lines ?? []).map((l) => ({ kind: l.kind, category: l.category, lineTotal: l.line_total })),
   })));
-  const purchases = split.food;
+  // Stock sold or moved out (e.g. cases sold to a food truck) wasn't used here: take it out at what was paid for it.
+  const stockOut = splitStockOut(stockOutAll.filter((r) => !locationId || r.location_id === locationId).map((r) => ({ category: r.category, notFood: r.not_food, value: r.value })));
+  const purchases = split.food.minus(stockOut.food);
   const ongoingIn = (ongoing ?? []).map((o) => ({ ingredientId: o.ingredient_id, quantity: parseAmount(o.quantity)!, unit: o.unit }));
   const w = computeWeek({ sales: soldItems, purchases, menu: costing.menu, ongoing: ongoingIn, ctx: costing.ctx });
 
@@ -107,7 +114,7 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
   return {
     version: 3, weekStart, weekEnd, computedAt: new Date().toISOString(), pricesAsOf: weekEnd,
     netSales: s(w.netSales), foodSales: s(w.foodSales), alcoholSales: s(w.alcoholSales), notSales: s(w.notSales), purchases: s(w.purchases),
-    notInFoodCost: { alcohol: s(split.alcohol), nonFood: s(split.nonFood), taxAndFees: s(split.taxAndFees), unitemized: s(split.unitemized), billed: s(split.billed) },
+    notInFoodCost: { alcohol: s(split.alcohol.minus(stockOut.alcohol)), nonFood: s(split.nonFood.minus(stockOut.nonFood)), taxAndFees: s(split.taxAndFees), unitemized: s(split.unitemized), billed: s(split.billed) },
     ongoingNonFoodCost: s(w.ongoingNonFoodCost),
     menuCost: s(w.menuCost), ongoingCost: s(w.ongoingCost), theoreticalCost: s(w.theoreticalCost),
     actualPct: w.actualFoodCostPct ? s(w.actualFoodCostPct) : null, theoreticalPct: w.theoreticalFoodCostPct ? s(w.theoreticalFoodCostPct) : null,
@@ -115,11 +122,13 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
     items, unmatched: w.unmatchedSales.map((u) => ({ itemName: u.itemName, quantity: s(u.quantity), netSales: s(u.netSales) })),
     incomplete: w.incompleteItems, ongoing: ongoingDetail,
     purchasesBySupplier: [...bySupplier.entries()].map(([supplier, v]) => ({ supplier, total: s(v.total), invoices: v.invoices })).sort((a, b) => Number(b.total) - Number(a.total)),
+    stockOut: { food: s(stockOut.food), alcohol: s(stockOut.alcohol), nonFood: s(stockOut.nonFood), count: stockOut.count, unpriced: stockOut.unpriced },
   };
 }
 
 /**
- * Latest time data for the week changed: sales imported, invoices approved, or sold items matched to the menu.
+ * Latest time data for the week changed: sales imported, invoices approved, sold items matched to the menu, or stock
+ * going out added, changed or removed.
  * Used to tell people a frozen week has newer data. Scoped to the location when one is selected.
  */
 export async function latestDataChange(supabase: SupabaseClient<Database>, orgId: string, weekStart: string, locationId: string | null = null): Promise<string | null> {
@@ -127,12 +136,14 @@ export async function latestDataChange(supabase: SupabaseClient<Database>, orgId
   let impQ = supabase.from('sales_imports').select('created_at').eq('org_id', orgId).lte('period_start', weekEnd).gte('period_end', weekStart);
   let invQ = supabase.from('invoices').select('approved_at').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd);
   let matchQ = supabase.from('sales_lines').select('matched_at').eq('org_id', orgId).gte('sale_date', weekStart).lte('sale_date', weekEnd).not('matched_at', 'is', null);
-  if (locationId) { impQ = impQ.eq('location_id', locationId); invQ = invQ.eq('location_id', locationId); matchQ = matchQ.eq('location_id', locationId); }
-  const [{ data: imp }, { data: inv }, { data: matched }] = await Promise.all([
+  let outQ = supabase.from('stock_out').select('updated_at').eq('org_id', orgId).gte('out_date', weekStart).lte('out_date', weekEnd); // removed ones too
+  if (locationId) { impQ = impQ.eq('location_id', locationId); invQ = invQ.eq('location_id', locationId); matchQ = matchQ.eq('location_id', locationId); outQ = outQ.eq('location_id', locationId); }
+  const [{ data: imp }, { data: inv }, { data: matched }, { data: out }] = await Promise.all([
     impQ.order('created_at', { ascending: false }).limit(1),
     invQ.order('approved_at', { ascending: false }).limit(1),
     matchQ.order('matched_at', { ascending: false }).limit(1),
+    outQ.order('updated_at', { ascending: false }).limit(1),
   ]);
-  const times = [imp?.[0]?.created_at, inv?.[0]?.approved_at, matched?.[0]?.matched_at].filter((t): t is string => !!t);
+  const times = [imp?.[0]?.created_at, inv?.[0]?.approved_at, matched?.[0]?.matched_at, out?.[0]?.updated_at].filter((t): t is string => !!t);
   return times.length ? times.sort().at(-1)! : null;
 }

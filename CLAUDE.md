@@ -41,6 +41,9 @@ Founder has limited coding experience: explain external setup step by step, neve
   Any SQL function the server calls must be granted to `service_role` explicitly (no default grants).
 - Weekly recap (`core/recap.ts` math, `lib/recap/` load/email/send): stored per finished week in `weekly_recaps`; the
   Overview card and Monday email show the same recap. Deterministic text only (no AI). Opt-out per person.
+- Stock going out (`stock_out`, `/invoices/out`): product sold or moved out, valued by `stock_out_valued()` at the latest
+  approved price on or before its date and taken off food purchases in the P&L, Spending and the recap. Never hard-deleted
+  (`deleted_at`). Anything that sums food purchases must subtract it (`core/stockout.ts splitStockOut`).
 - `app/test/` — staging integration tests (`npm run test:staging`; live AI only with `RUN_LIVE_AI=1`).
 - `supabase/migrations/` — the only way the database schema changes. Never edit an applied migration; add a new one.
 - `supabase/tests/` — RLS / tenant isolation tests.

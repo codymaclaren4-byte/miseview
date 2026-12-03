@@ -26,11 +26,12 @@ async function usedInRecipes(supabase: Client, column: 'ingredient_id' | 'sub_re
 
 /** Everything that would break or silently change if this ingredient were deleted. Empty = safe. */
 export async function ingredientDependents(supabase: Client, id: string): Promise<string[]> {
-  const [used, { data: addons }, { data: fryers }, { data: ongoing }] = await Promise.all([
+  const [used, { data: addons }, { data: fryers }, { data: ongoing }, { count: outCount }] = await Promise.all([
     usedInRecipes(supabase, 'ingredient_id', id),
     supabase.from('ingredient_addons').select('recipes(name)').eq('ingredient_id', id).limit(50),
     supabase.from('equipment').select('name').eq('oil_ingredient_id', id).limit(50),
     supabase.from('ongoing_usage').select('note').eq('ingredient_id', id).limit(50),
+    supabase.from('stock_out').select('id', { count: 'exact', head: true }).eq('ingredient_id', id), // removed entries too: kept for history
   ]);
   return [
     list('Recipes', used.recipes),
@@ -38,6 +39,7 @@ export async function ingredientDependents(supabase: Client, id: string): Promis
     list('Attached costs', names((addons ?? []).flatMap((a) => (a.recipes ? [a.recipes] : [])))),
     list('Fryer oil for', names(fryers)),
     ongoing?.length ? `Weekly usage (${ongoing.length} entr${ongoing.length === 1 ? 'y' : 'ies'}, e.g. butter on the flat-top)` : null,
+    outCount ? `Sold or moved out (${outCount} entr${outCount === 1 ? 'y' : 'ies'})` : null,
   ].filter((x): x is string => x !== null);
 }
 

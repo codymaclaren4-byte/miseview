@@ -5,12 +5,14 @@ import { Decimal } from './decimal';
 import { addDays, costMenuItem, toIngredientBase, type CostContext, type MenuItem, type OngoingUsage, type RecipeCost, type SoldItem } from './costing';
 import { convert, dimensionOf, normalizeUnit } from './units';
 import { formatDate, formatMoney, formatPct } from './format';
+import { ingredientPrices } from './display';
+import { cheaperSupplier, type SupplierPrice } from './insights';
 
 type D = Decimal;
 const ZERO = new Decimal(0);
 
 export type RecapItem = {
-  kind: 'price' | 'usage' | 'menu' | 'saving';
+  kind: 'price' | 'usage' | 'menu' | 'supplier' | 'saving';
   /** Dollars per week this item is worth (cost added, or money left on the table). */
   weekly: string;
   title: string;
@@ -46,6 +48,7 @@ const MIN_USAGE_GAP_PCT = new Decimal(12); // % of what recipes used
 const MAX_RAISE = new Decimal('1.10');     // suggest at most +10% on a menu price
 export const PRICE_BASELINE_DAYS = 56;     // compare ingredient prices with 8 weeks earlier
 export const USAGE_WINDOW_DAYS = 28;       // compare purchases with recipe usage over 4 weeks
+export const SUPPLIER_WINDOW_DAYS = 60;    // compare suppliers you bought the same item from in the last 60 days
 
 function toYield(qty: D, unit: string, yieldUnit: string): D | null {
   if (unit === 'portion' || yieldUnit === 'portion') return unit === yieldUnit ? qty : null;
@@ -132,6 +135,10 @@ export function buildRecap(input: {
   ongoingWeekly: OngoingUsage[];
   /** Food purchases on approved invoices in the same 4 weeks, per ingredient (sum of line totals). */
   windowPurchases: Map<string, D>;
+  /** Ingredients whose purchases can't be compared with recipe usage (fryer oil: used per fryer change, not per recipe). */
+  skipUsage?: Set<string>;
+  /** Latest price per base unit from each supplier an item was bought from in the last SUPPLIER_WINDOW_DAYS. */
+  supplierPrices?: Map<string, SupplierPrice[]>;
   /** Prices per base unit as of PRICE_BASELINE_DAYS before the week's last day. */
   pricesThen: Map<string, D>;
   computedAt: string;
@@ -172,9 +179,23 @@ export function buildRecap(input: {
     }
   }
 
+  // 1b. The same item cheaper from another supplier the restaurant already buys from, priced on last week's usage.
+  for (const [id, list] of input.supplierPrices ?? []) {
+    const c = cheaperSupplier(list);
+    const used = weekUsage.get(id), ing = ctx.ingredients.get(id);
+    if (!c || !used || !ing) continue;
+    const weekly = used.times(c.current.cost.minus(c.cheaper.cost));
+    if (weekly.lessThan(MIN_PRICE_IMPACT)) continue;
+    const per = (cost: D) => ingredientPrices(cost, ing.dimension)[0]?.text ?? formatMoney(cost);
+    items.push({ kind: 'supplier', w: weekly, weekly: weekly.toFixed(2), href: `/ingredients/${id}`,
+      title: `${name(id)}: ${formatPct(c.savingPct)} cheaper from ${c.cheaper.supplier}`,
+      detail: `You last paid ${c.current.supplier} ${per(c.current.cost)} (${short(c.current.date)}); ${c.cheaper.supplier} charged ${per(c.cheaper.cost)} (${short(c.cheaper.date)}). At last week’s usage that’s about ${money0(weekly.times(52).dividedBy(12))} a month, if it’s the same quality.` });
+  }
+
   // 2. Bought vs used over 4 weeks (one week swings too much with delivery days).
   const windowUsage = salesUsage(input.windowSales, input.menu, ctx, input.ongoingWeekly, 4);
   for (const [id, bought] of input.windowPurchases) {
+    if (input.skipUsage?.has(id)) continue;
     const used = windowUsage.get(id), price = ctx.prices.get(id);
     if (!used || !price || !used.greaterThan(0)) continue;
     const usedCost = used.times(price);
@@ -195,7 +216,9 @@ export function buildRecap(input: {
     const mc = costMenuItem(item, ctx, memo);
     if (!mc.complete || !mc.cost || !mc.foodCostPct || !mc.foodCostPct.greaterThan(target)) continue;
     const forTarget = mc.cost.dividedBy(target.dividedBy(100));
-    const suggested = roundUpHalfDollar(Decimal.min(forTarget, item.price.times(MAX_RAISE)));
+    const cap = item.price.times(MAX_RAISE);
+    let suggested = roundUpHalfDollar(Decimal.min(forTarget, cap));
+    if (suggested.greaterThan(cap)) suggested = suggested.minus('0.5'); // rounding never takes it past +10%
     if (!suggested.greaterThan(item.price)) continue;
     const weekly = suggested.minus(item.price).times(qty);
     const monthly = weekly.times(52).dividedBy(12);

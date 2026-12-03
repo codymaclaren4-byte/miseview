@@ -368,6 +368,35 @@ Founder request: a recap every Monday by email, also on the Overview. Last finis
   `docs/weekly-recap-email-preview.html` (sample data).
 - Not verified: a real email through Postmark (not set up yet) and the Netlify schedule (nothing deployed).
 
+## 2026-12-02 — stock going out, price insights, recap review fixes (migrations 0032–0034, branch feature/stock-out-and-insights)
+Founder: "a way to take away product from invoices... we sell 2 cases of chicken a week to a food truck".
+- **Sold or moved out** (`/invoices/out`, linked from Invoices; owners/managers/chefs). Entry = item, amount (cases as on
+  the last invoice, or weight/volume/count), date, why (sold / moved / other), who, what they paid (records only, never
+  food sales), repeat weekly for 4/8/12 weeks. `stock_out` stores the base amount; `stock_out_valued()` values each
+  entry at the latest approved price on or before its date (typed-in value only when the item has no invoice price;
+  unpriced entries are counted and flagged, never guessed). Removing only sets `deleted_at` (no delete privilege, 0034),
+  so a frozen week shows "new data" and can be recalculated.
+- Taken off food purchases in the weekly P&L (`WeekData.stockOut`; bar items off the bar, non-food off non-food), in
+  Spending (new "Sold or moved out" column when used), and in the recap's bought-vs-used check. In the export and the
+  ingredient-delete check. Core: `core/stockout.ts`.
+- **Invoice price impact** (invoice page, owners/managers): each changed price vs the price before the invoice date x the
+  last 4 weeks of recipe usage = dollars a month (`core/insights.ts`, `lib/insights/invoice-impact.ts`). Nothing shown
+  without recent sales.
+- **Cheaper supplier** in the weekly recap: same item bought from another supplier in the last 60 days at least 5%
+  cheaper, priced on last week's usage ("if it's the same quality").
+- Independent review of the recap (8 findings), all fixed: email waits until the week's data is in (week final, or the
+  last day's sales imported) and says numbers are as of sending; week chosen consistently for any week start, never at
+  night; credit lines count in bought-vs-used; fryer oil skipped there; claims are 'sending' → 'sent' with stale
+  claims retried after 15 min (0033); cheap checks before building; restaurant list paged; price raise never over +10%.
+- Pre-existing bug fixed: price-jump warnings compared against an arbitrary earlier price once an item had a long
+  history (1,000-row cap, unordered); now paged and sorted by date and approval.
+- Tests: unit 219, DB 99/99 both modes (stock out 5), staging 54 + 5 skipped (stock out 2, recap 7), lint/tsc clean,
+  build OK. Browser on the sample restaurant: recorded and removed an entry through the form; Nov 16 week showed
+  $3,563.40 (= $3,818.90 − $255.50), "Frozen · new data" after removal, $3,818.90 after Recalculate; Spending and the
+  recap reconcile to the cent; invoice impact card; no horizontal scroll at 952 px or phone width (a wide-table fix).
+- Sample restaurant got 5 weeks of food-truck chicken (extra cases on the invoices + matching stock out) and a cheaper
+  second supplier (Restaurant Depot, sample) for butter and cheddar.
+
 ## Not yet verified
 - Anything on Netlify (nothing deployed). Background processing after the response (`after()`) on serverless.
 - Sign-up email links on a phone (needs deployed URL + template change).

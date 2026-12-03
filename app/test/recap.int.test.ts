@@ -10,7 +10,7 @@ loadEnv();
 async function admin() { const { adminClient } = await import('@/lib/supabase/admin'); return adminClient(); }
 
 let owner: { id: string; client: SupabaseClient }, manager: typeof owner, employee: typeof owner;
-let org: string, weekStart: string, ownerEmail: string;
+let org: string, weekStart: string, ownerEmail: string, lastDaySale: Record<string, unknown>;
 const sent: { To: string; Subject: string; TextBody: string; Headers?: { Name: string; Value: string }[] }[] = [];
 let postmarkStatus = 200;
 const realFetch = globalThis.fetch;
@@ -27,8 +27,8 @@ beforeAll(async () => {
   await db.from('memberships').insert([{ org_id: org, user_id: manager.id, role: 'manager' }, { org_id: org, user_id: employee.id, role: 'employee' }]);
   await db.from('subscriptions').update({ status: 'beta' }).eq('org_id', org);
   await db.from('profiles').update({ weekly_recap_email: false }).eq('id', manager.id); // this manager turned it off
-  const { recentWeeks } = await import('@/lib/pnl/freeze');
-  weekStart = recentWeeks(2, 1, 'America/New_York')[1];
+  const { recapWeekFor } = await import('@/lib/recap/schedule');
+  weekStart = recapWeekFor('2026-11-30', 1); // the week a Monday Nov 30 email covers: Nov 23–29
   const loc = (await db.from('locations').select('id').eq('org_id', org).single()).data!.id;
   const beef = (await db.from('ingredients').insert({ org_id: org, name: 'Int beef (synthetic)', name_key: 'int beef synthetic', dimension: 'mass', category: 'meat' }).select('id').single()).data!.id;
   // 200 g a burger; beef $0.008/g eight weeks before the week ended, $0.01/g in the week (+25%).
@@ -42,7 +42,8 @@ beforeAll(async () => {
     p_header: { name: 'Int Burger', name_key: 'int burger', price: '10', category: '', active: true }, p_lines: [{ ingredient_id: beef, quantity: '200', unit: 'g' }] });
   if (error) throw error;
   const imp = (await db.from('sales_imports').insert({ org_id: org, location_id: loc, file_name: 'int-recap.csv', file_sha256: 'c'.repeat(64), period_start: weekStart, period_end: addDays(weekStart, 6), row_count: 1, net_sales: '1000' } as never).select('id').single()).data!.id;
-  await db.from('sales_lines').insert({ org_id: org, import_id: imp, location_id: loc, sale_date: addDays(weekStart, 2), item_name: 'Int Burger', item_key: 'int burger', menu_item_id: item, quantity: '100', net_sales: '1000' } as never);
+  await db.from('sales_lines').insert({ org_id: org, import_id: imp, location_id: loc, sale_date: addDays(weekStart, 2), item_name: 'Int Burger', item_key: 'int burger', menu_item_id: item, quantity: '60', net_sales: '600' } as never);
+  lastDaySale = { org_id: org, import_id: imp, location_id: loc, sale_date: addDays(weekStart, 6), item_name: 'Int Burger', item_key: 'int burger', menu_item_id: item, quantity: '40', net_sales: '400' };
 
   process.env.POSTMARK_SERVER_TOKEN = 'int-test-not-a-real-token';
   process.env.EMAIL_FROM = 'recap@example.test';
@@ -64,9 +65,15 @@ afterAll(async () => {
 });
 
 describe('weekly recap email (staging)', () => {
+  it('on Monday it waits while the week’s last day has no sales yet (the Sunday file may still come)', async () => {
+    expect(await run()).toEqual({ sent: 0, failed: 0, waiting: 1 });
+    expect(sent).toHaveLength(0);
+    await (await admin()).from('sales_lines').insert(lastDaySale as never);
+  });
+
   it('emails the owner on Monday morning; not the manager who turned it off, never employees', async () => {
     const r = await run();
-    expect(r).toEqual({ sent: 1, failed: 0 });
+    expect(r).toEqual({ sent: 1, failed: 0, waiting: 0 });
     expect(sent.map((m) => m.To)).toEqual([ownerEmail]);
     expect(sent[0].Subject).toMatch(/^Recap Int \(synthetic\): food cost 5.0% last week/); // $50 bought / $1,000 food sales
     expect(sent[0].TextBody).toContain('$40 a week: Int beef (synthetic): price up 25.0% since');
@@ -75,20 +82,30 @@ describe('weekly recap email (staging)', () => {
   });
 
   it('never sends the same week twice', async () => {
-    expect(await run()).toEqual({ sent: 0, failed: 0 });
+    expect(await run()).toEqual({ sent: 0, failed: 0, waiting: 0 });
     expect(sent).toHaveLength(1);
   });
 
   it('a failed send is retried next time (the claim is released)', async () => {
     await (await admin()).from('recap_emails').delete().eq('org_id', org);
     postmarkStatus = 500;
-    expect(await run()).toEqual({ sent: 0, failed: 1 });
+    expect(await run()).toEqual({ sent: 0, failed: 1, waiting: 0 });
     expect(await claims()).toEqual([]);
     postmarkStatus = 200;
   });
 
+  it('a send cut off mid-way is retried after 15 minutes', async () => {
+    const db = await admin();
+    await db.from('recap_emails').delete().eq('org_id', org);
+    await db.from('recap_emails').insert({ org_id: org, week_start: weekStart, user_id: owner.id, status: 'sending', sent_at: new Date(Date.now() - 5 * 60_000).toISOString() });
+    expect(await run()).toEqual({ sent: 0, failed: 0, waiting: 0 }); // 5 minutes: maybe still sending, leave it
+    await db.from('recap_emails').update({ sent_at: new Date(Date.now() - 20 * 60_000).toISOString() }).eq('org_id', org);
+    expect(await run()).toEqual({ sent: 1, failed: 0, waiting: 0 });
+    expect((await db.from('recap_emails').select('status').eq('org_id', org).single()).data!.status).toBe('sent');
+  });
+
   it('isn’t due on a Wednesday', async () => {
-    expect(await run(new Date('2026-12-02T15:00:00Z'))).toEqual({ sent: 0, failed: 0 });
+    expect(await run(new Date('2026-12-02T15:00:00Z'))).toEqual({ sent: 0, failed: 0, waiting: 0 });
   });
 
   it('the recap is stored once the week is final, readable by the owner and not by employees', async () => {

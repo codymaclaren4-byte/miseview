@@ -679,3 +679,6 @@ p { margin: 0; text-wrap: pretty; }
 .recap-amt { font-size: 20px; font-weight: 650; letter-spacing: -.01em; color: var(--red); line-height: 1.1; }
 .recap-amt small { display: block; font-size: 12px; font-weight: 400; color: var(--slate-500); letter-spacing: 0; }
 @media (max-width: 560px) { .recap-list li { grid-template-columns: 1fr; gap: 4px; } }
+/* Sold or moved out: sections holding wide tables stay within the page (the table scrolls inside its own box). */
+.out-page > * { min-width: 0; }
+.out-page .table-wrap { position: relative; } /* keeps screen-reader-only labels inside the scrolling box */

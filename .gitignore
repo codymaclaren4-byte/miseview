@@ -1,7 +1,8 @@
 # Dependencies and builds
 node_modules/
 .next/
-out/
+/out/
+/app/out/
 dist/
 coverage/
 *.tsbuildinfo

@@ -13,7 +13,7 @@ const TABLES: [table: string, order: string][] = [
   ['invoices', 'id'], ['invoice_lines', 'id'], ['recipes', 'id'], ['recipe_lines', 'id'],
   ['menu_items', 'id'], ['menu_item_aliases', 'id'], ['ingredient_addons', 'id'],
   ['sales_imports', 'id'], ['sales_lines', 'id'], ['sales_item_settings', 'item_key'], ['inventory_counts', 'id'],
-  ['ongoing_usage', 'id'], ['equipment', 'id'], ['equipment_menu_items', 'id'], ['oil_changes', 'id'], ['pnl_weeks', 'id'],
+  ['ongoing_usage', 'id'], ['equipment', 'id'], ['equipment_menu_items', 'id'], ['oil_changes', 'id'], ['pnl_weeks', 'id'], ['stock_out', 'id'], ['weekly_recaps', 'week_start'],
 ];
 
 export async function GET() {

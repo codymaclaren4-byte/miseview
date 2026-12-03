@@ -128,19 +128,20 @@ export default async function PnlPage({ searchParams }: { searchParams: Promise<
           <span className="muted small">{sel.frozen ? `Frozen ${formatDate(sel.frozenAt)} · prices as of ${formatDate(d.pricesAsOf)}` : 'Live: updates as data comes in'}</span>
         </div>
         {sel.newerData && (
-          <p className="notice">New sales or invoices for this week arrived after it was frozen. <RecalcButton weekStart={d.weekStart} locationId={locationId} /> to include them (prices stay as of that week).</p>
+          <p className="notice">New sales, invoices or stock going out for this week changed after it was frozen.<RecalcButton weekStart={d.weekStart} locationId={locationId} /> to include them (prices stay as of that week).</p>
         )}
         <dl className="kpis">
           <div><dt>Food sales</dt><dd className="tnum">{formatMoney(d.foodSales ?? d.netSales)}<small>{salesNote(d)}</small></dd></div>
-          <div><dt>Food purchases</dt><dd className="tnum">{formatMoney(d.purchases)}<small>{d.version === 1 ? 'invoice totals (calculated before non-food was separated)' : `from ${d.invoiceCount} approved invoice${d.invoiceCount === 1 ? '' : 's'}`}</small></dd></div>
+          <div><dt>Food purchases</dt><dd className="tnum">{formatMoney(d.purchases)}<small>{d.version === 1 ? 'invoice totals (calculated before non-food was separated)' : `from ${d.invoiceCount} approved invoice${d.invoiceCount === 1 ? '' : 's'}`}{d.stockOut && !parseAmount(d.stockOut.food)!.isZero() && <>, less <Link className="inline-link" href="/invoices/out">{formatMoney(d.stockOut.food)} sold or moved out</Link></>}</small></dd></div>
           <div><dt>Actual food cost</dt><dd className={`tnum ${pctClass(d.actualPct, target)}`}>{formatPct(d.actualPct)}<small>food purchases ÷ food sales</small></dd></div>
           <div><dt>Theoretical food cost</dt><dd className={`tnum ${pctClass(d.theoreticalPct, target)}`}>{formatPct(d.theoreticalPct)}<small>{formatMoney(d.theoreticalCost)} from recipes + ongoing</small></dd></div>
         </dl>
         {!d.salesRowCount && <p className="muted">No sales imported for this week yet, so percentages can’t be calculated. <Link className="inline-link" href="/sales">Import sales</Link>.</p>}
-        {(d.unmatched.length > 0 || d.incomplete.length > 0) && (
+        {(d.unmatched.length > 0 || d.incomplete.length > 0 || (d.stockOut?.unpriced ?? 0) > 0) && (
           <ul className="issue-list">
             {d.unmatched.length > 0 && <li>{d.unmatched.length} sold item{d.unmatched.length === 1 ? '' : 's'} not matched to the menu ({formatMoney(d.unmatched.reduce((a, u) => a.plus(u.netSales), new Decimal(0)))} of sales has no cost). <Link className="inline-link" href="/sales">Match them</Link>.</li>}
             {d.incomplete.length > 0 && <li>Recipe cost incomplete for: {d.incomplete.join(', ')}. Theoretical cost is understated.</li>}
+            {(d.stockOut?.unpriced ?? 0) > 0 && <li><Link className="inline-link" href="/invoices/out">{d.stockOut!.unpriced} stock-out entr{d.stockOut!.unpriced === 1 ? 'y has' : 'ies have'} no price yet</Link> (no approved invoice for that item), so {d.stockOut!.unpriced === 1 ? 'it isn’t' : 'they aren’t'} taken off food purchases.</li>}
           </ul>
         )}
         {d.notInFoodCost && <NotFoodCost n={d.notInFoodCost} ongoingNonFood={d.ongoingNonFoodCost ?? '0'} />}

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
-import { formatDate, formatMoney, formatQty } from '@/core/format';
+import { formatDate, formatMoney, formatPct, formatQty } from '@/core/format';
 import { unitCost, INVOICE_FLAG_TEXT, LINE_FLAG_TEXT, type InvoiceFlag, type LineFlag } from '@/core/invoice';
 import { toLineInput } from '@/lib/invoices/process';
 import { numStr } from '@/lib/supabase/numeric';
@@ -16,6 +16,8 @@ import { HeaderForm } from './HeaderForm';
 import { LineRow, type LineView } from './LineRow';
 import { jumpFor, lastPrices } from '@/lib/invoices/price-jumps';
 import { InvoiceActions } from './InvoiceActions';
+import { invoiceImpact } from '@/lib/insights/invoice-impact';
+import { ingredientPrices } from '@/core/display';
 
 export const metadata: Metadata = { title: 'Invoice' };
 
@@ -38,7 +40,12 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
     : { data: [] };
 
   // Last price paid for each linked ingredient on another approved invoice, to catch typos before they set prices.
-  const lastPrice = await lastPrices(supabase as never, id, lines ?? []);
+  const canSeeImpact = (ws.org.role === 'owner' || ws.org.role === 'manager') && (inv.status === 'needs_review' || inv.status === 'approved');
+  const [lastPrice, impact] = await Promise.all([
+    lastPrices(supabase as never, id, lines ?? []),
+    // What this invoice's price changes mean a month at current sales (owners/managers: it's based on sales).
+    canSeeImpact ? invoiceImpact(supabase, ws.org.id, id, inv.invoice_date) : Promise.resolve(null),
+  ]);
   const jumpText = (l: NonNullable<typeof lines>[number]) => {
     const j = jumpFor(l, lastPrice);
     if (!j) return [];
@@ -128,6 +135,27 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
             }}
             display={{ invoice_date: formatDate(inv.invoice_date), subtotal: formatMoney(inv.subtotal, inv.currency), tax: formatMoney(inv.tax, inv.currency), total: formatMoney(inv.total, inv.currency) }}
           />
+
+          {impact && (
+            <section className="chart-card recap-card" aria-labelledby="imp-h">
+              <h2 id="imp-h" className="h4">What this invoice’s prices mean</h2>
+              {impact.items.length > 0 && (
+                <p>At what you sold in the last 4 weeks, the price changes on this invoice {impact.total.isNegative() ? 'save' : 'add'} about <strong className="tnum">{formatMoney(impact.total.abs(), 'USD', 0)} a month</strong> {impact.total.isNegative() ? 'on' : 'to'} your food cost.</p>
+              )}
+              {impact.items.length > 0 && (
+                <ul className="plain-list">{impact.items.slice(0, 6).map((i) => (
+                  <li key={i.ingredientId}>
+                    <Link className="inline-link" href={`/ingredients/${i.ingredientId}`}>{i.name}</Link>{' '}
+                    <span className={`tnum ${i.changePct.isNegative() ? 'pct-good' : 'pct-bad'}`}>{i.changePct.isNegative() ? '−' : '+'}{formatPct(i.changePct.abs())}</span>{' '}
+                    <span className="muted small">({ingredientPrices(i.before, i.dimension)[0]?.text} → {ingredientPrices(i.after, i.dimension)[0]?.text})</span>{' '}
+                    · <span className="tnum">{i.monthly.isNegative() ? '−' : '+'}{formatMoney(i.monthly.abs(), 'USD', 0)} a month</span>
+                  </li>
+                ))}</ul>
+              )}
+              {impact.unused.length > 0 && <p className="muted small">Price changed, but not used in any dish you sold lately: {impact.unused.slice(0, 6).join(', ')}{impact.unused.length > 6 ? '…' : ''}.</p>}
+              <p className="muted small">Compared with what you paid before {formatDate(impact.since)}. Uses your recipes and the last 4 weeks of sales; the same number of dishes is assumed.</p>
+            </section>
+          )}
 
           <section aria-labelledby="lines-h" className="lines">
             <div className="section-row">
