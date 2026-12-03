@@ -27,7 +27,7 @@ before(async () => {
       if (quotaFails) return new Response('boom', { status: 500 });
       return Response.json(quotaAnswer);
     }
-    if (url.includes('/rest/v1/rpc/scanner_record_usage')) return new Response('', { status: 204 });
+    if (url.includes('/rest/v1/rpc/scanner_record_usage')) return new Response(null, { status: 204 });
     if (url.includes('api.anthropic.com')) return Response.json(anthropicReply);
     throw new Error(`unexpected fetch ${url}`);
   };
