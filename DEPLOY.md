@@ -69,7 +69,8 @@ for the order of the whole launch.
    minute. If the app's logs say "Reading runs inside the request", CRON_SECRET is missing or too short.
 
 ## 3. Netlify: the marketing site (miseview.com)
-1. A second Netlify site from the same repository, **Base directory: `site`** (`site/netlify.toml` sets the rest).
+1. A second Netlify site from the same repository, **Base directory: `site`** (`site/netlify.toml` sets the rest). If the
+   base directory is left empty, the root `netlify.toml` points Netlify at `site` anyway (keep the two files in sync).
 2. Environment variables (Production scope) for the free invoice scanner: `ANTHROPIC_API_KEY` (a separate key with its
    own small spending limit is best), `SUPABASE_URL` and `SUPABASE_SECRET_KEY` (the production project: the scanner
    keeps its daily limits there), `SCANNER_IP_SALT` (random, 32+ characters). Leave `TURNSTILE_SECRET_KEY` unset (the
