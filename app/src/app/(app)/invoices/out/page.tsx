@@ -83,7 +83,7 @@ export default async function StockOutPage() {
   );
 
   return (
-    <div className="page wide out-page">
+    <div className="page wide fit-page">
       <header className="page-head row">
         <div>
           <p className="eyebrow">Purchasing</p>

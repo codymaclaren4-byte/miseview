@@ -4,10 +4,12 @@ import { redirect } from 'next/navigation';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
 import { Decimal, parseAmount } from '@/core/decimal';
-import { formatMoney, formatPct } from '@/core/format';
+import { formatDate, formatMoney, formatPct } from '@/core/format';
 import { categoryLabel, countsInFoodCost } from '@/core/categories';
 import { splitStockOut } from '@/core/stockout';
 import { fetchAll } from '@/lib/supabase/paging';
+import { localToday } from '@/lib/pnl/freeze';
+import { toDatePeriods, toDateResult } from '@/core/periods';
 import { TrendChart, type TrendPoint } from './TrendChart';
 
 export const metadata: Metadata = { title: 'Spending & food cost' };
@@ -47,11 +49,25 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
     supabase.rpc('spending_by_month', { p_org: ws.org.id, p_from: from, p_to: to }),
     supabase.rpc('spending_exclusions', { p_org: ws.org.id }),
     salesVisible ? supabase.rpc('sales_by_month', { p_org: ws.org.id, p_from: from, p_to: to }) : Promise.resolve({ data: [] as { month: string; food_sales: string; alcohol_sales: string; not_sales: string; line_count: number }[] }),
-    supabase.from('organizations').select('target_food_cost_pct').eq('id', ws.org.id).single(),
+    supabase.from('organizations').select('target_food_cost_pct, week_starts_on, timezone').eq('id', ws.org.id).single(),
     fetchAll((a, b) => supabase.rpc('stock_out_valued', { p_org: ws.org.id, p_from: from, p_to: to }).range(a, b)),
   ]);
   if (error) throw new Error('Could not load spending.');
   const rows = (raw ?? []) as Row[];
+
+  // Week, month and year to date (through today in the restaurant's time zone), same rules as the monthly table.
+  const today = localToday(org?.timezone);
+  const periods = toDatePeriods(today, org?.week_starts_on ?? 1);
+  const toDate = await Promise.all(periods.map(async (p) => {
+    const [{ data: spend, error: spendErr }, { data: sold }, out] = await Promise.all([
+      supabase.rpc('spending_by_month', { p_org: ws.org.id, p_from: p.from, p_to: p.to }),
+      salesVisible ? supabase.rpc('sales_by_month', { p_org: ws.org.id, p_from: p.from, p_to: p.to }) : Promise.resolve({ data: [] as { food_sales: string; line_count: number }[] }),
+      fetchAll((a, b) => supabase.rpc('stock_out_valued', { p_org: ws.org.id, p_from: p.from, p_to: p.to }).range(a, b)),
+    ]);
+    if (spendErr) throw new Error('Could not load spending.');
+    const stockOutFood = splitStockOut(out.map((o) => ({ category: o.category, notFood: o.not_food, value: o.value }))).food;
+    return { ...p, ...toDateResult({ categoryRows: spend ?? [], salesRows: sold ?? [], stockOutFood }) };
+  }));
   const ym = (r: Row) => r.month.slice(0, 7);
 
   const target = parseAmount(org?.target_food_cost_pct) ?? new Decimal(30);
@@ -65,8 +81,10 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
     const sale = (salesRaw ?? []).find((x) => x.month.slice(0, 7) === m);
     const sales = sale ? parseAmount(sale.food_sales) ?? zero : null;
     const other = sale ? (parseAmount(sale.alcohol_sales) ?? zero) : null;
-    const left = sales ? sales.minus(foodCost) : null;
-    const pct = sales && sales.greaterThan(0) ? foodCost.dividedBy(sales).times(100) : null;
+    // No approved invoices that month isn't $0 spent: then food cost, what's left and the % are unknown, never shown as 0.
+    const known = (t?.invoice_count ?? 0) > 0;
+    const left = sales && known ? sales.minus(foodCost) : null;
+    const pct = sales && known && sales.greaterThan(0) ? foodCost.dividedBy(sales).times(100) : null;
     return { month: m, amount: t ? parseAmount(t.amount)! : zero, count: t?.invoice_count ?? 0, foodCost, out, sales, other, left, pct };
   });
   const hasSales = totals.some((t) => t.sales !== null);
@@ -80,8 +98,11 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
   }));
   const sum = (k: 'foodCost' | 'amount') => totals.reduce((a, t) => a.plus(t[k]), zero);
   const salesSum = totals.reduce((a, t) => (t.sales ? a.plus(t.sales) : a), zero);
-  const costWithSales = totals.reduce((a, t) => (t.sales ? a.plus(t.foodCost) : a), zero);
-  const yearPct = salesSum.greaterThan(0) ? costWithSales.dividedBy(salesSum).times(100) : null;
+  // Year figures use only months with both sales and invoices (a month missing either would skew them).
+  const both = totals.filter((t) => t.sales && t.count > 0);
+  const salesWithCost = both.reduce((a, t) => a.plus(t.sales!), zero);
+  const costWithSales = both.reduce((a, t) => a.plus(t.foodCost), zero);
+  const yearPct = salesWithCost.greaterThan(0) ? costWithSales.dividedBy(salesWithCost).times(100) : null;
   const withData = totals.filter((t) => t.count > 0 || t.sales !== null);
   const selected = /^\d{4}-\d{2}$/.test(sp.month ?? '') && months.includes(sp.month!) ? sp.month! : withData.at(-1)?.month ?? months[11];
   const sel = totals.find((t) => t.month === selected)!;
@@ -106,7 +127,7 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
   const yearTotal = totals.reduce((s, t) => s.plus(t.amount), new Decimal(0));
 
   return (
-    <div className="page wide">
+    <div className="page wide fit-page">
       <header className="page-head row">
         <div>
           <p className="eyebrow">Purchasing</p>
@@ -125,6 +146,24 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
         </section>
       )}
 
+      <section aria-labelledby="td-h" className="todate">
+        <div className="section-row">
+          <h2 id="td-h" className="h4">So far · through {formatDate(today, { month: 'short', day: 'numeric' })}</h2>
+          {salesVisible && <span className="muted small">Left after food cost = food sales − food cost, before labor, rent and other costs.</span>}
+        </div>
+        <div className="todate-grid">{toDate.map((t) => (
+          <div key={t.key} className="chart-card todate-card">
+            <h3 className="label-head">{t.label} <span className="muted small">· since {formatDate(t.from, { month: 'short', day: 'numeric', year: t.key === 'year' ? 'numeric' : undefined })}</span></h3>
+            <dl className="todate-list">
+              {salesVisible && <><dt>Food sales</dt><dd className="tnum">{t.sales ? formatMoney(t.sales) : <span className="muted">no sales yet</span>}</dd></>}
+              <dt>Food cost</dt><dd className="tnum">{t.foodCost ? formatMoney(t.foodCost) : <span className="muted">no invoices yet</span>}</dd>
+              {salesVisible && <><dt>Left after food cost</dt><dd className={`tnum strong ${!t.left ? '' : t.left.isNegative() ? 'neg' : 'pos'}`}>{t.left ? formatMoney(t.left) : '—'}</dd></>}
+              {salesVisible && <><dt>Food cost %</dt><dd className={`tnum ${pctClass(t.pct)}`}>{t.pct ? formatPct(t.pct.toFixed(1)) : '—'}</dd></>}
+            </dl>
+          </div>
+        ))}</div>
+      </section>
+
       {withData.length === 0 ? (
         <section className="empty-panel">
           <h2 className="h4">No approved invoices in the last 12 months</h2>
@@ -135,9 +174,9 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
         <>
           <dl className="kpis hero-kpis">
             <div><dt>Food sales · {monthLabel(selected, 'short')}</dt><dd>{sel.sales ? formatMoney(sel.sales) : '—'}<small>{sel.sales ? change(sel.sales, prev?.sales) ?? 'from your POS sales' : salesVisible ? 'no sales imported' : 'owners and managers see sales'}</small></dd></div>
-            <div><dt>Food cost</dt><dd>{formatMoney(sel.foodCost)}<small>{!sel.out.isZero() ? `after ${formatMoney(sel.out)} sold or moved out` : change(sel.foodCost, prev?.foodCost) ?? 'food purchases'}</small></dd></div>
+            <div><dt>Food cost</dt><dd>{sel.count ? formatMoney(sel.foodCost) : '—'}<small>{!sel.count ? 'no approved invoices' : !sel.out.isZero() ? `after ${formatMoney(sel.out)} sold or moved out` : change(sel.foodCost, prev?.count ? prev.foodCost : null) ?? 'food purchases'}</small></dd></div>
             <div><dt>Food cost %</dt><dd className={pctClass(sel.pct)}>{sel.pct ? formatPct(sel.pct.toFixed(1)) : '—'}<small>target {formatPct(target.toFixed(1))}</small></dd></div>
-            <div><dt>Left after food cost</dt><dd className={!sel.left ? '' : sel.left.isNegative() ? 'neg' : 'pos'}>{sel.left ? formatMoney(sel.left) : '—'}<small>{sel.left ? change(sel.left, prev?.left) ?? 'food sales − food cost' : 'needs sales'}</small></dd></div>
+            <div><dt>Left after food cost</dt><dd className={!sel.left ? '' : sel.left.isNegative() ? 'neg' : 'pos'}>{sel.left ? formatMoney(sel.left) : '—'}<small>{sel.left ? change(sel.left, prev?.left) ?? 'food sales − food cost' : sel.sales ? 'needs approved invoices' : 'needs sales'}</small></dd></div>
           </dl>
 
           <section aria-labelledby="trend-h" className="chart-card trend-card">
@@ -184,16 +223,16 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
                   <th scope="row">12 months</th>
                   {salesVisible && <td className="num tnum">{hasSales ? formatMoney(salesSum) : '—'}</td>}
                   {hasOut && <td className="num tnum">{formatMoney(totals.reduce((a, t) => a.plus(t.out), zero).negated())}</td>}
-                  <td className="num tnum">{formatMoney(sum('foodCost'))}</td>
+                  <td className="num tnum">{totals.some((t) => t.count > 0) ? formatMoney(sum('foodCost')) : '—'}</td>
                   {salesVisible && <td>{yearPct ? <span className={`pct-pill ${pctClass(yearPct)}`}>{formatPct(yearPct.toFixed(1))}</span> : '—'}</td>}
-                  {salesVisible && <td className="num tnum">{hasSales ? formatMoney(salesSum.minus(costWithSales)) : '—'}</td>}
+                  {salesVisible && <td className="num tnum">{both.length ? formatMoney(salesWithCost.minus(costWithSales)) : '—'}</td>}
                   {salesVisible && <td className="num tnum">{formatMoney(totals.reduce((a, t) => (t.other ? a.plus(t.other) : a), zero))}</td>}
                   <td className="num tnum">{formatMoney(sum('amount'))}</td>
                   <td className="num tnum">{totals.reduce((a, t) => a + t.count, 0)}</td>
                 </tr></tfoot>
               </table>
             </div>
-            {salesVisible && hasSales && <p className="fine">Food cost % for the year counts only months with sales imported. “Left after food cost” is before labor, rent and other costs.</p>}
+            {salesVisible && hasSales && <p className="fine">Food cost % and what’s left for the year count only months with both sales and approved invoices. “Left after food cost” is before labor, rent and other costs.</p>}
           </section>
 
           <section aria-labelledby="month-h">

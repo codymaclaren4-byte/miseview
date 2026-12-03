@@ -45,6 +45,23 @@ describe('stock going out in the weekly P&L (staging)', () => {
     expect(w.actualPct).toBe('22.5'); // 900 / 4,000
   });
 
+  it('Spending “so far” totals use the same rules (food purchases − stock out, food sales only)', async () => {
+    const { toDateResult } = await import('@/core/periods');
+    const { splitStockOut } = await import('@/core/stockout');
+    const [from, to] = [WEEK, '2026-11-15'];
+    const [{ data: spend }, { data: sold }, { data: out }] = await Promise.all([
+      owner.client.rpc('spending_by_month', { p_org: org, p_from: from, p_to: to }),
+      owner.client.rpc('sales_by_month', { p_org: org, p_from: from, p_to: to }),
+      owner.client.rpc('stock_out_valued', { p_org: org, p_from: from, p_to: to }),
+    ]);
+    const r = toDateResult({ categoryRows: spend ?? [], salesRows: sold ?? [], stockOutFood: splitStockOut((out ?? []).map((o: { category: string; not_food: boolean; value: string | null }) => ({ category: o.category, notFood: o.not_food, value: o.value }))).food });
+    expect([r.foodCost?.toFixed(2), r.sales?.toFixed(2), r.left?.toFixed(2), r.pct?.toFixed(1), r.invoices]).toEqual(['900.00', '4000.00', '3100.00', '22.5', 1]);
+    // A range with sales but no invoices: food cost unknown, not $0.
+    const { data: none } = await owner.client.rpc('spending_by_month', { p_org: org, p_from: '2026-11-11', p_to: '2026-11-15' });
+    const { data: sales2 } = await owner.client.rpc('sales_by_month', { p_org: org, p_from: '2026-11-11', p_to: '2026-11-15' });
+    expect(toDateResult({ categoryRows: none ?? [], salesRows: sales2 ?? [], stockOutFood: new (await import('@/core/decimal')).Decimal(0) }).foodCost).toBeNull();
+  });
+
   it('a stock-out change marks a frozen week as having newer data', async () => {
     const { latestDataChange } = await import('@/lib/pnl/week');
     const before = await latestDataChange(owner.client as never, org, WEEK);

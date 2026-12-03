@@ -679,6 +679,15 @@ p { margin: 0; text-wrap: pretty; }
 .recap-amt { font-size: 20px; font-weight: 650; letter-spacing: -.01em; color: var(--red); line-height: 1.1; }
 .recap-amt small { display: block; font-size: 12px; font-weight: 400; color: var(--slate-500); letter-spacing: 0; }
 @media (max-width: 560px) { .recap-list li { grid-template-columns: 1fr; gap: 4px; } }
-/* Sold or moved out: sections holding wide tables stay within the page (the table scrolls inside its own box). */
-.out-page > * { min-width: 0; }
-.out-page .table-wrap { position: relative; } /* keeps screen-reader-only labels inside the scrolling box */
+/* Pages with wide tables: sections stay within the page width and the table scrolls inside its own box. */
+.fit-page > * { min-width: 0; }
+.fit-page .table-wrap { position: relative; } /* keeps screen-reader-only labels inside the scrolling box */
+/* Spending: week / month / year to date. */
+.todate .section-row { flex-wrap: wrap; }
+.todate-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+.todate-card { background: #fff; box-shadow: var(--card-shadow); gap: 10px; }
+.todate-list { display: grid; grid-template-columns: minmax(0, 1fr) max-content; gap: 6px 12px; margin: 0; font-size: 14.5px; }
+.todate-list dt { color: var(--slate-500); }
+.todate-list dd { margin: 0; text-align: right; white-space: nowrap; }
+.todate-list dd.strong { font-weight: 650; font-size: 16px; }
+
