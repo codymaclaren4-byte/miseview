@@ -1225,6 +1225,7 @@ export type Database = {
           currency: string
           id: string
           name: string
+          opened_on: string | null
           target_food_cost_pct: number
           timezone: string
           updated_at: string
@@ -1238,6 +1239,7 @@ export type Database = {
           currency?: string
           id?: string
           name: string
+          opened_on?: string | null
           target_food_cost_pct?: number
           timezone?: string
           updated_at?: string
@@ -1250,6 +1252,7 @@ export type Database = {
           currency?: string
           id?: string
           name?: string
+          opened_on?: string | null
           target_food_cost_pct?: number
           timezone?: string
           updated_at?: string

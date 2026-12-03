@@ -528,3 +528,17 @@ scanning with on-device cropping, push notifications for the Monday recap) to be
   of the background jobs after the first deploy.
 - Reviewed and fine: password-reset/confirm emails use token_hash links (work across devices); AI spend is blocked in
   the database once access lapses; open-redirect guard; last-owner protection; role changes.
+
+## 2026-12-03 — Spending: All time card + labeled estimates (founder request)
+- Fourth "so far" card, **All time**, from the restaurant's opening date (`organizations.opened_on`, migration 0037,
+  set inline on the card by owners/managers; not in the future). Without an opening date it starts at the first invoice
+  or sale. Cards are 2×2 (4 across only on very wide screens, stacked on phones).
+- Founder decision: when invoices or sales don't reach back to the start of a period, the card shows an **estimate**,
+  clearly labeled: amber "Estimated" badge, "≈" on each affected number, and a note naming the estimated dates and the
+  per-day average used. Sales and food cost are filled separately (each from its own first date); left and % follow.
+  Rule (`core/periods.ts fillBeforeFirst`): days from max(period start, opening date) to the day before the first real
+  record × (real total from first record to today ÷ those days). Never before the opening date, never over real data,
+  and not at all with under 4 weeks of history (the card says when estimates will start). Stored data is unchanged;
+  the monthly table, P&L and recap stay real-data only.
+- Tests: 5 new engine tests; DB test that chefs/other restaurants can't set the opening date. Checked in the browser on
+  the staging sample restaurant (opening date set to 2025-03-01 there).

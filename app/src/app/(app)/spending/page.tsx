@@ -9,8 +9,9 @@ import { categoryLabel, countsInFoodCost } from '@/core/categories';
 import { splitStockOut } from '@/core/stockout';
 import { fetchAll } from '@/lib/supabase/paging';
 import { localToday } from '@/lib/pnl/freeze';
-import { toDatePeriods, toDateResult } from '@/core/periods';
+import { toDatePeriods, toDateResult, withEstimates } from '@/core/periods';
 import { TrendChart, type TrendPoint } from './TrendChart';
+import { OpenedOnForm } from './OpenedOnForm';
 
 export const metadata: Metadata = { title: 'Spending & food cost' };
 
@@ -45,20 +46,27 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
   const supabase = await createClient();
   // Sales are visible to owners and managers only (chefs see purchasing).
   const salesVisible = ws.org.role === 'owner' || ws.org.role === 'manager';
-  const [{ data: raw, error }, { data: exclusions }, { data: salesRaw }, { data: org }, stockOut] = await Promise.all([
+  const [{ data: raw, error }, { data: exclusions }, { data: salesRaw }, { data: org }, stockOut, { data: firstInv }, { data: firstSold }] = await Promise.all([
     supabase.rpc('spending_by_month', { p_org: ws.org.id, p_from: from, p_to: to }),
     supabase.rpc('spending_exclusions', { p_org: ws.org.id }),
     salesVisible ? supabase.rpc('sales_by_month', { p_org: ws.org.id, p_from: from, p_to: to }) : Promise.resolve({ data: [] as { month: string; food_sales: string; alcohol_sales: string; not_sales: string; line_count: number }[] }),
-    supabase.from('organizations').select('target_food_cost_pct, week_starts_on, timezone').eq('id', ws.org.id).single(),
+    supabase.from('organizations').select('target_food_cost_pct, week_starts_on, timezone, opened_on').eq('id', ws.org.id).single(),
     fetchAll((a, b) => supabase.rpc('stock_out_valued', { p_org: ws.org.id, p_from: from, p_to: to }).range(a, b)),
+    // Where the real data starts: earlier days of a period are estimated (labeled) from the average since then.
+    supabase.from('invoices').select('invoice_date').eq('org_id', ws.org.id).eq('status', 'approved').not('invoice_date', 'is', null).order('invoice_date').limit(1).maybeSingle(),
+    salesVisible ? supabase.from('sales_lines').select('sale_date').eq('org_id', ws.org.id).order('sale_date').limit(1).maybeSingle() : Promise.resolve({ data: null }),
   ]);
   if (error) throw new Error('Could not load spending.');
   const rows = (raw ?? []) as Row[];
 
-  // Week, month and year to date (through today in the restaurant's time zone), same rules as the monthly table.
+  // Week, month, year to date and all time (through today in the restaurant's time zone), same rules as the monthly table.
   const today = localToday(org?.timezone);
-  const periods = toDatePeriods(today, org?.week_starts_on ?? 1);
-  const toDate = await Promise.all(periods.map(async (p) => {
+  const openedOn = org?.opened_on && org.opened_on <= today ? org.opened_on : null;
+  const firstInvoice = firstInv?.invoice_date && firstInv.invoice_date <= today ? firstInv.invoice_date : null;
+  const firstSale = firstSold?.sale_date && firstSold.sale_date <= today ? firstSold.sale_date : null;
+  const starts = [openedOn, firstInvoice, firstSale].filter((d): d is string => !!d).sort();
+  const periods = toDatePeriods(today, org?.week_starts_on ?? 1, starts[0] ?? null);
+  const actual = await Promise.all(periods.map(async (p) => {
     const [{ data: spend, error: spendErr }, { data: sold }, out] = await Promise.all([
       supabase.rpc('spending_by_month', { p_org: ws.org.id, p_from: p.from, p_to: p.to }),
       salesVisible ? supabase.rpc('sales_by_month', { p_org: ws.org.id, p_from: p.from, p_to: p.to }) : Promise.resolve({ data: [] as { food_sales: string; line_count: number }[] }),
@@ -68,6 +76,17 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
     const stockOutFood = splitStockOut(out.map((o) => ({ category: o.category, notFood: o.not_food, value: o.value }))).food;
     return { ...p, ...toDateResult({ categoryRows: spend ?? [], salesRows: sold ?? [], stockOutFood }) };
   }));
+  // All time's real totals are the history the averages come from (everything from the first invoice/sale to today).
+  const allActual = actual.find((p) => p.key === 'all')!;
+  const fillCtx = { openedOn, today, firstInvoice, costHistory: allActual.foodCost, firstSale, salesHistory: allActual.sales };
+  const toDate = actual.map((p) => ({ ...p, ...withEstimates(p, p, fillCtx) }));
+  const shortDate = (d: string, withYear = d.slice(0, 4) !== today.slice(0, 4)) => formatDate(d, { month: 'short', day: 'numeric', year: withYear ? 'numeric' : undefined });
+  // A range that crosses a year shows both years (Mar 1, 2025 – May 31, 2026).
+  const range = (a: string, b: string) => {
+    const both = a.slice(0, 4) !== b.slice(0, 4) || a.slice(0, 4) !== today.slice(0, 4);
+    return `${shortDate(a, both)} – ${shortDate(b, both)}`;
+  };
+  const canEditOpened = ws.org.role === 'owner' || ws.org.role === 'manager';
   const ym = (r: Row) => r.month.slice(0, 7);
 
   const target = parseAmount(org?.target_food_cost_pct) ?? new Decimal(30);
@@ -151,17 +170,41 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
           <h2 id="td-h" className="h4">So far · through {formatDate(today, { month: 'short', day: 'numeric' })}</h2>
           {salesVisible && <span className="muted small">Left after food cost = food sales − food cost, before labor, rent and other costs.</span>}
         </div>
-        <div className="todate-grid">{toDate.map((t) => (
-          <div key={t.key} className="chart-card todate-card">
-            <h3 className="label-head">{t.label} <span className="muted small">· since {formatDate(t.from, { month: 'short', day: 'numeric', year: t.key === 'year' ? 'numeric' : undefined })}</span></h3>
-            <dl className="todate-list">
-              {salesVisible && <><dt>Food sales</dt><dd className="tnum">{t.sales ? formatMoney(t.sales) : <span className="muted">no sales yet</span>}</dd></>}
-              <dt>Food cost</dt><dd className="tnum">{t.foodCost ? formatMoney(t.foodCost) : <span className="muted">no invoices yet</span>}</dd>
-              {salesVisible && <><dt>Left after food cost</dt><dd className={`tnum strong ${!t.left ? '' : t.left.isNegative() ? 'neg' : 'pos'}`}>{t.left ? formatMoney(t.left) : '—'}</dd></>}
-              {salesVisible && <><dt>Food cost %</dt><dd className={`tnum ${pctClass(t.pct)}`}>{t.pct ? formatPct(t.pct.toFixed(1)) : '—'}</dd></>}
-            </dl>
-          </div>
-        ))}</div>
+        <div className="todate-grid">{toDate.map((t) => {
+          const salesFill = salesVisible ? t.salesFill : null;
+          const costEst = !!t.costFill;
+          const salesEst = !!salesFill;
+          const est = costEst || salesEst;
+          const approx = (on: boolean) => (on ? <span className="est-mark" title="Includes an estimate">≈ </span> : null);
+          return (
+            <div key={t.key} className={`chart-card todate-card${est ? ' is-estimated' : ''}`}>
+              <h3 className="label-head">{t.label} <span className="muted small">· since {formatDate(t.from, { month: 'short', day: 'numeric', year: t.key === 'year' || t.key === 'all' ? 'numeric' : undefined })}</span>
+                {est && <span className="badge badge-warn est-badge">Estimated</span>}</h3>
+              <dl className="todate-list">
+                {salesVisible && <><dt>Food sales</dt><dd className="tnum">{t.sales ? <>{approx(salesEst)}{formatMoney(t.sales)}</> : <span className="muted">no sales yet</span>}</dd></>}
+                <dt>Food cost</dt><dd className="tnum">{t.foodCost ? <>{approx(costEst)}{formatMoney(t.foodCost)}</> : <span className="muted">no invoices yet</span>}</dd>
+                {salesVisible && <><dt>Left after food cost</dt><dd className={`tnum strong ${!t.left ? '' : t.left.isNegative() ? 'neg' : 'pos'}`}>{t.left ? <>{approx(est)}{formatMoney(t.left)}</> : '—'}</dd></>}
+                {salesVisible && <><dt>Food cost %</dt><dd className={`tnum ${pctClass(t.pct)}`}>{t.pct ? <>{approx(est)}{formatPct(t.pct.toFixed(1))}</> : '—'}</dd></>}
+              </dl>
+              {est && (
+                <p className="est-note">
+                  {t.costFill && <>No invoices before {shortDate(firstInvoice!)}, so {range(t.costFill.from, t.costFill.to)} is estimated at your average food cost since then ({formatMoney(t.costFill.perDay)}/day). </>}
+                  {salesFill && <>No sales before {shortDate(firstSale!)}, so {range(salesFill.from, salesFill.to)} is estimated at your average food sales since then ({formatMoney(salesFill.perDay)}/day). </>}
+                  Add older {[t.costFill && 'invoices', salesFill && 'sales'].filter(Boolean).join(' and ')} to replace the estimate with real numbers.
+                </p>
+              )}
+              {!est && t.tooShort && t.key !== 'week' && t.key !== 'month' && (
+                <p className="est-note">Your records start {shortDate([firstInvoice, firstSale].filter((d): d is string => !!d).sort()[0])}. Once there are 4 weeks of them, the days before are estimated from your average.</p>
+              )}
+              {t.key === 'all' && canEditOpened && (
+                <p className="est-note muted">
+                  {openedOn ? <>Opened {shortDate(openedOn)}. </> : <>Add the date you opened to include the time before your first invoice{salesVisible ? ' and sales' : ''}. </>}
+                  <OpenedOnForm current={openedOn} max={today} label={openedOn ? 'Change' : 'Add opening date'} />
+                </p>
+              )}
+            </div>
+          );
+        })}</div>
       </section>
 
       {withData.length === 0 ? (
