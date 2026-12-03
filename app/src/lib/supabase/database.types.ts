@@ -1536,6 +1536,7 @@ export type Database = {
           terms_version: string | null
           trial_used_at: string | null
           updated_at: string
+          weekly_recap_email: boolean
         }
         ComputedFields: never
         Insert: {
@@ -1546,6 +1547,7 @@ export type Database = {
           terms_version?: string | null
           trial_used_at?: string | null
           updated_at?: string
+          weekly_recap_email?: boolean
         }
         Update: {
           created_at?: string
@@ -1555,8 +1557,39 @@ export type Database = {
           terms_version?: string | null
           trial_used_at?: string | null
           updated_at?: string
+          weekly_recap_email?: boolean
         }
         Relationships: []
+      }
+      recap_emails: {
+        Row: {
+          org_id: string
+          sent_at: string
+          user_id: string
+          week_start: string
+        }
+        ComputedFields: never
+        Insert: {
+          org_id: string
+          sent_at?: string
+          user_id: string
+          week_start: string
+        }
+        Update: {
+          org_id?: string
+          sent_at?: string
+          user_id?: string
+          week_start?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "recap_emails_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
       }
       recipe_imports: {
         Row: {
@@ -2124,6 +2157,36 @@ export type Database = {
           subscription_id?: string | null
         }
         Relationships: []
+      }
+      weekly_recaps: {
+        Row: {
+          created_at: string
+          data: NonNullable<Json>
+          org_id: string
+          week_start: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          data: NonNullable<Json>
+          org_id: string
+          week_start: string
+        }
+        Update: {
+          created_at?: string
+          data?: NonNullable<Json>
+          org_id?: string
+          week_start?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "weekly_recaps_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
       }
     }
     Views: {

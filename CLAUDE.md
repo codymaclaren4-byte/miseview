@@ -39,6 +39,8 @@ Founder has limited coding experience: explain external setup step by step, neve
   restaurant, person (`profiles.trial_used_at`) and card (`trial_cards`). Beta discount only via /admin/beta.
 - Server-side writes with the service role must first verify access with the user's client (RLS) or role checks.
   Any SQL function the server calls must be granted to `service_role` explicitly (no default grants).
+- Weekly recap (`core/recap.ts` math, `lib/recap/` load/email/send): stored per finished week in `weekly_recaps`; the
+  Overview card and Monday email show the same recap. Deterministic text only (no AI). Opt-out per person.
 - `app/test/` — staging integration tests (`npm run test:staging`; live AI only with `RUN_LIVE_AI=1`).
 - `supabase/migrations/` — the only way the database schema changes. Never edit an applied migration; add a new one.
 - `supabase/tests/` — RLS / tenant isolation tests.

@@ -670,3 +670,12 @@ p { margin: 0; text-wrap: pretty; }
 .renewal-consent { margin: 0 0 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--mist); }
 /* Accessibility (WCAG AA contrast): text colors adjusted Dec 2026 — green #0a7652 (5.0:1 on its badge), sidebar labels, chart axes. */
 .hp { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+/* Weekly recap card (Overview): biggest money leaks, each with its dollars a week in a left column. */
+.recap-card { background: #fff; box-shadow: var(--card-shadow); border-left: 3px solid var(--blue); }
+.recap-card > p { margin: 0; }
+.recap-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.recap-list li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+.recap-list li p { margin: 4px 0 0; }
+.recap-amt { font-size: 20px; font-weight: 650; letter-spacing: -.01em; color: var(--red); line-height: 1.1; }
+.recap-amt small { display: block; font-size: 12px; font-weight: 400; color: var(--slate-500); letter-spacing: 0; }
+@media (max-width: 560px) { .recap-list li { grid-template-columns: 1fr; gap: 4px; } }

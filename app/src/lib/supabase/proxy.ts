@@ -4,7 +4,7 @@ import { publicEnv } from '@/lib/env';
 import type { Database } from './database.types';
 
 // Paths anyone can open. Everything else requires a signed-in user.
-const PUBLIC_PATHS = ['/login', '/signup', '/forgot-password', '/check-email', '/auth/', '/api/cron/', '/api/stripe/', '/invite/'];  // /api/cron/ and /api/stripe/ check their own secret / signature
+const PUBLIC_PATHS = ['/login', '/signup', '/forgot-password', '/check-email', '/auth/', '/api/cron/', '/api/stripe/', '/invite/', '/api/recap/unsubscribe'];  // /api/cron/ and /api/stripe/ check their own secret / signature; the unsubscribe link its own signature
 // Signed-in users are sent from these to the app.
 const GUEST_ONLY = ['/login', '/signup', '/forgot-password'];
 

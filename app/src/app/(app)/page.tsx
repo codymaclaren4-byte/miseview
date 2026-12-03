@@ -11,6 +11,7 @@ import { ingredientPrices } from '@/core/display';
 import { formatDate, formatMoney, formatPct } from '@/core/format';
 import type { Dimension } from '@/core/units';
 import { autoSyncIfStale } from '@/lib/pos/auto';
+import { getRecap } from '@/lib/recap/load';
 
 export const metadata: Metadata = { title: 'Overview' };
 
@@ -56,6 +57,8 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
   // Last finished week (owners/managers)
   const lastWeek = isManager ? recentWeeks(2, org?.week_starts_on ?? 1, org?.timezone)[1] : null;
   const week = lastWeek ? await getWeek(supabase, ws.org.id, lastWeek, null, ws.user.id) : null;
+  // Weekly recap for the same week (the Monday email says the same): biggest money leaks, each with one thing to do.
+  const recap = lastWeek && week && week.data.salesRowCount > 0 ? await getRecap(supabase, ws.org.id, lastWeek, ws.user.id) : null;
 
   // Menu items over target at today's prices
   const memo = new Map<string, RecipeCost>();
@@ -109,6 +112,27 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
             <div><dt>Actual food cost</dt><dd className={`tnum ${pctClass(parseAmount(week.data.actualPct), target)}`}>{formatPct(week.data.actualPct)}</dd></div>
             <div><dt>Theoretical</dt><dd className={`tnum ${pctClass(parseAmount(week.data.theoreticalPct), target)}`}>{formatPct(week.data.theoreticalPct)}<small>target {formatPct(target)}</small></dd></div>
           </dl>
+        </section>
+      )}
+      {recap?.hasSales && (
+        <section className="chart-card recap-card" aria-labelledby="rc-h">
+          <div className="section-row">
+            <h2 id="rc-h" className="h4">Your weekly recap</h2>
+            <span className="muted small">Emailed to owners and managers every Monday · <Link className="inline-link" href="/account#recap-email">Email settings</Link></span>
+          </div>
+          <p>{recap.headline}</p>
+          {recap.items.length > 0 && (
+            <ol className="recap-list">{recap.items.map((it) => (
+              <li key={it.title}>
+                <span className="recap-amt tnum">{formatMoney(it.weekly, 'USD', 0)}<small>a week</small></span>
+                <div><Link className="inline-link" href={it.href}><strong>{it.title}</strong></Link><p className="muted small">{it.detail}</p></div>
+              </li>
+            ))}</ol>
+          )}
+          {recap.savings.length > 0 && (
+            <p className="small"><strong>Good news:</strong> {recap.savings.map((x) => `${x.title} (saved about ${formatMoney(x.weekly, 'USD', 0)} last week)`).join('; ')}.</p>
+          )}
+          {recap.notes.map((n) => <p key={n} className="muted small">{n}</p>)}
         </section>
       )}
       {isManager && week && week.data.salesRowCount === 0 && (salesCount ?? 0) > 0 && (

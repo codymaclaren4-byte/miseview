@@ -348,6 +348,26 @@ commit f4ed743; part 2:
 - [ ] Cleanup of stale `uploading` invoices/imports; CI on GitHub Actions.
 - [ ] **Rotate the staging Supabase secret key** (it was pasted in chat on 2026-11-30).
 
+## 2026-12-02 — weekly recap: Monday email + Overview card (migrations 0030–0031, branch feature/weekly-recap)
+Founder request: a recap every Monday by email, also on the Overview. Last finished week, ranked by dollars a week:
+- Ingredient price rises vs 8 weeks earlier, priced on what last week's dishes used (`core/recap.ts`; drops shown as
+  good news).
+- Bought vs used over 4 weeks per ingredient (approved food invoice lines vs recipe usage of food sales), when the gap is
+  at least $15/week and 12%.
+- Dishes sold above target food cost with a complete cost: a price raise of at most 10%, rounded up to 50 cents, with
+  the monthly effect "if you sell the same number". Deterministic text, no AI; numbers come from the weekly P&L/engine.
+- Stored in `weekly_recaps` once its P&L week is frozen (read: owners/managers; written by the server only); dropped
+  when the week is recalculated. `recap_emails` (server only) stops duplicates; a failed send is retried next hour.
+- Email: hourly Netlify function `weekly-recap` → `/api/cron/weekly-recap` (CRON_SECRET); Monday 7 a.m. local, Tuesday
+  catch-up; restaurants with access only; owners/managers with `profiles.weekly_recap_email` on (Account page toggle;
+  signed one-click unsubscribe link `/api/recap/unsubscribe`: GET shows a button, POST turns it off; List-Unsubscribe
+  headers). Bug found and fixed while testing: the server lacked the grant for `ingredient_prices_as_of` (0031).
+- Tests: unit 207 (recap math 9, email/timing/link 6), DB 94/94 both modes (recap RLS 4), staging 50 passed + 5 skipped
+  (recap email job 5, Postmark intercepted), lint/tsc clean, production build OK. Checked in the browser on the sample
+  restaurant (Overview card, Account toggle on/off, unsubscribe link with a synthetic user). Preview:
+  `docs/weekly-recap-email-preview.html` (sample data).
+- Not verified: a real email through Postmark (not set up yet) and the Netlify schedule (nothing deployed).
+
 ## Not yet verified
 - Anything on Netlify (nothing deployed). Background processing after the response (`after()`) on serverless.
 - Sign-up email links on a phone (needs deployed URL + template change).

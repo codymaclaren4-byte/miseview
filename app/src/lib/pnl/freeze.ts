@@ -41,6 +41,8 @@ export async function recalculateWeek(supabase: SupabaseClient<Database>, orgId:
   await db.from('pnl_weeks').upsert({
     org_id: orgId, location_key: locationId ?? 'all', week_start: weekStart, data: data as unknown as never, frozen_by: userId, frozen_at: new Date().toISOString(),
   }, { onConflict: 'org_id,location_key,week_start' });
+  // The stored weekly recap (all locations) was built from the old numbers: drop it so it's rebuilt to match.
+  if (!locationId) await db.from('weekly_recaps').delete().eq('org_id', orgId).eq('week_start', weekStart);
   // Recorded with the person who asked for it (the server's write itself has no user attached).
   await db.from('audit_log').insert({ org_id: orgId, actor_id: userId, action: 'recalculate', entity_type: 'pnl_weeks', entity_id: `${weekStart}|${locationId ?? 'all'}`, details: { purchases: data.purchases, netSales: data.netSales } });
 }

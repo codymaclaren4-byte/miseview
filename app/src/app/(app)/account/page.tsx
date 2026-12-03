@@ -1,12 +1,14 @@
 import type { Metadata } from 'next';
 import { requireWorkspace } from '@/lib/workspace';
-import { DeleteLogin, DeleteRestaurant } from './AccountControls';
+import { createClient } from '@/lib/supabase/server';
+import { DeleteLogin, DeleteRestaurant, RecapEmailToggle } from './AccountControls';
 
 export const metadata: Metadata = { title: 'Account & data' };
 
 export default async function AccountPage() {
   const ws = await requireWorkspace();
   const canExport = ws.org.role === 'owner' || ws.org.role === 'manager';
+  const { data: profile } = await (await createClient()).from('profiles').select('weekly_recap_email').eq('id', ws.user.id).maybeSingle();
   return (
     <div className="page narrow">
       <header className="page-head">
@@ -23,6 +25,13 @@ export default async function AccountPage() {
           </>
         ) : <p className="muted small">Owners and managers can download the restaurant’s data.</p>}
       </section>
+      {canExport && (
+        <section className="equip-card" id="recap-email" aria-labelledby="rec-h">
+          <h2 id="rec-h" className="h4">Weekly recap email</h2>
+          <p className="small">Every Monday morning: last week’s food cost and the biggest places money went, in dollars, each with one thing to do. The same recap is on the Overview. Sent to owners and managers, for each restaurant you belong to.</p>
+          <RecapEmailToggle initial={profile?.weekly_recap_email ?? true} />
+        </section>
+      )}
       {ws.org.role === 'owner' && (
         <section className="equip-card" aria-labelledby="delr-h">
           <h2 id="delr-h" className="h4">Delete this restaurant</h2>

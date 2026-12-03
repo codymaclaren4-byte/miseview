@@ -52,3 +52,7 @@ Supabase → Authentication → SMTP settings.
 ## 5. After the first deploy: check
 Sign up (email + Google), start a trial with a test card (sandbox), upload an invoice, the hourly POS sync runs
 (Netlify → Functions → pos-sync logs), the daily billing-sync runs, Stripe webhook deliveries succeed.
+Weekly recap email: needs Postmark (POSTMARK_SERVER_TOKEN + EMAIL_FROM) and CRON_SECRET. The hourly weekly-recap
+function emails owners and managers on Monday from 7 a.m. in each restaurant's time zone (Tuesday catches up);
+check Netlify → Functions → weekly-recap logs on the first Monday. Without Postmark it sends nothing (the recap still
+shows on the Overview).

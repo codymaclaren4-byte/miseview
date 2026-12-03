@@ -91,3 +91,15 @@ export async function deleteMyLogin(confirm: string): Promise<Result> {
   await supabase.auth.signOut();
   redirect('/login?notice=account-deleted');
 }
+
+/** Turn your own Monday recap email on or off (your profile only; row-level security enforces that). */
+export async function setRecapEmail(on: boolean): Promise<Result> {
+  if (typeof on !== 'boolean') return { ok: false, error: 'Something went wrong. Please try again.' };
+  const ws = await requireWorkspace();
+  const supabase = await createClient();
+  const { error } = await supabase.from('profiles').update({ weekly_recap_email: on }).eq('id', ws.user.id);
+  if (error) {
+    await reportError('account', 'recap-email', error);
+    return { ok: false, error: 'Couldn’t save that. Please try again.' };
+  }
+}
