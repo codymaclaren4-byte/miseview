@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   description: 'Restaurant financial intelligence: invoices, recipes and menu profitability.',
   robots: { index: false, follow: false },
   icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }, { url: '/favicon-32.png', sizes: '32x32' }], apple: '/apple-touch-icon.png' },
+  // Installed on an iPhone home screen: opens full screen, named MiseView, dark status bar to match the app.
+  appleWebApp: { capable: true, title: 'MiseView', statusBarStyle: 'black' },
+  formatDetection: { telephone: false },
 };
 
 export const viewport: Viewport = { themeColor: '#081426' };

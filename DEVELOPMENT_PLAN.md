@@ -477,3 +477,14 @@ Three independent read-only audits (app journey, marketing site, deployment/secu
 - Tests: unit 226, DB 102/102 both modes (grace 3), staging 55 + 5 skipped, site 13/13, lint/tsc clean, build OK.
 - Not verified: Google sign-in and Stripe redirects under the CSP (would sign the founder out locally); first CI run
   on GitHub (runs on push).
+
+## 2026-12-03 — iPhone: installable app (home screen)
+Founder: "make an iOS app". Built now: MiseView installs from Safari (Share → Add to Home Screen) and opens full screen
+with its own icon. `app/src/app/manifest.ts` (standalone, icons 192/512 + maskable, shortcuts to Upload invoices and
+Weekly P&L; served without sign-in via the proxy matcher), `appleWebApp` metadata (title, black status bar), icons in
+`app/public`, and a dismissible tip on the Overview for iPhone/iPad when not installed (`components/InstallHint.tsx`,
+tested). Website FAQ: "Is there an iPhone app?" (honest: no App Store app yet). Verified in the browser: manifest 200
+signed out, icons 200, tags present, tip hidden on desktop. Not verified on a real iPhone.
+A native App Store app needs the founder's Apple Developer account ($99/year) and a Mac (or a cloud build service), and
+Apple rejects apps that are only a website in a frame (guideline 4.2): it would need native features (e.g. camera
+scanning with on-device cropping, push notifications for the Monday recap) to be worth building.

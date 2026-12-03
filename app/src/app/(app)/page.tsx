@@ -12,6 +12,7 @@ import { formatDate, formatMoney, formatPct } from '@/core/format';
 import type { Dimension } from '@/core/units';
 import { autoSyncIfStale } from '@/lib/pos/auto';
 import { getRecap } from '@/lib/recap/load';
+import { InstallHint } from '@/components/InstallHint';
 
 export const metadata: Metadata = { title: 'Overview' };
 
@@ -85,6 +86,7 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
   return (
     <div className="page wide">
       {sp.notice === 'password-updated' && <p className="notice ok">Your password has been updated.</p>}
+      <InstallHint />
       <header className="page-head row">
         <div><p className="eyebrow">Overview</p><h1 className="h3">{ws.org.name}</h1></div>
         <Link className="btn btn-ghost" href="/setup">Setup assistant</Link>
