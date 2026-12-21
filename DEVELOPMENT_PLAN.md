@@ -573,3 +573,54 @@ scanning with on-device cropping, push notifications for the Monday recap) to be
   over 30% lighter blue) and what was kept, a counter of "kept after food cost · before labor & rent", notes at week 6
   (chicken up 10.8%) and week 8 (flagged, re-priced), and a hover tooltip per week. One axis, legend, illustrative
   caption. Without motion the hero is photo + headline only.
+
+## 2026-12-20 — Event invoices (branch feature/event-invoices, migration 0038)
+Founder request: an invoice maker for private events, catering and buyouts that don't go through the POS.
+- **Events** tab (owners/managers only, next to Sales; chefs/employees can't see it or any customer details or
+  amounts — same rule as Sales). List with Draft / Sent / Overdue / Paid / Void filters, search (customer, company,
+  event, number, email), totals (waiting to be paid, overdue, event sales this month), Download CSV, invoice settings
+  (number prefix, contact line, how-to-pay note, default payment terms).
+- Editor: customer (name, company, email, phone, billing address), event name/date/guests/location, invoice number
+  (next number per restaurant, editable; prefix in settings), issue/due date with quick terms; lines with description,
+  category (food / bar drinks / not sales), quantity or **per guest** (price × guest count), price, taxable; quick-add
+  per-person menu / bar package / room fee; discount ($ or %), service charge %, tax on the service charge (optional),
+  sales tax % on ticked lines, gratuity ($ or %); notes and terms for the customer; live totals.
+- Buttons: Save draft / Save changes, Preview, Print / Save as PDF (clean printed page with the restaurant name,
+  location and address; app menus hidden; PAID/VOID stamp), Duplicate, Mark as sent, Record payment (amount, date,
+  cash/check/card/transfer/other, deposit or payment, reference; partial payments), Mark paid (records the balance),
+  remove a payment entered by mistake (kept in history), Void (reason required; final; never deleted), Delete draft
+  (drafts only, marked not deleted). **Email:** the app's Postmark sending only sends MiseView's own mail to MiseView
+  users (no per-restaurant sender, no customer bounce handling, no abuse limits), so MiseView does **not** send
+  invoices. "Email from my mail app" opens a pre-filled message in the person's own email (mailto); they attach the
+  PDF. No online card payment (would need Stripe Connect; not built, not claimed).
+- Money: totals math in `app/src/core/events.ts` (pure, decimal.js, cents half-up; discount spread over lines by
+  largest remainder so line nets add up exactly). The server recalculates on every save; the browser's numbers are
+  only a preview. Stored as Postgres numeric via `dbNum()`.
+- **Sales rule (decision, Claude's default; founder may change): counted on the event date once issued (sent or
+  paid), not when paid.** Reasons: the food for an event is bought that week, so food cost % only makes sense with the
+  event's sales in the same week; counting on payment would move sales to whatever week the check cleared (often after
+  that week is frozen) and make deposits look like sales. Drafts never count; voiding takes it out.
+  Lines post to `sales_imports`/`sales_lines` as `source = 'event'` (one import per invoice, one line per category,
+  item key `event:<id>:<category>`, fixed `sales_lines.category`), so Sales, Spending (`sales_by_month`), Weekly P&L
+  (`sales_by_item`), the Overview and the weekly recap read them like POS sales. Service charge and room fees / gift
+  cards / merch → "not sales"; tax and gratuity are never sales. Event food counts in food sales (food cost % stays
+  food purchases ÷ food sales) but isn't "unmatched" (no per-dish recipe cost). P&L shows "includes $X from event
+  invoices". **No double counting:** POS syncs (`replace_pos_day`, `drop_pos_days`) and file imports now only replace
+  POS days, never event sales; event sales can't be deleted from the Sales page. If a restaurant also rings an event
+  through its POS, it shouldn't invoice the same items here (said on the page).
+- **Frozen weeks:** an event that lands in a finished week never rewrites it. Every post/change/void is logged in
+  `event_sales_changes` (by day and location, so voids and moved events count too) and `latestDataChange` reads it,
+  so the week shows "new data" and the owner chooses Recalculate (existing audited path). The editor says so after save.
+- Database (migration `20261220000038_event_invoices.sql`): `event_invoices`, `event_invoice_lines`,
+  `event_invoice_payments`, `event_invoice_settings`, `event_sales_changes`; all `org_id` + RLS via `can_manage()`
+  (`has_org_role` owner/manager); explicit revokes for older default grants; void invoices locked by trigger; no hard
+  deletes; payment amounts fixed once recorded; invoice counter only via `next_event_invoice_number`;
+  `post_event_sales` (security definer, checks the caller is owner/manager of that restaurant);
+  `save_event_invoice_lines` (all-or-nothing, caller's own access).
+- Tests: 12 engine tests (`core/events.test.ts`: hand-checked totals, allocation to the cent, statuses, input
+  parsing, P&L categories); 11 DB tests (`supabase/tests/events.test.mjs`: roles, cross-tenant, posting by
+  category, re-post never doubles, POS/file never remove event sales, void final + changes logged, no hard deletes,
+  numbering, anon). Full suites: app vitest 245/245; DB 118/118 in both default and `MISEVIEW_DB_DEFAULTS=legacy`.
+- Production build (`npm run build`) OK.
+- **Not done yet:** migration not applied to staging (auto mode blocked `supabase db push`; needs the founder's OK),
+  so no browser check or screenshots yet.
