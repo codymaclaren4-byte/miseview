@@ -17,11 +17,11 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PUB = join(ROOT, 'public');
 const I18N = join(ROOT, 'i18n');
-export const LANGS = { es: 'Español', fr: 'Français', zh: '中文' };
-export const HTML_LANG = { en: 'en', es: 'es', fr: 'fr', zh: 'zh-Hans' };
-const CODE = { es: 'ES', fr: 'FR', zh: '中文' };
+export const LANGS = { es: 'Español', fr: 'Français', de: 'Deutsch', it: 'Italiano', pt: 'Português', ru: 'Русский', hi: 'हिन्दी', vi: 'Tiếng Việt', th: 'ไทย', ja: '日本語', zh: '中文', sw: 'Kiswahili' };
+export const HTML_LANG = { en: 'en', es: 'es', fr: 'fr', de: 'de', it: 'it', pt: 'pt-BR', ru: 'ru', hi: 'hi', vi: 'vi', th: 'th', ja: 'ja', zh: 'zh-Hans', sw: 'sw' };
+const CODE = { es: 'ES', fr: 'FR', de: 'DE', it: 'IT', pt: 'PT', ru: 'RU', hi: 'HI', vi: 'VI', th: 'TH', ja: 'JA', zh: '中文', sw: 'SW' };
 // Written by hand, not by a translator: shown next to links to the English-only Terms and Privacy pages.
-const IN_ENGLISH = { es: '(en inglés)', fr: '(en anglais)', zh: '（英文）' };
+const IN_ENGLISH = { es: '(en inglés)', fr: '(en anglais)', de: '(auf Englisch)', it: '(in inglese)', pt: '(em inglês)', ru: '(на английском)', hi: '(अंग्रेज़ी में)', vi: '(bằng tiếng Anh)', th: '(ภาษาอังกฤษ)', ja: '（英語）', zh: '（英文）', sw: '(kwa Kiingereza)' };
 // Pages that are translated. Terms and Privacy stay English (legal text); login/signup only redirect to the app.
 export const PAGES = ['index', 'product', 'pricing', 'restaurants', 'demo', 'faq', 'about', 'security', 'contact', 'enquiry', 'thanks', '404'];
 const PAGE_PATHS = new Set(PAGES.filter((p) => p !== 'index' && p !== '404').map((p) => '/' + p));

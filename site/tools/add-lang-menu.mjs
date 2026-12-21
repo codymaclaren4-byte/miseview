@@ -1,13 +1,15 @@
-// One-off: adds the language menu (header + mobile menu) and hreflang tags to the English pages. Safe to re-run.
+// Adds or refreshes the language menu (header + mobile menu) and hreflang tags on the English pages. Safe to re-run:
+// an existing menu, language row and hreflang links are replaced with the current list.
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 const TRANSLATED = new Set(['index', 'product', 'pricing', 'restaurants', 'demo', 'faq', 'about', 'security', 'contact', 'enquiry', 'thanks', '404']);
-const LANGS = [['en', 'en', 'English', 'EN'], ['es', 'es', 'Español', 'ES'], ['fr', 'fr', 'Français', 'FR'], ['zh', 'zh-Hans', '中文', '中文']];
+const LANGS = [['en', 'en', 'English'], ['es', 'es', 'Español'], ['fr', 'fr', 'Français'], ['de', 'de', 'Deutsch'], ['it', 'it', 'Italiano'], ['pt', 'pt-BR', 'Português'], ['ru', 'ru', 'Русский'], ['hi', 'hi', 'हिन्दी'], ['vi', 'vi', 'Tiếng Việt'], ['th', 'th', 'ไทย'], ['ja', 'ja', '日本語'], ['zh', 'zh-Hans', '中文'], ['sw', 'sw', 'Kiswahili']];
 const dir = new URL('../public/', import.meta.url);
 for (const f of readdirSync(dir).filter((f) => f.endsWith('.html'))) {
   const page = f.replace(/\.html$/, '');
   if (page === 'login' || page === 'signup') continue;     // only redirect to the app
   let s = readFileSync(new URL(f, dir), 'utf8');
-  if (s.includes('class="lang-menu"')) continue;
+  // remove what a previous run added
+  s = s.replace(/\n      <details class="lang-menu">[\s\S]*?<\/details>/, '').replace(/<nav class="mobile-lang"[\s\S]*?<\/nav>\n/, '').replace(/\n<link rel="alternate" hreflang="[^"]+" href="[^"]+">/g, '');
   const path = page === 'index' ? '/' : `/${page}`;
   // the same page in each language; pages that stay English (Terms, Privacy) point at each language's homepage
   const href = (l) => (l === 'en' ? path : TRANSLATED.has(page) ? `/${l}${path === '/' ? '/' : path}` : `/${l}/`);
