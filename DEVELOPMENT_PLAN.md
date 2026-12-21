@@ -622,5 +622,15 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   category, re-post never doubles, POS/file never remove event sales, void final + changes logged, no hard deletes,
   numbering, anon). Full suites: app vitest 245/245; DB 118/118 in both default and `MISEVIEW_DB_DEFAULTS=legacy`.
 - Production build (`npm run build`) OK.
-- **Not done yet:** migration not applied to staging (auto mode blocked `supabase db push`; needs the founder's OK),
-  so no browser check or screenshots yet.
+- Staging: migration 0038 applied 2026-12-20 (founder approved). Checked in the browser (this branch on
+  127.0.0.1:3002, synthetic manager login on the sample restaurant): new invoice with per-guest dinner, bar package,
+  room fee, $150 discount, 20% service, 8.875% tax, $200 gratuity → total $4,813.94 (same as the hand-checked test);
+  saved as EV-0001; $1,000 check deposit; marked sent; $500.50 card payment → "Partly paid", balance $3,313.44;
+  printable invoice; list totals; Weekly P&L week of Dec 7 showed "includes $4,320.00 from event invoices"; voiding
+  then showed that frozen week as having new data (not rewritten). Fixed during the check: oversized "tax the service
+  charge" checkbox; one-time "Draft saved" banner now clears after the next action; payment form resets.
+- Cleanup: test invoice, its sales rows, change log, settings row, the P&L week and weekly recap my visit created
+  (both contained only the synthetic event), and the test login were deleted. Lesson for future browser checks:
+  viewing the Overview / P&L stores recap and frozen-week snapshots, so remove those too when cleaning up test data.
+- Not checked: the browser's actual print dialog (print CSS hides the app's menus; checked on screen only); chef /
+  employee view in the browser (covered by page role checks and DB tests).

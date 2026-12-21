@@ -26,7 +26,9 @@ export function EventActions({ id, status, balanceText, hasBalance, today, mailt
     if (!r.ok) { setMsg({ ok: false, text: r.error }); return; }
     setPanel(null);
     setMsg({ ok: true, text: r.notice ? `${okText} ${r.notice}` : okText });
-    if (after) after(r); else router.refresh();
+    setPay((x) => ({ ...x, amount: '', reference: '', kind: 'payment' }));
+    // Reload without the one-time banner in the address (e.g. "Draft saved").
+    if (after) after(r); else router.replace(`/events/${id}`, { scroll: false });
   });
   const toggle = (p: Panel) => { setPanel(panel === p ? null : p); setMsg(null); };
 
