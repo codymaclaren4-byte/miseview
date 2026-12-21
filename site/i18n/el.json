@@ -1,0 +1,3480 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "Μετάβαση στο περιεχόμενο"
+ },
+ "8791f32ca243": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "t": "<1>Προϊόν</1><2>Πώς λειτουργεί</2><3>Δοκιμάστε το</3><4>Τιμές</4><5>Σαρωτής</5><6>Σχετικά</6>"
+ },
+ "910ff19ecd93": {
+  "en": "<1>Log In</1> <2>Get Started</2>",
+  "t": "<1>Σύνδεση</1> <2>Ξεκινήστε</2>"
+ },
+ "1e0fbc1468d6": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Προϊόν</1><2>Πώς λειτουργεί</2><3>Δοκιμάστε το</3><4>Τιμές</4><5>Σχετικά</5><6>Ζωντανός σαρωτής τιμολογίων</6><7>Σύνδεση</7>"
+ },
+ "c91d9bfea19a": {
+  "en": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "t": "<1>Ξεκινήστε</1> <2>Υπολογίστε την εξοικονόμηση</2>"
+ },
+ "d9d66b6cd092": {
+  "en": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "t": "<1>Απομένει μετά το κόστος πρώτων υλών · πριν από προσωπικό και ενοίκιο</1><2>$0</2>"
+ },
+ "f2c2afc23caa": {
+  "en": "<1>Food cost this week</1><2>—</2>",
+  "t": "<1>Κόστος πρώτων υλών αυτή την εβδομάδα</1><2>—</2>"
+ },
+ "0d3c66af33fe": {
+  "en": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "t": "<1>Εβδομάδα 6 · κοτόπουλο +10.8%</1><2>Το κόστος πρώτων υλών εκτινάσσεται στο 31.4%</2>"
+ },
+ "4d7be0a5fdd1": {
+  "en": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "t": "<1>Εβδομάδα 8 · επισήμανση, νέα τιμή</1><2>Ξανά κάτω από 30% και πέφτει</2>"
+ },
+ "cd97a4afd6ec": {
+  "en": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "t": "<1><2></2>Απομένει</1><3><4></4>Κόστος πρώτων υλών</3><5><6></6>Πάνω από 30%</5><7>12 εβδομάδες</7>"
+ },
+ "7dd58eee3057": {
+  "en": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "t": "Ενδεικτικό: 12 εβδομάδες πωλήσεων ενός φανταστικού εστιατορίου, χωρισμένες σε κόστος πρώτων υλών και σε ό,τι του απέμεινε. Δεν είναι αποτελέσματα πελατών."
+ },
+ "85425386629b": {
+  "en": "Photo: mediha ekici / Unsplash",
+  "t": "Φωτογραφία: mediha ekici / Unsplash"
+ },
+ "9663083f6ce8": {
+  "en": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "t": "<1><2>Μάθετε το κόστος.</2></1><3><4>Κρατήστε το κέρδος.</4></3>"
+ },
+ "2dbd252d3cf4": {
+  "en": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "t": "Φωτογραφίστε ένα τιμολόγιο προμηθευτή. Το MiseView διαβάζει κάθε γραμμή, υπολογίζει πόσο πραγματικά πληρώνετε ανά λίβρα και δείχνει τι σημαίνει αυτό για κάθε πιάτο του μενού σας."
+ },
+ "f0a07d25d159": {
+  "en": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "t": "Ξεκινήστε δωρεάν · μετά $179/μήνα<1> ανά κατάστημα</1> <2>→</2>"
+ },
+ "b04377e557d9": {
+  "en": "Per invoice",
+  "t": "Ανά τιμολόγιο"
+ },
+ "ce70caaad427": {
+  "en": "1 photo",
+  "t": "1 φωτογραφία"
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "Ελέγχεται"
+ },
+ "5c472d3da335": {
+  "en": "Every line",
+  "t": "Κάθε γραμμή"
+ },
+ "22357ca6e782": {
+  "en": "Free trial",
+  "t": "Δωρεάν δοκιμή"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 ημέρες"
+ },
+ "3ac963a774b3": {
+  "en": "Breaks even at",
+  "t": "Νεκρό σημείο με εξοικονόμηση"
+ },
+ "389b217ed0b1": {
+  "en": "1 h 39 m/wk",
+  "t": "1 ώρα 39 λεπ./εβδ."
+ },
+ "d921a30f9297": {
+  "en": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "t": "<1>MiseView</1> <2>Πώς λειτουργεί</2> <3>Αλλαγές τιμών</3> <4>Δοκιμάστε το</4> <5>Τι περιλαμβάνει</5> <6>Εξοικονόμηση</6> <7>Τιμές</7> <8>Ξεκινήστε</8>"
+ },
+ "9a42b8205e18": {
+  "en": "01 · Capture & extract",
+  "t": "01 · Λήψη και ανάγνωση"
+ },
+ "05e605c81d63": {
+  "en": "One photo.<1/>Every line, understood.",
+  "t": "Μία φωτογραφία.<1/>Κάθε γραμμή, αναλυμένη."
+ },
+ "5685bf24fd8a": {
+  "en": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "t": "Το MiseView βρίσκει τον προμηθευτή, τον αριθμό και την ημερομηνία του τιμολογίου, κάθε είδος, τη συσκευασία και την τιμή του, και υπολογίζει πόσο πραγματικά πληρώνετε ανά λίβρα, γαλόνι ή τεμάχιο. Τα σύνολα των γραμμών ελέγχονται με βάση το τιμολόγιο, ώστε τα λάθη να φαίνονται πριν εξαπλωθούν."
+ },
+ "2aa49fe767a3": {
+  "en": "<1><2>0</2>/6</1><3>lines read</3>",
+  "t": "<1><2>0</2>/6</1><3>γραμμές διαβάστηκαν</3>"
+ },
+ "5e2a86ac3687": {
+  "en": "<1>Ready</1><2>no typing</2>",
+  "t": "<1>Έτοιμο</1><2>χωρίς πληκτρολόγηση</2>"
+ },
+ "43725bffeadc": {
+  "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "t": "<1>Harbor Foodservice</1><2>#10482 · 24 Νοε</2>"
+ },
+ "2443148b9c62": {
+  "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "t": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "same": true
+ },
+ "87687ec071a1": {
+  "en": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "t": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "same": true
+ },
+ "dcb6f5dd4489": {
+  "en": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "t": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "same": true
+ },
+ "cb658b4e69f7": {
+  "en": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "t": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "same": true
+ },
+ "e4a5dfdb9d3e": {
+  "en": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "t": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "same": true
+ },
+ "27b3d53c4d10": {
+  "en": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "t": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "same": true
+ },
+ "1347d74ba9bb": {
+  "en": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "t": "<1>Στήθος κοτόπουλου</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>"
+ },
+ "a8770d3c166e": {
+  "en": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "t": "<1>Ψωμάκια brioche</1><2>$0.60/τεμ.</2><3>48 τεμ.</3><4>+7.1%</4>"
+ },
+ "bde940ff06a0": {
+  "en": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "t": "<1>Μαγιονέζα</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>"
+ },
+ "4b553dddd5b4": {
+  "en": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "t": "<1>Αλεύρι για όλες τις χρήσεις</1><2>$0.43/lb</2><3>50 lb</3><4></4>"
+ },
+ "e625bf0404fe": {
+  "en": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "t": "<1>Κραμβέλαιο τηγανίσματος</1><2>$1.09/lb</2><3>35 lb</3><4></4>"
+ },
+ "fa61162adfa0": {
+  "en": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "t": "<1>Επιβάρυνση καυσίμων</1><2>$4.95</2><3>χρέωση</3><4></4>"
+ },
+ "250d68eed0ad": {
+  "en": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "t": "<1>✓ Τα σύνολα συμφωνούν</1><2>$236.60</2><3>γραμμές + χρεώσεις = σύνολο τιμολογίου</3><4></4>"
+ },
+ "5c5fdc6dc996": {
+  "en": "Illustrative · sample invoice, fictional supplier",
+  "t": "Ενδεικτικό · δείγμα τιμολογίου, φανταστικός προμηθευτής"
+ },
+ "9a4d50df353b": {
+  "en": "02 · Connect",
+  "t": "02 · Σύνδεση"
+ },
+ "36dbc86d8594": {
+  "en": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "t": "Το κοτόπουλο ακριβαίνει την Τρίτη. Το μενού σας το ξέρει την Τρίτη."
+ },
+ "5d8a3fbb48f6": {
+  "en": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "t": "<1>Στήθος κοτόπουλου, ανά lb</1> <2>$2.12</2> <3>τελευταίο τιμολόγιο</3>"
+ },
+ "6d0a8fd53ede": {
+  "en": "Chicken sandwich",
+  "t": "Σάντουιτς κοτόπουλο"
+ },
+ "ea562931f20e": {
+  "en": "Menu price",
+  "t": "Τιμή μενού"
+ },
+ "71ed9f155352": {
+  "en": "Plate cost",
+  "t": "Κόστος ανά πιάτο"
+ },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "Περιθώριο"
+ },
+ "7fb64e3fd19d": {
+  "en": "Chicken tenders",
+  "t": "Φιλετάκια κοτόπουλου"
+ },
+ "4cedcb229327": {
+  "en": "Grilled chicken salad",
+  "t": "Σαλάτα με ψητό κοτόπουλο"
+ },
+ "2fe8641ccfc8": {
+  "en": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "t": "Κάθε συνταγή που χρησιμοποιεί ένα υλικό κοστολογείται ξανά με βάση το τιμολόγιο που άλλαξε την τιμή του. Κανένα υπολογιστικό φύλλο για ενημέρωση."
+ },
+ "66ce8a0413da": {
+  "en": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "t": "<1>Μικτό κέρδος, ανά μήνα</1><2/><3>$0</3>"
+ },
+ "d4aaa2c7f858": {
+  "en": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "t": "Ενδεικτικό · δείγμα όγκων: 1,100 σάντουιτς, 800 μερίδες φιλετάκια κοτόπουλου και 450 σαλάτες τον μήνα"
+ },
+ "3fc56b707e5c": {
+  "en": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "t": "<1>75.8%</1><2>περιθώριο μετά το κόστος υλικών</2>"
+ },
+ "c5373349e7d8": {
+  "en": "03 · Understand",
+  "t": "03 · Κατανόηση"
+ },
+ "42f5127befdb": {
+  "en": "Know what every plate earns.",
+  "t": "Μάθετε τι αποδίδει κάθε πιάτο."
+ },
+ "55fba946cedb": {
+  "en": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "t": "Τιμή μενού, κόστος υλικών, μικτό κέρδος και περιθώριο για κάθε πιάτο που πουλάτε, από τις τιμές που πραγματικά πληρώσατε."
+ },
+ "680a48fbf037": {
+  "en": "<1>Menu price</1><2>$13.25</2>",
+  "t": "<1>Τιμή μενού</1><2>$13.25</2>"
+ },
+ "533f879610dc": {
+  "en": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "t": "<1>Κόστος υλικών</1><2>$3.21 · 24.2%</2>"
+ },
+ "22656ff4330b": {
+  "en": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "t": "<1>Μικτό κέρδος πριν από τα άλλα έξοδα</1><2>$10.04</2>"
+ },
+ "c3469c63dfa7": {
+  "en": "Illustrative · chicken sandwich, fictional restaurant",
+  "t": "Ενδεικτικό · σάντουιτς κοτόπουλο, φανταστικό εστιατόριο"
+ },
+ "440230808386": {
+  "en": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "t": "<1>Λίγα</1> <2>σεντς</2> <3>τη</3> <4>λίβρα.</4> <5>Τιμολόγιο</5> <6>με</6> <7>τιμολόγιο.</7> <8>Η</8> <9>τιμή</9> <10>στο</10> <11>μενού</11> <12>μένει</12> <13>ίδια</13> <14>και</14> <15>το</15> <16>περιθώριό</16> <17>σας</17> <18>φεύγει</18> <19>αθόρυβα</19> <20>από</20> <21>την</21> <22>πίσω</22> <23>πόρτα.</23>"
+ },
+ "754bbf8bee37": {
+  "en": "Where profit leaks",
+  "t": "Πού χάνεται το κέρδος"
+ },
+ "7973525183f0": {
+  "en": "Small leaks.<1/>Every single week.",
+  "t": "Μικρές διαρροές.<1/>Κάθε μα κάθε εβδομάδα."
+ },
+ "ee100c8a0d23": {
+  "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "t": "Λίγα σεντς ανά πιάτο γίνονται χιλιάδες δολάρια τον χρόνο. Δείτε πού πηγαίνουν."
+ },
+ "f8728db0112b": {
+  "en": "Prices rise without anyone noticing.",
+  "t": "Οι τιμές ανεβαίνουν χωρίς να το προσέξει κανείς."
+ },
+ "9e55dd247f17": {
+  "en": "A few cents a pound, invoice after invoice.",
+  "t": "Λίγα σεντς τη λίβρα, τιμολόγιο με τιμολόγιο."
+ },
+ "e2d2ebb21e52": {
+  "en": "Menu prices stay put.",
+  "t": "Οι τιμές του μενού μένουν ίδιες."
+ },
+ "59b924e3f0a6": {
+  "en": "The menu was priced against last year’s costs.",
+  "t": "Το μενού τιμολογήθηκε με το περσινό κόστος."
+ },
+ "5dab631b4de3": {
+  "en": "Managers type invoices.",
+  "t": "Οι μάνατζερ πληκτρολογούν τιμολόγια."
+ },
+ "48820754682d": {
+  "en": "Hours at a desk that belong on the floor.",
+  "t": "Ώρες στο γραφείο που θα έπρεπε να είναι στη σάλα."
+ },
+ "a7289b529cec": {
+  "en": "Recipe spreadsheets go stale.",
+  "t": "Τα υπολογιστικά φύλλα συνταγών παλιώνουν."
+ },
+ "9871d7b02eb9": {
+  "en": "Costed once, then rarely touched again.",
+  "t": "Κοστολογήθηκαν μία φορά και σπάνια ξανανοίγονται."
+ },
+ "d02ed2843503": {
+  "en": "Plate costs are guesses.",
+  "t": "Το κόστος ανά πιάτο είναι εικασία."
+ },
+ "2fc38887e30f": {
+  "en": "Margins are estimated, not measured.",
+  "t": "Τα περιθώρια εκτιμώνται, δεν μετριούνται."
+ },
+ "80b3f2e96fd6": {
+  "en": "Orders go out blind.",
+  "t": "Οι παραγγελίες γίνονται στα τυφλά."
+ },
+ "e7e1c7f1b7a9": {
+  "en": "No idea what you paid for it last month.",
+  "t": "Δεν ξέρετε πόσο το πληρώσατε τον προηγούμενο μήνα."
+ },
+ "0425814f9f93": {
+  "en": "Paperwork becomes overtime.",
+  "t": "Τα χαρτιά γίνονται υπερωρίες."
+ },
+ "980d19ebc7e2": {
+  "en": "Finished after the shift, often at overtime rates.",
+  "t": "Τελειώνουν μετά τη βάρδια, συχνά με αμοιβή υπερωρίας."
+ },
+ "b691257bc499": {
+  "en": "THE FIX",
+  "t": "Η ΛΥΣΗ"
+ },
+ "9d91f8689529": {
+  "en": "See it the day it happens.",
+  "t": "Δείτε το την ίδια μέρα που συμβαίνει."
+ },
+ "afa3d09bbadb": {
+  "en": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "t": "Το MiseView μετατρέπει κάθε τιμολόγιο σε τρέχον κόστος, τρέχοντα περιθώρια και ένα σαφές επόμενο βήμα."
+ },
+ "58c76110f09c": {
+  "en": "By the numbers",
+  "t": "Σε αριθμούς"
+ },
+ "62b790d8fc5c": {
+  "en": "Built to give you time back.",
+  "t": "Φτιαγμένο για να σας δίνει πίσω χρόνο."
+ },
+ "c6f135b0c0f6": {
+  "en": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "t": "<1><2>1</2><3>φωτογραφία</3></1><4>για να καταγράψετε ένα τιμολόγιο, από το κινητό ή τον υπολογιστή σας.</4>"
+ },
+ "f855c2916a44": {
+  "en": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "t": "<1>Κάθε<2>γραμμή</2></1><3>ελέγχεται με το σύνολο του τιμολογίου πριν φτάσει στο κόστος σας.</3>"
+ },
+ "a4a9810ca870": {
+  "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "t": "<1>1<2>ώρα</2> <3>39</3><4>λεπ.</4></1><5>εξοικονομημένου αμειβόμενου χρόνου την εβδομάδα καλύπτει τη συνδρομή, με $25 την ώρα.</5>"
+ },
+ "c5021abb8acd": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "t": "<1><2>14</2><3>ημέρες</3></1><4>δωρεάν δοκιμή. Για να ξεκινήσετε χρειάζεται πιστωτική ή χρεωστική κάρτα· ακύρωση οποτεδήποτε.</4>"
+ },
+ "7ddd66b689c9": {
+  "en": "Try it",
+  "t": "Δοκιμάστε το"
+ },
+ "1f4e248dbe31": {
+  "en": "Drag the price of chicken.",
+  "t": "Σύρετε την τιμή του κοτόπουλου."
+ },
+ "0ef10294f7c7": {
+  "en": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "t": "Δείτε πώς αντιδρούν τρία πιάτα. Σε αυτό το ερώτημα απαντά το MiseView κάθε φορά που φτάνει ένα τιμολόγιο."
+ },
+ "44beb251d265": {
+  "en": "<1>Chicken breast, per lb</1><2/>",
+  "t": "<1>Στήθος κοτόπουλου, ανά lb</1><2/>"
+ },
+ "6a5101cb2906": {
+  "en": "last invoice $2.12 · target food cost 28%",
+  "t": "τελευταίο τιμολόγιο $2.12 · στόχος κόστους πρώτων υλών 28%"
+ },
+ "4d7a8d454bc5": {
+  "en": "Chicken breast price per pound",
+  "t": "Τιμή στήθους κοτόπουλου ανά λίβρα"
+ },
+ "80ea156e1b83": {
+  "en": "Healthy",
+  "t": "Εντός στόχου"
+ },
+ "b0d0e3564a3a": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "t": "<1>Μηνιαία μεταβολή μικτού κέρδους σε σχέση με $2.12/lb</1> <2>−$276</2>"
+ },
+ "2036001c6db0": {
+  "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "t": "Δείγμα μενού και όγκων, φανταστικές τιμές. Εντός στόχου με κόστος πρώτων υλών έως και 28%, παρακολούθηση έως 32%, έλεγχος πάνω από αυτό."
+ },
+ "3c4a18a19252": {
+  "en": "In the app today",
+  "t": "Στην εφαρμογή σήμερα"
+ },
+ "cd46dc380b02": {
+  "en": "Everything between the invoice and the plate.",
+  "t": "Όλα όσα υπάρχουν ανάμεσα στο τιμολόγιο και το πιάτο."
+ },
+ "bb374ac52a46": {
+  "en": "Available now",
+  "t": "Διαθέσιμο τώρα"
+ },
+ "a2617a26a352": {
+  "en": "Invoice scanning",
+  "t": "Σάρωση τιμολογίων"
+ },
+ "7088b16bd035": {
+  "en": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "t": "Φωτογραφία ή PDF. Προμηθευτής, ημερομηνία, είδη, συσκευασίες και τιμή ανά βασική μονάδα, με επισήμανση των γραμμών που θέλουν έλεγχο."
+ },
+ "5a7e41715f86": {
+  "en": "Recipe import & costing",
+  "t": "Εισαγωγή και κοστολόγηση συνταγών"
+ },
+ "115d9e9eb0ce": {
+  "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "t": "Φέρτε τις συνταγές σας και το κόστος ανά μερίδα μένει ενημερωμένο από τις τιμές των τιμολογίων σας."
+ },
+ "3203515b8e72": {
+  "en": "Menu profitability",
+  "t": "Κερδοφορία μενού"
+ },
+ "e26184327c0f": {
+  "en": "Plate cost, food cost % and margin for every item.",
+  "t": "Κόστος ανά πιάτο, ποσοστό κόστους πρώτων υλών και περιθώριο για κάθε πιάτο."
+ },
+ "08f3939fecc7": {
+  "en": "Supplier price alerts",
+  "t": "Ειδοποιήσεις τιμών προμηθευτών"
+ },
+ "cd5b855667c0": {
+  "en": "See every increase, and compare vendors for the same item.",
+  "t": "Δείτε κάθε αύξηση και συγκρίνετε προμηθευτές για το ίδιο είδος."
+ },
+ "78915ded8e80": {
+  "en": "Weekly recap",
+  "t": "Εβδομαδιαία σύνοψη"
+ },
+ "f797594b914b": {
+  "en": "Last week’s food cost and where the money went, every Monday.",
+  "t": "Το κόστος πρώτων υλών της προηγούμενης εβδομάδας και πού πήγαν τα χρήματα, κάθε Δευτέρα."
+ },
+ "4f8ba77d2f2d": {
+  "en": "Inventory counts & reporting",
+  "t": "Απογραφές και αναφορές"
+ },
+ "cb26d43b0cd9": {
+  "en": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "t": "Δαπάνες, κόστος πρώτων υλών και εβδομαδιαία κατάσταση αποτελεσμάτων (P&L), από όσα αγοράσατε και όσα πουλήσατε."
+ },
+ "e8fabe8b9500": {
+  "en": "Square & Toast sales",
+  "t": "Πωλήσεις από Square και Toast"
+ },
+ "53af8aa92eea": {
+  "en": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "t": "Συνδέστε το σύστημα POS σας για ημερήσιες πωλήσεις ή ανεβάστε ένα CSV από οποιοδήποτε άλλο σύστημα."
+ },
+ "61009291d922": {
+  "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "t": "Δεν έχουν φτιαχτεί ακόμη, γι’ αυτό δεν τα ισχυριζόμαστε: QuickBooks ή Xero, κοστολόγηση προσωπικού, εγγενής εφαρμογή για κινητά ή παραγγελίες σε προμηθευτές. <1>Δείτε όλη την πλατφόρμα →</1>"
+ },
+ "88535df45625": {
+  "en": "Savings calculator",
+  "t": "Υπολογιστής εξοικονόμησης"
+ },
+ "88f8fd8f3837": {
+  "en": "Calculate your savings.",
+  "t": "Υπολογίστε την εξοικονόμησή σας."
+ },
+ "7fc44e6d6a96": {
+  "en": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "t": "Προσαρμόστε τις παραδοχές στο εστιατόριό σας. Κάθε αποτέλεσμα ενημερώνεται καθώς αλλάζετε τις τιμές."
+ },
+ "18c7434890a6": {
+  "en": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "t": "<1>Καθαρό οικονομικό όφελος / έτος</1><2>$22,652</2><3>Λεπτομέρειες ↓</3>"
+ },
+ "852907e53833": {
+  "en": "Your restaurant",
+  "t": "Το εστιατόριό σας"
+ },
+ "93e061c64db2": {
+  "en": "Monthly revenue",
+  "t": "Μηνιαία έσοδα"
+ },
+ "de9347378458": {
+  "en": "Revenue entered as",
+  "t": "Τα έσοδα αφορούν"
+ },
+ "5df81561e7b9": {
+  "en": "Per location",
+  "t": "Ανά κατάστημα"
+ },
+ "797a4917230e": {
+  "en": "All locations",
+  "t": "Όλα τα καταστήματα"
+ },
+ "b1d1fa9c4b34": {
+  "en": "Revenue for one location × 1 location.",
+  "t": "Έσοδα ενός καταστήματος × 1 κατάστημα."
+ },
+ "a8312fd0f65e": {
+  "en": "Number of locations",
+  "t": "Αριθμός καταστημάτων"
+ },
+ "aad4cf8b6627": {
+  "en": "Administrative time",
+  "t": "Χρόνος διοικητικών εργασιών"
+ },
+ "daa8c4ba36f3": {
+  "en": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "t": "Εβδομαδιαίες ώρες διοικητικών εργασιών ανά κατάστημα<1>Τιμολόγια, ενημερώσεις τιμών, κοστολόγηση συνταγών, αναφορές</1>"
+ },
+ "a23c4292a16b": {
+  "en": "hrs",
+  "t": "ώρες"
+ },
+ "8041df1a90d6": {
+  "en": "Share of that work automated",
+  "t": "Ποσοστό αυτής της δουλειάς που αυτοματοποιείται"
+ },
+ "100235887057": {
+  "en": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "t": "Πλήρες ωριαίο κόστος εργαζομένου<1>Μισθός συν φόροι και παροχές</1>"
+ },
+ "0c880eae6b69": {
+  "en": "/hr",
+  "t": "/ώρα"
+ },
+ "dbde19c6fae5": {
+  "en": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "t": "Ανακτημένες ώρες που μειώνουν τη μισθοδοσία<1>Λιγότερες αμειβόμενες ώρες ή λιγότερες υπερωρίες. Οι υπόλοιπες είναι χρόνος που διατίθεται αλλού.</1>"
+ },
+ "e6e1b5861255": {
+  "en": "Food cost",
+  "t": "Κόστος πρώτων υλών"
+ },
+ "1d76301c0334": {
+  "en": "Current food cost",
+  "t": "Τρέχον κόστος πρώτων υλών"
+ },
+ "d1fb16255c21": {
+  "en": "Potential food cost reduction<1>Percentage points</1>",
+  "t": "Πιθανή μείωση κόστους πρώτων υλών<1>Ποσοστιαίες μονάδες</1>"
+ },
+ "4abdfc6d463e": {
+  "en": "pts",
+  "t": "μον."
+ },
+ "f015f559f169": {
+  "en": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "t": "Οι εκτιμήσεις βασίζονται σε μία συνδρομή MiseView ανά κατάστημα, στα <1>$179 τον μήνα</1>."
+ },
+ "7c30f1c4974b": {
+  "en": "Reset to the example scenario",
+  "t": "Επαναφορά στο σενάριο του παραδείγματος"
+ },
+ "ca1739e77cb1": {
+  "en": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "t": "<1>Συνολικό καθαρό οικονομικό όφελος · ανά έτος</1> <2>$22,652</2>"
+ },
+ "a239b651a2e7": {
+  "en": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "t": "Ταμειακή εξοικονόμηση συν η αξία του χρόνου που διατίθεται σε άλλη δουλειά, μετά την αφαίρεση του κόστους συνδρομής."
+ },
+ "7cc73ad2d7f0": {
+  "en": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "t": "<1>Εκτιμώμενη καθαρή ταμειακή εξοικονόμηση</1><2>$17,452</2><3>Εξοικονόμηση μισθοδοσίας + εξοικονόμηση κόστους πρώτων υλών − συνδρομή</3>"
+ },
+ "c1d809bc6799": {
+  "en": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "t": "<1>Ταμειακή απόδοση</1><2>812%</2><3>Καθαρή ταμειακή εξοικονόμηση ÷ ετήσια συνδρομή</3>"
+ },
+ "1bd506bb2cae": {
+  "en": "Where the value comes from",
+  "t": "Από πού προέρχεται η αξία"
+ },
+ "19697c4cd329": {
+  "en": "Food cost savings",
+  "t": "Εξοικονόμηση κόστους πρώτων υλών"
+ },
+ "470f1f730236": {
+  "en": "Payroll savings",
+  "t": "Εξοικονόμηση μισθοδοσίας"
+ },
+ "7bace2dbc416": {
+  "en": "Reallocated time",
+  "t": "Χρόνος που διατίθεται αλλού"
+ },
+ "8fde48f31aff": {
+  "en": "Subscription",
+  "t": "Συνδρομή"
+ },
+ "fba62ba11730": {
+  "en": "Net benefit",
+  "t": "Καθαρό όφελος"
+ },
+ "569e00cf33dc": {
+  "en": "Weekly hours recovered",
+  "t": "Ανακτημένες ώρες ανά εβδομάδα"
+ },
+ "b31e9840036f": {
+  "en": "Monthly hours recovered",
+  "t": "Ανακτημένες ώρες ανά μήνα"
+ },
+ "3991b9f00229": {
+  "en": "Annual hours recovered",
+  "t": "Ανακτημένες ώρες ανά έτος"
+ },
+ "068eaa8a5a17": {
+  "en": "Annual labor value",
+  "t": "Ετήσια αξία εργασίας"
+ },
+ "6776a5048329": {
+  "en": "Estimated payroll savings",
+  "t": "Εκτιμώμενη εξοικονόμηση μισθοδοσίας"
+ },
+ "c0c9e074feb6": {
+  "en": "Reallocated time value",
+  "t": "Αξία χρόνου που διατίθεται αλλού"
+ },
+ "acc1c1879b51": {
+  "en": "Annual food cost savings",
+  "t": "Ετήσια εξοικονόμηση κόστους πρώτων υλών"
+ },
+ "fdb44d92dc2e": {
+  "en": "Total potential annual benefit",
+  "t": "Συνολικό πιθανό ετήσιο όφελος"
+ },
+ "0baa81aff20d": {
+  "en": "Subscription for a year (monthly plan)",
+  "t": "Συνδρομή για ένα έτος (μηνιαίο πρόγραμμα)"
+ },
+ "c984411cf2ed": {
+  "en": "New food cost",
+  "t": "Νέο κόστος πρώτων υλών"
+ },
+ "9915cffa6482": {
+  "en": "Break-even, weekly paid time",
+  "t": "Νεκρό σημείο: αμειβόμενος χρόνος που πρέπει να εξοικονομείται την εβδομάδα"
+ },
+ "02b10d843770": {
+  "en": "1 hr 39 min",
+  "t": "1 ώρα 39 λεπ."
+ },
+ "58eeb5ed4334": {
+  "en": "Cash savings cover a year in",
+  "t": "Η ταμειακή εξοικονόμηση καλύπτει ένα έτος συνδρομής σε"
+ },
+ "8c54f3de952a": {
+  "en": "40 days",
+  "t": "40 ημέρες"
+ },
+ "83ee58341521": {
+  "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "t": "Όλα τα αποτελέσματα είναι εκτιμήσεις που βασίζονται στις παραδοχές που εισάγετε. Δεν είναι εγγυημένα και δεν αποτελούν χρηματοοικονομική ή λογιστική συμβουλή. Εξοικονόμηση μισθοδοσίας υπάρχει μόνο όταν οι αμειβόμενες ώρες ή οι υπερωρίες μειώνονται πραγματικά."
+ },
+ "e5811185f70e": {
+  "en": "Subscription break-even",
+  "t": "Νεκρό σημείο συνδρομής"
+ },
+ "3d99f6a7457c": {
+  "en": "How much paid time covers the subscription?",
+  "t": "Πόσος αμειβόμενος χρόνος καλύπτει τη συνδρομή;"
+ },
+ "3264b8dd5a8e": {
+  "en": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "t": "<1>Αμειβόμενος χρόνος που πρέπει να εξοικονομείτε την εβδομάδα για νεκρό σημείο</1> <2>1 ώρα 39 λεπ.</2> <3>Με $179/μήνα και $25/ώρα.</3>"
+ },
+ "ed9297358473": {
+  "en": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "t": "Ωριαίο κόστος εργαζομένου<1>Πλήρες: μισθός, φόροι και παροχές</1>"
+ },
+ "7b374fddf286": {
+  "en": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "t": "Αμειβόμενος χρόνος που πρέπει να εξοικονομείτε την εβδομάδα για νεκρό σημείο με το μηνιαίο πρόγραμμα των $179, ανά ωριαίο κόστος εργαζομένου"
+ },
+ "00c0afc06387": {
+  "en": "Hourly cost",
+  "t": "Ωριαίο κόστος"
+ },
+ "153b375a4610": {
+  "en": "Weekly break-even",
+  "t": "Εβδομαδιαίο νεκρό σημείο"
+ },
+ "533e33bebdc2": {
+  "en": "$15/hr",
+  "t": "$15/ώρα"
+ },
+ "b1f7f0bf66f0": {
+  "en": "2 hrs 45 min",
+  "t": "2 ώρες 45 λεπ."
+ },
+ "9b1484380d3a": {
+  "en": "$20/hr",
+  "t": "$20/ώρα"
+ },
+ "18ac36fb787c": {
+  "en": "2 hrs 4 min",
+  "t": "2 ώρες 4 λεπ."
+ },
+ "8cc3cc4418f7": {
+  "en": "$25/hr",
+  "t": "$25/ώρα"
+ },
+ "05979cd10129": {
+  "en": "$30/hr",
+  "t": "$30/ώρα"
+ },
+ "345aef94c529": {
+  "en": "1 hr 23 min",
+  "t": "1 ώρα 23 λεπ."
+ },
+ "a4a4873fa4c2": {
+  "en": "$40/hr",
+  "t": "$40/ώρα"
+ },
+ "f94d0bfc668f": {
+  "en": "1 hr 2 min",
+  "t": "1 ώρα 2 λεπ."
+ },
+ "e57b82093115": {
+  "en": "$50/hr",
+  "t": "$50/ώρα"
+ },
+ "6542948fc996": {
+  "en": "50 min",
+  "t": "50 λεπ."
+ },
+ "5eff9ef3af0c": {
+  "en": "$60/hr",
+  "t": "$60/ώρα"
+ },
+ "b31b28ad784f": {
+  "en": "41 min",
+  "t": "41 λεπ."
+ },
+ "d8c2dd7a9a34": {
+  "en": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "t": "Εβδομαδιαίες ώρες νεκρού σημείου = μηνιαία συνδρομή × 12 ÷ 52 ÷ ωριαίο κόστος εργαζομένου. Αυτό προϋποθέτει ότι ο ανακτημένος χρόνος μειώνει πραγματικά τις αμειβόμενες ώρες ή τις υπερωρίες."
+ },
+ "a0d9bbad5f93": {
+  "en": "Pricing",
+  "t": "Τιμές"
+ },
+ "45aa51f28063": {
+  "en": "One plan. One price.",
+  "t": "Ένα πρόγραμμα. Μία τιμή."
+ },
+ "504d8c5092d8": {
+  "en": "Start with a 14-day free trial. A card is required to start.",
+  "t": "Ξεκινήστε με δωρεάν δοκιμή 14 ημερών. Για να ξεκινήσετε απαιτείται πιστωτική ή χρεωστική κάρτα."
+ },
+ "b1cba2db1f69": {
+  "en": "MiseView",
+  "t": "MiseView",
+  "same": true
+ },
+ "c2ad82ce777b": {
+  "en": "<1><2>$179</2></1><3>per location per month</3>",
+  "t": "<1><2>$179</2></1><3>ανά κατάστημα τον μήνα</3>"
+ },
+ "6a1738fab59f": {
+  "en": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "t": "Ή <1>$1,948</1> ανά κατάστημα τον χρόνο, με εξοικονόμηση $200."
+ },
+ "af376f0aedc8": {
+  "en": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "t": "Φτάνει στο νεκρό σημείο αν εξοικονομεί περίπου <1>1 ώρα 39 λεπ.</1> αμειβόμενου χρόνου διοικητικών εργασιών την εβδομάδα, με $25/ώρα."
+ },
+ "bd2cb051773a": {
+  "en": "Get Started",
+  "t": "Ξεκινήστε"
+ },
+ "a035ae445629": {
+  "en": "What the plan covers",
+  "t": "Τι περιλαμβάνει το πρόγραμμα"
+ },
+ "679d14bbb044": {
+  "en": "Recipe import and automatic portion costing",
+  "t": "Εισαγωγή συνταγών και αυτόματη κοστολόγηση μερίδων"
+ },
+ "24e4cb7cd6b8": {
+  "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "t": "Κοστολόγηση πιάτων, ποσοστό κόστους πρώτων υλών και προτάσεις αλλαγής τιμών στην εβδομαδιαία σύνοψη"
+ },
+ "58a00cb93306": {
+  "en": "Supplier price alerts and vendor comparisons",
+  "t": "Ειδοποιήσεις τιμών προμηθευτών και συγκρίσεις προμηθευτών"
+ },
+ "b6df897d2a7e": {
+  "en": "Inventory counts and financial reporting",
+  "t": "Απογραφές και οικονομικές αναφορές"
+ },
+ "275d0d6e964a": {
+  "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "t": "Όλα τα παραπάνω είναι διαθέσιμα στην εφαρμογή σήμερα. Τον <1>ζωντανό σαρωτή τιμολογίων</1> αυτού του ιστότοπου μπορείτε να τον δοκιμάσετε δωρεάν χωρίς λογαριασμό."
+ },
+ "abaec4522bf6": {
+  "en": "Billing",
+  "t": "Χρεώσεις"
+ },
+ "8a0018bd1383": {
+  "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "t": "Οι τιμές είναι σε δολάρια ΗΠΑ, ανά κατάστημα. Πληρώνετε μηνιαία ($179) ή ετήσια ($1,948, με εξοικονόμηση $200). Ο φόρος πωλήσεων, όπου ισχύει, προστίθεται κατά την πληρωμή."
+ },
+ "9bdf8fdc8c31": {
+  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "Κάθε εστιατόριο έχει δωρεάν δοκιμή 14 ημερών. Για να την ξεκινήσετε απαιτείται πιστωτική ή χρεωστική κάρτα. Ο <1>ζωντανός σαρωτής τιμολογίων</1> παραμένει δωρεάν, χωρίς λογαριασμό."
+ },
+ "319aaae4dec4": {
+  "en": "Cancellation",
+  "t": "Ακύρωση"
+ },
+ "0d92e132a929": {
+  "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "t": "Ακυρώστε οποτεδήποτε από τις «Χρεώσεις (Billing)» στην εφαρμογή. Το πρόγραμμά σας ισχύει έως το τέλος της περιόδου που έχετε πληρώσει· δεν γίνεται επιστροφή χρημάτων για χρόνο που έχει ήδη πληρωθεί."
+ },
+ "f9e2d8c21b7b": {
+  "en": "Locations, limits & support",
+  "t": "Καταστήματα, όρια και υποστήριξη"
+ },
+ "456e35d96c94": {
+  "en": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "t": "Κάθε κατάστημα έχει δική του συνδρομή. Η υποστήριξη γίνεται μέσω της <1>φόρμας επικοινωνίας</1>."
+ },
+ "decdc5fa0ee5": {
+  "en": "Pricing details and billing questions <1>→</1>",
+  "t": "Λεπτομέρειες τιμών και ερωτήσεις για τις χρεώσεις <1>→</1>"
+ },
+ "5a2d8eadc273": {
+  "en": "Our story",
+  "t": "Η ιστορία μας"
+ },
+ "282b8870bb1d": {
+  "en": "Built in the kitchen. Not just behind a computer.",
+  "t": "Φτιαγμένο στην κουζίνα. Όχι μόνο πίσω από έναν υπολογιστή."
+ },
+ "d94817f2d6a2": {
+  "en": "About MiseView <1>→</1>",
+  "t": "Σχετικά με το MiseView <1>→</1>"
+ },
+ "304370414189": {
+  "en": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "t": "Οι ιδιοκτήτες εστιατορίων δεν θα έπρεπε να ξοδεύουν ώρες καταχωρίζοντας τιμολόγια, ενημερώνοντας υπολογιστικά φύλλα και ξαναϋπολογίζοντας συνταγές μόνο και μόνο για να καταλάβουν αν βγάζουν χρήματα."
+ },
+ "8eda8ab615ca": {
+  "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "t": "Το MiseView δημιουργήθηκε από έναν επιχειρηματία της εστίασης που καταλαβαίνει τις οικονομικές προκλήσεις, τον διοικητικό φόρτο και τις λειτουργικές πιέσεις που αντιμετωπίζουν καθημερινά οι επαγγελματικές κουζίνες."
+ },
+ "fb207f8c67c1": {
+  "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "t": "Αποστολή μας είναι να δίνουμε στους ιδιοκτήτες εστιατορίων την οικονομική εικόνα που χρειάζονται, χωρίς να προσθέτουμε κι άλλη δουλειά στο ήδη απαιτητικό τους πρόγραμμα."
+ },
+ "bb801892ab33": {
+  "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "t": "<1>Ιδρυτής, MiseView</1><2>Επιχειρηματίας της εστίασης</2>"
+ },
+ "51b5251d8610": {
+  "en": "Made for the way your kitchen runs.",
+  "t": "Φτιαγμένο για τον τρόπο που δουλεύει η κουζίνα σας."
+ },
+ "e6c8c9d3b8dd": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "t": "Διαφορετικές επιχειρήσεις, το ίδιο ερώτημα: πόσο κοστίζει πραγματικά κάθε πιάτο και τι αποδίδει;"
+ },
+ "1add2969b5f6": {
+  "en": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "t": "<1>Ανεξάρτητα εστιατόρια</1><2>Μάθετε το κόστος ανά πιάτο χωρίς προσωπικό γραφείου.</2>"
+ },
+ "6488e041fd87": {
+  "en": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "t": "<1>Food trucks</1><2>Μικρά μενού, στενά περιθώρια, τιμολόγια από την καμπίνα.</2>"
+ },
+ "cc280756a561": {
+  "en": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "t": "<1>Εστιατόρια γρήγορης εξυπηρέτησης</1><2>Ο μεγάλος όγκος κάνει κάθε σεντ ανά πιάτο να μετράει.</2>"
+ },
+ "903a5127abe6": {
+  "en": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "t": "<1>Εστιατόρια πλήρους εξυπηρέτησης</1><2>Μεγάλα μενού και πολλοί προμηθευτές, πάντα ενημερωμένα.</2>"
+ },
+ "99961fed09f6": {
+  "en": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "t": "<1>Καφέ</1><2>Τιμολογήστε ροφήματα και αρτοσκευάσματα με βάση το πραγματικό κόστος υλικών.</2>"
+ },
+ "570ba64de11b": {
+  "en": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "t": "<1>Catering</1><2>Προσφορές για εκδηλώσεις με τις σημερινές τιμές, όχι του προηγούμενου τριμήνου.</2>"
+ },
+ "d0b26206f5ef": {
+  "en": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "t": "<1>Όμιλοι με πολλά καταστήματα</1><2>Συγκρίνετε αγορές και περιθώρια ανάμεσα στα καταστήματα.</2>"
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "t": "Συχνές ερωτήσεις"
+ },
+ "b8652c0c661c": {
+  "en": "Questions, answered.",
+  "t": "Ερωτήσεις και απαντήσεις."
+ },
+ "c13706131487": {
+  "en": "Straight answers about what MiseView does and how billing works.",
+  "t": "Ξεκάθαρες απαντήσεις για το τι κάνει το MiseView και πώς λειτουργούν οι χρεώσεις."
+ },
+ "15e20a398478": {
+  "en": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "t": "<1>Όλες οι ερωτήσεις <2>→</2></1><3>Ρωτήστε μας απευθείας <4>→</4></3>"
+ },
+ "236ad7c16ac8": {
+  "en": "What is MiseView?",
+  "t": "Τι είναι το MiseView;"
+ },
+ "36fb85f6191b": {
+  "en": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "t": "Το MiseView είναι λογισμικό οικονομικής ανάλυσης για εστιατόρια. Μετατρέπει τιμολόγια προμηθευτών, συνταγές και τιμές υλικών σε σαφείς αριθμούς: πόσο κοστίζει η παρασκευή κάθε πιάτου, τι αποδίδει και ποιες αλλαγές τιμών επηρεάζουν τα περιθώριά σας."
+ },
+ "e1a61c830c44": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "t": "Ανάγνωση τιμολογίων, κοστολόγηση συνταγών, παρακολούθηση τιμών, κερδοφορία μενού και εβδομαδιαία κατάσταση αποτελεσμάτων (P&L) είναι όλα διαθέσιμα στην εφαρμογή σήμερα. Ξεκινήστε με δωρεάν δοκιμή 14 ημερών ή δοκιμάστε τον δωρεάν σαρωτή τιμολογίων σε αυτόν τον ιστότοπο χωρίς λογαριασμό."
+ },
+ "a8fa5071d11c": {
+  "en": "How does invoice scanning work?",
+  "t": "Πώς λειτουργεί η σάρωση τιμολογίων;"
+ },
+ "22ddfafebb1b": {
+  "en": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "t": "Φωτογραφίστε ή ανεβάστε ένα τιμολόγιο προμηθευτή ως JPEG, PNG, WebP ή PDF έως 7 MB. Το MiseView διαβάζει κάθε γραμμή (υλικό, συσκευασία, ποσότητα, τιμή μονάδας και σύνολο γραμμής), υπολογίζει την τιμή σας ανά λίβρα, γαλόνι ή τεμάχιο και ελέγχει ότι οι γραμμές αθροίζουν στα σύνολα του τιμολογίου."
+ },
+ "dd79a90224c9": {
+  "en": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "t": "Ο <1>ζωντανός σαρωτής</1> δεν αποθηκεύει το αρχείο σας ούτε τα αποτελέσματα. Μένουν στην καρτέλα του προγράμματος περιήγησης έως ότου την κλείσετε ή τα κατεβάσετε ως CSV."
+ },
+ "35dc88f3b071": {
+  "en": "Can I photograph handwritten recipes?",
+  "t": "Μπορώ να φωτογραφίσω χειρόγραφες συνταγές;"
+ },
+ "8fce5f72ea5f": {
+  "en": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "t": "Ναι. Ανεβάστε φωτογραφίες ή PDF των συνταγών σας, χειρόγραφων ή τυπωμένων, και το MiseView τις εισάγει ώστε να τις ελέγξετε πριν αποθηκευτούν."
+ },
+ "6aa9d6d8c218": {
+  "en": "How accurate is the AI?",
+  "t": "Πόσο ακριβής είναι η τεχνητή νοημοσύνη;"
+ },
+ "bd542cb98d12": {
+  "en": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "t": "Η ακρίβεια εξαρτάται από την ποιότητα της φωτογραφίας και τη διάταξη του τιμολογίου, και δεν δημοσιεύουμε ακόμη ποσοστό ακρίβειας. Κάθε σάρωση ελέγχει ότι ποσότητα × τιμή ισούται με το σύνολο κάθε γραμμής και ότι οι γραμμές αθροίζουν στο μερικό σύνολο, και επισημαίνει τις γραμμές με χαμηλή βεβαιότητα. Συγκρίνετε πάντα τα στοιχεία που εξήχθησαν με το πρωτότυπο τιμολόγιο."
+ },
+ "825debbca58e": {
+  "en": "Does MiseView integrate with my POS system?",
+  "t": "Συνδέεται το MiseView με το σύστημα POS μου;"
+ },
+ "6ada9d428bcf": {
+  "en": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "t": "Ναι. Τα Square και Toast συνδέονται απευθείας και συγχρονίζουν τις πωλήσεις και τα πιάτα σας. Οποιοδήποτε άλλο POS λειτουργεί με ανέβασμα ενός CSV πωλήσεων. Αν θέλετε απευθείας σύνδεση με άλλο σύστημα, <1>πείτε μας ποιο χρησιμοποιείτε</1>."
+ },
+ "6b8fa1e6cdc6": {
+  "en": "Is my financial information secure?",
+  "t": "Είναι ασφαλή τα οικονομικά μου στοιχεία;"
+ },
+ "989fe311eab4": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "t": "Αυτά ισχύουν σήμερα: ο ιστότοπος και η εφαρμογή εξυπηρετούνται μόνο μέσω HTTPS· τα δεδομένα κάθε εστιατορίου κρατούνται χωριστά στη βάση δεδομένων με ασφάλεια σε επίπεδο γραμμής (row-level security) και κάθε αίτημα εξουσιοδοτείται στον διακομιστή· οι ιδιοκτήτες αποφασίζουν ποιος βλέπει τι μέσω ρόλων ομάδας· και τις πληρωμές τις διαχειρίζεται η Stripe, οπότε το MiseView δεν βλέπει ποτέ αριθμούς καρτών. Ο δωρεάν σαρωτής σε αυτόν τον ιστότοπο δεν αποθηκεύει το τιμολόγιό σας ούτε τα αποτελέσματά του."
+ },
+ "45c7d869a7e1": {
+  "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "t": "Δεν ισχυριζόμαστε πιστοποιήσεις που δεν έχουμε αποκτήσει. Δείτε τη <1>σελίδα ασφάλειας</1> για λεπτομέρειες."
+ },
+ "db37d13c1094": {
+  "en": "How does billing work?",
+  "t": "Πώς λειτουργούν οι χρεώσεις;"
+ },
+ "ff6a8ba79902": {
+  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "Ξεκινήστε με δωρεάν δοκιμή 14 ημερών· για να ξεκινήσετε απαιτείται πιστωτική ή χρεωστική κάρτα. Στη συνέχεια, το MiseView κοστίζει $179 ανά κατάστημα τον μήνα ή $1,948 ανά κατάστημα τον χρόνο, με εξοικονόμηση $200. Οι τιμές είναι σε δολάρια ΗΠΑ και ο φόρος πωλήσεων, όπου ισχύει, προστίθεται κατά την πληρωμή."
+ },
+ "69e9d117f29b": {
+  "en": "Can I cancel my subscription?",
+  "t": "Μπορώ να ακυρώσω τη συνδρομή μου;"
+ },
+ "a90eecee7563": {
+  "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "t": "Ναι. Ακυρώστε οποτεδήποτε από τις «Χρεώσεις (Billing)» στην εφαρμογή. Το πρόγραμμά σας ισχύει έως το τέλος της περιόδου που έχετε πληρώσει· δεν γίνεται επιστροφή χρημάτων για χρόνο που έχει ήδη πληρωθεί. Δείτε τους <1>Όρους χρήσης</1>."
+ },
+ "8aab93e26963": {
+  "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "t": "<1>Κάθε υλικό.</1><2>Κάθε ώρα.</2><3>Κάθε δολάριο.</3>"
+ },
+ "d6e16a0f73d7": {
+  "en": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "t": "Δείτε πού πηγαίνουν τα χρήματά σας, καταλάβετε τι αποδίδει το μενού σας και αφιερώστε λιγότερο χρόνο στη διαχείριση των αριθμών."
+ },
+ "0d8bc9718feb": {
+  "en": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "t": "<1>Ξεκινήστε με το MiseView <2>→</2></1> <3>Υπολογίστε την εξοικονόμηση</3>"
+ },
+ "54f052989219": {
+  "en": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "t": "<1>Τιμολόγια</1><2>Συνταγές</2><3>Τιμές υλικών</3><4>Περιθώρια μενού</4>"
+ },
+ "1affba8ab86b": {
+  "en": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "t": "Οικονομική ανάλυση για εστιατόρια. Τιμολόγια, συνταγές και τιμές υλικών γίνονται σαφείς αριθμοί για το πόσο κοστίζει και τι αποδίδει το μενού σας."
+ },
+ "8842e5b44771": {
+  "en": "Leave this empty",
+  "t": "Αφήστε το κενό"
+ },
+ "67f10cb797ec": {
+  "en": "Product updates",
+  "t": "Νέα του προϊόντος"
+ },
+ "d6981f74767d": {
+  "en": "Subscribe",
+  "t": "Εγγραφή"
+ },
+ "dd3b86d1ef21": {
+  "en": "Product",
+  "t": "Προϊόν"
+ },
+ "123a7f2fcc9a": {
+  "en": "Platform",
+  "t": "Πλατφόρμα"
+ },
+ "8cecc82d72d6": {
+  "en": "How It Works",
+  "t": "Πώς λειτουργεί"
+ },
+ "65c0f53ee780": {
+  "en": "Live invoice scanner",
+  "t": "Ζωντανός σαρωτής τιμολογίων"
+ },
+ "ab772c4da09d": {
+  "en": "Who it’s for",
+  "t": "Για ποιους είναι"
+ },
+ "7a1994999d18": {
+  "en": "Company",
+  "t": "Εταιρεία"
+ },
+ "6b21fb791ac0": {
+  "en": "About",
+  "t": "Σχετικά"
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "Επικοινωνία"
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "t": "Υποστήριξη"
+ },
+ "6915658d3335": {
+  "en": "Partners & groups",
+  "t": "Συνεργάτες και όμιλοι"
+ },
+ "33a579ffc0dc": {
+  "en": "Trust",
+  "t": "Εμπιστοσύνη"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "Ασφάλεια"
+ },
+ "9db108ba6b7f": {
+  "en": "Privacy Policy",
+  "t": "Πολιτική απορρήτου"
+ },
+ "0c8a9a95e21a": {
+  "en": "Terms of Service",
+  "t": "Όροι χρήσης"
+ },
+ "5f039f03f58c": {
+  "en": "© <1>2026</1> MiseView. All rights reserved.",
+  "t": "© <1>2026</1> MiseView. Με την επιφύλαξη παντός δικαιώματος."
+ },
+ "bb7521504a06": {
+  "en": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "t": "<1>Απόρρητο</1><2>Όροι</2><3>Ασφάλεια</3>"
+ },
+ "3097f59df651": {
+  "en": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "t": "MiseView | Λογισμικό για κόστος πρώτων υλών και σάρωση τιμολογίων εστιατορίων"
+ },
+ "7acf35e1ee1b": {
+  "en": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "t": "Το MiseView μετατρέπει τιμολόγια προμηθευτών, συνταγές και τιμές υλικών σε οικονομική εικόνα για το εστιατόριό σας. Μειώστε τις ώρες διοικητικών εργασιών, ελέγξτε το κόστος πρώτων υλών και προστατέψτε τα περιθώριά σας."
+ },
+ "1c9e3aca225a": {
+  "en": "MiseView. Know your costs. Keep your profits.",
+  "t": "MiseView. Μάθετε το κόστος. Κρατήστε το κέρδος."
+ },
+ "73ab14585493": {
+  "en": "MiseView home",
+  "t": "Αρχική σελίδα MiseView"
+ },
+ "a9a96ec01949": {
+  "en": "Primary",
+  "t": "Κύρια πλοήγηση"
+ },
+ "8a6503260eae": {
+  "en": "Language: English",
+  "t": "Γλώσσα: Ελληνικά"
+ },
+ "197101e9db29": {
+  "en": "Open menu",
+  "t": "Άνοιγμα μενού"
+ },
+ "b1d702459399": {
+  "en": "Mobile",
+  "t": "Πλοήγηση για κινητά"
+ },
+ "89b86ab0e66f": {
+  "en": "Language",
+  "t": "Γλώσσα"
+ },
+ "13850de74216": {
+  "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "t": "Δελτία παραγγελιών κρεμασμένα στη ράγα της κουζίνας ενός εστιατορίου"
+ },
+ "7e439c353ec8": {
+  "en": "On this page",
+  "t": "Σε αυτή τη σελίδα"
+ },
+ "22ead348807c": {
+  "en": "Sample invoice from Harbor Foodservice, total $236.60",
+  "t": "Δείγμα τιμολογίου της Harbor Foodservice, σύνολο $236.60"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "Το πρόβλημα"
+ },
+ "cb0824855783": {
+  "en": "Savings calculator inputs",
+  "t": "Στοιχεία του υπολογιστή εξοικονόμησης"
+ },
+ "cb42812d8e88": {
+  "en": "Monthly revenue slider",
+  "t": "Ρυθμιστικό μηνιαίων εσόδων"
+ },
+ "103c1d1541da": {
+  "en": "Number of locations slider",
+  "t": "Ρυθμιστικό αριθμού καταστημάτων"
+ },
+ "82111bf37120": {
+  "en": "Weekly admin hours per location slider",
+  "t": "Ρυθμιστικό εβδομαδιαίων ωρών διοικητικών εργασιών ανά κατάστημα"
+ },
+ "d93934598203": {
+  "en": "Share of that work automated slider",
+  "t": "Ρυθμιστικό ποσοστού εργασίας που αυτοματοποιείται"
+ },
+ "687b0b03a06f": {
+  "en": "Fully loaded hourly employee cost slider",
+  "t": "Ρυθμιστικό πλήρους ωριαίου κόστους εργαζομένου"
+ },
+ "beedf51f4f3c": {
+  "en": "Recovered hours that reduce payroll slider",
+  "t": "Ρυθμιστικό ανακτημένων ωρών που μειώνουν τη μισθοδοσία"
+ },
+ "f38d2db1c453": {
+  "en": "Current food cost slider",
+  "t": "Ρυθμιστικό τρέχοντος κόστους πρώτων υλών"
+ },
+ "31d8cb4413d4": {
+  "en": "Potential food cost reduction slider",
+  "t": "Ρυθμιστικό πιθανής μείωσης κόστους πρώτων υλών"
+ },
+ "dbde0fcabc1b": {
+  "en": "Breakdown of annual benefit",
+  "t": "Ανάλυση του ετήσιου οφέλους"
+ },
+ "d00215ee8715": {
+  "en": "Hourly employee cost in dollars",
+  "t": "Ωριαίο κόστος εργαζομένου σε δολάρια"
+ },
+ "70668a18b608": {
+  "en": "Hourly employee cost slider",
+  "t": "Ρυθμιστικό ωριαίου κόστους εργαζομένου"
+ },
+ "5e9c78953f13": {
+  "en": "You’re on the list. We’ll email you product updates.",
+  "t": "Είστε στη λίστα. Θα σας στέλνουμε νέα του προϊόντος με email."
+ },
+ "8498c090dc33": {
+  "en": "you@restaurant.com",
+  "t": "you@restaurant.com",
+  "same": true
+ },
+ "14864a386ba4": {
+  "en": "Enter your email address.",
+  "t": "Εισαγάγετε τη διεύθυνση email σας."
+ },
+ "902c91d94e0f": {
+  "en": "Legal",
+  "t": "Νομικά"
+ },
+ "95796acb2105": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Προϊόν</1><2>Πώς λειτουργεί</2><3>Εξοικονόμηση</3><4>Τιμές</4><5>Σχετικά</5>"
+ },
+ "92a9f0040167": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Προϊόν</1><2>Πώς λειτουργεί</2><3>Εξοικονόμηση</3><4>Τιμές</4><5>Σχετικά</5><6>Ζωντανός σαρωτής τιμολογίων</6><7>Σύνδεση</7>"
+ },
+ "c4643d6e97a2": {
+  "en": "The platform",
+  "t": "Η πλατφόρμα"
+ },
+ "f15828db1a64": {
+  "en": "The numbers behind your menu, kept current.",
+  "t": "Οι αριθμοί πίσω από το μενού σας, πάντα ενημερωμένοι."
+ },
+ "cd8315e3ffc1": {
+  "en": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "t": "Το MiseView συνδέει τα τιμολόγια που ήδη λαμβάνετε και τις συνταγές που ήδη φτιάχνετε με τους αριθμούς που καθορίζουν το κέρδος σας: κόστος ανά πιάτο, περιθώριο και τις αλλαγές τιμών που τα μετακινούν."
+ },
+ "31c353f1bac9": {
+  "en": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "t": "<1>Ξεκινήστε</1><2>Δοκιμάστε τον σαρωτή ζωντανά</2>"
+ },
+ "caf8c32e58e8": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "t": "<1>Πού βρίσκεται σήμερα το MiseView.</1> Ανάγνωση τιμολογίων, κοστολόγηση συνταγών, ιστορικό τιμών υλικών, κερδοφορία μενού και αναφορές είναι όλα διαθέσιμα στην εφαρμογή τώρα. Ό,τι είναι ακόμη προγραμματισμένο επισημαίνεται παρακάτω. Ο δωρεάν σαρωτής τιμολογίων σε αυτόν τον ιστότοπο λειτουργεί χωρίς λογαριασμό."
+ },
+ "45d8d528d518": {
+  "en": "Intelligent invoice processing",
+  "t": "Έξυπνη επεξεργασία τιμολογίων"
+ },
+ "f6b116f20267": {
+  "en": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Φωτογραφίστε ή ανεβάστε ένα τιμολόγιο προμηθευτή. Το MiseView διαβάζει κάθε γραμμή, υπολογίζει πόσο πραγματικά πληρώνετε ανά λίβρα, γαλόνι ή τεμάχιο και ελέγχει τους υπολογισμούς με βάση τα σύνολα του τιμολογίου."
+ },
+ "15eb30073205": {
+  "en": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "t": "<1>Φωτογράφιση ή ανέβασμα τιμολογίων (φωτογραφία ή PDF)</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "8f068b34b56d": {
+  "en": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "t": "<1>Ανάγνωση προμηθευτή, αριθμού και ημερομηνίας τιμολογίου</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "b0030d62daeb": {
+  "en": "<1>Identify ingredient names</1><2>Available now</2>",
+  "t": "<1>Αναγνώριση ονομάτων υλικών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "2a4fa8058de1": {
+  "en": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "t": "<1>Ανάγνωση ποσοτήτων, συσκευασιών και μονάδων</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "078f6aae0376": {
+  "en": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "t": "<1>Ανάγνωση τιμών και τιμής ανά βασική μονάδα</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "dca024b39f2b": {
+  "en": "<1>Flag lines that need review</1><2>Available now</2>",
+  "t": "<1>Επισήμανση γραμμών που θέλουν έλεγχο</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "ac1efe9448e4": {
+  "en": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "t": "<1>Διόρθωση των στοιχείων που διαβάστηκαν, επί τόπου</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "5513fedb7098": {
+  "en": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "t": "<1>Αποθήκευση ιστορικού αγορών στον λογαριασμό σας</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "69301d489af6": {
+  "en": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "t": "<1>Οικονομικό όφελος</1><2>Λιγότερες αμειβόμενες ώρες καταχώρισης δεδομένων.</2>"
+ },
+ "8003f231d546": {
+  "en": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "t": "<1>Harbor Foodservice</1><2/><3>Τιμολόγιο #10482 · 6 γραμμές</3>"
+ },
+ "094651e44643": {
+  "en": "Totals match",
+  "t": "Τα σύνολα συμφωνούν"
+ },
+ "7ddfd264324f": {
+  "en": "Ingredient",
+  "t": "Υλικό"
+ },
+ "152a5035bf6b": {
+  "en": "Pack",
+  "t": "Συσκευασία"
+ },
+ "16a067af179c": {
+  "en": "Your price",
+  "t": "Η τιμή σας"
+ },
+ "92c658ab7c06": {
+  "en": "<1></1>Chicken breast",
+  "t": "<1></1>Στήθος κοτόπουλου"
+ },
+ "72b4bd5f7137": {
+  "en": "4/10 LB",
+  "t": "4/10 LB",
+  "same": true
+ },
+ "5d140157e31a": {
+  "en": "<1>$2.35</1>/lb",
+  "t": "<1>$2.35</1>/lb",
+  "same": true
+ },
+ "07d5c07e6967": {
+  "en": "<1></1>Brioche buns",
+  "t": "<1></1>Ψωμάκια brioche"
+ },
+ "414d8929ce21": {
+  "en": "4/12 CT",
+  "t": "4/12 CT",
+  "same": true
+ },
+ "b50da20a5001": {
+  "en": "<1>$0.60</1>/ea",
+  "t": "<1>$0.60</1>/τεμ."
+ },
+ "86451e9f9015": {
+  "en": "<1></1>Mayonnaise",
+  "t": "<1></1>Μαγιονέζα"
+ },
+ "5cb051b0fe17": {
+  "en": "4/1 GAL",
+  "t": "4/1 GAL",
+  "same": true
+ },
+ "aaba8cd9fc99": {
+  "en": "<1>$12.30</1>/gal",
+  "t": "<1>$12.30</1>/gal",
+  "same": true
+ },
+ "0ac675aa7b03": {
+  "en": "<1></1>All-purpose flour",
+  "t": "<1></1>Αλεύρι για όλες τις χρήσεις"
+ },
+ "e91930370a51": {
+  "en": "50 LB",
+  "t": "50 LB",
+  "same": true
+ },
+ "b9945356ac05": {
+  "en": "<1>$0.43</1>/lb",
+  "t": "<1>$0.43</1>/lb",
+  "same": true
+ },
+ "11d146b4db0e": {
+  "en": "<1></1>Canola fry oil",
+  "t": "<1></1>Κραμβέλαιο τηγανίσματος"
+ },
+ "9a9bca33e417": {
+  "en": "35 LB",
+  "t": "35 LB",
+  "same": true
+ },
+ "38dc672a2108": {
+  "en": "<1>$1.09</1>/lb",
+  "t": "<1>$1.09</1>/lb",
+  "same": true
+ },
+ "f0d02e24f0b4": {
+  "en": "One line flagged for a quick review. Illustrative output.",
+  "t": "Μία γραμμή επισημάνθηκε για γρήγορο έλεγχο. Ενδεικτικό αποτέλεσμα."
+ },
+ "68f93a08fb53": {
+  "en": "Illustrative interface with sample data.",
+  "t": "Ενδεικτική οθόνη με δεδομένα παραδείγματος."
+ },
+ "8a9c6cfaa0af": {
+  "en": "Automatic recipe costing",
+  "t": "Αυτόματη κοστολόγηση συνταγών"
+ },
+ "ed36c46acef9": {
+  "en": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "t": "Φέρτε το βιβλίο συνταγών που ήδη έχετε. Φωτογραφίστε χειρόγραφες ή τυπωμένες σελίδες ή εισαγάγετε απευθείας τα υλικά, και κάθε συνταγή κοστολογείται με τις πιο πρόσφατες τιμές των τιμολογίων σας."
+ },
+ "f7f6b5f4840a": {
+  "en": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "t": "<1>Φωτογράφιση υπαρχόντων βιβλίων συνταγών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "1b141e48df3d": {
+  "en": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "t": "<1>Ψηφιοποίηση χειρόγραφων ή τυπωμένων συνταγών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "368ef30de8f9": {
+  "en": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "t": "<1>Καταχώριση υλικών και ποσοτήτων</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "52b458cbac17": {
+  "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "t": "<1>Υπολογισμός κόστους συνταγής και παρτίδας</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "61bb31a73e4c": {
+  "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "t": "<1>Αυτόματη ενημέρωση κόστους όταν αλλάζουν οι τιμές</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "9790491342e3": {
+  "en": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "t": "<1>Υπολογισμός κόστους ανά μερίδα</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "ac10738f35d0": {
+  "en": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "t": "<1>Οικονομικό όφελος</1><2>Λιγότερη επαναλαμβανόμενη διαχειριστική δουλειά και πραγματικό κόστος ανά πιάτο.</2>"
+ },
+ "34c0da424838": {
+  "en": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "t": "<1>Σάντουιτς κοτόπουλο</1><2/><3>Από το βιβλίο συνταγών, σελίδα 14 · 1 μερίδα</3>"
+ },
+ "1e5ff9e500c2": {
+  "en": "Qty",
+  "t": "Ποσ."
+ },
+ "64ae43e8fe76": {
+  "en": "Cost",
+  "t": "Κόστος"
+ },
+ "9501a9425ce7": {
+  "en": "Chicken breast",
+  "t": "Στήθος κοτόπουλου"
+ },
+ "96772d93705a": {
+  "en": "8 oz",
+  "t": "8 oz",
+  "same": true
+ },
+ "073967aa3184": {
+  "en": "Brioche bun",
+  "t": "Ψωμάκι brioche"
+ },
+ "b6acd13a6d98": {
+  "en": "1 ea",
+  "t": "1 τεμ."
+ },
+ "fd362cfc9ad7": {
+  "en": "Breading <1>flour, buttermilk, fry oil</1>",
+  "t": "Πανάρισμα <1>αλεύρι, βουτυρόγαλα, λάδι τηγανίσματος</1>"
+ },
+ "7f01fe787c49": {
+  "en": "batch",
+  "t": "παρτίδα"
+ },
+ "243575238ffc": {
+  "en": "Pickles",
+  "t": "Αγγουράκια τουρσί"
+ },
+ "34ae80bdb6a2": {
+  "en": "2 oz",
+  "t": "2 oz",
+  "same": true
+ },
+ "499833d11fcf": {
+  "en": "Seasoning",
+  "t": "Καρυκεύματα"
+ },
+ "a50d72d50b5e": {
+  "en": "0.4 oz",
+  "t": "0.4 oz",
+  "same": true
+ },
+ "4b1427aeddd9": {
+  "en": "Mayonnaise",
+  "t": "Μαγιονέζα"
+ },
+ "f594b72ee707": {
+  "en": "1.5 fl oz",
+  "t": "1.5 fl oz",
+  "same": true
+ },
+ "e20bf16cd3e0": {
+  "en": "Cost per portion",
+  "t": "Κόστος ανά μερίδα"
+ },
+ "18257b32d782": {
+  "en": "Food cost at $13.25",
+  "t": "Κόστος πρώτων υλών στα $13.25"
+ },
+ "a100e17bfcdb": {
+  "en": "Ingredient price intelligence",
+  "t": "Ανάλυση τιμών υλικών"
+ },
+ "627476a3b986": {
+  "en": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "t": "Κάθε τιμολόγιο γίνεται καταγραφή τιμής. Δείτε πώς έχει κινηθεί το κόστος κάθε υλικού, συγκρίνετε προμηθευτές σε ισοδύναμη βάση και μάθετε πότε αλλάζει κάτι σημαντικό."
+ },
+ "311284216c4c": {
+  "en": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "t": "<1>Σύγκριση τιμών ανάμεσα σε τιμολόγια που σαρώθηκαν στην ίδια συνεδρία</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "21e1cfecf503": {
+  "en": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "t": "<1>Αναγωγή συσκευασιών σε τιμή ανά lb, gal ή τεμάχιο</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "506c5d5b2a2c": {
+  "en": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "t": "<1>Παρακολούθηση ιστορικού τιμών υλικών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "e12a1c722b9a": {
+  "en": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "t": "<1>Αυτόματος εντοπισμός αυξήσεων τιμών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "bd3cdcbf26b8": {
+  "en": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "t": "<1>Σύγκριση αναγόμενων τιμών προμηθευτών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "cbe7d815432d": {
+  "en": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "t": "<1>Ειδοποιήσεις όταν αλλάζει το κόστος σημαντικών υλικών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "48485e006a82": {
+  "en": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "t": "<1>Οικονομικό όφελος</1><2>Βρείτε ευκαιρίες να μειώσετε το κόστος αγορών.</2>"
+ },
+ "7712c26bede0": {
+  "en": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "t": "<1>Στήθος κοτόπουλου, χωρίς κόκαλο</1><2/><3>Τιμή ανά lb · τελευταίες 12 εβδομάδες</3>"
+ },
+ "b6a9821dd21d": {
+  "en": "Supplier · pack",
+  "t": "Προμηθευτής · συσκευασία"
+ },
+ "9254c4bba00f": {
+  "en": "Case",
+  "t": "Κιβώτιο"
+ },
+ "410e58263ccb": {
+  "en": "Per lb",
+  "t": "Ανά lb"
+ },
+ "7c2e03121c1c": {
+  "en": "Harbor Foodservice · 4/10 lb",
+  "t": "Harbor Foodservice · 4/10 lb",
+  "same": true
+ },
+ "5211d334754f": {
+  "en": "Valley Provisions · 2/20 lb",
+  "t": "Valley Provisions · 2/20 lb",
+  "same": true
+ },
+ "a00eb9fdddd9": {
+  "en": "<1>$2.18</1> <2>Lowest</2>",
+  "t": "<1>$2.18</1> <2>Χαμηλότερη</2>"
+ },
+ "d484946296b0": {
+  "en": "Metro Wholesale · 10 lb",
+  "t": "Metro Wholesale · 10 lb",
+  "same": true
+ },
+ "0b415be9788a": {
+  "en": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "t": "Συνδέστε το κόστος των συνταγών με τις τιμές του μενού για να δείτε το μικτό κέρδος μετά το κόστος υλικών και το κόστος πρώτων υλών κάθε πιάτου, και τι κάνει σε καθένα μια αλλαγή τιμής προμηθευτή."
+ },
+ "653180d228d3": {
+  "en": "<1>Track menu prices</1><2>Available now</2>",
+  "t": "<1>Παρακολούθηση τιμών μενού</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "4ad8d276a64d": {
+  "en": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "t": "<1>Υπολογισμός μικτού κέρδους μετά το κόστος υλικών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "ada8234c1282": {
+  "en": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "t": "<1>Υπολογισμός ποσοστών κόστους πρώτων υλών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "e2541b5d283b": {
+  "en": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "t": "<1>Εντοπισμός πιάτων με υψηλό και χαμηλό περιθώριο</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "4b69982116e9": {
+  "en": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "t": "<1>Επίδραση των αλλαγών τιμών προμηθευτών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "04c9b5c1f6cc": {
+  "en": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "t": "<1>Αξιολόγηση αλλαγών στις τιμές του μενού</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "f7e27de068d6": {
+  "en": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "t": "<1>Οικονομικό όφελος</1><2>Πάρτε αποφάσεις για το μενού με τους αριθμούς μπροστά σας.</2>"
+ },
+ "ce012eeb7c12": {
+  "en": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "t": "<1>Κερδοφορία μενού</1><2/><3>Περιθώριο μετά το κόστος υλικών · δείγμα μενού</3>"
+ },
+ "0a50ba15911a": {
+  "en": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "t": "<1>Σαλάτα με ψητό κοτόπουλο <2>· $14.50</2></1><3>79.4%</3>"
+ },
+ "921d5ddafbfa": {
+  "en": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "t": "<1>Φιλετάκια κοτόπουλου <2>· $12.00</2></1><3>78.3%</3>"
+ },
+ "3773d375b47b": {
+  "en": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "t": "<1>Σάντουιτς κοτόπουλο <2>· $13.25</2></1><3>75.8%</3>"
+ },
+ "801e95d66b84": {
+  "en": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "t": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "same": true
+ },
+ "24e760d23f16": {
+  "en": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "t": "<1>Πατάτες loaded <2>· $13.00</2></1><3>68.0%</3>"
+ },
+ "ba284e93d176": {
+  "en": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "t": "Οι πατάτες loaded είναι κάτω από το όριο περιθωρίου 70%: ελέγξτε την τιμή ή τη μερίδα."
+ },
+ "c8f5825395db": {
+  "en": "Financial reporting",
+  "t": "Οικονομικές αναφορές"
+ },
+ "53aad560fe8a": {
+  "en": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "t": "Τάσεις αγορών, δαπάνες υλικών και αναφορές περιθωρίων χωρίς να φτιάχνετε υπολογιστικό φύλλο στο τέλος του μήνα."
+ },
+ "e2d1c35d0547": {
+  "en": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "t": "<1>Εξαγωγή δεδομένων σαρωμένων τιμολογίων σε CSV</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "09578b01c425": {
+  "en": "<1>View purchasing trends</1><2>Available now</2>",
+  "t": "<1>Προβολή τάσεων αγορών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "d4cdf87c3744": {
+  "en": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "t": "<1>Παρακολούθηση δαπανών υλικών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "aad69feba6e5": {
+  "en": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "t": "<1>Εξαγωγή όλων των δεδομένων σας (ZIP με αρχεία CSV)</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "38fcdda12854": {
+  "en": "<1>Export to Excel</1><2>Planned</2>",
+  "t": "<1>Εξαγωγή σε Excel</1><2>Προγραμματίζεται</2>"
+ },
+ "981530c71ffe": {
+  "en": "<1>Location-specific performance</1><2>Planned</2>",
+  "t": "<1>Απόδοση ανά κατάστημα</1><2>Προγραμματίζεται</2>"
+ },
+ "1c698a42f0bb": {
+  "en": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "t": "<1>Οικονομικό όφελος</1><2>Λιγότερος χρόνος για τη σύνταξη υπολογιστικών φύλλων και αναφορών.</2>"
+ },
+ "aca5c12b3dd3": {
+  "en": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "t": "<1>Αγορές ανά κατηγορία</1><2/><3>Τελευταίες 4 εβδομάδες · δεδομένα παραδείγματος</3>"
+ },
+ "09fbed545347": {
+  "en": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "t": "<1><2></2>Κρέατα και ψάρια</1><3><4></4>Αρτοσκευάσματα και ξηρά τρόφιμα</3><5><6></6>Γαλακτοκομικά</5><7><8></8>Φρούτα και λαχανικά</7>"
+ },
+ "124f64aa37db": {
+  "en": "Data export (ZIP of CSVs)",
+  "t": "Εξαγωγή δεδομένων (ZIP με αρχεία CSV)"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "Διαθέσιμο"
+ },
+ "c0c7df8a284b": {
+  "en": "Excel export",
+  "t": "Εξαγωγή σε Excel"
+ },
+ "9cbe42aaff60": {
+  "en": "Planned",
+  "t": "Προγραμματίζεται"
+ },
+ "c48006873976": {
+  "en": "Also in the app",
+  "t": "Επίσης στην εφαρμογή"
+ },
+ "4a6c9f644e96": {
+  "en": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "t": "<1>Εβδομαδιαία κατάσταση αποτελεσμάτων (P&L): πραγματικό έναντι θεωρητικού κόστους πρώτων υλών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "64c0f50cd32a": {
+  "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "t": "<1>Δαπάνες ανά μήνα, καθώς και από την αρχή της εβδομάδας, του μήνα και του έτους</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "e0c2a231e1b5": {
+  "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "t": "<1>Συγχρονισμός πωλήσεων και μενού από Square και Toast (οποιοδήποτε POS με ανέβασμα CSV)</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "05b1c3b99506": {
+  "en": "<1>Team members with roles</1><2>Available now</2>",
+  "t": "<1>Μέλη ομάδας με ρόλους</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "95932c8f6e66": {
+  "en": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "t": "<1>Email με εβδομαδιαία σύνοψη κάθε Δευτέρα</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "3e4ba0851b3a": {
+  "en": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "t": "<1>Απόθεμα που πουλήθηκε ή μεταφέρθηκε αλλού αφαιρείται από το κόστος πρώτων υλών</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "a7cb4515d101": {
+  "en": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "t": "<1>Κόστος λαδιού φριτέζας ανά τηγανητό πιάτο</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "69e68a105f54": {
+  "en": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "t": "<1>Σύμβουλος τεχνητής νοημοσύνης που απαντά σε ερωτήσεις για τους δικούς σας αριθμούς</1><2>Διαθέσιμο τώρα</2>"
+ },
+ "742c530fef37": {
+  "en": "How it fits together",
+  "t": "Πώς συνδέονται όλα"
+ },
+ "ac4289cd3a9a": {
+  "en": "One invoice. Five connected steps.",
+  "t": "Ένα τιμολόγιο. Πέντε συνδεδεμένα βήματα."
+ },
+ "7bd287c80f2a": {
+  "en": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "t": "Λήψη, ανάγνωση, σύνδεση, κατανόηση, δράση. Κάθε βήμα τροφοδοτεί το επόμενο, έτσι μια αλλαγή τιμής σε μια παράδοση της Τρίτης φτάνει στις αποφάσεις σας για το μενού την ίδια μέρα."
+ },
+ "fd928d2636d3": {
+  "en": "01 · Capture",
+  "t": "01 · Λήψη"
+ },
+ "533100edca5a": {
+  "en": "Photograph or upload a supplier invoice from your phone or computer.",
+  "t": "Φωτογραφίστε ή ανεβάστε ένα τιμολόγιο προμηθευτή από το κινητό ή τον υπολογιστή σας."
+ },
+ "523e44cb7a5a": {
+  "en": "02 · Extract",
+  "t": "02 · Ανάγνωση"
+ },
+ "a9faae477cce": {
+  "en": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "t": "Προμηθευτής, στοιχεία τιμολογίου, υλικά, συσκευασίες, ποσότητες και τιμές διαβάζονται και ελέγχονται με βάση τα σύνολα του τιμολογίου."
+ },
+ "37520e10699e": {
+  "en": "03 · Connect",
+  "t": "03 · Σύνδεση"
+ },
+ "d58fdc741e5b": {
+  "en": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "t": "Οι νέες τιμές αντιστοιχίζονται στα υλικά των συνταγών σας και το κόστος των συνταγών που επηρεάζονται ενημερώνεται."
+ },
+ "5eb06bd31888": {
+  "en": "04 · Understand",
+  "t": "04 · Κατανόηση"
+ },
+ "85eaf47533df": {
+  "en": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "t": "Κάθε πιάτο του μενού αποκτά κόστος υλικών, μικτό κέρδος και περιθώριο που μπορείτε να συγκρίνετε."
+ },
+ "e7401dbb95c6": {
+  "en": "05 · Act",
+  "t": "05 · Δράση"
+ },
+ "3db7e6256750": {
+  "en": "Price increases come with their effect on your menu and the options worth weighing.",
+  "t": "Οι αυξήσεις τιμών συνοδεύονται από την επίδρασή τους στο μενού σας και τις επιλογές που αξίζει να σταθμίσετε."
+ },
+ "e23b2d169e0e": {
+  "en": "Watch it step by step <1>→</1>",
+  "t": "Δείτε το βήμα προς βήμα <1>→</1>"
+ },
+ "13de5cf901fa": {
+  "en": "Every ingredient. Every hour. Every dollar.",
+  "t": "Κάθε υλικό. Κάθε ώρα. Κάθε δολάριο."
+ },
+ "827457c176d0": {
+  "en": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "t": "<1>Ξεκινήστε με το MiseView <2>→</2></1><3>Υπολογίστε την εξοικονόμηση</3>"
+ },
+ "709f6e106299": {
+  "en": "Restaurant Cost Management Software Platform | MiseView",
+  "t": "Πλατφόρμα λογισμικού διαχείρισης κόστους εστιατορίων | MiseView"
+ },
+ "3b66f2fa03e0": {
+  "en": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "t": "Σάρωση τιμολογίων, αυτόματη κοστολόγηση συνταγών, παρακολούθηση τιμών υλικών, ανάλυση κερδοφορίας μενού και αναφορές για εστιατόρια. Δείτε τι είναι διαθέσιμο σήμερα."
+ },
+ "6c91c0441554": {
+  "en": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "t": "Ενδεικτική άνοδος της τιμής του στήθους κοτόπουλου από $2.12 σε $2.35 ανά λίβρα σε 12 εβδομάδες"
+ },
+ "ff71834961fd": {
+  "en": "Illustrative weekly purchasing: protein is the largest category every week",
+  "t": "Ενδεικτικές εβδομαδιαίες αγορές: τα κρέατα και τα ψάρια είναι η μεγαλύτερη κατηγορία κάθε εβδομάδα"
+ },
+ "90e40d504340": {
+  "en": "Get started",
+  "t": "Ξεκινήστε"
+ },
+ "cb2111e2f343": {
+  "en": "Billing questions",
+  "t": "Ερωτήσεις για τις χρεώσεις"
+ },
+ "ce4a598c1caa": {
+  "en": "The fine print, in plain words.",
+  "t": "Τα ψιλά γράμματα, με απλά λόγια."
+ },
+ "f8847cc18c65": {
+  "en": "All questions <1>→</1>",
+  "t": "Όλες οι ερωτήσεις <1>→</1>"
+ },
+ "e5f8e75cd516": {
+  "en": "What happens to my data if I cancel?",
+  "t": "Τι γίνεται με τα δεδομένα μου αν ακυρώσω;"
+ },
+ "93f0ec41f391": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "t": "Τα δεδομένα σας είναι δικά σας. Κατεβάστε τα όλα ως ZIP με αρχεία CSV οποτεδήποτε, και ένας ιδιοκτήτης μπορεί να διαγράψει οριστικά το εστιατόριο και τα δεδομένα του από τον «Λογαριασμό (Account & data)» στην εφαρμογή. Ο δωρεάν σαρωτής σε αυτόν τον ιστότοπο δεν κρατά τα τιμολόγιά σας."
+ },
+ "3d317f84d6b0": {
+  "en": "How much administrative time could I save?",
+  "t": "Πόσο χρόνο διοικητικών εργασιών θα μπορούσα να εξοικονομήσω;"
+ },
+ "f6a52ce3050c": {
+  "en": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "t": "Εξαρτάται από το πόσα τιμολόγια λαμβάνετε, πόσες συνταγές κοστολογείτε και πώς δουλεύετε σήμερα. Στο ενδεικτικό μας παράδειγμα, οι εβδομαδιαίες εργασίες διαχείρισης κόστους μειώνονται από 10.5 ώρες σε 1.25 ώρες. Χρησιμοποιήστε τον <1>υπολογιστή εξοικονόμησης</1> με τους δικούς σας αριθμούς. Αυτές είναι εκτιμήσεις, όχι εγγυήσεις."
+ },
+ "da41cf65f546": {
+  "en": "Start with the numbers.",
+  "t": "Ξεκινήστε από τους αριθμούς."
+ },
+ "5ab5c33920aa": {
+  "en": "Start your 14-day free trial. Cancel any time.",
+  "t": "Ξεκινήστε τη δωρεάν δοκιμή 14 ημερών. Ακύρωση οποτεδήποτε."
+ },
+ "f3ba99580ba1": {
+  "en": "Pricing | MiseView Restaurant Cost Management Software",
+  "t": "Τιμές | MiseView, λογισμικό διαχείρισης κόστους εστιατορίων"
+ },
+ "589c4a86029e": {
+  "en": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "t": "Το MiseView κοστίζει $179 ανά κατάστημα τον μήνα ή $1,948 ανά κατάστημα τον χρόνο (εξοικονόμηση $200). Ξεκινήστε με δωρεάν δοκιμή 14 ημερών."
+ },
+ "8acb0f45808a": {
+  "en": "MiseView subscription",
+  "t": "Συνδρομή MiseView"
+ },
+ "b1aa9b0af4ba": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "t": "Διαφορετικές επιχειρήσεις, το ίδιο ερώτημα: πόσο κοστίζει πραγματικά κάθε πιάτο και τι αποδίδει; Δείτε πώς ταιριάζει το MiseView στη δική σας."
+ },
+ "08ec8efa8183": {
+  "en": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "t": "<1>Ανεξάρτητα εστιατόρια</1><2>Food trucks</2><3>Εστιατόρια γρήγορης εξυπηρέτησης</3><4>Εστιατόρια πλήρους εξυπηρέτησης</4><5>Καφέ</5><6>Catering</6><7>Όμιλοι με πολλά καταστήματα</7>"
+ },
+ "41ff94c46319": {
+  "en": "Independent restaurants",
+  "t": "Ανεξάρτητα εστιατόρια"
+ },
+ "ee36ccbc56f7": {
+  "en": "Know your plate costs without a back-office team.",
+  "t": "Μάθετε το κόστος ανά πιάτο χωρίς προσωπικό γραφείου."
+ },
+ "3b5d73c88938": {
+  "en": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "t": "Είστε ο ιδιοκτήτης, ο αγοραστής και συχνά ο λογιστής. Το MiseView αναλαμβάνει την καταχώριση δεδομένων για εσάς."
+ },
+ "b162177abef3": {
+  "en": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "t": "<1>Τα τιμολόγια στοιβάζονται στο γραφείο</1><2>Φωτογραφίστε τα κατά την παράδοση και οι τιμές διαβάζονται για εσάς.</2>"
+ },
+ "601acf041a35": {
+  "en": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "t": "<1>Το κόστος ανά πιάτο βγαίνει στο περίπου</1><2>Συνταγές κοστολογημένες με όσα πραγματικά πληρώσατε.</2>"
+ },
+ "5bc742f4d286": {
+  "en": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "t": "<1>Δεν υπάρχει χρόνος για υπολογιστικά φύλλα</1><2>Τιμές, συνταγές και περιθώρια σε ένα σημείο αντί για πέντε αρχεία.</2>"
+ },
+ "5d7992d5cf0f": {
+  "en": "Get Started <1>→</1>",
+  "t": "Ξεκινήστε <1>→</1>"
+ },
+ "9a67ffbdec21": {
+  "en": "Food trucks",
+  "t": "Food trucks",
+  "same": true
+ },
+ "314856c21524": {
+  "en": "Small menus, tight margins, invoices from the cab.",
+  "t": "Μικρά μενού, στενά περιθώρια, τιμολόγια από την καμπίνα."
+ },
+ "1dcdfa963c9e": {
+  "en": "Small menus and tight margins mean every item has to earn its spot.",
+  "t": "Μικρά μενού και στενά περιθώρια σημαίνουν ότι κάθε πιάτο πρέπει να κερδίζει τη θέση του."
+ },
+ "77bdc259fc58": {
+  "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "t": "<1>Αγορές από διανομείς και καταστήματα χονδρικής με κάρτα μέλους</1><2>Σαρώστε τιμολόγια και αποδείξεις από οποιονδήποτε προμηθευτή.</2>"
+ },
+ "655528aaa563": {
+  "en": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "t": "<1>Ένα σύντομο μενού χωρίς χώρο για αδύναμο πιάτο</1><2>Μάθετε το περιθώριο μετά το κόστος υλικών για το καθένα.</2>"
+ },
+ "614297b80899": {
+  "en": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "t": "<1>Οι τιμές αλλάζουν ανάμεσα στους ανεφοδιασμούς</1><2>Δείτε ποια υλικά άλλαξαν τιμή πριν αγοράσετε ξανά.</2>"
+ },
+ "fa3a0dff89c7": {
+  "en": "Quick-service restaurants",
+  "t": "Εστιατόρια γρήγορης εξυπηρέτησης"
+ },
+ "4f03b57bb0c0": {
+  "en": "High volume makes every cent per item count.",
+  "t": "Ο μεγάλος όγκος κάνει κάθε σεντ ανά πιάτο να μετράει."
+ },
+ "a661af86dbcc": {
+  "en": "Volume turns every cent per item into real money each month.",
+  "t": "Ο όγκος μετατρέπει κάθε σεντ ανά πιάτο σε πραγματικά χρήματα κάθε μήνα."
+ },
+ "d1f2080c295a": {
+  "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "t": "<1>Μια αύξηση $0.10 σε χιλιάδες παραγγελίες</1><2>Δείτε τη μηνιαία επίδραση μιας αλλαγής τιμής σε κάθε πιάτο.</2>"
+ },
+ "c4fb269822ce": {
+  "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "t": "<1>Τυποποιημένες συνταγές</1><2>Κοστολογήστε κάθε συνταγή με ακρίβεια, μερίδα προς μερίδα.</2>"
+ },
+ "69b98f3a8eeb": {
+  "en": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "t": "<1>Τιμές μενού και προσφορών</1><2>Αξιολογήστε μια αλλαγή τιμής πριν ανέβει στον πίνακα του μενού.</2>"
+ },
+ "4ffb25173c94": {
+  "en": "Full-service restaurants",
+  "t": "Εστιατόρια πλήρους εξυπηρέτησης"
+ },
+ "fee0903d3631": {
+  "en": "Broad menus and many suppliers, kept current.",
+  "t": "Μεγάλα μενού και πολλοί προμηθευτές, πάντα ενημερωμένα."
+ },
+ "4c93e0cf4b8d": {
+  "en": "Broad menus, many suppliers and constant change.",
+  "t": "Μεγάλα μενού, πολλοί προμηθευτές και συνεχείς αλλαγές."
+ },
+ "7a2c2cfdfd2b": {
+  "en": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "t": "<1>Δεκάδες συνταγές και υποσυνταγές</1><2>Σάλτσες και προετοιμασίες κοστολογούνται μία φορά και περνούν σε κάθε πιάτο.</2>"
+ },
+ "3b7bb10aa9bb": {
+  "en": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "t": "<1>Πολλοί διανομείς για παρόμοια είδη</1><2>Συγκρίνετε προμηθευτές με αναγόμενη τιμή ανά lb, gal ή τεμάχιο.</2>"
+ },
+ "03de9296ceb3": {
+  "en": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "t": "<1>Χρόνος σεφ και μάνατζερ</1><2>Λιγότερος χρόνος σε διοικητικές εργασίες, περισσότερος στην κουζίνα και στη σάλα.</2>"
+ },
+ "0c7184e33f1d": {
+  "en": "Cafés",
+  "t": "Καφέ"
+ },
+ "dd9f86c48ffa": {
+  "en": "Price drinks and pastries against real ingredient costs.",
+  "t": "Τιμολογήστε ροφήματα και αρτοσκευάσματα με βάση το πραγματικό κόστος υλικών."
+ },
+ "9e2fd7ac3dbb": {
+  "en": "Small tickets and thin margins leave little room for guesswork.",
+  "t": "Μικροί λογαριασμοί και λεπτά περιθώρια αφήνουν ελάχιστο χώρο για εικασίες."
+ },
+ "b875e484a394": {
+  "en": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "t": "<1>Ροφήματα τιμολογημένα από συνήθεια</1><2>Κοστολογήστε κάθε ρόφημα και αρτοσκεύασμα με πραγματικές τιμές υλικών.</2>"
+ },
+ "faac1ad7706d": {
+  "en": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "t": "<1>Τιμές γαλακτοκομικών και καφέ που ανεβοκατεβαίνουν</1><2>Παρακολουθήστε τα υλικά που αλλάζουν τιμή περισσότερο.</2>"
+ },
+ "36b117a97eb7": {
+  "en": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "t": "<1>Ιδιοκτήτης και διαχειριστής μαζί</1><2>Λεπτά διοικητικής δουλειάς αντί για ώρες.</2>"
+ },
+ "e49a423783b7": {
+  "en": "Caterers",
+  "t": "Catering"
+ },
+ "4d24b3c2d534": {
+  "en": "Quote events from today’s prices, not last quarter’s.",
+  "t": "Προσφορές για εκδηλώσεις με τις σημερινές τιμές, όχι του προηγούμενου τριμήνου."
+ },
+ "369b542768e0": {
+  "en": "Every quote is a bet on what ingredients will cost.",
+  "t": "Κάθε προσφορά είναι ένα στοίχημα για το πόσο θα κοστίσουν τα υλικά."
+ },
+ "f8869ea572ff": {
+  "en": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "t": "<1>Προσφορές με παλιές τιμές</1><2>Τιμολογήστε μενού με το κόστος των πιο πρόσφατων τιμολογίων σας.</2>"
+ },
+ "0c20044e4580": {
+  "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "t": "<1>Κλιμάκωση συνταγών για εκδηλώσεις</1><2>Κόστος ανά παρτίδα και ανά μερίδα.</2>"
+ },
+ "058ebc1ff98e": {
+  "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "t": "<1>Αγορές που διαφέρουν ανά εκδήλωση</1><2>Δείτε πόσο κόστισαν πραγματικά τα υλικά κάθε εκδήλωσης.</2>"
+ },
+ "5af74d0d826f": {
+  "en": "Multi-location groups",
+  "t": "Όμιλοι με πολλά καταστήματα"
+ },
+ "30ceff5aacb1": {
+  "en": "Compare purchasing and margins across sites.",
+  "t": "Συγκρίνετε αγορές και περιθώρια ανάμεσα στα καταστήματα."
+ },
+ "b57fadb8d95a": {
+  "en": "Consistency across sites starts with the same numbers everywhere.",
+  "t": "Η συνέπεια ανάμεσα στα καταστήματα ξεκινά με τους ίδιους αριθμούς παντού."
+ },
+ "5f0a397b4c82": {
+  "en": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "t": "<1>Κάθε κατάστημα αγοράζει λίγο διαφορετικά</1><2>Σύγκριση αγορών ανάμεσα στα καταστήματα. Προγραμματίζεται.</2>"
+ },
+ "b13bd5439710": {
+  "en": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "t": "<1>Κοινές συνταγές από κεντρική κουζίνα</1><2>Κοινές συνταγές με κόστος ανά κατάστημα. Προγραμματίζεται.</2>"
+ },
+ "bc7f1a62ee24": {
+  "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "t": "<1>Αναφορές για τους ιδιοκτήτες</1><2>Ενοποιημένες αναφορές για όλα τα καταστήματα. Προγραμματίζεται.</2>"
+ },
+ "a3efa082f505": {
+  "en": "Talk to us about your group <1>→</1>",
+  "t": "Μιλήστε μας για τον όμιλό σας <1>→</1>"
+ },
+ "f3f8f91c8482": {
+  "en": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "t": "Λογισμικό κόστους πρώτων υλών για κάθε είδους κουζίνα | MiseView"
+ },
+ "a72d5c2599e9": {
+  "en": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "t": "Πώς το MiseView βοηθά ανεξάρτητα εστιατόρια, food trucks, εστιατόρια γρήγορης και πλήρους εξυπηρέτησης, καφέ, catering και ομίλους με πολλά καταστήματα να ελέγχουν το κόστος πρώτων υλών και τον χρόνο διοικητικών εργασιών."
+ },
+ "d3da76aa328a": {
+  "en": "Restaurant types",
+  "t": "Τύποι εστιατορίων"
+ },
+ "667a2a11d5ba": {
+  "en": "<1>Live</1> · Try it with a real invoice",
+  "t": "<1>Ζωντανά</1> · Δοκιμάστε το με ένα πραγματικό τιμολόγιο"
+ },
+ "05ae803557fa": {
+  "en": "Photograph an invoice. Get your real prices.",
+  "t": "Φωτογραφίστε ένα τιμολόγιο. Δείτε τις πραγματικές σας τιμές."
+ },
+ "e8386ddd7382": {
+  "en": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Ανεβάστε ένα τιμολόγιο προμηθευτή και το MiseView διαβάζει κάθε γραμμή, υπολογίζει πόσο πραγματικά πληρώνετε ανά λίβρα, γαλόνι ή τεμάχιο και ελέγχει τους υπολογισμούς με βάση τα σύνολα του τιμολογίου."
+ },
+ "72bda7590852": {
+  "en": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "t": "<1>Σαρώστε ένα τιμολόγιο</1><2>Ή δείτε την επίδειξη με δείγμα <3>→</3></2>"
+ },
+ "909f1386a2ce": {
+  "en": "01 · Upload",
+  "t": "01 · Ανέβασμα"
+ },
+ "52a70b1be7e1": {
+  "en": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "t": "<1>Τραβήξτε φωτογραφία ή επιλέξτε αρχείο</1><2>JPEG, PNG, WebP ή PDF · έως 7 MB · ή σύρετέ το εδώ</2>"
+ },
+ "c2a6c079078b": {
+  "en": "Scan invoice",
+  "t": "Σάρωση τιμολογίου"
+ },
+ "e43fe31e0446": {
+  "en": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "t": "Τοποθετήστε το τιμολόγιο επίπεδο, γεμίστε το κάδρο και αποφύγετε τις σκιές. Το αρχείο σας αποστέλλεται με ασφάλεια σε ένα μοντέλο τεχνητής νοημοσύνης για να διαβαστούν οι τιμές. Το MiseView δεν το αποθηκεύει. Αποφύγετε έγγραφα με προσωπικά στοιχεία ή στοιχεία κάρτας πληρωμής."
+ },
+ "84cf171fe5eb": {
+  "en": "02 · Results",
+  "t": "02 · Αποτελέσματα"
+ },
+ "8407dd952665": {
+  "en": "Every line, priced per unit.",
+  "t": "Κάθε γραμμή, με τιμή ανά μονάδα."
+ },
+ "fa7096837573": {
+  "en": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "t": "Ανεβάστε ένα τιμολόγιο για να δείτε κάθε είδος, τη συσκευασία του και το πραγματικό κόστος ανά λίβρα, γαλόνι ή τεμάχιο, με έλεγχο υπολογισμών βάσει των συνόλων του τιμολογίου."
+ },
+ "8d8a6d77241f": {
+  "en": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "t": "<1>Ανάγνωση του τιμολογίου…</1><2>Σάρωση</2>"
+ },
+ "02ab23067735": {
+  "en": "This usually takes 10 to 40 seconds.",
+  "t": "Συνήθως διαρκεί 10 έως 40 δευτερόλεπτα."
+ },
+ "e75fa4bf0311": {
+  "en": "Extracted",
+  "t": "Διαβάστηκε"
+ },
+ "7fd7c1ce27ce": {
+  "en": "Line total",
+  "t": "Σύνολο γραμμής"
+ },
+ "eaa216ad406c": {
+  "en": "Download CSV",
+  "t": "Λήψη CSV"
+ },
+ "b3fe964286dd": {
+  "en": "Scan another",
+  "t": "Νέα σάρωση"
+ },
+ "e1571ff18b02": {
+  "en": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "t": "Ελέγχετε πάντα τα στοιχεία που εξήχθησαν με το πρωτότυπο τιμολόγιο. Οι γραμμές που επισημαίνονται για έλεγχο είχαν χαμηλή βεβαιότητα ή δεν συμφωνούσαν αριθμητικά."
+ },
+ "ac1f0cabd1bc": {
+  "en": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "t": "<1>Ο τιμοκατάλογός σας</1><2>Δημιουργείται από τα τιμολόγια που σαρώθηκαν σε αυτή την επίσκεψη. Σαρώστε δεύτερο τιμολόγιο για να δείτε αλλαγές τιμών.</2>"
+ },
+ "55edd462872a": {
+  "en": "Supplier",
+  "t": "Προμηθευτής"
+ },
+ "d57abbaa0244": {
+  "en": "Latest price",
+  "t": "Τελευταία τιμή"
+ },
+ "50f94286ba30": {
+  "en": "Previous",
+  "t": "Προηγούμενη"
+ },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "Μεταβολή"
+ },
+ "841e7988e343": {
+  "en": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "t": "Διατηρείται μόνο σε αυτή την καρτέλα. Η αποθήκευση ιστορικού τιμών είναι μέρος <1>ενός λογαριασμού MiseView</1>: ξεκινήστε με δωρεάν δοκιμή 14 ημερών."
+ },
+ "a8bde815700e": {
+  "en": "Sample demonstration",
+  "t": "Επίδειξη με δείγμα"
+ },
+ "de140434e69c": {
+  "en": "See where it’s heading.",
+  "t": "Δείτε πού οδηγεί."
+ },
+ "148185655069": {
+  "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "t": "Όταν τιμολόγια και συνταγές είναι συνδεδεμένα, έτσι φτάνει μία αλλαγή τιμής στο μενού σας. Προκαθορισμένα δεδομένα παραδείγματος, με σαφή επισήμανση."
+ },
+ "df5c6311c73c": {
+  "en": "<1>1</1><2>Sample invoice</2>",
+  "t": "<1>1</1><2>Δείγμα τιμολογίου</2>"
+ },
+ "e78cd0da9a33": {
+  "en": "<1>2</1><2>Extracted data</2>",
+  "t": "<1>2</1><2>Δεδομένα που διαβάστηκαν</2>"
+ },
+ "ee444497a904": {
+  "en": "<1>3</1><2>Recipe cost</2>",
+  "t": "<1>3</1><2>Κόστος συνταγής</2>"
+ },
+ "95fcd943f7f4": {
+  "en": "<1>4</1><2>Menu impact</2>",
+  "t": "<1>4</1><2>Επίδραση στο μενού</2>"
+ },
+ "0d06b0ac3100": {
+  "en": "Sample data · no AI processing",
+  "t": "Δεδομένα παραδείγματος · χωρίς επεξεργασία από τεχνητή νοημοσύνη"
+ },
+ "be901314a481": {
+  "en": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "t": "<1>Harbor Foodservice</1><2>Διανομή ευρείας γκάμας · Δρομολόγιο 14</2>"
+ },
+ "75d5f4cd9330": {
+  "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "t": "<1>ΤΙΜΟΛΟΓΙΟ</1><2>#10482</2><3/><4>24 Νοε 2026</4>"
+ },
+ "ecdda59aea5e": {
+  "en": "Item",
+  "t": "Είδος"
+ },
+ "82b4b0e4204e": {
+  "en": "Ext.",
+  "t": "Ποσό"
+ },
+ "98dfa1aa2f4b": {
+  "en": "CHKN BRST BNLS SKLS",
+  "t": "CHKN BRST BNLS SKLS",
+  "same": true
+ },
+ "b4f336ed339f": {
+  "en": "BUN BRIOCHE 4IN",
+  "t": "BUN BRIOCHE 4IN",
+  "same": true
+ },
+ "58e272ffdfcb": {
+  "en": "MAYO HVY DTY",
+  "t": "MAYO HVY DTY",
+  "same": true
+ },
+ "2252da2b0092": {
+  "en": "FLOUR AP BLEACHED",
+  "t": "FLOUR AP BLEACHED",
+  "same": true
+ },
+ "a81dc11a3443": {
+  "en": "OIL CANOLA FRY",
+  "t": "OIL CANOLA FRY",
+  "same": true
+ },
+ "b1473a364316": {
+  "en": "FUEL SURCHARGE",
+  "t": "FUEL SURCHARGE",
+  "same": true
+ },
+ "42cd897cc035": {
+  "en": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "t": "<1>Μερικό σύνολο 231.65</1><2><3>Σύνολο $236.60</3></2>"
+ },
+ "63c33a961ca7": {
+  "en": "Run sample extraction",
+  "t": "Εκτέλεση δείγματος ανάγνωσης"
+ },
+ "44c57abd888a": {
+  "en": "Reset",
+  "t": "Επαναφορά"
+ },
+ "dfd4fdbf14f8": {
+  "en": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "t": "Αυτή η επίδειξη αναπαράγει προκαθορισμένα αποτελέσματα για ένα φανταστικό τιμολόγιο. Τίποτα δεν ανεβαίνει ούτε αναλύεται."
+ },
+ "8340fb8af926": {
+  "en": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "t": "<1>Ξεκινήστε με το δείγμα τιμολογίου.</1>Εκτελέστε την ανάγνωση για να δείτε κάθε τυπωμένη γραμμή να γίνεται δομημένα δεδομένα υλικών με τιμές."
+ },
+ "b98ddd554f31": {
+  "en": "Extracted from invoice #10482",
+  "t": "Διαβάστηκε από το τιμολόγιο #10482"
+ },
+ "ce0ae6cf9633": {
+  "en": "Math checked",
+  "t": "Οι υπολογισμοί ελέγχθηκαν"
+ },
+ "fa9efb286c81": {
+  "en": "vs #10391",
+  "t": "έναντι #10391"
+ },
+ "5cc2fbb8ec5b": {
+  "en": "Update recipe costs",
+  "t": "Ενημέρωση κόστους συνταγών"
+ },
+ "80e2160b218c": {
+  "en": "3 price changes affect 4 menu items.",
+  "t": "3 αλλαγές τιμών επηρεάζουν 4 πιάτα του μενού."
+ },
+ "5ebec63a5c1b": {
+  "en": "Chicken sandwich · per portion",
+  "t": "Σάντουιτς κοτόπουλο · ανά μερίδα"
+ },
+ "819ce1b1f2fd": {
+  "en": "Recipe re-costed",
+  "t": "Η συνταγή κοστολογήθηκε ξανά"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "Πριν"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "Τώρα"
+ },
+ "cf1136492054": {
+  "en": "<1>Ingredient cost</1><2>$3.21</2>",
+  "t": "<1>Κόστος υλικών</1><2>$3.21</2>"
+ },
+ "c639f3529c33": {
+  "en": "<1>Gross profit</1><2>$10.04</2>",
+  "t": "<1>Μικτό κέρδος</1><2>$10.04</2>"
+ },
+ "ffd9929d9d2f": {
+  "en": "<1>Ingredient margin</1><2>75.8%</2>",
+  "t": "<1>Περιθώριο μετά το κόστος υλικών</1><2>75.8%</2>"
+ },
+ "8951800e397d": {
+  "en": "What if chicken keeps climbing?",
+  "t": "Κι αν το κοτόπουλο συνεχίσει να ανεβαίνει;"
+ },
+ "7f9f989de604": {
+  "en": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "t": "Μετακινήστε την τιμή για να δείτε πώς ένα μόνο υλικό αλλάζει το περιθώριο σε κάθε πιάτο που το χρησιμοποιεί."
+ },
+ "1f052df02370": {
+  "en": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "t": "Τιμή στήθους κοτόπουλου<1>Ανά lb · τελευταίο τιμολόγιο $2.12</1>"
+ },
+ "b4578557f597": {
+  "en": "/lb",
+  "t": "/lb",
+  "same": true
+ },
+ "e412d03e920c": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "t": "<1>Μηνιαία μεταβολή μικτού κέρδους σε σχέση με $2.12/lb</1><2>−$276</2><3>Με δείγμα μηνιαίων όγκων: 1,100 σάντουιτς, 800 μερίδες φιλετάκια κοτόπουλου, 450 σαλάτες.</3>"
+ },
+ "ea085a242e62": {
+  "en": "Sample menu profitability",
+  "t": "Δείγμα κερδοφορίας μενού"
+ },
+ "f23d4cbe2896": {
+  "en": "Menu item",
+  "t": "Πιάτο"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "Τιμή"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "Κατάσταση"
+ },
+ "8729bbd7a1d6": {
+  "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "t": "Η κατάσταση συγκρίνει το κόστος πρώτων υλών με στόχο 28%: εντός στόχου έως και 28%, παρακολούθηση έως 32%, έλεγχος πάνω από 32%. Δείγμα μενού, φανταστικές τιμές."
+ },
+ "55da96efdded": {
+  "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "t": "<1>Έχετε πραγματικό τιμολόγιο; Ο ζωντανός σαρωτής διαβάζει το δικό σας αρχείο.</1> <2>Σαρώστε το δικό σας τιμολόγιο <3>→</3></2>"
+ },
+ "a7f126e13ea3": {
+  "en": "Menu margin calculator <1>Available now</1>",
+  "t": "Υπολογιστής περιθωρίου μενού <1>Διαθέσιμο τώρα</1>"
+ },
+ "37a914dc0a3f": {
+  "en": "Price with confidence.",
+  "t": "Τιμολογήστε με σιγουριά."
+ },
+ "a2e81e801a97": {
+  "en": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "t": "Εισαγάγετε κόστος ανά πιάτο και τιμή μενού για να δείτε το κόστος πρώτων υλών, το μικτό κέρδος και την τιμή που πιάνει τον στόχο σας."
+ },
+ "26b572fb77fc": {
+  "en": "Ingredient cost per plate ($)",
+  "t": "Κόστος υλικών ανά πιάτο ($)"
+ },
+ "e6af524b3b15": {
+  "en": "Menu price ($)",
+  "t": "Τιμή μενού ($)"
+ },
+ "8e001ace4705": {
+  "en": "Target food cost (%)",
+  "t": "Στόχος κόστους πρώτων υλών (%)"
+ },
+ "ee156044ac0c": {
+  "en": "Gross profit before other expenses",
+  "t": "Μικτό κέρδος πριν από τα άλλα έξοδα"
+ },
+ "66438575c6dc": {
+  "en": "Ingredient-level gross margin",
+  "t": "Μικτό περιθώριο μετά το κόστος υλικών"
+ },
+ "c9500815cd77": {
+  "en": "Price that hits your target",
+  "t": "Τιμή που πιάνει τον στόχο σας"
+ },
+ "0263e63b1d2c": {
+  "en": "Ready for the full picture?",
+  "t": "Έτοιμοι για την πλήρη εικόνα;"
+ },
+ "16ec2e691416": {
+  "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "t": "Κοστολόγηση συνταγών, ιστορικό τιμών και κερδοφορία μενού είναι έτοιμα στην εφαρμογή. Ξεκινήστε με δωρεάν δοκιμή 14 ημερών."
+ },
+ "32e36722a23e": {
+  "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "t": "Σάρωση τιμολογίων εστιατορίου: δοκιμάστε τη δωρεάν | MiseView"
+ },
+ "cdc27bc32a72": {
+  "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "t": "Φωτογραφίστε ένα πραγματικό τιμολόγιο προμηθευτή και το MiseView διαβάζει κάθε γραμμή, υπολογίζει την τιμή σας ανά λίβρα, γαλόνι ή τεμάχιο και ελέγχει τους υπολογισμούς. Δοκιμάστε το δωρεάν."
+ },
+ "b292bce4522e": {
+  "en": "Selected invoice preview",
+  "t": "Προεπισκόπηση επιλεγμένου τιμολογίου"
+ },
+ "304b14ba1a64": {
+  "en": "Remove file",
+  "t": "Αφαίρεση αρχείου"
+ },
+ "d626d497a8e0": {
+  "en": "Demonstration steps",
+  "t": "Βήματα επίδειξης"
+ },
+ "44a6805a8ec4": {
+  "en": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "t": "Δείγμα τιμολογίου προμηθευτή από τη Harbor Foodservice, αριθμός 10482, πέντε γραμμές προϊόντων με σύνολο $236.60"
+ },
+ "84ec117c2ac3": {
+  "en": "Chicken breast price slider",
+  "t": "Ρυθμιστικό τιμής στήθους κοτόπουλου"
+ },
+ "7200b37e6b14": {
+  "en": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "t": "Ξεκάθαρες απαντήσεις για το τι κάνει το MiseView, πόσο κοστίζει και πώς λειτουργούν οι χρεώσεις."
+ },
+ "0964cde361ef": {
+  "en": "Still curious?",
+  "t": "Έχετε κι άλλες απορίες;"
+ },
+ "616751241ad0": {
+  "en": "We read every message.",
+  "t": "Διαβάζουμε κάθε μήνυμα."
+ },
+ "3621bbf0158c": {
+  "en": "If your question isn’t here, ask us directly.",
+  "t": "Αν η ερώτησή σας δεν είναι εδώ, ρωτήστε μας απευθείας."
+ },
+ "4832e45812a2": {
+  "en": "Contact us",
+  "t": "Επικοινωνήστε μαζί μας"
+ },
+ "e86339c2aae8": {
+  "en": "Can I upload invoices from different suppliers?",
+  "t": "Μπορώ να ανεβάσω τιμολόγια από διαφορετικούς προμηθευτές;"
+ },
+ "1dd6b9dbfaa4": {
+  "en": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Ναι. Ο σαρωτής δεν είναι δεμένος με τη μορφή ενός διανομέα. Διαβάζει τιμολόγια από διανομείς ευρείας γκάμας και από προμηθευτές φρούτων και λαχανικών, κρεάτων, γαλακτοκομικών, αρτοποιίας, ποτών και ειδών χαρτιού. Ασυνήθιστες διατάξεις ή δυσανάγνωστες φωτογραφίες μπορεί να χρειαστούν περισσότερο έλεγχο."
+ },
+ "2f6c7b233d4e": {
+  "en": "Can I correct extracted information?",
+  "t": "Μπορώ να διορθώσω τις πληροφορίες που διαβάστηκαν;"
+ },
+ "29501d8ff51d": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "t": "Ναι. Στην εφαρμογή, κάθε τιμολόγιο που διαβάζει το MiseView περιμένει τον έλεγχό σας και μπορείτε να διορθώσετε οποιοδήποτε στοιχείο πριν μετρήσει στις τιμές και στο κόστος σας. Ο δωρεάν σαρωτής σε αυτόν τον ιστότοπο επισημαίνει τις γραμμές που θέλουν έλεγχο και μπορείτε να κατεβάσετε τα αποτελέσματά του ως CSV."
+ },
+ "8bca9469b021": {
+  "en": "How are recipe costs calculated?",
+  "t": "Πώς υπολογίζεται το κόστος των συνταγών;"
+ },
+ "70136b08c678": {
+  "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "t": "Κάθε υλικό μιας συνταγής αντιστοιχίζεται στην πιο πρόσφατη τιμή του από τα τιμολόγια των προμηθευτών σας και μετατρέπεται στη μονάδα της συνταγής. Το κόστος της παρτίδας διαιρείται με την απόδοση για να προκύψει κόστος ανά μερίδα. Οι υποσυνταγές, όπως οι σάλτσες, κοστολογούνται πρώτες και περνούν σε κάθε πιάτο που τις χρησιμοποιεί. Όταν φτάνει νέο τιμολόγιο, οι συνταγές που επηρεάζονται κοστολογούνται ξανά."
+ },
+ "59c8840d5d42": {
+  "en": "Can I manage multiple restaurant locations?",
+  "t": "Μπορώ να διαχειριστώ πολλά καταστήματα;"
+ },
+ "388e5be3bec9": {
+  "en": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "t": "Ναι. Κάθε κατάστημα χρεώνεται ως ξεχωριστή συνδρομή και η κατάσταση αποτελεσμάτων (P&L) μπορεί να προβληθεί ανά κατάστημα. Για μεγαλύτερους ομίλους, χρησιμοποιήστε τη <1>φόρμα αιτήματος</1> και θα συζητήσουμε τη δική σας περίπτωση."
+ },
+ "b362508f4178": {
+  "en": "Is there an iPhone app?",
+  "t": "Υπάρχει εφαρμογή για iPhone;"
+ },
+ "dcc7ab213243": {
+  "en": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "t": "Το MiseView λειτουργεί στο πρόγραμμα περιήγησης του κινητού σας, οπότε δεν χρειάζεται να κατεβάσετε τίποτα. Σε iPhone, ανοίξτε το <1>app.miseview.com</1> στο Safari, πατήστε «Κοινοποίηση» (Share) και μετά «Προσθήκη στην οθόνη Αφετηρίας» (Add to Home Screen): αποκτά δικό του εικονίδιο, ανοίγει σε πλήρη οθόνη σαν εφαρμογή και μπορείτε να φωτογραφίζετε τιμολόγια κατευθείαν από την κάμερα."
+ },
+ "588fae83bfd9": {
+  "en": "There isn’t an App Store app yet.",
+  "t": "Δεν υπάρχει ακόμη εφαρμογή στο App Store."
+ },
+ "8d6190d81baa": {
+  "en": "Can I export my data?",
+  "t": "Μπορώ να εξαγάγω τα δεδομένα μου;"
+ },
+ "64c0b81756cf": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "t": "Ναι. Κατεβάστε όλα τα δεδομένα σας ως ZIP με αρχεία CSV οποτεδήποτε, ώστε οι πληροφορίες σας να μην είναι ποτέ εγκλωβισμένες. Οι σαρώσεις του δωρεάν σαρωτή σε αυτόν τον ιστότοπο κατεβαίνουν ως CSV."
+ },
+ "68ee6b44d25e": {
+  "en": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "t": "Συχνές ερωτήσεις | MiseView: σάρωση τιμολογίων και κοστολόγηση συνταγών για εστιατόρια"
+ },
+ "73b149167e97": {
+  "en": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "t": "Απαντήσεις για τη σάρωση τιμολογίων του MiseView, την κοστολόγηση συνταγών, την ακρίβεια, τη σύνδεση με POS, την ασφάλεια, τις χρεώσεις, την ακύρωση και την εξαγωγή δεδομένων."
+ },
+ "e7160fb8ff52": {
+  "en": "About MiseView",
+  "t": "Σχετικά με το MiseView"
+ },
+ "bf9ccb298c15": {
+  "en": "Financial visibility, without more work.",
+  "t": "Οικονομική εικόνα, χωρίς περισσότερη δουλειά."
+ },
+ "e8b8fc735028": {
+  "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "t": "Το όνομα προέρχεται από το <1>mise en place</1>: όλα στη θέση τους πριν από το σέρβις. Το MiseView εφαρμόζει την ίδια πειθαρχία στους αριθμούς, με κάθε κόστος ορατό."
+ },
+ "eea07538476e": {
+  "en": "What we believe",
+  "t": "Τι πιστεύουμε"
+ },
+ "c41379798076": {
+  "en": "Three principles.",
+  "t": "Τρεις αρχές."
+ },
+ "bfc3a6e39960": {
+  "en": "They shape every screen we build and every number we show.",
+  "t": "Διαμορφώνουν κάθε οθόνη που φτιάχνουμε και κάθε αριθμό που δείχνουμε."
+ },
+ "74409d87b13f": {
+  "en": "Kitchen first",
+  "t": "Πρώτα η κουζίνα"
+ },
+ "ba2d796e01d6": {
+  "en": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "t": "Φτιαγμένο για όσους δουλεύουν στη γραμμή της κουζίνας και τρέχουν το γραφείο, όχι για λογιστές. Αν προσθέτει βήματα σε μια πιεσμένη μέρα, δεν κυκλοφορεί."
+ },
+ "a32d69e64b69": {
+  "en": "Honest numbers",
+  "t": "Ειλικρινείς αριθμοί"
+ },
+ "126c6549005d": {
+  "en": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "t": "Κάθε νούμερο οδηγεί πίσω σε ένα τιμολόγιο και μια συνταγή που επιβεβαιώσατε. Οι επιδείξεις επισημαίνονται ως επιδείξεις και οι εκτιμήσεις ως εκτιμήσεις."
+ },
+ "c7aa4d499cd2": {
+  "en": "Less typing",
+  "t": "Λιγότερη πληκτρολόγηση"
+ },
+ "47c026ce5208": {
+  "en": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "t": "Φωτογραφίστε τα τιμολόγια και τα βιβλία συνταγών που ήδη έχετε, αντί να τα πληκτρολογείτε δεύτερη φορά."
+ },
+ "657f11109dd6": {
+  "en": "Where we are today",
+  "t": "Πού βρισκόμαστε σήμερα"
+ },
+ "6aaf40ee173b": {
+  "en": "Live, and built in the open.",
+  "t": "Σε λειτουργία και χτισμένο με διαφάνεια."
+ },
+ "2b2a411197a3": {
+  "en": "Company stage",
+  "t": "Στάδιο εταιρείας"
+ },
+ "65c821a596ce": {
+  "en": "Live",
+  "t": "Σε λειτουργία"
+ },
+ "b06734447f78": {
+  "en": "Available to use now",
+  "t": "Διαθέσιμα για χρήση τώρα"
+ },
+ "ec8dcad3322d": {
+  "en": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "t": "Ανάγνωση τιμολογίων, κοστολόγηση συνταγών, ιστορικό τιμών, κερδοφορία μενού, εβδομαδιαία κατάσταση αποτελεσμάτων (P&L)"
+ },
+ "63402aa8de91": {
+  "en": "Free without an account",
+  "t": "Δωρεάν χωρίς λογαριασμό"
+ },
+ "9069e98160e4": {
+  "en": "Customer accounts",
+  "t": "Λογαριασμοί πελατών"
+ },
+ "bc80ca69dde5": {
+  "en": "Start a 14-day free trial",
+  "t": "Ξεκινήστε δωρεάν δοκιμή 14 ημερών"
+ },
+ "ed4768639a5c": {
+  "en": "$179 per location per month, or $1,948 per year",
+  "t": "$179 ανά κατάστημα τον μήνα ή $1,948 τον χρόνο"
+ },
+ "24cd19df207f": {
+  "en": "About MiseView | Built by a Restaurant Operator",
+  "t": "Σχετικά με το MiseView | Φτιαγμένο από επιχειρηματία της εστίασης"
+ },
+ "d6b8aac4136e": {
+  "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "t": "Το MiseView δημιουργήθηκε από έναν επιχειρηματία της εστίασης για να δίνει στους ιδιοκτήτες οικονομική εικόνα χωρίς περισσότερη διοικητική δουλειά."
+ },
+ "e73a133ec1a7": {
+  "en": "Your numbers are your business.",
+  "t": "Οι αριθμοί σας είναι δική σας υπόθεση."
+ },
+ "546d00a3c600": {
+  "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "t": "Τα οικονομικά δεδομένα ενός εστιατορίου θέλουν προσοχή. Δείτε ακριβώς τι ισχύει σήμερα και τι δεν ισχυριζόμαστε."
+ },
+ "7f8f8647e325": {
+  "en": "In place today",
+  "t": "Σε ισχύ σήμερα"
+ },
+ "9f56b83174ef": {
+  "en": "The live invoice scanner and this website.",
+  "t": "Ο ζωντανός σαρωτής τιμολογίων και αυτός ο ιστότοπος."
+ },
+ "ad117c46e559": {
+  "en": "Encrypted connections",
+  "t": "Κρυπτογραφημένες συνδέσεις"
+ },
+ "efeba8c3a7fb": {
+  "en": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "t": "Ο ιστότοπος εξυπηρετείται μόνο μέσω HTTPS. Τα αιτήματα μέσω απλού HTTP ανακατευθύνονται."
+ },
+ "15c1148de617": {
+  "en": "Invoices aren’t stored",
+  "t": "Τα τιμολόγια δεν αποθηκεύονται"
+ },
+ "32adefdaeb1c": {
+  "en": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "t": "Τα αρχεία που σαρώνετε αποστέλλονται σε έναν πάροχο μοντέλου τεχνητής νοημοσύνης, μέσω του παρόχου φιλοξενίας μας, μόνο για να διαβαστούν οι γραμμές και οι τιμές τους. Το MiseView δεν αποθηκεύει το αρχείο ούτε τα αποτελέσματα· μένουν στην καρτέλα του προγράμματος περιήγησης έως ότου την κλείσετε ή τα κατεβάσετε."
+ },
+ "78d5368d3477": {
+  "en": "Upload checks on the server",
+  "t": "Έλεγχοι αρχείων στον διακομιστή"
+ },
+ "ee243e7a4c64": {
+  "en": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "t": "Ο σαρωτής δέχεται αρχεία JPEG, PNG, WebP, GIF και PDF έως 7 MB. Ο τύπος, το μέγεθος και η υπογραφή περιεχομένου του αρχείου ελέγχονται στον διακομιστή πριν γίνει οποιαδήποτε επεξεργασία."
+ },
+ "e663f74edb9d": {
+  "en": "Rate limiting",
+  "t": "Όριο αιτημάτων"
+ },
+ "45ee77bf67de": {
+  "en": "Repeated scans from the same connection are limited to prevent abuse.",
+  "t": "Οι επαναλαμβανόμενες σαρώσεις από την ίδια σύνδεση περιορίζονται για να αποτρέπεται η κατάχρηση."
+ },
+ "c42a4d527308": {
+  "en": "No secrets in your browser",
+  "t": "Κανένα μυστικό στο πρόγραμμα περιήγησής σας"
+ },
+ "d7f555b7533c": {
+  "en": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "t": "Τα κλειδιά για την υπηρεσία τεχνητής νοημοσύνης βρίσκονται μόνο στον διακομιστή. Τίποτα ευαίσθητο δεν περιλαμβάνεται στον κώδικα του ιστότοπου."
+ },
+ "a114b74b662f": {
+  "en": "Analytics stay out of your data",
+  "t": "Τα στατιστικά επισκεψιμότητας μένουν έξω από τα δεδομένα σας"
+ },
+ "01eb7c002d16": {
+  "en": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "t": "Αν είναι ενεργά εργαλεία στατιστικών επισκεψιμότητας (analytics), λαμβάνουν μόνο επισκέψεις σελίδων και ανώνυμα συμβάντα αλληλεπίδρασης. Το περιεχόμενο τιμολογίων, οι συνταγές, οι τιμές του υπολογιστή και όσα συμπληρώνετε σε φόρμες δεν αποστέλλονται ποτέ σε υπηρεσίες στατιστικών ή διαφήμισης."
+ },
+ "73fba01302b2": {
+  "en": "Form protection",
+  "t": "Προστασία φορμών"
+ },
+ "8bb81d4e5704": {
+  "en": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "t": "Οι φόρμες επικοινωνίας και πρόσβασης χρησιμοποιούν φιλτράρισμα ανεπιθύμητων μηνυμάτων και αποθηκεύονται από τον πάροχο φιλοξενίας μας ώστε να μπορούμε να απαντήσουμε."
+ },
+ "eb30912f5b54": {
+  "en": "Your MiseView account.",
+  "t": "Ο λογαριασμός σας στο MiseView."
+ },
+ "30d653fbfd7e": {
+  "en": "Secure sign-in",
+  "t": "Ασφαλής σύνδεση"
+ },
+ "dafd2e571d25": {
+  "en": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "t": "Συνδεθείτε με email και κωδικό πρόσβασης, με επαλήθευση email και ανάκτηση κωδικού, ή με Google."
+ },
+ "9157904988df": {
+  "en": "Customer data isolation",
+  "t": "Απομόνωση δεδομένων πελατών"
+ },
+ "c1447dd62949": {
+  "en": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "t": "Τα δεδομένα κάθε εστιατορίου κρατούνται χωριστά στη βάση δεδομένων με ασφάλεια σε επίπεδο γραμμής (row-level security) και κάθε αίτημα εξουσιοδοτείται στον διακομιστή, ώστε ένα εστιατόριο να μην μπορεί ποτέ να δει τα τιμολόγια, τις συνταγές ή τις τιμές ενός άλλου."
+ },
+ "b3e3bbc9103b": {
+  "en": "Access control",
+  "t": "Έλεγχος πρόσβασης"
+ },
+ "38cbe375acff": {
+  "en": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "t": "Τα μέλη της ομάδας έχουν ρόλους (ιδιοκτήτης, μάνατζερ, σεφ ή υπάλληλος), ώστε οι ιδιοκτήτες να αποφασίζουν ποιος βλέπει τα οικονομικά δεδομένα."
+ },
+ "44357ae55a21": {
+  "en": "Payments",
+  "t": "Πληρωμές"
+ },
+ "c537ab74bccf": {
+  "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "t": "Τις συνδρομές τις διαχειρίζεται η Stripe. Το MiseView δεν βλέπει ούτε αποθηκεύει ποτέ αριθμούς καρτών."
+ },
+ "e8cd27a50d8f": {
+  "en": "Export and deletion",
+  "t": "Εξαγωγή και διαγραφή"
+ },
+ "76231e333e8c": {
+  "en": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "t": "Κατεβάστε όλα τα δεδομένα σας ως ZIP με αρχεία CSV οποτεδήποτε, και ένας ιδιοκτήτης μπορεί να διαγράψει οριστικά το εστιατόριο και τα δεδομένα του από την εφαρμογή."
+ },
+ "9f5b227d5c18": {
+  "en": "What we don’t claim",
+  "t": "Τι δεν ισχυριζόμαστε"
+ },
+ "f7aa2767154e": {
+  "en": "No badges we haven’t earned.",
+  "t": "Κανένα σήμα που δεν έχουμε κερδίσει."
+ },
+ "200a4ec6235c": {
+  "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "t": "Το MiseView δεν διαθέτει προς το παρόν πιστοποίηση SOC 2 ή άλλη πιστοποίηση ασφάλειας, και δεν προβάλλουμε ισχυρισμούς για πρότυπα κρυπτογράφησης ή προγράμματα συμμόρφωσης πέρα από όσα περιγράφονται σε αυτή τη σελίδα. Όταν αυτό αλλάξει, θα το αναφέρουμε εδώ."
+ },
+ "76104ea56f04": {
+  "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "t": "Εντοπίσατε κάποιο ζήτημα ασφάλειας; <1>Επικοινωνήστε μαζί μας</1> και θα απαντήσουμε άμεσα."
+ },
+ "7e0f0ed88b8e": {
+  "en": "Security & Customer Data | MiseView",
+  "t": "Ασφάλεια και δεδομένα πελατών | MiseView"
+ },
+ "ff4c8cf66299": {
+  "en": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "t": "Πώς το MiseView προστατεύει τιμολόγια, συνταγές και οικονομικά δεδομένα εστιατορίων: σύνδεση, διαχωρισμός δεδομένων, ρόλοι, πληρωμές, εξαγωγή και διαγραφή."
+ },
+ "76b684eda9e4": {
+  "en": "Talk to us.",
+  "t": "Μιλήστε μαζί μας."
+ },
+ "4b4f7b1d0f5b": {
+  "en": "Questions, a demo request or support.",
+  "t": "Ερωτήσεις, αίτημα επίδειξης ή υποστήριξη."
+ },
+ "f1ab30df0c90": {
+  "en": "Helpful to include",
+  "t": "Χρήσιμο να αναφέρετε"
+ },
+ "a99fd5d30f46": {
+  "en": "How many invoices you receive each week",
+  "t": "Πόσα τιμολόγια λαμβάνετε κάθε εβδομάδα"
+ },
+ "187c18167638": {
+  "en": "Roughly how many menu items you sell",
+  "t": "Περίπου πόσα πιάτα πουλάτε"
+ },
+ "739faf8eb5c8": {
+  "en": "How you track food cost today",
+  "t": "Πώς παρακολουθείτε σήμερα το κόστος πρώτων υλών"
+ },
+ "b01d3510968c": {
+  "en": "The number you wish you knew",
+  "t": "Τον αριθμό που θα θέλατε να ξέρετε"
+ },
+ "670651e5b706": {
+  "en": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "t": "Όμιλοι εστιατορίων, προμηθευτές, συνεργάτες και Τύπος: χρησιμοποιήστε τη <1>φόρμα αιτήματος</1>."
+ },
+ "dc2661eea803": {
+  "en": "Send a message",
+  "t": "Στείλτε μήνυμα"
+ },
+ "017d20818cc3": {
+  "en": "We reply by email, usually from the founder directly.",
+  "t": "Απαντάμε με email, συνήθως απευθείας από τον ιδρυτή."
+ },
+ "709a23220f2c": {
+  "en": "Name",
+  "t": "Όνομα"
+ },
+ "84add5b29527": {
+  "en": "Email",
+  "t": "Email",
+  "same": true
+ },
+ "1cce94c03d4a": {
+  "en": "Phone <1>(optional)</1>",
+  "t": "Τηλέφωνο <1>(προαιρετικό)</1>"
+ },
+ "3585d7553d86": {
+  "en": "Restaurant",
+  "t": "Εστιατόριο"
+ },
+ "49d97c7a8e8d": {
+  "en": "What’s it about?",
+  "t": "Ποιο είναι το θέμα;"
+ },
+ "6e963a69f4b8": {
+  "en": "A general question",
+  "t": "Μια γενική ερώτηση"
+ },
+ "e89c5a1fe5b1": {
+  "en": "Request a demo",
+  "t": "Αίτημα επίδειξης"
+ },
+ "37f230a7177c": {
+  "en": "Support with the MiseView app",
+  "t": "Υποστήριξη για την εφαρμογή MiseView"
+ },
+ "fa40b3e43621": {
+  "en": "Pricing or billing",
+  "t": "Τιμές ή χρεώσεις"
+ },
+ "48f88ac322a0": {
+  "en": "Something else",
+  "t": "Κάτι άλλο"
+ },
+ "68f4145fee7d": {
+  "en": "Message",
+  "t": "Μήνυμα"
+ },
+ "c70a890d1411": {
+  "en": "Send message",
+  "t": "Αποστολή μηνύματος"
+ },
+ "d80e8ef62645": {
+  "en": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "t": "Χρησιμοποιούμε τα στοιχεία σας μόνο για να σας απαντήσουμε. Δείτε την <1>πολιτική απορρήτου</1>."
+ },
+ "1643ddebe87a": {
+  "en": "Message sent.",
+  "t": "Το μήνυμα στάλθηκε."
+ },
+ "62f08a7341f1": {
+  "en": "Thanks for reaching out. We’ll reply by email soon.",
+  "t": "Ευχαριστούμε που επικοινωνήσατε. Θα σας απαντήσουμε σύντομα με email."
+ },
+ "d477cfb0aed5": {
+  "en": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Δοκιμάστε τον ζωντανό σαρωτή</1><2>Επιστροφή στην αρχική <3>→</3></2>"
+ },
+ "7cab1a5f8376": {
+  "en": "Contact MiseView | Questions, Demos and Support",
+  "t": "Επικοινωνία με το MiseView | Ερωτήσεις, επιδείξεις και υποστήριξη"
+ },
+ "386842561c3f": {
+  "en": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "t": "Επικοινωνήστε με το MiseView για μια ερώτηση, ένα αίτημα επίδειξης ή ένα θέμα υποστήριξης. Διαβάζουμε κάθε μήνυμα."
+ },
+ "dacddcd92293": {
+  "en": "Enter your name.",
+  "t": "Εισαγάγετε το όνομά σας."
+ },
+ "b5cf031e0611": {
+  "en": "Enter your restaurant or company name.",
+  "t": "Εισαγάγετε το όνομα του εστιατορίου ή της εταιρείας σας."
+ },
+ "e20902bb7126": {
+  "en": "Write a short message so we know how to help.",
+  "t": "Γράψτε ένα σύντομο μήνυμα για να ξέρουμε πώς να βοηθήσουμε."
+ },
+ "8f1481e26ca1": {
+  "en": "Enquiries",
+  "t": "Αιτήματα"
+ },
+ "59b768cb4545": {
+  "en": "Partners, groups and press.",
+  "t": "Συνεργάτες, όμιλοι και Τύπος."
+ },
+ "3e9c37e0d24b": {
+  "en": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "t": "Όμιλοι εστιατορίων, προμηθευτές, συνεργάτες ενοποίησης και μέσα ενημέρωσης. Πείτε μας τι έχετε στο μυαλό σας."
+ },
+ "cc14b8c8d5b9": {
+  "en": "Good for",
+  "t": "Κατάλληλο για"
+ },
+ "60e540dccd76": {
+  "en": "Groups costing menus across several sites",
+  "t": "Ομίλους που κοστολογούν μενού σε πολλά καταστήματα"
+ },
+ "5e157b08f334": {
+  "en": "Suppliers who want their invoices read cleanly",
+  "t": "Προμηθευτές που θέλουν τα τιμολόγιά τους να διαβάζονται σωστά"
+ },
+ "af800ec8bb4e": {
+  "en": "POS, inventory and accounting integrations",
+  "t": "Ενοποιήσεις με POS, απογραφή και λογιστική"
+ },
+ "d9cffa2d6589": {
+  "en": "Press, podcasts and speaking requests",
+  "t": "Τύπος, podcasts και προσκλήσεις για ομιλίες"
+ },
+ "8d608d081b5d": {
+  "en": "A quick product question? The <1>contact form</1> is faster.",
+  "t": "Μια γρήγορη ερώτηση για το προϊόν; Η <1>φόρμα επικοινωνίας</1> είναι πιο γρήγορη."
+ },
+ "ad01ea72e210": {
+  "en": "Send an enquiry",
+  "t": "Στείλτε αίτημα"
+ },
+ "0f8c81e4d952": {
+  "en": "We’ll come back to you by email.",
+  "t": "Θα σας απαντήσουμε με email."
+ },
+ "59f279e1f88e": {
+  "en": "Enquiry type",
+  "t": "Τύπος αιτήματος"
+ },
+ "4238dc412264": {
+  "en": "Choose one",
+  "t": "Επιλέξτε ένα"
+ },
+ "68922542d22b": {
+  "en": "Restaurant group or multi-site",
+  "t": "Όμιλος εστιατορίων ή πολλά καταστήματα"
+ },
+ "119e50431efc": {
+  "en": "Supplier or distributor",
+  "t": "Προμηθευτής ή διανομέας"
+ },
+ "ccc52a12c329": {
+  "en": "Partnership or integration",
+  "t": "Συνεργασία ή ενοποίηση"
+ },
+ "9eca045e9749": {
+  "en": "Pricing or a guided demo",
+  "t": "Τιμές ή καθοδηγούμενη επίδειξη"
+ },
+ "b19f00c09877": {
+  "en": "Press or media",
+  "t": "Τύπος ή μέσα ενημέρωσης"
+ },
+ "0401729c31ea": {
+  "en": "Investment",
+  "t": "Επένδυση"
+ },
+ "d8a05b05fb1e": {
+  "en": "Company or restaurant",
+  "t": "Εταιρεία ή εστιατόριο"
+ },
+ "9e3d184d46a1": {
+  "en": "Your role <1>(optional)</1>",
+  "t": "Ο ρόλος σας <1>(προαιρετικό)</1>"
+ },
+ "67c4d0506a44": {
+  "en": "Not applicable",
+  "t": "Δεν ισχύει"
+ },
+ "5d118267976b": {
+  "en": "Tell us more",
+  "t": "Πείτε μας περισσότερα"
+ },
+ "4fba49b06fc9": {
+  "en": "Send enquiry",
+  "t": "Αποστολή αιτήματος"
+ },
+ "3946ff101709": {
+  "en": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "t": "Χρησιμοποιούμε τα στοιχεία σας μόνο για να σας απαντήσουμε. Δείτε την <1>πολιτική απορρήτου</1>."
+ },
+ "128c401b986e": {
+  "en": "Enquiry received.",
+  "t": "Το αίτημα ελήφθη."
+ },
+ "9b731b595c0c": {
+  "en": "Thanks. We’ll get back to you shortly.",
+  "t": "Ευχαριστούμε. Θα επικοινωνήσουμε μαζί σας σύντομα."
+ },
+ "dbfdb45cfa76": {
+  "en": "Partners, Groups & Press Enquiries | MiseView",
+  "t": "Αιτήματα συνεργατών, ομίλων και Τύπου | MiseView"
+ },
+ "177b98bb4b0e": {
+  "en": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "t": "Όμιλοι εστιατορίων, προμηθευτές, συνεργάτες ενοποίησης και Τύπος: στείλτε ένα αίτημα στο MiseView."
+ },
+ "2b964e98268d": {
+  "en": "Enter your company or restaurant.",
+  "t": "Εισαγάγετε την εταιρεία ή το εστιατόριό σας."
+ },
+ "cfccf7795553": {
+  "en": "e.g. Owner, Head chef",
+  "t": "π.χ. Ιδιοκτήτης, Σεφ"
+ },
+ "10ee1cada000": {
+  "en": "Tell us a little about your enquiry.",
+  "t": "Πείτε μας λίγα λόγια για το αίτημά σας."
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "Ευχαριστούμε"
+ },
+ "fa97725633bd": {
+  "en": "Got it.",
+  "t": "Το λάβαμε."
+ },
+ "858f9c252895": {
+  "en": "Your details arrived safely. We’ll be in touch soon.",
+  "t": "Τα στοιχεία σας έφτασαν με ασφάλεια. Θα επικοινωνήσουμε σύντομα."
+ },
+ "786c530adb2e": {
+  "en": "<1>Back to home</1><2>Scan an invoice</2>",
+  "t": "<1>Επιστροφή στην αρχική</1><2>Σαρώστε ένα τιμολόγιο</2>"
+ },
+ "e24f43ad4a98": {
+  "en": "Thank you | MiseView",
+  "t": "Ευχαριστούμε | MiseView"
+ },
+ "5a66c83a555b": {
+  "en": "Your submission was received.",
+  "t": "Η υποβολή σας ελήφθη."
+ },
+ "1807837e70f0": {
+  "en": "This page isn’t on the menu.",
+  "t": "Αυτή η σελίδα δεν είναι στο μενού."
+ },
+ "aae5c0460d61": {
+  "en": "The link may be old or mistyped. These are good places to start.",
+  "t": "Ο σύνδεσμος μπορεί να είναι παλιός ή λάθος γραμμένος. Από εδώ μπορείτε να ξεκινήσετε."
+ },
+ "e110faa3e0cd": {
+  "en": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "t": "<1>Αρχική</1><2>Προϊόν</2><3>Τιμές <4>→</4></3>"
+ },
+ "09e5187817d8": {
+  "en": "Page not found | MiseView",
+  "t": "Η σελίδα δεν βρέθηκε | MiseView"
+ },
+ "af3f69e85511": {
+  "en": "The page you were looking for could not be found.",
+  "t": "Η σελίδα που ψάχνατε δεν βρέθηκε."
+ },
+ "222fb16a1201": {
+  "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "t": "Σαρώσατε πολλά τιμολόγια σε σύντομο χρόνο. Περιμένετε λίγο και δοκιμάστε ξανά."
+ },
+ "45a7a7158639": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "t": "Φτάσατε το σημερινό όριο του δωρεάν σαρωτή. Ξεκινήστε μια δωρεάν δοκιμή του MiseView στο https://app.miseview.com/signup για να σαρώσετε περισσότερα."
+ },
+ "0c65f192a173": {
+  "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "t": "Ο δωρεάν σαρωτής έφτασε το ημερήσιο όριό του. Δοκιμάστε ξανά αύριο."
+ },
+ "b4feb5e6fd80": {
+  "en": "The free scanner is temporarily unavailable. Please try again later.",
+  "t": "Ο δωρεάν σαρωτής δεν είναι προσωρινά διαθέσιμος. Δοκιμάστε ξανά αργότερα."
+ },
+ "39c5c101c45a": {
+  "en": "This scanner can only be used from miseview.com.",
+  "t": "Αυτός ο σαρωτής μπορεί να χρησιμοποιηθεί μόνο από το miseview.com."
+ },
+ "38f42dd10d48": {
+  "en": "The upload could not be read.",
+  "t": "Το αρχείο που ανεβάσατε δεν μπόρεσε να διαβαστεί."
+ },
+ "6af936763549": {
+  "en": "That file is too large. Please use a file under 7 MB.",
+  "t": "Το αρχείο είναι πολύ μεγάλο. Χρησιμοποιήστε αρχείο μικρότερο από 7 MB."
+ },
+ "51be37af90d2": {
+  "en": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "t": "Ανεβάστε μια φωτογραφία (JPEG, PNG, WebP) ή ένα PDF."
+ },
+ "593dae07ecf5": {
+  "en": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "t": "Το αρχείο δεν φαίνεται να είναι έγκυρη φωτογραφία ή PDF. Δοκιμάστε άλλο αρχείο."
+ },
+ "1329e565b465": {
+  "en": "Please complete the verification and try again.",
+  "t": "Ολοκληρώστε την επαλήθευση και δοκιμάστε ξανά."
+ },
+ "cba41814177b": {
+  "en": "lb",
+  "t": "lb",
+  "same": true
+ },
+ "526c6e03564b": {
+  "en": "oz",
+  "t": "oz",
+  "same": true
+ },
+ "212a18f0a2b1": {
+  "en": "fl oz",
+  "t": "fl oz",
+  "same": true
+ },
+ "03ec648cb18e": {
+  "en": "gal",
+  "t": "gal",
+  "same": true
+ },
+ "b6f9e6ea09c1": {
+  "en": "qt",
+  "t": "qt",
+  "same": true
+ },
+ "bc811258ae9f": {
+  "en": "pt",
+  "t": "pt",
+  "same": true
+ },
+ "2c80b2a2bbaf": {
+  "en": "ea",
+  "t": "τεμ."
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "τεμάχιο"
+ },
+ "1389845b02c0": {
+  "en": "kg",
+  "t": "kg",
+  "same": true
+ },
+ "54fd1711209f": {
+  "en": "g",
+  "t": "g",
+  "same": true
+ },
+ "07c342be6e56": {
+  "en": "l",
+  "t": "l",
+  "same": true
+ },
+ "d160e0986aca": {
+  "en": "L",
+  "t": "L",
+  "same": true
+ },
+ "b331fc67af2f": {
+  "en": "ml",
+  "t": "ml",
+  "same": true
+ },
+ "0df9eea0bad5": {
+  "en": "unit",
+  "t": "μονάδα"
+ },
+ "6406510c31e0": {
+  "en": "case",
+  "t": "κιβώτιο"
+ },
+ "04500e0d54e0": {
+  "en": "dozen",
+  "t": "ντουζίνα"
+ },
+ "6c9fc9908984": {
+  "en": "Close menu",
+  "t": "Κλείσιμο μενού"
+ },
+ "ab90d9d736f9": {
+  "en": "This field is required.",
+  "t": "Αυτό το πεδίο είναι υποχρεωτικό."
+ },
+ "75d15267ea4e": {
+  "en": "Enter a valid email address, like name@restaurant.com.",
+  "t": "Εισαγάγετε μια έγκυρη διεύθυνση email, όπως name@restaurant.com."
+ },
+ "962bc148a616": {
+  "en": "Check the format of this field.",
+  "t": "Ελέγξτε τη μορφή αυτού του πεδίου."
+ },
+ "91551fa5a2fd": {
+  "en": "This looks too short.",
+  "t": "Αυτό φαίνεται πολύ σύντομο."
+ },
+ "709d64b628d0": {
+  "en": "This is too long.",
+  "t": "Αυτό είναι πολύ μεγάλο."
+ },
+ "aec179948893": {
+  "en": "Please check the highlighted fields.",
+  "t": "Ελέγξτε τα επισημασμένα πεδία."
+ },
+ "cf765512cc6d": {
+  "en": "Sending…",
+  "t": "Αποστολή…"
+ },
+ "9de5a331d990": {
+  "en": "Thanks. We received your submission.",
+  "t": "Ευχαριστούμε. Λάβαμε την υποβολή σας."
+ },
+ "b8a6a0919292": {
+  "en": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "t": "Η αποστολή δεν ολοκληρώθηκε. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά. Αν συνεχίσει να αποτυγχάνει, στείλτε μας email από τη σελίδα επικοινωνίας."
+ },
+ "329d1c3bd1af": {
+  "en": "Enter a whole number from {min} to {max}.",
+  "t": "Εισαγάγετε έναν ακέραιο αριθμό από {min} έως {max}."
+ },
+ "710d2f4ee941": {
+  "en": "Enter a number from {min} to {max}.",
+  "t": "Εισαγάγετε έναν αριθμό από {min} έως {max}."
+ },
+ "08831924dbc1": {
+  "en": "Under 1 min",
+  "t": "Κάτω από 1 λεπ."
+ },
+ "a47d8efbcf4d": {
+  "en": "{m} min",
+  "t": "{m} λεπ."
+ },
+ "c650b3cefb97": {
+  "en": "{h} hrs",
+  "t": "{h} ώρες"
+ },
+ "406f5682c2d1": {
+  "en": "{h} hr",
+  "t": "{h} ώρα"
+ },
+ "698d7aaa30dd": {
+  "en": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "t": "Δεν μπορεί να είναι μεγαλύτερη από το τρέχον κόστος πρώτων υλών σας ({fc}%). Χρησιμοποιούνται {fc} μονάδες."
+ },
+ "5c681f9a12d5": {
+  "en": "Not from cash savings",
+  "t": "Όχι από ταμειακή εξοικονόμηση"
+ },
+ "3516f559c3fb": {
+  "en": "Under 1 day",
+  "t": "Κάτω από 1 ημέρα"
+ },
+ "a55aaec450c5": {
+  "en": "More than a year",
+  "t": "Πάνω από ένα έτος"
+ },
+ "c752c6dea2f9": {
+  "en": "{n} days",
+  "t": "{n} ημ."
+ },
+ "7ee59d6fabe1": {
+  "en": "Per-location revenue × {n} locations = {total} a year.",
+  "t": "Έσοδα ανά κατάστημα × {n} καταστήματα = {total} τον χρόνο."
+ },
+ "c6ad6c916d46": {
+  "en": "Per-location revenue × 1 location = {total} a year.",
+  "t": "Έσοδα ανά κατάστημα × 1 κατάστημα = {total} τον χρόνο."
+ },
+ "8ceb003afaf7": {
+  "en": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "t": "Συνολικά έσοδα και των {n} καταστημάτων = {total} τον χρόνο, χωρίς νέο πολλαπλασιασμό."
+ },
+ "71bb4287b702": {
+  "en": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "t": "Συνολικά έσοδα του καταστήματός σας = {total} τον χρόνο, χωρίς νέο πολλαπλασιασμό."
+ },
+ "10e654799101": {
+  "en": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "t": "Ετήσια ανάλυση: εξοικονόμηση κόστους πρώτων υλών {food}, εξοικονόμηση μισθοδοσίας {payroll}, χρόνος που διατίθεται αλλού {realloc}, μείον συνδρομή {sub}, καθαρό οικονομικό όφελος {net}."
+ },
+ "039dbf6c70ce": {
+  "en": "At {price}/month and ${rate}/hour.",
+  "t": "Με {price}/μήνα και ${rate}/ώρα."
+ },
+ "e3cacdcf6ecf": {
+  "en": "Chicken breast, boneless",
+  "t": "Στήθος κοτόπουλου, χωρίς κόκαλο"
+ },
+ "2d6b29b467e0": {
+  "en": "Brioche buns, 4\"",
+  "t": "Ψωμάκια brioche, 4\""
+ },
+ "8dd067efd326": {
+  "en": "Mayonnaise, heavy duty",
+  "t": "Μαγιονέζα, επαγγελματική"
+ },
+ "1ae1d8d51021": {
+  "en": "All-purpose flour",
+  "t": "Αλεύρι για όλες τις χρήσεις"
+ },
+ "a68666bdf0e8": {
+  "en": "Canola fry oil",
+  "t": "Κραμβέλαιο τηγανίσματος"
+ },
+ "20afaf977e12": {
+  "en": "Breading",
+  "t": "Πανάρισμα"
+ },
+ "e9c35cbc519b": {
+  "en": "flour, buttermilk, oil",
+  "t": "αλεύρι, βουτυρόγαλα, λάδι"
+ },
+ "a99a6854c87d": {
+  "en": "Smash burger",
+  "t": "Smash burger",
+  "same": true
+ },
+ "95ec05297c8c": {
+  "en": "No change",
+  "t": "Καμία αλλαγή"
+ },
+ "4753ca76c7f3": {
+  "en": "Reading sample invoice…",
+  "t": "Ανάγνωση δείγματος τιμολογίου…"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "Σύνολο"
+ },
+ "074ab1871c9c": {
+  "en": "Recipe costs updated",
+  "t": "Το κόστος των συνταγών ενημερώθηκε"
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "Παρακολούθηση"
+ },
+ "e29a79fe0c34": {
+  "en": "Review",
+  "t": "Έλεγχος"
+ },
+ "30aa2f6018b3": {
+  "en": "No chicken",
+  "t": "Χωρίς κοτόπουλο"
+ },
+ "5558e64ba1db": {
+  "en": "Reading the invoice…",
+  "t": "Ανάγνωση του τιμολογίου…"
+ },
+ "3416f9b80b60": {
+  "en": "Finding every line item…",
+  "t": "Εντοπισμός κάθε γραμμής…"
+ },
+ "5ad37b4f819f": {
+  "en": "Reading pack sizes…",
+  "t": "Ανάγνωση συσκευασιών…"
+ },
+ "183dfde0b391": {
+  "en": "Working out your price per unit…",
+  "t": "Υπολογισμός της τιμής σας ανά μονάδα…"
+ },
+ "ff2538b7cbed": {
+  "en": "Checking the math…",
+  "t": "Έλεγχος υπολογισμών…"
+ },
+ "03eb00f1916e": {
+  "en": "Almost there…",
+  "t": "Σχεδόν έτοιμο…"
+ },
+ "de747d6222f2": {
+  "en": "Please choose a photo or a PDF of your invoice.",
+  "t": "Επιλέξτε μια φωτογραφία ή ένα PDF του τιμολογίου σας."
+ },
+ "4f2a21b92f34": {
+  "en": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "t": "Το PDF είναι μεγαλύτερο από 7 MB. Δοκιμάστε να εξαγάγετε ένα μικρότερο αντίγραφο ή να φωτογραφίσετε τη σελίδα."
+ },
+ "08e491317b1d": {
+  "en": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "t": "Αυτή η μορφή φωτογραφίας δεν ανοίγει στο πρόγραμμα περιήγησής σας. Χρησιμοποιήστε JPEG ή PNG, ή ρυθμίστε την κάμερα σε «Πιο συμβατό» (Most compatible)."
+ },
+ "40751042e595": {
+  "en": "We couldn’t scan that one.",
+  "t": "Δεν μπορέσαμε να το σαρώσουμε."
+ },
+ "36c4a06fc249": {
+  "en": "Scanning…",
+  "t": "Σάρωση…"
+ },
+ "9a3ea0598e7f": {
+  "en": "Something went wrong. Please try again.",
+  "t": "Κάτι πήγε στραβά. Δοκιμάστε ξανά."
+ },
+ "5c20ad9c30cb": {
+  "en": "The scan was interrupted. Please try again.",
+  "t": "Η σάρωση διακόπηκε. Δοκιμάστε ξανά."
+ },
+ "67124f44ff88": {
+  "en": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "t": "Αυτό δεν μοιάζει με τιμολόγιο προμηθευτή. Δοκιμάστε μια φωτογραφία ολόκληρης της σελίδας του τιμολογίου."
+ },
+ "5807972952d4": {
+  "en": "Pack size unclear",
+  "t": "Ασαφής συσκευασία"
+ },
+ "ba03aa8b94b1": {
+  "en": "Supplier invoice",
+  "t": "Τιμολόγιο προμηθευτή"
+ },
+ "f71106fefb6b": {
+  "en": "Invoice {n}",
+  "t": "Τιμολόγιο {n}"
+ },
+ "d0e61e115e0b": {
+  "en": "Invoice details not printed",
+  "t": "Δεν αναγράφονται στοιχεία τιμολογίου"
+ },
+ "4a76e9ac398a": {
+  "en": "1 item read",
+  "t": "1 είδος διαβάστηκε"
+ },
+ "9aee2e9572ab": {
+  "en": "{n} items read",
+  "t": "Είδη που διαβάστηκαν: {n}"
+ },
+ "e77e8b5fd3a3": {
+  "en": "{n} priced per unit",
+  "t": "Με τιμή ανά μονάδα: {n}"
+ },
+ "ddf9d0a939fb": {
+  "en": "Lines add up to the subtotal",
+  "t": "Οι γραμμές αθροίζουν στο μερικό σύνολο"
+ },
+ "2ce8b683121f": {
+  "en": "Lines total {lines}, invoice says {subtotal}",
+  "t": "Σύνολο γραμμών {lines}, το τιμολόγιο γράφει {subtotal}"
+ },
+ "1f4d16b001d4": {
+  "en": "{n} to review",
+  "t": "Για έλεγχο: {n}"
+ },
+ "ddb3cacefb82": {
+  "en": "Check flags",
+  "t": "Δείτε τις επισημάνσεις"
+ },
+ "9591213329cb": {
+  "en": "Math doesn’t add up",
+  "t": "Οι υπολογισμοί δεν συμφωνούν"
+ },
+ "99d4ceaeba01": {
+  "en": "Low confidence",
+  "t": "Χαμηλή βεβαιότητα"
+ },
+ "97f7359ed801": {
+  "en": "Subtotal",
+  "t": "Μερικό σύνολο"
+ },
+ "9be70f66f8dd": {
+  "en": "Tax",
+  "t": "Φόρος"
+ },
+ "50d6d206a126": {
+  "en": "1 ingredient",
+  "t": "1 υλικό"
+ },
+ "175d2d030d82": {
+  "en": "{n} ingredients",
+  "t": "{n} υλικά"
+ },
+ "9573c1f80d8f": {
+  "en": "Week {n}",
+  "t": "Εβδομάδα {n}"
+ },
+ "543989167732": {
+  "en": "Sales {v}",
+  "t": "Πωλήσεις {v}"
+ },
+ "d10f62616cd2": {
+  "en": "Food cost {v}",
+  "t": "Κόστος πρώτων υλών {v}"
+ },
+ "b6e64f78009a": {
+  "en": "Kept {v}",
+  "t": "Απομένει {v}"
+ },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "Ολοκληρώθηκε"
+ },
+ "ae18b70a520d": {
+  "en": "Reading…",
+  "t": "Ανάγνωση…"
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "Έτοιμο"
+ },
+ "536d1becc4f5": {
+  "en": "▲ {pct} since last invoice",
+  "t": "▲ {pct} από το τελευταίο τιμολόγιο"
+ },
+ "e4ec86e92355": {
+  "en": "last invoice",
+  "t": "τελευταίο τιμολόγιο"
+ },
+ "ebed2e438929": {
+  "en": "{price} per pound",
+  "t": "{price} ανά λίβρα"
+ },
+ "cef0efe31b8c": {
+  "en": "cost {cost} · food cost {fc}",
+  "t": "κόστος {cost} · κόστος πρώτων υλών {fc}"
+ },
+ "584a3de23aee": {
+  "en": "Review price",
+  "t": "Έλεγχος τιμής"
+ }
+}

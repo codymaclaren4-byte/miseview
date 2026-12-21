@@ -590,3 +590,28 @@ scanning with on-device cropping, push notifications for the Monday recap) to be
   subset (78 KB, founder approved). Language button shrinks to its globe under 480 px; long labels wrap.
 - Checked: 1,920 links stay in-language; 300+ page loads at 360–1440 px with no overflow; script text (calculators,
   price toy, chart tooltips) translated in each language. Not yet reviewed by a native speaker: see i18n/REVIEW.md.
+
+## 2026-12-20 — Website in nine more languages (same branch, feature/site-i18n)
+- Added German, Italian, Brazilian Portuguese, Russian, Hindi, Vietnamese, Thai, Japanese and Swahili: /de /it /pt /ru
+  /hi /vi /th /ja /sw (12 pages each, 13 languages in the menu). Vietnamese and latin-ext subsets of Bricolage added
+  (founder approved the downloads); Hindi/Thai/Japanese/Russian use system fonts via :lang() with no tight tracking and
+  taller line height. Per-language 404 redirects in both netlify.toml files.
+- Same process per language: translator with the guide (each chose and reported its glossary first), independent
+  reviewer (27–53 fixes each: payment-card wording, English app screen names in brackets, "review" not "must change",
+  break-even vs "pays for itself", Japanese 有給 = paid leave, Swahili "if" → "when", German "sneaks in" → "out"), blind
+  back-translation of the 116 high-risk sentences, comparison with the English and fixes. Recurring catch across
+  languages: "Payroll + food cost savings" read as adding food cost itself (fixed in sw, it, vi, hi).
+- Checked: all 13 languages valid in the checker; site tests pass; 160 pages / 12,140 internal links resolve; layout
+  checked at 360/375/414/768/1280 px. Native-speaker spot checks still recommended (i18n/REVIEW.md).
+
+## 2026-12-20 — Arabic, Greek, Amharic and Hebrew (same branch, feature/site-i18n)
+- Added /ar /el /am /he (17 languages in the menu). Arabic and Hebrew pages get dir="rtl" (RTL set in tools/i18n.mjs).
+  Side-specific CSS (margin/padding/border left-right, text-align) converted to logical start/end properties so layouts
+  mirror; drawn shapes (check marks, viewfinder corners) stay physical. RTL overrides: honeypot field moved off the
+  right edge (it made every RTL page scroll sideways), slider fill, card strip slide direction, row-marker shadows,
+  link arrows. English layouts re-checked unchanged after the conversion.
+- Fonts: system fonts via :lang() for Greek, Arabic, Amharic (Ethiopic) and Hebrew. No downloads.
+- tools/i18n.mjs build accepts languages (`build ar he`) to preview some languages; a plain build still checks all.
+- Same process: translator, reviewer (ar 24, el 22, he 77, am 32 fixes), blind back-translation of the 116 high-risk
+  sentences and comparison (ar: "major distributors" narrowed the claim → fixed; he: "weekly" attached to the wrong
+  word in the break-even formula → fixed; el: no problems).

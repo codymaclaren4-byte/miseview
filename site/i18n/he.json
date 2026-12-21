@@ -1,0 +1,3476 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "דילוג לתוכן"
+ },
+ "8791f32ca243": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "t": "<1>המוצר</1><2>איך זה עובד</2><3>לנסות</3><4>מחירים</4><5>סורק</5><6>אודות</6>"
+ },
+ "910ff19ecd93": {
+  "en": "<1>Log In</1> <2>Get Started</2>",
+  "t": "<1>התחברות</1> <2>להתחיל</2>"
+ },
+ "1e0fbc1468d6": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>המוצר</1><2>איך זה עובד</2><3>לנסות</3><4>מחירים</4><5>אודות</5><6>סורק חשבוניות אונליין</6><7>התחברות</7>"
+ },
+ "c91d9bfea19a": {
+  "en": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "t": "<1>להתחיל</1> <2>לחשב את החיסכון</2>"
+ },
+ "d9d66b6cd092": {
+  "en": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "t": "<1>נשאר אחרי עלות המזון · לפני שכר עבודה ושכירות</1><2>$0</2>"
+ },
+ "f2c2afc23caa": {
+  "en": "<1>Food cost this week</1><2>—</2>",
+  "t": "<1>עלות המזון השבוע</1><2>—</2>"
+ },
+ "0d3c66af33fe": {
+  "en": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "t": "<1>שבוע 6 · העוף עלה ב-10.8%</1><2>עלות המזון קופצת ל-31.4%</2>"
+ },
+ "4d7be0a5fdd1": {
+  "en": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "t": "<1>שבוע 8 · סומן, תומחר מחדש</1><2>שוב מתחת ל-30% ובירידה</2>"
+ },
+ "cd97a4afd6ec": {
+  "en": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "t": "<1><2></2>נשאר</1><3><4></4>עלות מזון</3><5><6></6>מעל 30%</5><7>12 שבועות</7>"
+ },
+ "7dd58eee3057": {
+  "en": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "t": "להמחשה: 12 שבועות של מכירות במסעדה בדיונית, מחולקים לעלות מזון ולמה שנשאר לה. אלה לא תוצאות של לקוחות."
+ },
+ "85425386629b": {
+  "en": "Photo: mediha ekici / Unsplash",
+  "t": "צילום: mediha ekici / Unsplash"
+ },
+ "9663083f6ce8": {
+  "en": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "t": "<1><2>הכר את העלויות.</2></1><3><4>שמור על הרווחים.</4></3>"
+ },
+ "2dbd252d3cf4": {
+  "en": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "t": "צלם חשבונית ספק. MiseView קורא כל שורה, מחשב כמה אתה באמת משלם לפאונד, ומראה איך זה משפיע על כל מנה בתפריט שלך."
+ },
+ "f0a07d25d159": {
+  "en": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "t": "להתחיל בחינם · ואז $179 לחודש<1> לסניף</1> <2>←</2>"
+ },
+ "b04377e557d9": {
+  "en": "Per invoice",
+  "t": "לכל חשבונית"
+ },
+ "ce70caaad427": {
+  "en": "1 photo",
+  "t": "1 תמונה"
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "נבדקת"
+ },
+ "5c472d3da335": {
+  "en": "Every line",
+  "t": "כל שורה"
+ },
+ "22357ca6e782": {
+  "en": "Free trial",
+  "t": "תקופת ניסיון חינם"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 יום"
+ },
+ "3ac963a774b3": {
+  "en": "Breaks even at",
+  "t": "נקודת איזון"
+ },
+ "389b217ed0b1": {
+  "en": "1 h 39 m/wk",
+  "t": "1 שע׳ 39 דק׳ בשבוע"
+ },
+ "d921a30f9297": {
+  "en": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "t": "<1>MiseView</1> <2>איך זה עובד</2> <3>שינויי מחיר</3> <4>לנסות</4> <5>מה כלול</5> <6>חיסכון</6> <7>מחירים</7> <8>להתחיל</8>"
+ },
+ "9a42b8205e18": {
+  "en": "01 · Capture & extract",
+  "t": "01 · צילום וחילוץ"
+ },
+ "05e605c81d63": {
+  "en": "One photo.<1/>Every line, understood.",
+  "t": "תמונה אחת.<1/>כל שורה, מובנת."
+ },
+ "5685bf24fd8a": {
+  "en": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "t": "MiseView מזהה את הספק, מספר החשבונית והתאריך, כל פריט, גודל אריזה ומחיר, ואז מחשב כמה אתה באמת משלם לפאונד, לגלון או ליחידה. סכומי השורות נבדקים מול החשבונית, כך שטעויות מתגלות לפני שהן מתפשטות."
+ },
+ "2aa49fe767a3": {
+  "en": "<1><2>0</2>/6</1><3>lines read</3>",
+  "t": "<1><2>0</2>/6</1><3>שורות נקראו</3>"
+ },
+ "5e2a86ac3687": {
+  "en": "<1>Ready</1><2>no typing</2>",
+  "t": "<1>מוכן</1><2>בלי הקלדה</2>"
+ },
+ "43725bffeadc": {
+  "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "t": "<1>Harbor Foodservice</1><2>#10482 · 24 בנוב׳</2>"
+ },
+ "2443148b9c62": {
+  "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "t": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "same": true
+ },
+ "87687ec071a1": {
+  "en": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "t": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "same": true
+ },
+ "dcb6f5dd4489": {
+  "en": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "t": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "same": true
+ },
+ "cb658b4e69f7": {
+  "en": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "t": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "same": true
+ },
+ "e4a5dfdb9d3e": {
+  "en": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "t": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "same": true
+ },
+ "27b3d53c4d10": {
+  "en": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "t": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "same": true
+ },
+ "1347d74ba9bb": {
+  "en": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "t": "<1>חזה עוף</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>"
+ },
+ "a8770d3c166e": {
+  "en": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "t": "<1>לחמניות בריוש</1><2>$0.60/יח׳</2><3>48 יח׳</3><4>+7.1%</4>"
+ },
+ "bde940ff06a0": {
+  "en": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "t": "<1>מיונז</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>"
+ },
+ "4b553dddd5b4": {
+  "en": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "t": "<1>קמח לכל מטרה</1><2>$0.43/lb</2><3>50 lb</3><4></4>"
+ },
+ "e625bf0404fe": {
+  "en": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "t": "<1>שמן קנולה לטיגון</1><2>$1.09/lb</2><3>35 lb</3><4></4>"
+ },
+ "fa61162adfa0": {
+  "en": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "t": "<1>תוספת דלק</1><2>$4.95</2><3>עמלה</3><4></4>"
+ },
+ "250d68eed0ad": {
+  "en": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "t": "<1>✓ הסכומים תואמים</1><2>$236.60</2><3>שורות + עמלות = סכום החשבונית</3><4></4>"
+ },
+ "5c5fdc6dc996": {
+  "en": "Illustrative · sample invoice, fictional supplier",
+  "t": "להמחשה · חשבונית לדוגמה, ספק בדיוני"
+ },
+ "9a4d50df353b": {
+  "en": "02 · Connect",
+  "t": "02 · חיבור"
+ },
+ "36dbc86d8594": {
+  "en": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "t": "העוף מתייקר ביום שלישי. התפריט שלך יודע על זה ביום שלישי."
+ },
+ "5d8a3fbb48f6": {
+  "en": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "t": "<1>חזה עוף, לפאונד</1> <2>$2.12</2> <3>חשבונית אחרונה</3>"
+ },
+ "6d0a8fd53ede": {
+  "en": "Chicken sandwich",
+  "t": "כריך עוף"
+ },
+ "ea562931f20e": {
+  "en": "Menu price",
+  "t": "מחיר בתפריט"
+ },
+ "71ed9f155352": {
+  "en": "Plate cost",
+  "t": "עלות מנה"
+ },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "מרווח"
+ },
+ "7fb64e3fd19d": {
+  "en": "Chicken tenders",
+  "t": "סטריפס עוף"
+ },
+ "4cedcb229327": {
+  "en": "Grilled chicken salad",
+  "t": "סלט עוף בגריל"
+ },
+ "2fe8641ccfc8": {
+  "en": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "t": "כל מתכון שמשתמש במרכיב מתומחר מחדש לפי החשבונית ששינתה אותו. בלי גיליון אלקטרוני לעדכן."
+ },
+ "66ce8a0413da": {
+  "en": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "t": "<1>רווח גולמי, לחודש</1><2/><3>$0</3>"
+ },
+ "d4aaa2c7f858": {
+  "en": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "t": "להמחשה · כמויות לדוגמה של 1,100 כריכים, 800 מנות סטריפס ו-450 סלטים בחודש"
+ },
+ "3fc56b707e5c": {
+  "en": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "t": "<1>75.8%</1><2>מרווח ברמת המרכיבים</2>"
+ },
+ "c5373349e7d8": {
+  "en": "03 · Understand",
+  "t": "03 · הבנה"
+ },
+ "42f5127befdb": {
+  "en": "Know what every plate earns.",
+  "t": "לדעת כמה מרוויחה כל מנה."
+ },
+ "55fba946cedb": {
+  "en": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "t": "מחיר בתפריט, עלות מרכיבים, רווח גולמי ומרווח לכל פריט שאתה מוכר, לפי המחירים ששילמת בפועל."
+ },
+ "680a48fbf037": {
+  "en": "<1>Menu price</1><2>$13.25</2>",
+  "t": "<1>מחיר בתפריט</1><2>$13.25</2>"
+ },
+ "533f879610dc": {
+  "en": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "t": "<1>עלות מרכיבים</1><2>$3.21 · 24.2%</2>"
+ },
+ "22656ff4330b": {
+  "en": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "t": "<1>רווח גולמי לפני עלויות אחרות</1><2>$10.04</2>"
+ },
+ "c3469c63dfa7": {
+  "en": "Illustrative · chicken sandwich, fictional restaurant",
+  "t": "להמחשה · כריך עוף, מסעדה בדיונית"
+ },
+ "440230808386": {
+  "en": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "t": "<1>כמה</1> <2>סנטים</2> <3>בודדים</3> <4>לכל</4> <5>פאונד.</5> <6>חשבונית</6> <7>אחרי</7> <8>חשבונית.</8> <9>המחיר</9> <10>שמופיע</10> <11>בתפריט</11> <12>נשאר</12> <13>אותו</13> <14>דבר,</14> <15>והמרווח</15> <16>שלך</16> <17>יוצא</17> <18>לו</18> <19>בשקט</19> <20>החוצה</20> <21>דרך</21> <22>הדלת</22> <23>האחורית.</23>"
+ },
+ "754bbf8bee37": {
+  "en": "Where profit leaks",
+  "t": "איפה הרווח דולף"
+ },
+ "7973525183f0": {
+  "en": "Small leaks.<1/>Every single week.",
+  "t": "דליפות קטנות.<1/>כל שבוע מחדש."
+ },
+ "ee100c8a0d23": {
+  "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "t": "כמה סנטים למנה מצטברים לאלפי דולרים בשנה. הנה לאן הם הולכים."
+ },
+ "f8728db0112b": {
+  "en": "Prices rise without anyone noticing.",
+  "t": "המחירים עולים בלי שאף אחד שם לב."
+ },
+ "9e55dd247f17": {
+  "en": "A few cents a pound, invoice after invoice.",
+  "t": "כמה סנטים לפאונד, חשבונית אחרי חשבונית."
+ },
+ "e2d2ebb21e52": {
+  "en": "Menu prices stay put.",
+  "t": "מחירי התפריט נשארים במקום."
+ },
+ "59b924e3f0a6": {
+  "en": "The menu was priced against last year’s costs.",
+  "t": "התפריט תומחר לפי העלויות של השנה שעברה."
+ },
+ "5dab631b4de3": {
+  "en": "Managers type invoices.",
+  "t": "מנהלים מקלידים חשבוניות."
+ },
+ "48820754682d": {
+  "en": "Hours at a desk that belong on the floor.",
+  "t": "שעות ליד שולחן, במקום על רצפת המסעדה."
+ },
+ "a7289b529cec": {
+  "en": "Recipe spreadsheets go stale.",
+  "t": "גיליונות המתכונים מתיישנים."
+ },
+ "9871d7b02eb9": {
+  "en": "Costed once, then rarely touched again.",
+  "t": "מתומחרים פעם אחת, ואז כמעט לא נוגעים בהם שוב."
+ },
+ "d02ed2843503": {
+  "en": "Plate costs are guesses.",
+  "t": "עלויות המנות הן ניחוש."
+ },
+ "2fc38887e30f": {
+  "en": "Margins are estimated, not measured.",
+  "t": "המרווחים מוערכים, לא נמדדים."
+ },
+ "80b3f2e96fd6": {
+  "en": "Orders go out blind.",
+  "t": "הזמנות יוצאות בעיניים עצומות."
+ },
+ "e7e1c7f1b7a9": {
+  "en": "No idea what you paid for it last month.",
+  "t": "אין מושג כמה שילמת על זה בחודש שעבר."
+ },
+ "0425814f9f93": {
+  "en": "Paperwork becomes overtime.",
+  "t": "הניירת הופכת לשעות נוספות."
+ },
+ "980d19ebc7e2": {
+  "en": "Finished after the shift, often at overtime rates.",
+  "t": "נגמרת אחרי המשמרת, לרוב בתעריף של שעות נוספות."
+ },
+ "b691257bc499": {
+  "en": "THE FIX",
+  "t": "הפתרון"
+ },
+ "9d91f8689529": {
+  "en": "See it the day it happens.",
+  "t": "לראות את זה ביום שזה קורה."
+ },
+ "afa3d09bbadb": {
+  "en": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "t": "MiseView הופך כל חשבונית לעלויות עדכניות, למרווחים עדכניים ולצעד ברור להמשך."
+ },
+ "58c76110f09c": {
+  "en": "By the numbers",
+  "t": "במספרים"
+ },
+ "62b790d8fc5c": {
+  "en": "Built to give you time back.",
+  "t": "נבנה כדי להחזיר לך זמן."
+ },
+ "c6f135b0c0f6": {
+  "en": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "t": "<1><2>1</2><3>תמונה</3></1><4>כדי לקלוט חשבונית, מהטלפון או מהמחשב.</4>"
+ },
+ "f855c2916a44": {
+  "en": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "t": "<1>כל<2>שורה</2></1><3>נבדקת מול סכום החשבונית לפני שהיא מגיעה לעלויות שלך.</3>"
+ },
+ "a4a9810ca870": {
+  "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "t": "<1>1<2>שע׳</2> <3>39</3><4>דק׳</4></1><5>של זמן עבודה בתשלום שנחסך בשבוע מכסות את התוכנית, לפי $25 לשעה.</5>"
+ },
+ "c5021abb8acd": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "t": "<1><2>14</2><3>יום</3></1><4>ניסיון חינם. נדרש כרטיס אשראי או כרטיס חיוב (דביט) כדי להתחיל; אפשר לבטל בכל עת.</4>"
+ },
+ "7ddd66b689c9": {
+  "en": "Try it",
+  "t": "לנסות"
+ },
+ "1f4e248dbe31": {
+  "en": "Drag the price of chicken.",
+  "t": "גרור את מחיר העוף."
+ },
+ "0ef10294f7c7": {
+  "en": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "t": "צפה איך שלוש מנות מגיבות. זו השאלה ש-MiseView עונה עליה בכל פעם שמגיעה חשבונית."
+ },
+ "44beb251d265": {
+  "en": "<1>Chicken breast, per lb</1><2/>",
+  "t": "<1>חזה עוף, לפאונד</1><2/>"
+ },
+ "6a5101cb2906": {
+  "en": "last invoice $2.12 · target food cost 28%",
+  "t": "חשבונית אחרונה $2.12 · יעד עלות מזון 28%"
+ },
+ "4d7a8d454bc5": {
+  "en": "Chicken breast price per pound",
+  "t": "מחיר חזה עוף לפאונד"
+ },
+ "80ea156e1b83": {
+  "en": "Healthy",
+  "t": "תקין"
+ },
+ "b0d0e3564a3a": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "t": "<1>שינוי ברווח הגולמי החודשי לעומת $2.12/lb</1> <2>−$276</2>"
+ },
+ "2036001c6db0": {
+  "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "t": "תפריט וכמויות לדוגמה, מחירים בדיוניים. תקין בעלות מזון של עד 28%, במעקב עד 32%, לבדיקה מעל זה."
+ },
+ "3c4a18a19252": {
+  "en": "In the app today",
+  "t": "באפליקציה כבר היום"
+ },
+ "cd46dc380b02": {
+  "en": "Everything between the invoice and the plate.",
+  "t": "כל מה שבין החשבונית לצלחת."
+ },
+ "bb374ac52a46": {
+  "en": "Available now",
+  "t": "זמין עכשיו"
+ },
+ "a2617a26a352": {
+  "en": "Invoice scanning",
+  "t": "סריקת חשבוניות"
+ },
+ "7088b16bd035": {
+  "en": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "t": "תמונה או PDF. ספק, תאריך, פריטים, גודל אריזה ומחיר ליחידת בסיס, ושורות שדורשות מבט מסומנות לבדיקה."
+ },
+ "5a7e41715f86": {
+  "en": "Recipe import & costing",
+  "t": "ייבוא מתכונים ותמחור"
+ },
+ "115d9e9eb0ce": {
+  "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "t": "מכניסים את המתכונים, ועלויות המנות נשארות עדכניות לפי המחירים בחשבוניות שלך."
+ },
+ "3203515b8e72": {
+  "en": "Menu profitability",
+  "t": "רווחיות התפריט"
+ },
+ "e26184327c0f": {
+  "en": "Plate cost, food cost % and margin for every item.",
+  "t": "עלות מנה, אחוז עלות מזון ומרווח לכל פריט."
+ },
+ "08f3939fecc7": {
+  "en": "Supplier price alerts",
+  "t": "התראות על מחירי ספקים"
+ },
+ "cd5b855667c0": {
+  "en": "See every increase, and compare vendors for the same item.",
+  "t": "לראות כל עלייה, ולהשוות ספקים עבור אותו פריט."
+ },
+ "78915ded8e80": {
+  "en": "Weekly recap",
+  "t": "סיכום שבועי"
+ },
+ "f797594b914b": {
+  "en": "Last week’s food cost and where the money went, every Monday.",
+  "t": "עלות המזון של השבוע שעבר ולאן הלך הכסף, בכל יום שני."
+ },
+ "4f8ba77d2f2d": {
+  "en": "Inventory counts & reporting",
+  "t": "ספירות מלאי ודוחות"
+ },
+ "cb26d43b0cd9": {
+  "en": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "t": "הוצאות, עלות מזון ודוח רווח והפסד שבועי, לפי מה שקנית ומה שמכרת."
+ },
+ "e8fabe8b9500": {
+  "en": "Square & Toast sales",
+  "t": "מכירות מ-Square ו-Toast"
+ },
+ "53af8aa92eea": {
+  "en": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "t": "חבר את מערכת הקופה (POS) לקבלת מכירות יומיות, או העלה קובץ CSV מכל מערכת אחרת."
+ },
+ "61009291d922": {
+  "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "t": "עוד לא נבנה, אז אנחנו לא טוענים שזה קיים: QuickBooks או Xero, תמחור עלויות כוח אדם, אפליקציה ייעודית לנייד, או הזמנה מספקים. <1>לפלטפורמה המלאה ←</1>"
+ },
+ "88535df45625": {
+  "en": "Savings calculator",
+  "t": "מחשבון חיסכון"
+ },
+ "88f8fd8f3837": {
+  "en": "Calculate your savings.",
+  "t": "חשב את החיסכון שלך."
+ },
+ "7fc44e6d6a96": {
+  "en": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "t": "התאם את ההנחות למסעדה שלך. כל תוצאה מתעדכנת תוך כדי."
+ },
+ "18c7434890a6": {
+  "en": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "t": "<1>תועלת כלכלית נטו / שנה</1><2>$22,652</2><3>פרטים ↓</3>"
+ },
+ "852907e53833": {
+  "en": "Your restaurant",
+  "t": "המסעדה שלך"
+ },
+ "93e061c64db2": {
+  "en": "Monthly revenue",
+  "t": "הכנסות חודשיות"
+ },
+ "de9347378458": {
+  "en": "Revenue entered as",
+  "t": "ההכנסות מוזנות"
+ },
+ "5df81561e7b9": {
+  "en": "Per location",
+  "t": "לסניף"
+ },
+ "797a4917230e": {
+  "en": "All locations",
+  "t": "לכל הסניפים"
+ },
+ "b1d1fa9c4b34": {
+  "en": "Revenue for one location × 1 location.",
+  "t": "הכנסות לסניף אחד × 1 סניף."
+ },
+ "a8312fd0f65e": {
+  "en": "Number of locations",
+  "t": "מספר סניפים"
+ },
+ "aad4cf8b6627": {
+  "en": "Administrative time",
+  "t": "זמן מנהלה"
+ },
+ "daa8c4ba36f3": {
+  "en": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "t": "שעות מנהלה שבועיות לסניף<1>חשבוניות, עדכוני מחירים, תמחור מתכונים, דוחות</1>"
+ },
+ "a23c4292a16b": {
+  "en": "hrs",
+  "t": "שע׳"
+ },
+ "8041df1a90d6": {
+  "en": "Share of that work automated",
+  "t": "חלק העבודה שעובר לאוטומציה"
+ },
+ "100235887057": {
+  "en": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "t": "עלות מלאה לשעת עובד<1>שכר בתוספת מיסים והטבות</1>"
+ },
+ "0c880eae6b69": {
+  "en": "/hr",
+  "t": "/שעה"
+ },
+ "dbde19c6fae5": {
+  "en": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "t": "שעות שהתפנו ומקטינות את השכר<1>פחות שעות בתשלום או פחות שעות נוספות. השאר הוא זמן שמופנה למשימות אחרות.</1>"
+ },
+ "e6e1b5861255": {
+  "en": "Food cost",
+  "t": "עלות מזון"
+ },
+ "1d76301c0334": {
+  "en": "Current food cost",
+  "t": "עלות מזון נוכחית"
+ },
+ "d1fb16255c21": {
+  "en": "Potential food cost reduction<1>Percentage points</1>",
+  "t": "הפחתה אפשרית בעלות המזון<1>נקודות אחוז</1>"
+ },
+ "4abdfc6d463e": {
+  "en": "pts",
+  "t": "נק׳"
+ },
+ "f015f559f169": {
+  "en": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "t": "ההערכות מבוססות על מנוי MiseView אחד לסניף, ב-<1>$179 לחודש</1>."
+ },
+ "7c30f1c4974b": {
+  "en": "Reset to the example scenario",
+  "t": "לחזור לתרחיש הדוגמה"
+ },
+ "ca1739e77cb1": {
+  "en": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "t": "<1>סך התועלת הכלכלית נטו · לשנה</1> <2>$22,652</2>"
+ },
+ "a239b651a2e7": {
+  "en": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "t": "חיסכון במזומן בתוספת ערך הזמן שמופנה לעבודה אחרת, אחרי עלות המנוי."
+ },
+ "7cc73ad2d7f0": {
+  "en": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "t": "<1>חיסכון נטו משוער במזומן</1><2>$17,452</2><3>חיסכון בשכר + חיסכון בעלות המזון − מנוי</3>"
+ },
+ "c1d809bc6799": {
+  "en": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "t": "<1>תשואה במזומן</1><2>812%</2><3>חיסכון נטו במזומן ÷ מנוי שנתי</3>"
+ },
+ "1bd506bb2cae": {
+  "en": "Where the value comes from",
+  "t": "מאיפה מגיע הערך"
+ },
+ "19697c4cd329": {
+  "en": "Food cost savings",
+  "t": "חיסכון בעלות המזון"
+ },
+ "470f1f730236": {
+  "en": "Payroll savings",
+  "t": "חיסכון בשכר"
+ },
+ "7bace2dbc416": {
+  "en": "Reallocated time",
+  "t": "זמן שהופנה מחדש"
+ },
+ "8fde48f31aff": {
+  "en": "Subscription",
+  "t": "מנוי"
+ },
+ "fba62ba11730": {
+  "en": "Net benefit",
+  "t": "תועלת נטו"
+ },
+ "569e00cf33dc": {
+  "en": "Weekly hours recovered",
+  "t": "שעות שהתפנו בשבוע"
+ },
+ "b31e9840036f": {
+  "en": "Monthly hours recovered",
+  "t": "שעות שהתפנו בחודש"
+ },
+ "3991b9f00229": {
+  "en": "Annual hours recovered",
+  "t": "שעות שהתפנו בשנה"
+ },
+ "068eaa8a5a17": {
+  "en": "Annual labor value",
+  "t": "ערך העבודה השנתי"
+ },
+ "6776a5048329": {
+  "en": "Estimated payroll savings",
+  "t": "חיסכון משוער בשכר"
+ },
+ "c0c9e074feb6": {
+  "en": "Reallocated time value",
+  "t": "ערך הזמן שהופנה מחדש"
+ },
+ "acc1c1879b51": {
+  "en": "Annual food cost savings",
+  "t": "חיסכון שנתי בעלות המזון"
+ },
+ "fdb44d92dc2e": {
+  "en": "Total potential annual benefit",
+  "t": "סך התועלת השנתית האפשרית"
+ },
+ "0baa81aff20d": {
+  "en": "Subscription for a year (monthly plan)",
+  "t": "מנוי לשנה (תוכנית חודשית)"
+ },
+ "c984411cf2ed": {
+  "en": "New food cost",
+  "t": "עלות מזון חדשה"
+ },
+ "9915cffa6482": {
+  "en": "Break-even, weekly paid time",
+  "t": "נקודת איזון: שעות עבודה בתשלום שיש לחסוך בשבוע"
+ },
+ "02b10d843770": {
+  "en": "1 hr 39 min",
+  "t": "1 שע׳ 39 דק׳"
+ },
+ "58eeb5ed4334": {
+  "en": "Cash savings cover a year in",
+  "t": "זמן עד שהחיסכון במזומן מכסה שנת מנוי"
+ },
+ "8c54f3de952a": {
+  "en": "40 days",
+  "t": "40 ימים"
+ },
+ "83ee58341521": {
+  "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "t": "כל התוצאות הן הערכות המבוססות על ההנחות שהזנת. הן אינן מובטחות ואינן ייעוץ פיננסי או חשבונאי. חיסכון בשכר קורה רק כששעות העבודה בתשלום או השעות הנוספות אכן מצטמצמות."
+ },
+ "e5811185f70e": {
+  "en": "Subscription break-even",
+  "t": "נקודת איזון של המנוי"
+ },
+ "3d99f6a7457c": {
+  "en": "How much paid time covers the subscription?",
+  "t": "כמה זמן עבודה בתשלום מכסה את המנוי?"
+ },
+ "3264b8dd5a8e": {
+  "en": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "t": "<1>זמן עבודה בתשלום שיש לחסוך בשבוע לנקודת איזון</1> <2>1 שע׳ 39 דק׳</2> <3>לפי $179 לחודש ו-$25 לשעה.</3>"
+ },
+ "ed9297358473": {
+  "en": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "t": "עלות לשעת עובד<1>עלות מלאה: שכר, מיסים והטבות</1>"
+ },
+ "7b374fddf286": {
+  "en": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "t": "זמן עבודה בתשלום שיש לחסוך בשבוע כדי להגיע לנקודת איזון בתוכנית החודשית של $179, לפי עלות לשעת עובד"
+ },
+ "00c0afc06387": {
+  "en": "Hourly cost",
+  "t": "עלות לשעה"
+ },
+ "153b375a4610": {
+  "en": "Weekly break-even",
+  "t": "נקודת איזון שבועית"
+ },
+ "533e33bebdc2": {
+  "en": "$15/hr",
+  "t": "$15 לשעה"
+ },
+ "b1f7f0bf66f0": {
+  "en": "2 hrs 45 min",
+  "t": "2 שע׳ 45 דק׳"
+ },
+ "9b1484380d3a": {
+  "en": "$20/hr",
+  "t": "$20 לשעה"
+ },
+ "18ac36fb787c": {
+  "en": "2 hrs 4 min",
+  "t": "2 שע׳ 4 דק׳"
+ },
+ "8cc3cc4418f7": {
+  "en": "$25/hr",
+  "t": "$25 לשעה"
+ },
+ "05979cd10129": {
+  "en": "$30/hr",
+  "t": "$30 לשעה"
+ },
+ "345aef94c529": {
+  "en": "1 hr 23 min",
+  "t": "1 שע׳ 23 דק׳"
+ },
+ "a4a4873fa4c2": {
+  "en": "$40/hr",
+  "t": "$40 לשעה"
+ },
+ "f94d0bfc668f": {
+  "en": "1 hr 2 min",
+  "t": "1 שע׳ 2 דק׳"
+ },
+ "e57b82093115": {
+  "en": "$50/hr",
+  "t": "$50 לשעה"
+ },
+ "6542948fc996": {
+  "en": "50 min",
+  "t": "50 דק׳"
+ },
+ "5eff9ef3af0c": {
+  "en": "$60/hr",
+  "t": "$60 לשעה"
+ },
+ "b31b28ad784f": {
+  "en": "41 min",
+  "t": "41 דק׳"
+ },
+ "d8c2dd7a9a34": {
+  "en": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "t": "שעות שבועיות לנקודת איזון = מנוי חודשי × 12 ÷ 52 ÷ עלות לשעת עובד. החישוב מניח שהזמן שהתפנה אכן מקטין את שעות העבודה בתשלום או את השעות הנוספות."
+ },
+ "a0d9bbad5f93": {
+  "en": "Pricing",
+  "t": "מחירים"
+ },
+ "45aa51f28063": {
+  "en": "One plan. One price.",
+  "t": "תוכנית אחת. מחיר אחד."
+ },
+ "504d8c5092d8": {
+  "en": "Start with a 14-day free trial. A card is required to start.",
+  "t": "מתחילים בתקופת ניסיון חינם של 14 יום. נדרש כרטיס אשראי או כרטיס חיוב (דביט) כדי להתחיל."
+ },
+ "b1cba2db1f69": {
+  "en": "MiseView",
+  "t": "MiseView",
+  "same": true
+ },
+ "c2ad82ce777b": {
+  "en": "<1><2>$179</2></1><3>per location per month</3>",
+  "t": "<1><2>$179</2></1><3>לסניף לחודש</3>"
+ },
+ "6a1738fab59f": {
+  "en": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "t": "או <1>$1,948</1> לסניף לשנה, חיסכון של $200."
+ },
+ "af376f0aedc8": {
+  "en": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "t": "המנוי מגיע לנקודת איזון אם הוא חוסך לך בערך <1>1 שע׳ 39 דק׳</1> של זמן מנהלה בתשלום בשבוע, לפי $25 לשעה."
+ },
+ "bd2cb051773a": {
+  "en": "Get Started",
+  "t": "להתחיל"
+ },
+ "a035ae445629": {
+  "en": "What the plan covers",
+  "t": "מה התוכנית כוללת"
+ },
+ "679d14bbb044": {
+  "en": "Recipe import and automatic portion costing",
+  "t": "ייבוא מתכונים ותמחור מנות אוטומטי"
+ },
+ "24e4cb7cd6b8": {
+  "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "t": "תמחור מנות בתפריט, אחוז עלות מזון והצעות לשינוי מחיר בסיכום השבועי שלך"
+ },
+ "58a00cb93306": {
+  "en": "Supplier price alerts and vendor comparisons",
+  "t": "התראות על מחירי ספקים והשוואת ספקים"
+ },
+ "b6df897d2a7e": {
+  "en": "Inventory counts and financial reporting",
+  "t": "ספירות מלאי ודוחות כספיים"
+ },
+ "275d0d6e964a": {
+  "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "t": "כל מה שלמעלה זמין באפליקציה כבר היום. את <1>סורק החשבוניות האונליין</1> באתר הזה אפשר לנסות בחינם, בלי חשבון."
+ },
+ "abaec4522bf6": {
+  "en": "Billing",
+  "t": "חיוב"
+ },
+ "8a0018bd1383": {
+  "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "t": "המחירים בדולר אמריקאי, לסניף. תשלום חודשי ($179) או שנתי ($1,948, חיסכון של $200). מס מכירה, היכן שהוא חל, מתווסף בעת התשלום."
+ },
+ "9bdf8fdc8c31": {
+  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "כל מסעדה מקבלת תקופת ניסיון חינם של 14 יום. נדרש כרטיס אשראי או כרטיס חיוב (דביט) כדי להתחיל אותה. <1>סורק החשבוניות האונליין</1> נשאר חינמי לשימוש, בלי חשבון."
+ },
+ "319aaae4dec4": {
+  "en": "Cancellation",
+  "t": "ביטול"
+ },
+ "0d92e132a929": {
+  "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "t": "אפשר לבטל בכל עת דרך המסך ״חיוב״ (Billing) באפליקציה. התוכנית שלך נמשכת עד סוף התקופה ששילמת עליה; על זמן ששולם לא ניתן החזר."
+ },
+ "f9e2d8c21b7b": {
+  "en": "Locations, limits & support",
+  "t": "סניפים, מגבלות ותמיכה"
+ },
+ "456e35d96c94": {
+  "en": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "t": "כל סניף הוא מנוי נפרד. התמיכה ניתנת דרך <1>טופס יצירת קשר</1>."
+ },
+ "decdc5fa0ee5": {
+  "en": "Pricing details and billing questions <1>→</1>",
+  "t": "פרטי מחירים ושאלות על חיוב <1>←</1>"
+ },
+ "5a2d8eadc273": {
+  "en": "Our story",
+  "t": "הסיפור שלנו"
+ },
+ "282b8870bb1d": {
+  "en": "Built in the kitchen. Not just behind a computer.",
+  "t": "נבנה במטבח. לא רק מאחורי מחשב."
+ },
+ "d94817f2d6a2": {
+  "en": "About MiseView <1>→</1>",
+  "t": "אודות MiseView <1>←</1>"
+ },
+ "304370414189": {
+  "en": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "t": "בעלי מסעדות לא צריכים לבזבז שעות על הקלדת חשבוניות, עדכון גיליונות אלקטרוניים וחישוב מחדש של מתכונים רק כדי להבין אם הם מרוויחים כסף."
+ },
+ "8eda8ab615ca": {
+  "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "t": "את MiseView יצר מפעיל מסעדות שמבין את האתגרים הכספיים, עומס המנהלה והלחצים התפעוליים שמטבחים מסחריים מתמודדים איתם כל יום."
+ },
+ "fb207f8c67c1": {
+  "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "t": "המשימה שלנו היא לתת לבעלי מסעדות את השקיפות הכספית שהם צריכים, בלי להוסיף עבודה ללוח הזמנים התובעני שכבר יש להם."
+ },
+ "bb801892ab33": {
+  "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "t": "<1>מייסד, MiseView</1><2>מפעיל מסעדות</2>"
+ },
+ "51b5251d8610": {
+  "en": "Made for the way your kitchen runs.",
+  "t": "מותאם לדרך שבה המטבח שלך עובד."
+ },
+ "e6c8c9d3b8dd": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "t": "סוגי עסקים שונים, אותה שאלה: כמה באמת עולה כל פריט, וכמה הוא מרוויח?"
+ },
+ "1add2969b5f6": {
+  "en": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "t": "<1>מסעדות עצמאיות</1><2>לדעת את עלויות המנות בלי צוות מנהלה.</2>"
+ },
+ "6488e041fd87": {
+  "en": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "t": "<1>פודטראקים</1><2>תפריטים קטנים, מרווחים צרים, חשבוניות מתא הנהג.</2>"
+ },
+ "cc280756a561": {
+  "en": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "t": "<1>מסעדות שירות מהיר</1><2>בכמויות גדולות, כל סנט לפריט נחשב.</2>"
+ },
+ "903a5127abe6": {
+  "en": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "t": "<1>מסעדות שירות מלא</1><2>תפריטים רחבים והרבה ספקים, הכול מעודכן.</2>"
+ },
+ "99961fed09f6": {
+  "en": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "t": "<1>בתי קפה</1><2>לתמחר משקאות ומאפים לפי עלויות המרכיבים האמיתיות.</2>"
+ },
+ "570ba64de11b": {
+  "en": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "t": "<1>חברות קייטרינג</1><2>הצעות מחיר לאירועים לפי המחירים של היום, לא של הרבעון שעבר.</2>"
+ },
+ "d0b26206f5ef": {
+  "en": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "t": "<1>רשתות מרובות סניפים</1><2>להשוות רכש ומרווחים בין הסניפים.</2>"
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "t": "שאלות נפוצות"
+ },
+ "b8652c0c661c": {
+  "en": "Questions, answered.",
+  "t": "שאלות ותשובות."
+ },
+ "c13706131487": {
+  "en": "Straight answers about what MiseView does and how billing works.",
+  "t": "תשובות ישירות על מה MiseView עושה ואיך עובד החיוב."
+ },
+ "15e20a398478": {
+  "en": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "t": "<1>לכל השאלות <2>←</2></1><3>לשאול אותנו ישירות <4>←</4></3>"
+ },
+ "236ad7c16ac8": {
+  "en": "What is MiseView?",
+  "t": "מה זה MiseView?"
+ },
+ "36fb85f6191b": {
+  "en": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "t": "MiseView הוא פתרון תוכנה לבינה פיננסית למסעדות. הוא הופך חשבוניות ספקים, מתכונים ומחירי מרכיבים למספרים ברורים: כמה עולה להכין כל מנה, כמה היא מרוויחה, ואילו שינויי מחיר משפיעים על המרווחים שלך."
+ },
+ "e1a61c830c44": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "t": "קריאת חשבוניות, תמחור מתכונים, מעקב מחירים, רווחיות התפריט ודוח רווח והפסד שבועי זמינים כולם באפליקציה כבר היום. אפשר להתחיל בתקופת ניסיון חינם של 14 יום, או לנסות את סורק החשבוניות החינמי באתר הזה בלי חשבון."
+ },
+ "a8fa5071d11c": {
+  "en": "How does invoice scanning work?",
+  "t": "איך עובדת סריקת החשבוניות?"
+ },
+ "22ddfafebb1b": {
+  "en": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "t": "צלם או העלה חשבונית ספק כקובץ JPEG, PNG, WebP או PDF בגודל של עד 7 MB. MiseView קורא כל שורה (מרכיב, גודל אריזה, כמות, מחיר ליחידה וסכום השורה), מחשב את המחיר שלך לפאונד, לגלון או ליחידה, ובודק שסכום השורות תואם לסכומי החשבונית."
+ },
+ "dd79a90224c9": {
+  "en": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "t": "<1>הסורק האונליין</1> לא שומר את הקובץ שלך או את התוצאות. הם נשארים בלשונית הדפדפן שלך עד שתסגור אותה או תוריד אותם כקובץ CSV."
+ },
+ "35dc88f3b071": {
+  "en": "Can I photograph handwritten recipes?",
+  "t": "אפשר לצלם מתכונים בכתב יד?"
+ },
+ "8fce5f72ea5f": {
+  "en": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "t": "כן. העלה תמונות או קובצי PDF של המתכונים שלך, בכתב יד או מודפסים, ו-MiseView מייבא אותם כדי שתבדוק אותם לפני שהם נשמרים."
+ },
+ "6aa9d6d8c218": {
+  "en": "How accurate is the AI?",
+  "t": "עד כמה ה-AI מדויק?"
+ },
+ "bd542cb98d12": {
+  "en": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "t": "הדיוק תלוי באיכות התמונה ובמבנה החשבונית, ועדיין איננו מפרסמים שיעור דיוק. כל סריקה בודקת שכמות × מחיר תואם לסכום של כל שורה ושסכום השורות תואם לסכום הביניים, ומסמנת שורות עם רמת ביטחון נמוכה. תמיד השווה את הערכים שחולצו לחשבונית המקורית."
+ },
+ "825debbca58e": {
+  "en": "Does MiseView integrate with my POS system?",
+  "t": "האם MiseView מתממשק למערכת הקופה (POS) שלי?"
+ },
+ "6ada9d428bcf": {
+  "en": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "t": "כן. Square ו-Toast מתחברים ישירות ומסנכרנים את המכירות ואת פריטי התפריט שלך. כל מערכת POS אחרת עובדת באמצעות העלאת קובץ CSV של מכירות. אם תרצה חיבור ישיר למערכת אחרת, <1>ספר לנו באיזו אתה משתמש</1>."
+ },
+ "6b8fa1e6cdc6": {
+  "en": "Is my financial information secure?",
+  "t": "האם המידע הכספי שלי מאובטח?"
+ },
+ "989fe311eab4": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "t": "זה מה שנכון היום: האתר והאפליקציה מוגשים רק דרך HTTPS; הנתונים של כל מסעדה נשמרים בנפרד במסד הנתונים עם אבטחה ברמת השורה, וההרשאות של כל בקשה נבדקות בשרת; הבעלים מחליטים מי רואה מה באמצעות תפקידי צוות; והתשלומים מטופלים על ידי Stripe, כך ש-MiseView אף פעם לא רואה מספרי כרטיסים. הסורק החינמי באתר הזה לא שומר את החשבונית שלך או את התוצאות שלה."
+ },
+ "45c7d869a7e1": {
+  "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "t": "אנחנו לא טוענים להסמכות שלא קיבלנו. לפרטים, ראה את <1>דף האבטחה</1> שלנו."
+ },
+ "db37d13c1094": {
+  "en": "How does billing work?",
+  "t": "איך עובד החיוב?"
+ },
+ "ff6a8ba79902": {
+  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "מתחילים בתקופת ניסיון חינם של 14 יום; נדרש כרטיס אשראי או כרטיס חיוב (דביט) כדי להתחיל. לאחר מכן, MiseView עולה $179 לסניף לחודש, או $1,948 לסניף לשנה, חיסכון של $200. המחירים בדולר אמריקאי, ומס מכירה, היכן שהוא חל, מתווסף בעת התשלום."
+ },
+ "69e9d117f29b": {
+  "en": "Can I cancel my subscription?",
+  "t": "אפשר לבטל את המנוי?"
+ },
+ "a90eecee7563": {
+  "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "t": "כן. אפשר לבטל בכל עת דרך המסך ״חיוב״ (Billing) באפליקציה. התוכנית שלך נמשכת עד סוף התקופה ששילמת עליה; על זמן ששולם לא ניתן החזר. ראה את <1>תנאי השירות</1> שלנו."
+ },
+ "8aab93e26963": {
+  "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "t": "<1>כל מרכיב.</1><2>כל שעה.</2><3>כל דולר.</3>"
+ },
+ "d6e16a0f73d7": {
+  "en": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "t": "לראות לאן הולך הכסף שלך, להבין כמה התפריט שלך מרוויח, ולהקדיש פחות זמן לניהול המספרים."
+ },
+ "0d8bc9718feb": {
+  "en": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "t": "<1>להתחיל עם MiseView <2>←</2></1> <3>לחשב את החיסכון</3>"
+ },
+ "54f052989219": {
+  "en": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "t": "<1>חשבוניות</1><2>מתכונים</2><3>מחירי מרכיבים</3><4>מרווחי התפריט</4>"
+ },
+ "1affba8ab86b": {
+  "en": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "t": "בינה פיננסית למסעדות. חשבוניות, מתכונים ומחירי מרכיבים הופכים למספרים ברורים על כמה התפריט שלך עולה וכמה הוא מרוויח."
+ },
+ "8842e5b44771": {
+  "en": "Leave this empty",
+  "t": "השאר שדה זה ריק"
+ },
+ "67f10cb797ec": {
+  "en": "Product updates",
+  "t": "עדכוני מוצר"
+ },
+ "d6981f74767d": {
+  "en": "Subscribe",
+  "t": "להירשם"
+ },
+ "dd3b86d1ef21": {
+  "en": "Product",
+  "t": "המוצר"
+ },
+ "123a7f2fcc9a": {
+  "en": "Platform",
+  "t": "הפלטפורמה"
+ },
+ "8cecc82d72d6": {
+  "en": "How It Works",
+  "t": "איך זה עובד"
+ },
+ "65c0f53ee780": {
+  "en": "Live invoice scanner",
+  "t": "סורק חשבוניות אונליין"
+ },
+ "ab772c4da09d": {
+  "en": "Who it’s for",
+  "t": "למי זה מתאים"
+ },
+ "7a1994999d18": {
+  "en": "Company",
+  "t": "החברה"
+ },
+ "6b21fb791ac0": {
+  "en": "About",
+  "t": "אודות"
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "יצירת קשר"
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "t": "תמיכה"
+ },
+ "6915658d3335": {
+  "en": "Partners & groups",
+  "t": "שותפים ורשתות"
+ },
+ "33a579ffc0dc": {
+  "en": "Trust",
+  "t": "אמון"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "אבטחה"
+ },
+ "9db108ba6b7f": {
+  "en": "Privacy Policy",
+  "t": "מדיניות פרטיות"
+ },
+ "0c8a9a95e21a": {
+  "en": "Terms of Service",
+  "t": "תנאי השירות"
+ },
+ "5f039f03f58c": {
+  "en": "© <1>2026</1> MiseView. All rights reserved.",
+  "t": "© <1>2026</1> MiseView. כל הזכויות שמורות."
+ },
+ "bb7521504a06": {
+  "en": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "t": "<1>פרטיות</1><2>תנאים</2><3>אבטחה</3>"
+ },
+ "3097f59df651": {
+  "en": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "t": "MiseView | תוכנה למסעדות לעלות מזון וסריקת חשבוניות"
+ },
+ "7acf35e1ee1b": {
+  "en": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "t": "MiseView הופך חשבוניות ספקים, מתכונים ומחירי מרכיבים לבינה פיננסית למסעדות. פחות שעות מנהלה, שליטה בעלות המזון והגנה על המרווחים שלך."
+ },
+ "1c9e3aca225a": {
+  "en": "MiseView. Know your costs. Keep your profits.",
+  "t": "MiseView. הכר את העלויות. שמור על הרווחים."
+ },
+ "73ab14585493": {
+  "en": "MiseView home",
+  "t": "דף הבית של MiseView"
+ },
+ "a9a96ec01949": {
+  "en": "Primary",
+  "t": "ניווט ראשי"
+ },
+ "8a6503260eae": {
+  "en": "Language: English",
+  "t": "שפה: עברית"
+ },
+ "197101e9db29": {
+  "en": "Open menu",
+  "t": "פתיחת התפריט"
+ },
+ "b1d702459399": {
+  "en": "Mobile",
+  "t": "ניווט בנייד"
+ },
+ "89b86ab0e66f": {
+  "en": "Language",
+  "t": "שפה"
+ },
+ "13850de74216": {
+  "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "t": "פתקי הזמנות תלויים על מתלה ההזמנות במטבח של מסעדה"
+ },
+ "7e439c353ec8": {
+  "en": "On this page",
+  "t": "בדף הזה"
+ },
+ "22ead348807c": {
+  "en": "Sample invoice from Harbor Foodservice, total $236.60",
+  "t": "חשבונית לדוגמה מ-Harbor Foodservice, סך הכול $236.60"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "הבעיה"
+ },
+ "cb0824855783": {
+  "en": "Savings calculator inputs",
+  "t": "נתוני הקלט של מחשבון החיסכון"
+ },
+ "cb42812d8e88": {
+  "en": "Monthly revenue slider",
+  "t": "מחוון הכנסות חודשיות"
+ },
+ "103c1d1541da": {
+  "en": "Number of locations slider",
+  "t": "מחוון מספר סניפים"
+ },
+ "82111bf37120": {
+  "en": "Weekly admin hours per location slider",
+  "t": "מחוון שעות מנהלה שבועיות לסניף"
+ },
+ "d93934598203": {
+  "en": "Share of that work automated slider",
+  "t": "מחוון חלק העבודה שעובר לאוטומציה"
+ },
+ "687b0b03a06f": {
+  "en": "Fully loaded hourly employee cost slider",
+  "t": "מחוון עלות מלאה לשעת עובד"
+ },
+ "beedf51f4f3c": {
+  "en": "Recovered hours that reduce payroll slider",
+  "t": "מחוון שעות שהתפנו ומקטינות את השכר"
+ },
+ "f38d2db1c453": {
+  "en": "Current food cost slider",
+  "t": "מחוון עלות מזון נוכחית"
+ },
+ "31d8cb4413d4": {
+  "en": "Potential food cost reduction slider",
+  "t": "מחוון הפחתה אפשרית בעלות המזון"
+ },
+ "dbde0fcabc1b": {
+  "en": "Breakdown of annual benefit",
+  "t": "פירוט התועלת השנתית"
+ },
+ "d00215ee8715": {
+  "en": "Hourly employee cost in dollars",
+  "t": "עלות לשעת עובד בדולרים"
+ },
+ "70668a18b608": {
+  "en": "Hourly employee cost slider",
+  "t": "מחוון עלות לשעת עובד"
+ },
+ "5e9c78953f13": {
+  "en": "You’re on the list. We’ll email you product updates.",
+  "t": "נרשמת לרשימה. נשלח לך עדכוני מוצר במייל."
+ },
+ "8498c090dc33": {
+  "en": "you@restaurant.com",
+  "t": "you@restaurant.com",
+  "same": true
+ },
+ "14864a386ba4": {
+  "en": "Enter your email address.",
+  "t": "הזן את כתובת המייל שלך."
+ },
+ "902c91d94e0f": {
+  "en": "Legal",
+  "t": "משפטי"
+ },
+ "95796acb2105": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "t": "<1>המוצר</1><2>איך זה עובד</2><3>חיסכון</3><4>מחירים</4><5>אודות</5>"
+ },
+ "92a9f0040167": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>המוצר</1><2>איך זה עובד</2><3>חיסכון</3><4>מחירים</4><5>אודות</5><6>סורק חשבוניות אונליין</6><7>התחברות</7>"
+ },
+ "c4643d6e97a2": {
+  "en": "The platform",
+  "t": "הפלטפורמה"
+ },
+ "f15828db1a64": {
+  "en": "The numbers behind your menu, kept current.",
+  "t": "המספרים שמאחורי התפריט שלך, תמיד מעודכנים."
+ },
+ "cd8315e3ffc1": {
+  "en": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "t": "MiseView מחבר את החשבוניות שאתה כבר מקבל ואת המתכונים שאתה כבר מכין למספרים שקובעים את הרווח שלך: עלות מנה, מרווח ושינויי המחיר שמזיזים אותם."
+ },
+ "31c353f1bac9": {
+  "en": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "t": "<1>להתחיל</1><2>לנסות את סורק החשבוניות האונליין</2>"
+ },
+ "caf8c32e58e8": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "t": "<1>איפה MiseView עומד היום.</1> קריאת חשבוניות, תמחור מתכונים, היסטוריית מחירי מרכיבים, רווחיות התפריט ודוחות זמינים כולם באפליקציה כבר עכשיו. כל מה שעדיין מתוכנן מסומן בהמשך. סורק החשבוניות החינמי באתר הזה עובד בלי חשבון."
+ },
+ "45d8d528d518": {
+  "en": "Intelligent invoice processing",
+  "t": "עיבוד חשבוניות חכם"
+ },
+ "f6b116f20267": {
+  "en": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "צלם או העלה חשבונית ספק. MiseView קורא כל שורה, מחשב כמה אתה באמת משלם לפאונד, לגלון או ליחידה, ובודק את החשבון מול סכומי החשבונית."
+ },
+ "15eb30073205": {
+  "en": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "t": "<1>צילום או העלאה של חשבוניות (תמונה או PDF)</1><2>זמין עכשיו</2>"
+ },
+ "8f068b34b56d": {
+  "en": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "t": "<1>חילוץ ספק, מספר חשבונית ותאריך</1><2>זמין עכשיו</2>"
+ },
+ "b0030d62daeb": {
+  "en": "<1>Identify ingredient names</1><2>Available now</2>",
+  "t": "<1>זיהוי שמות המרכיבים</1><2>זמין עכשיו</2>"
+ },
+ "2a4fa8058de1": {
+  "en": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "t": "<1>חילוץ כמויות, גדלי אריזה ויחידות</1><2>זמין עכשיו</2>"
+ },
+ "078f6aae0376": {
+  "en": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "t": "<1>חילוץ מחירים ומחיר ליחידת בסיס</1><2>זמין עכשיו</2>"
+ },
+ "dca024b39f2b": {
+  "en": "<1>Flag lines that need review</1><2>Available now</2>",
+  "t": "<1>סימון שורות שדורשות בדיקה</1><2>זמין עכשיו</2>"
+ },
+ "ac1efe9448e4": {
+  "en": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "t": "<1>תיקון ערכים שחולצו במקום</1><2>זמין עכשיו</2>"
+ },
+ "5513fedb7098": {
+  "en": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "t": "<1>שמירת היסטוריית הרכש בחשבון שלך</1><2>זמין עכשיו</2>"
+ },
+ "69301d489af6": {
+  "en": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "t": "<1>תועלת כספית</1><2>פחות שעות בתשלום על הזנת נתונים.</2>"
+ },
+ "8003f231d546": {
+  "en": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "t": "<1>Harbor Foodservice</1><2/><3>חשבונית #10482 · 6 שורות</3>"
+ },
+ "094651e44643": {
+  "en": "Totals match",
+  "t": "הסכומים תואמים"
+ },
+ "7ddfd264324f": {
+  "en": "Ingredient",
+  "t": "מרכיב"
+ },
+ "152a5035bf6b": {
+  "en": "Pack",
+  "t": "אריזה"
+ },
+ "16a067af179c": {
+  "en": "Your price",
+  "t": "המחיר שלך"
+ },
+ "92c658ab7c06": {
+  "en": "<1></1>Chicken breast",
+  "t": "<1></1>חזה עוף"
+ },
+ "72b4bd5f7137": {
+  "en": "4/10 LB",
+  "t": "4/10 LB",
+  "same": true
+ },
+ "5d140157e31a": {
+  "en": "<1>$2.35</1>/lb",
+  "t": "<1>$2.35</1>/lb",
+  "same": true
+ },
+ "07d5c07e6967": {
+  "en": "<1></1>Brioche buns",
+  "t": "<1></1>לחמניות בריוש"
+ },
+ "414d8929ce21": {
+  "en": "4/12 CT",
+  "t": "4/12 CT",
+  "same": true
+ },
+ "b50da20a5001": {
+  "en": "<1>$0.60</1>/ea",
+  "t": "<1>$0.60</1>/יח׳"
+ },
+ "86451e9f9015": {
+  "en": "<1></1>Mayonnaise",
+  "t": "<1></1>מיונז"
+ },
+ "5cb051b0fe17": {
+  "en": "4/1 GAL",
+  "t": "4/1 GAL",
+  "same": true
+ },
+ "aaba8cd9fc99": {
+  "en": "<1>$12.30</1>/gal",
+  "t": "<1>$12.30</1>/gal",
+  "same": true
+ },
+ "0ac675aa7b03": {
+  "en": "<1></1>All-purpose flour",
+  "t": "<1></1>קמח לכל מטרה"
+ },
+ "e91930370a51": {
+  "en": "50 LB",
+  "t": "50 LB",
+  "same": true
+ },
+ "b9945356ac05": {
+  "en": "<1>$0.43</1>/lb",
+  "t": "<1>$0.43</1>/lb",
+  "same": true
+ },
+ "11d146b4db0e": {
+  "en": "<1></1>Canola fry oil",
+  "t": "<1></1>שמן קנולה לטיגון"
+ },
+ "9a9bca33e417": {
+  "en": "35 LB",
+  "t": "35 LB",
+  "same": true
+ },
+ "38dc672a2108": {
+  "en": "<1>$1.09</1>/lb",
+  "t": "<1>$1.09</1>/lb",
+  "same": true
+ },
+ "f0d02e24f0b4": {
+  "en": "One line flagged for a quick review. Illustrative output.",
+  "t": "שורה אחת סומנה לבדיקה מהירה. פלט להמחשה."
+ },
+ "68f93a08fb53": {
+  "en": "Illustrative interface with sample data.",
+  "t": "ממשק להמחשה עם נתוני דוגמה."
+ },
+ "8a9c6cfaa0af": {
+  "en": "Automatic recipe costing",
+  "t": "תמחור מתכונים אוטומטי"
+ },
+ "ed36c46acef9": {
+  "en": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "t": "הבא את ספר המתכונים שכבר יש לך. צלם דפים בכתב יד או מודפסים, או הזן מרכיבים ישירות, וכל מתכון מתומחר לפי מחירי החשבוניות האחרונים שלך."
+ },
+ "f7f6b5f4840a": {
+  "en": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "t": "<1>צילום ספרי מתכונים קיימים</1><2>זמין עכשיו</2>"
+ },
+ "1b141e48df3d": {
+  "en": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "t": "<1>המרה לדיגיטל של מתכונים בכתב יד או מודפסים</1><2>זמין עכשיו</2>"
+ },
+ "368ef30de8f9": {
+  "en": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "t": "<1>הזנת מרכיבים וכמויות</1><2>זמין עכשיו</2>"
+ },
+ "52b458cbac17": {
+  "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "t": "<1>חישוב עלויות מתכון ואצווה</1><2>זמין עכשיו</2>"
+ },
+ "61bb31a73e4c": {
+  "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "t": "<1>עדכון אוטומטי של העלויות כשהמחירים משתנים</1><2>זמין עכשיו</2>"
+ },
+ "9790491342e3": {
+  "en": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "t": "<1>חישוב עלות למנה</1><2>זמין עכשיו</2>"
+ },
+ "ac10738f35d0": {
+  "en": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "t": "<1>תועלת כספית</1><2>פחות עבודת ניהול חוזרת, ועלויות מנה אמיתיות מול העיניים.</2>"
+ },
+ "34c0da424838": {
+  "en": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "t": "<1>כריך עוף</1><2/><3>מתוך ספר המתכונים, עמוד 14 · מנה 1</3>"
+ },
+ "1e5ff9e500c2": {
+  "en": "Qty",
+  "t": "כמות"
+ },
+ "64ae43e8fe76": {
+  "en": "Cost",
+  "t": "עלות"
+ },
+ "9501a9425ce7": {
+  "en": "Chicken breast",
+  "t": "חזה עוף"
+ },
+ "96772d93705a": {
+  "en": "8 oz",
+  "t": "8 oz",
+  "same": true
+ },
+ "073967aa3184": {
+  "en": "Brioche bun",
+  "t": "לחמניית בריוש"
+ },
+ "b6acd13a6d98": {
+  "en": "1 ea",
+  "t": "1 יח׳"
+ },
+ "fd362cfc9ad7": {
+  "en": "Breading <1>flour, buttermilk, fry oil</1>",
+  "t": "ציפוי <1>קמח, חלב חמוץ (באטרמילק), שמן טיגון</1>"
+ },
+ "7f01fe787c49": {
+  "en": "batch",
+  "t": "אצווה"
+ },
+ "243575238ffc": {
+  "en": "Pickles",
+  "t": "חמוצים"
+ },
+ "34ae80bdb6a2": {
+  "en": "2 oz",
+  "t": "2 oz",
+  "same": true
+ },
+ "499833d11fcf": {
+  "en": "Seasoning",
+  "t": "תיבול"
+ },
+ "a50d72d50b5e": {
+  "en": "0.4 oz",
+  "t": "0.4 oz",
+  "same": true
+ },
+ "4b1427aeddd9": {
+  "en": "Mayonnaise",
+  "t": "מיונז"
+ },
+ "f594b72ee707": {
+  "en": "1.5 fl oz",
+  "t": "1.5 fl oz",
+  "same": true
+ },
+ "e20bf16cd3e0": {
+  "en": "Cost per portion",
+  "t": "עלות למנה"
+ },
+ "18257b32d782": {
+  "en": "Food cost at $13.25",
+  "t": "עלות מזון במחיר $13.25"
+ },
+ "a100e17bfcdb": {
+  "en": "Ingredient price intelligence",
+  "t": "תובנות על מחירי מרכיבים"
+ },
+ "627476a3b986": {
+  "en": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "t": "כל חשבונית הופכת לרשומת מחיר. לראות איך העלות של כל מרכיב השתנתה, להשוות ספקים על בסיס זהה, ולדעת כשמשהו חשוב משתנה."
+ },
+ "311284216c4c": {
+  "en": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "t": "<1>השוואת מחירים בין חשבוניות שנסרקו באותו סשן</1><2>זמין עכשיו</2>"
+ },
+ "21e1cfecf503": {
+  "en": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "t": "<1>המרת גדלי אריזה למחיר לפאונד, לגלון או ליחידה</1><2>זמין עכשיו</2>"
+ },
+ "506c5d5b2a2c": {
+  "en": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "t": "<1>מעקב אחר היסטוריית מחירי מרכיבים</1><2>זמין עכשיו</2>"
+ },
+ "e12a1c722b9a": {
+  "en": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "t": "<1>זיהוי אוטומטי של עליות מחיר</1><2>זמין עכשיו</2>"
+ },
+ "bd3cdcbf26b8": {
+  "en": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "t": "<1>השוואת מחירי ספקים מנורמלים</1><2>זמין עכשיו</2>"
+ },
+ "cbe7d815432d": {
+  "en": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "t": "<1>התראות כשעלויות של מרכיבים חשובים משתנות</1><2>זמין עכשיו</2>"
+ },
+ "48485e006a82": {
+  "en": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "t": "<1>תועלת כספית</1><2>למצוא הזדמנויות להוזיל את עלויות הרכש.</2>"
+ },
+ "7712c26bede0": {
+  "en": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "t": "<1>חזה עוף, ללא עצם</1><2/><3>מחיר לפאונד · 12 השבועות האחרונים</3>"
+ },
+ "b6a9821dd21d": {
+  "en": "Supplier · pack",
+  "t": "ספק · אריזה"
+ },
+ "9254c4bba00f": {
+  "en": "Case",
+  "t": "ארגז"
+ },
+ "410e58263ccb": {
+  "en": "Per lb",
+  "t": "לפאונד"
+ },
+ "7c2e03121c1c": {
+  "en": "Harbor Foodservice · 4/10 lb",
+  "t": "Harbor Foodservice · 4/10 lb",
+  "same": true
+ },
+ "5211d334754f": {
+  "en": "Valley Provisions · 2/20 lb",
+  "t": "Valley Provisions · 2/20 lb",
+  "same": true
+ },
+ "a00eb9fdddd9": {
+  "en": "<1>$2.18</1> <2>Lowest</2>",
+  "t": "<1>$2.18</1> <2>הזול ביותר</2>"
+ },
+ "d484946296b0": {
+  "en": "Metro Wholesale · 10 lb",
+  "t": "Metro Wholesale · 10 lb",
+  "same": true
+ },
+ "0b415be9788a": {
+  "en": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "t": "חבר את עלויות המתכונים למחירי התפריט כדי לראות את הרווח הגולמי ברמת המרכיבים ואת עלות המזון של כל פריט, ומה שינוי מחיר אצל ספק עושה לכל אחד מהם."
+ },
+ "653180d228d3": {
+  "en": "<1>Track menu prices</1><2>Available now</2>",
+  "t": "<1>מעקב אחר מחירי התפריט</1><2>זמין עכשיו</2>"
+ },
+ "4ad8d276a64d": {
+  "en": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "t": "<1>חישוב רווח גולמי ברמת המרכיבים</1><2>זמין עכשיו</2>"
+ },
+ "ada8234c1282": {
+  "en": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "t": "<1>חישוב אחוזי עלות מזון</1><2>זמין עכשיו</2>"
+ },
+ "e2541b5d283b": {
+  "en": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "t": "<1>זיהוי פריטים עם מרווח גבוה ונמוך</1><2>זמין עכשיו</2>"
+ },
+ "4b69982116e9": {
+  "en": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "t": "<1>לראות את ההשפעה של שינויי מחיר אצל ספקים</1><2>זמין עכשיו</2>"
+ },
+ "04c9b5c1f6cc": {
+  "en": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "t": "<1>הערכת שינויים במחירי התפריט</1><2>זמין עכשיו</2>"
+ },
+ "f7e27de068d6": {
+  "en": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "t": "<1>תועלת כספית</1><2>לקבל החלטות על התפריט כשהמספרים מול העיניים.</2>"
+ },
+ "ce012eeb7c12": {
+  "en": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "t": "<1>רווחיות התפריט</1><2/><3>מרווח ברמת המרכיבים · תפריט לדוגמה</3>"
+ },
+ "0a50ba15911a": {
+  "en": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "t": "<1>סלט עוף בגריל <2>· $14.50</2></1><3>79.4%</3>"
+ },
+ "921d5ddafbfa": {
+  "en": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "t": "<1>סטריפס עוף <2>· $12.00</2></1><3>78.3%</3>"
+ },
+ "3773d375b47b": {
+  "en": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "t": "<1>כריך עוף <2>· $13.25</2></1><3>75.8%</3>"
+ },
+ "801e95d66b84": {
+  "en": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "t": "<1>סמאש בורגר <2>· $14.00</2></1><3>71.8%</3>"
+ },
+ "24e760d23f16": {
+  "en": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "t": "<1>צ׳יפס עם תוספות <2>· $13.00</2></1><3>68.0%</3>"
+ },
+ "ba284e93d176": {
+  "en": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "t": "הצ׳יפס עם התוספות מתחת לקו המרווח של 70%: כדאי לבדוק את המחיר או את גודל המנה."
+ },
+ "c8f5825395db": {
+  "en": "Financial reporting",
+  "t": "דוחות כספיים"
+ },
+ "53aad560fe8a": {
+  "en": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "t": "מגמות רכש, הוצאות על מרכיבים ודוחות מרווח, בלי להרכיב גיליון אלקטרוני בסוף החודש."
+ },
+ "e2d1c35d0547": {
+  "en": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "t": "<1>ייצוא נתוני חשבוניות סרוקות ל-CSV</1><2>זמין עכשיו</2>"
+ },
+ "09578b01c425": {
+  "en": "<1>View purchasing trends</1><2>Available now</2>",
+  "t": "<1>צפייה במגמות רכש</1><2>זמין עכשיו</2>"
+ },
+ "d4cdf87c3744": {
+  "en": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "t": "<1>מעקב אחר הוצאות על מרכיבים</1><2>זמין עכשיו</2>"
+ },
+ "aad69feba6e5": {
+  "en": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "t": "<1>ייצוא כל הנתונים שלך (ZIP של קובצי CSV)</1><2>זמין עכשיו</2>"
+ },
+ "38fcdda12854": {
+  "en": "<1>Export to Excel</1><2>Planned</2>",
+  "t": "<1>ייצוא ל-Excel</1><2>מתוכנן</2>"
+ },
+ "981530c71ffe": {
+  "en": "<1>Location-specific performance</1><2>Planned</2>",
+  "t": "<1>ביצועים לפי סניף</1><2>מתוכנן</2>"
+ },
+ "1c698a42f0bb": {
+  "en": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "t": "<1>תועלת כספית</1><2>פחות זמן על הרכבת גיליונות ודוחות.</2>"
+ },
+ "aca5c12b3dd3": {
+  "en": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "t": "<1>רכש לפי קטגוריה</1><2/><3>4 השבועות האחרונים · נתוני דוגמה</3>"
+ },
+ "09fbed545347": {
+  "en": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "t": "<1><2></2>בשר, עוף ודגים</1><3><4></4>מאפים ויבשים</3><5><6></6>מוצרי חלב</5><7><8></8>ירקות ופירות</7>"
+ },
+ "124f64aa37db": {
+  "en": "Data export (ZIP of CSVs)",
+  "t": "ייצוא נתונים (ZIP של קובצי CSV)"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "זמין"
+ },
+ "c0c7df8a284b": {
+  "en": "Excel export",
+  "t": "ייצוא ל-Excel"
+ },
+ "9cbe42aaff60": {
+  "en": "Planned",
+  "t": "מתוכנן"
+ },
+ "c48006873976": {
+  "en": "Also in the app",
+  "t": "עוד באפליקציה"
+ },
+ "4a6c9f644e96": {
+  "en": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "t": "<1>דוח רווח והפסד שבועי: עלות מזון בפועל לעומת תיאורטית</1><2>זמין עכשיו</2>"
+ },
+ "64c0f50cd32a": {
+  "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "t": "<1>הוצאות לפי חודש, ומתחילת השבוע, החודש והשנה</1><2>זמין עכשיו</2>"
+ },
+ "e0c2a231e1b5": {
+  "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "t": "<1>סנכרון מכירות ותפריט מ-Square ו-Toast (כל POS באמצעות העלאת CSV)</1><2>זמין עכשיו</2>"
+ },
+ "05b1c3b99506": {
+  "en": "<1>Team members with roles</1><2>Available now</2>",
+  "t": "<1>חברי צוות עם תפקידים</1><2>זמין עכשיו</2>"
+ },
+ "95932c8f6e66": {
+  "en": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "t": "<1>מייל סיכום שבועי בכל יום שני</1><2>זמין עכשיו</2>"
+ },
+ "3e4ba0851b3a": {
+  "en": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "t": "<1>מלאי שנמכר או הוצא מנוכה מעלות המזון</1><2>זמין עכשיו</2>"
+ },
+ "a7cb4515d101": {
+  "en": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "t": "<1>עלות שמן הטיגון לכל מנה מטוגנת</1><2>זמין עכשיו</2>"
+ },
+ "69e68a105f54": {
+  "en": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "t": "<1>יועץ AI שעונה על שאלות לגבי המספרים שלך</1><2>זמין עכשיו</2>"
+ },
+ "742c530fef37": {
+  "en": "How it fits together",
+  "t": "איך הכול מתחבר"
+ },
+ "ac4289cd3a9a": {
+  "en": "One invoice. Five connected steps.",
+  "t": "חשבונית אחת. חמישה שלבים מחוברים."
+ },
+ "7bd287c80f2a": {
+  "en": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "t": "קליטה, חילוץ, חיבור, הבנה, פעולה. כל שלב מזין את הבא, כך ששינוי מחיר במשלוח של יום שלישי מגיע להחלטות התפריט שלך באותו יום."
+ },
+ "fd928d2636d3": {
+  "en": "01 · Capture",
+  "t": "01 · קליטה"
+ },
+ "533100edca5a": {
+  "en": "Photograph or upload a supplier invoice from your phone or computer.",
+  "t": "צלם או העלה חשבונית ספק מהטלפון או מהמחשב."
+ },
+ "523e44cb7a5a": {
+  "en": "02 · Extract",
+  "t": "02 · חילוץ"
+ },
+ "a9faae477cce": {
+  "en": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "t": "הספק, פרטי החשבונית, המרכיבים, גדלי האריזה, הכמויות והמחירים נקראים ונבדקים מול סכומי החשבונית."
+ },
+ "37520e10699e": {
+  "en": "03 · Connect",
+  "t": "03 · חיבור"
+ },
+ "d58fdc741e5b": {
+  "en": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "t": "המחירים החדשים מותאמים למרכיבים במתכונים שלך, ועלויות המתכונים המושפעים מתעדכנות."
+ },
+ "5eb06bd31888": {
+  "en": "04 · Understand",
+  "t": "04 · הבנה"
+ },
+ "85eaf47533df": {
+  "en": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "t": "כל פריט בתפריט מקבל עלות מרכיבים, רווח גולמי ומרווח שאפשר להשוות."
+ },
+ "e7401dbb95c6": {
+  "en": "05 · Act",
+  "t": "05 · פעולה"
+ },
+ "3db7e6256750": {
+  "en": "Price increases come with their effect on your menu and the options worth weighing.",
+  "t": "עליות מחיר מגיעות יחד עם ההשפעה שלהן על התפריט שלך והאפשרויות ששווה לשקול."
+ },
+ "e23b2d169e0e": {
+  "en": "Watch it step by step <1>→</1>",
+  "t": "לצפות שלב אחר שלב <1>←</1>"
+ },
+ "13de5cf901fa": {
+  "en": "Every ingredient. Every hour. Every dollar.",
+  "t": "כל מרכיב. כל שעה. כל דולר."
+ },
+ "827457c176d0": {
+  "en": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "t": "<1>להתחיל עם MiseView <2>←</2></1><3>לחשב את החיסכון</3>"
+ },
+ "709f6e106299": {
+  "en": "Restaurant Cost Management Software Platform | MiseView",
+  "t": "פלטפורמת תוכנה לניהול עלויות במסעדות | MiseView"
+ },
+ "3b66f2fa03e0": {
+  "en": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "t": "סריקת חשבוניות, תמחור מתכונים אוטומטי, מעקב אחר מחירי מרכיבים, ניתוח רווחיות התפריט ודוחות למסעדות. ראה מה זמין כבר היום."
+ },
+ "6c91c0441554": {
+  "en": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "t": "להמחשה: מחיר חזה העוף עולה מ-$2.12 ל-$2.35 לפאונד במשך 12 שבועות"
+ },
+ "ff71834961fd": {
+  "en": "Illustrative weekly purchasing: protein is the largest category every week",
+  "t": "להמחשה: ברכש השבועי, הקטגוריה הגדולה ביותר בכל שבוע היא בשר, עוף ודגים"
+ },
+ "90e40d504340": {
+  "en": "Get started",
+  "t": "להתחיל"
+ },
+ "cb2111e2f343": {
+  "en": "Billing questions",
+  "t": "שאלות על חיוב"
+ },
+ "ce4a598c1caa": {
+  "en": "The fine print, in plain words.",
+  "t": "האותיות הקטנות, במילים פשוטות."
+ },
+ "f8847cc18c65": {
+  "en": "All questions <1>→</1>",
+  "t": "כל השאלות <1>←</1>"
+ },
+ "e5f8e75cd516": {
+  "en": "What happens to my data if I cancel?",
+  "t": "מה קורה לנתונים שלי אם אבטל?"
+ },
+ "93f0ec41f391": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "t": "הנתונים שלך שייכים לך. אפשר להוריד הכול כקובץ ZIP של קובצי CSV בכל עת, ובעלים יכול למחוק לצמיתות את המסעדה ואת הנתונים שלה מהמסך ״חשבון״ (Account & data) באפליקציה. הסורק החינמי באתר הזה לא שומר את החשבוניות שלך."
+ },
+ "3d317f84d6b0": {
+  "en": "How much administrative time could I save?",
+  "t": "כמה זמן מנהלה אני יכול לחסוך?"
+ },
+ "f6a52ce3050c": {
+  "en": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "t": "זה תלוי בכמה חשבוניות אתה מקבל, בכמה מתכונים אתה מתמחר ובאיך אתה עובד היום. בדוגמה שלנו, שהיא להמחשה, משימות ניהול העלויות השבועיות יורדות מ-10.5 שעות ל-1.25 שעות. השתמש ב<1>מחשבון החיסכון</1> עם המספרים שלך. אלה הערכות, לא תוצאות מובטחות."
+ },
+ "da41cf65f546": {
+  "en": "Start with the numbers.",
+  "t": "להתחיל מהמספרים."
+ },
+ "5ab5c33920aa": {
+  "en": "Start your 14-day free trial. Cancel any time.",
+  "t": "התחל את תקופת הניסיון החינם של 14 יום. אפשר לבטל בכל עת."
+ },
+ "f3ba99580ba1": {
+  "en": "Pricing | MiseView Restaurant Cost Management Software",
+  "t": "מחירים | MiseView, תוכנה לניהול עלויות במסעדות"
+ },
+ "589c4a86029e": {
+  "en": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "t": "MiseView עולה $179 לסניף לחודש, או $1,948 לסניף לשנה (חיסכון של $200). מתחילים בתקופת ניסיון חינם של 14 יום."
+ },
+ "8acb0f45808a": {
+  "en": "MiseView subscription",
+  "t": "מנוי MiseView"
+ },
+ "b1aa9b0af4ba": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "t": "סוגי עסקים שונים, אותה שאלה: כמה באמת עולה כל פריט, וכמה הוא מרוויח? כך MiseView מתאים לעסק שלך."
+ },
+ "08ec8efa8183": {
+  "en": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "t": "<1>מסעדות עצמאיות</1><2>פודטראקים</2><3>מסעדות שירות מהיר</3><4>מסעדות שירות מלא</4><5>בתי קפה</5><6>חברות קייטרינג</6><7>רשתות מרובות סניפים</7>"
+ },
+ "41ff94c46319": {
+  "en": "Independent restaurants",
+  "t": "מסעדות עצמאיות"
+ },
+ "ee36ccbc56f7": {
+  "en": "Know your plate costs without a back-office team.",
+  "t": "לדעת את עלויות המנות בלי צוות מנהלה."
+ },
+ "3b5d73c88938": {
+  "en": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "t": "אתה הבעלים, הקניין ולעיתים קרובות גם מנהל החשבונות. MiseView מוריד ממך את הזנת הנתונים."
+ },
+ "b162177abef3": {
+  "en": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "t": "<1>חשבוניות נערמות במשרד</1><2>צלם אותן כשהמשלוח מגיע, והמחירים נקראים בשבילך.</2>"
+ },
+ "601acf041a35": {
+  "en": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "t": "<1>עלויות המנות הן ניחוש מושכל</1><2>מתכונים שמתומחרים לפי מה ששילמת בפועל.</2>"
+ },
+ "5bc742f4d286": {
+  "en": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "t": "<1>אין זמן לגיליונות אלקטרוניים</1><2>מחירים, מתכונים ומרווחים במקום אחד, במקום חמישה קבצים.</2>"
+ },
+ "5d7992d5cf0f": {
+  "en": "Get Started <1>→</1>",
+  "t": "להתחיל <1>←</1>"
+ },
+ "9a67ffbdec21": {
+  "en": "Food trucks",
+  "t": "פודטראקים"
+ },
+ "314856c21524": {
+  "en": "Small menus, tight margins, invoices from the cab.",
+  "t": "תפריטים קטנים, מרווחים צרים, חשבוניות מתא הנהג."
+ },
+ "1dcdfa963c9e": {
+  "en": "Small menus and tight margins mean every item has to earn its spot.",
+  "t": "תפריט קטן ומרווחים צרים אומרים שכל פריט צריך להצדיק את מקומו."
+ },
+ "77bdc259fc58": {
+  "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "t": "<1>קנייה ממפיצים ומרשתות סיטונאיות</1><2>סרוק חשבוניות וקבלות מכל ספק.</2>"
+ },
+ "655528aaa563": {
+  "en": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "t": "<1>תפריט קצר בלי מקום לפריט חלש</1><2>לדעת את מרווח המרכיבים של כל אחד.</2>"
+ },
+ "614297b80899": {
+  "en": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "t": "<1>המחירים משתנים בין מילוי מלאי אחד לבא</1><2>לראות אילו מרכיבים זזו לפני שקונים שוב.</2>"
+ },
+ "fa3a0dff89c7": {
+  "en": "Quick-service restaurants",
+  "t": "מסעדות שירות מהיר"
+ },
+ "4f03b57bb0c0": {
+  "en": "High volume makes every cent per item count.",
+  "t": "בכמויות גדולות, כל סנט לפריט נחשב."
+ },
+ "a661af86dbcc": {
+  "en": "Volume turns every cent per item into real money each month.",
+  "t": "הכמויות הגדולות הופכות כל סנט לפריט לכסף אמיתי בכל חודש."
+ },
+ "d1f2080c295a": {
+  "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "t": "<1>עלייה של $0.10 על פני אלפי הזמנות</1><2>לראות את ההשפעה החודשית של שינוי מחיר על כל פריט.</2>"
+ },
+ "c4fb269822ce": {
+  "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "t": "<1>מנות בהרכב קבוע</1><2>לתמחר כל מתכון במדויק, מנה אחר מנה.</2>"
+ },
+ "69b98f3a8eeb": {
+  "en": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "t": "<1>תמחור תפריט ומבצעים</1><2>להעריך שינוי מחיר לפני שהוא עולה על הלוח.</2>"
+ },
+ "4ffb25173c94": {
+  "en": "Full-service restaurants",
+  "t": "מסעדות שירות מלא"
+ },
+ "fee0903d3631": {
+  "en": "Broad menus and many suppliers, kept current.",
+  "t": "תפריטים רחבים והרבה ספקים, הכול מעודכן."
+ },
+ "4c93e0cf4b8d": {
+  "en": "Broad menus, many suppliers and constant change.",
+  "t": "תפריטים רחבים, הרבה ספקים ושינויים מתמידים."
+ },
+ "7a2c2cfdfd2b": {
+  "en": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "t": "<1>עשרות מתכונים ותתי-מתכונים</1><2>רטבים והכנות מתומחרים פעם אחת ועוברים לכל מנה.</2>"
+ },
+ "3b7bb10aa9bb": {
+  "en": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "t": "<1>כמה מפיצים לפריטים דומים</1><2>להשוות ספקים לפי מחיר מנורמל לפאונד, לגלון או ליחידה.</2>"
+ },
+ "03de9296ceb3": {
+  "en": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "t": "<1>הזמן של השף והמנהל</1><2>פחות זמן על מנהלה, יותר זמן במטבח ובאולם.</2>"
+ },
+ "0c7184e33f1d": {
+  "en": "Cafés",
+  "t": "בתי קפה"
+ },
+ "dd9f86c48ffa": {
+  "en": "Price drinks and pastries against real ingredient costs.",
+  "t": "לתמחר משקאות ומאפים לפי עלויות המרכיבים האמיתיות."
+ },
+ "9e2fd7ac3dbb": {
+  "en": "Small tickets and thin margins leave little room for guesswork.",
+  "t": "קניות קטנות ומרווחים דקים משאירים מעט מקום לניחושים."
+ },
+ "b875e484a394": {
+  "en": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "t": "<1>משקאות שמתומחרים מתוך הרגל</1><2>לתמחר כל משקה ומאפה לפי מחירי מרכיבים אמיתיים.</2>"
+ },
+ "faac1ad7706d": {
+  "en": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "t": "<1>מחירי חלב וקפה שקופצים</1><2>לעקוב מקרוב אחר המרכיבים שזזים הכי הרבה.</2>"
+ },
+ "36b117a97eb7": {
+  "en": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "t": "<1>מנוהל בידי הבעלים</1><2>דקות של מנהלה במקום שעות.</2>"
+ },
+ "e49a423783b7": {
+  "en": "Caterers",
+  "t": "חברות קייטרינג"
+ },
+ "4d24b3c2d534": {
+  "en": "Quote events from today’s prices, not last quarter’s.",
+  "t": "הצעות מחיר לאירועים לפי המחירים של היום, לא של הרבעון שעבר."
+ },
+ "369b542768e0": {
+  "en": "Every quote is a bet on what ingredients will cost.",
+  "t": "כל הצעת מחיר היא הימור על כמה יעלו המרכיבים."
+ },
+ "f8869ea572ff": {
+  "en": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "t": "<1>הצעות מחיר שנבנו על מחירים ישנים</1><2>לתמחר תפריטים לפי עלויות החשבוניות האחרונות שלך.</2>"
+ },
+ "0c20044e4580": {
+  "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "t": "<1>הגדלת מתכונים לאירועים</1><2>עלויות לאצווה ולמנה.</2>"
+ },
+ "058ebc1ff98e": {
+  "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "t": "<1>רכש שמשתנה מאירוע לאירוע</1><2>לראות כמה עלו בפועל המרכיבים של כל אירוע.</2>"
+ },
+ "5af74d0d826f": {
+  "en": "Multi-location groups",
+  "t": "רשתות מרובות סניפים"
+ },
+ "30ceff5aacb1": {
+  "en": "Compare purchasing and margins across sites.",
+  "t": "להשוות רכש ומרווחים בין הסניפים."
+ },
+ "b57fadb8d95a": {
+  "en": "Consistency across sites starts with the same numbers everywhere.",
+  "t": "עקביות בין הסניפים מתחילה באותם מספרים בכל מקום."
+ },
+ "5f0a397b4c82": {
+  "en": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "t": "<1>כל סניף קונה קצת אחרת</1><2>השוואת רכש בין סניפים. מתוכנן.</2>"
+ },
+ "b13bd5439710": {
+  "en": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "t": "<1>מתכונים משותפים ממטבח מרכזי</1><2>מתכונים משותפים עם עלויות ברמת הסניף. מתוכנן.</2>"
+ },
+ "bc7f1a62ee24": {
+  "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "t": "<1>דוחות לבעלים</1><2>דוחות מאוחדים לכל הסניפים. מתוכנן.</2>"
+ },
+ "a3efa082f505": {
+  "en": "Talk to us about your group <1>→</1>",
+  "t": "לדבר איתנו על הרשת שלך <1>←</1>"
+ },
+ "f3f8f91c8482": {
+  "en": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "t": "תוכנה לעלות מזון למסעדות, לכל סוג של מטבח | MiseView"
+ },
+ "a72d5c2599e9": {
+  "en": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "t": "איך MiseView עוזר למסעדות עצמאיות, פודטראקים, מסעדות שירות מהיר ושירות מלא, בתי קפה, חברות קייטרינג ורשתות מרובות סניפים לשלוט בעלות המזון ובזמן המנהלה."
+ },
+ "d3da76aa328a": {
+  "en": "Restaurant types",
+  "t": "סוגי מסעדות"
+ },
+ "667a2a11d5ba": {
+  "en": "<1>Live</1> · Try it with a real invoice",
+  "t": "<1>פעיל</1> · לנסות עם חשבונית אמיתית"
+ },
+ "05ae803557fa": {
+  "en": "Photograph an invoice. Get your real prices.",
+  "t": "צלם חשבונית. קבל את המחירים האמיתיים שלך."
+ },
+ "e8386ddd7382": {
+  "en": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "העלה חשבונית ספק ו-MiseView קורא כל שורה, מחשב כמה אתה באמת משלם לפאונד, לגלון או ליחידה, ובודק את החשבון מול סכומי החשבונית."
+ },
+ "72bda7590852": {
+  "en": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "t": "<1>לסרוק חשבונית</1><2>או לנסות הדגמה עם נתוני דוגמה <3>←</3></2>"
+ },
+ "909f1386a2ce": {
+  "en": "01 · Upload",
+  "t": "01 · העלאה"
+ },
+ "52a70b1be7e1": {
+  "en": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "t": "<1>צלם תמונה או בחר קובץ</1><2>JPEG, PNG, WebP או PDF · עד 7 MB · או גרור לכאן</2>"
+ },
+ "c2a6c079078b": {
+  "en": "Scan invoice",
+  "t": "לסרוק חשבונית"
+ },
+ "e43fe31e0446": {
+  "en": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "t": "הנח את החשבונית שטוחה, מלא את המסגרת והימנע מצללים. הקובץ שלך נשלח באופן מאובטח למודל AI כדי לקרוא את המחירים. MiseView לא שומר אותו. נא להימנע ממסמכים עם פרטים אישיים או פרטי כרטיס תשלום."
+ },
+ "84cf171fe5eb": {
+  "en": "02 · Results",
+  "t": "02 · תוצאות"
+ },
+ "8407dd952665": {
+  "en": "Every line, priced per unit.",
+  "t": "כל שורה, עם מחיר ליחידה."
+ },
+ "fa7096837573": {
+  "en": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "t": "העלה חשבונית כדי לראות כל פריט, את גודל האריזה שלו ואת העלות האמיתית לפאונד, לגלון או ליחידה, עם בדיקת חשבון מול סכומי החשבונית."
+ },
+ "8d8a6d77241f": {
+  "en": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "t": "<1>קורא את החשבונית…</1><2>בסריקה</2>"
+ },
+ "02ab23067735": {
+  "en": "This usually takes 10 to 40 seconds.",
+  "t": "זה בדרך כלל לוקח 10 עד 40 שניות."
+ },
+ "e75fa4bf0311": {
+  "en": "Extracted",
+  "t": "חולץ"
+ },
+ "7fd7c1ce27ce": {
+  "en": "Line total",
+  "t": "סכום השורה"
+ },
+ "eaa216ad406c": {
+  "en": "Download CSV",
+  "t": "להוריד CSV"
+ },
+ "b3fe964286dd": {
+  "en": "Scan another",
+  "t": "לסרוק עוד חשבונית"
+ },
+ "e1571ff18b02": {
+  "en": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "t": "תמיד בדוק את הערכים שחולצו מול החשבונית המקורית. שורות שסומנו לבדיקה היו ברמת ביטחון נמוכה או שהסכום שלהן לא הסתדר."
+ },
+ "ac1f0cabd1bc": {
+  "en": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "t": "<1>רשימת המחירים שלך</1><2>נבנתה מהחשבוניות שנסרקו בביקור הזה. סרוק חשבונית שנייה כדי לראות שינויי מחיר.</2>"
+ },
+ "55edd462872a": {
+  "en": "Supplier",
+  "t": "ספק"
+ },
+ "d57abbaa0244": {
+  "en": "Latest price",
+  "t": "מחיר אחרון"
+ },
+ "50f94286ba30": {
+  "en": "Previous",
+  "t": "קודם"
+ },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "שינוי"
+ },
+ "841e7988e343": {
+  "en": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "t": "נשמר רק בלשונית הדפדפן הזו. שמירת היסטוריית מחירים היא חלק מ<1>חשבון MiseView</1>: מתחילים בתקופת ניסיון חינם של 14 יום."
+ },
+ "a8bde815700e": {
+  "en": "Sample demonstration",
+  "t": "הדגמה עם נתוני דוגמה"
+ },
+ "de140434e69c": {
+  "en": "See where it’s heading.",
+  "t": "לראות לאן זה הולך."
+ },
+ "148185655069": {
+  "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "t": "ברגע שהחשבוניות והמתכונים מחוברים, כך שינוי מחיר אחד מגיע לתפריט שלך. נתוני דוגמה מוגדרים מראש, מסומנים בבירור."
+ },
+ "df5c6311c73c": {
+  "en": "<1>1</1><2>Sample invoice</2>",
+  "t": "<1>1</1><2>חשבונית לדוגמה</2>"
+ },
+ "e78cd0da9a33": {
+  "en": "<1>2</1><2>Extracted data</2>",
+  "t": "<1>2</1><2>נתונים שחולצו</2>"
+ },
+ "ee444497a904": {
+  "en": "<1>3</1><2>Recipe cost</2>",
+  "t": "<1>3</1><2>עלות המתכון</2>"
+ },
+ "95fcd943f7f4": {
+  "en": "<1>4</1><2>Menu impact</2>",
+  "t": "<1>4</1><2>השפעה על התפריט</2>"
+ },
+ "0d06b0ac3100": {
+  "en": "Sample data · no AI processing",
+  "t": "נתוני דוגמה · ללא עיבוד AI"
+ },
+ "be901314a481": {
+  "en": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "t": "<1>Harbor Foodservice</1><2>הפצה כללית · קו 14</2>"
+ },
+ "75d5f4cd9330": {
+  "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "t": "<1>חשבונית</1><2>#10482</2><3/><4>24 בנובמבר 2026</4>"
+ },
+ "ecdda59aea5e": {
+  "en": "Item",
+  "t": "פריט"
+ },
+ "82b4b0e4204e": {
+  "en": "Ext.",
+  "t": "סה״כ"
+ },
+ "98dfa1aa2f4b": {
+  "en": "CHKN BRST BNLS SKLS",
+  "t": "CHKN BRST BNLS SKLS",
+  "same": true
+ },
+ "b4f336ed339f": {
+  "en": "BUN BRIOCHE 4IN",
+  "t": "BUN BRIOCHE 4IN",
+  "same": true
+ },
+ "58e272ffdfcb": {
+  "en": "MAYO HVY DTY",
+  "t": "MAYO HVY DTY",
+  "same": true
+ },
+ "2252da2b0092": {
+  "en": "FLOUR AP BLEACHED",
+  "t": "FLOUR AP BLEACHED",
+  "same": true
+ },
+ "a81dc11a3443": {
+  "en": "OIL CANOLA FRY",
+  "t": "OIL CANOLA FRY",
+  "same": true
+ },
+ "b1473a364316": {
+  "en": "FUEL SURCHARGE",
+  "t": "FUEL SURCHARGE",
+  "same": true
+ },
+ "42cd897cc035": {
+  "en": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "t": "<1>סכום ביניים 231.65</1><2><3>סך הכול $236.60</3></2>"
+ },
+ "63c33a961ca7": {
+  "en": "Run sample extraction",
+  "t": "להריץ חילוץ לדוגמה"
+ },
+ "44c57abd888a": {
+  "en": "Reset",
+  "t": "לאפס"
+ },
+ "dfd4fdbf14f8": {
+  "en": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "t": "ההדגמה הזו מציגה שוב תוצאות מוגדרות מראש עבור חשבונית בדיונית. שום דבר לא מועלה או מנותח."
+ },
+ "8340fb8af926": {
+  "en": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "t": "<1>מתחילים מהחשבונית לדוגמה.</1>הרץ את החילוץ כדי לראות איך כל שורה מודפסת הופכת לנתוני מרכיבים מובנים ומתומחרים."
+ },
+ "b98ddd554f31": {
+  "en": "Extracted from invoice #10482",
+  "t": "חולץ מחשבונית #10482"
+ },
+ "ce0ae6cf9633": {
+  "en": "Math checked",
+  "t": "החשבון נבדק"
+ },
+ "fa9efb286c81": {
+  "en": "vs #10391",
+  "t": "לעומת #10391"
+ },
+ "5cc2fbb8ec5b": {
+  "en": "Update recipe costs",
+  "t": "לעדכן עלויות מתכונים"
+ },
+ "80e2160b218c": {
+  "en": "3 price changes affect 4 menu items.",
+  "t": "3 שינויי מחיר משפיעים על 4 פריטים בתפריט."
+ },
+ "5ebec63a5c1b": {
+  "en": "Chicken sandwich · per portion",
+  "t": "כריך עוף · למנה"
+ },
+ "819ce1b1f2fd": {
+  "en": "Recipe re-costed",
+  "t": "המתכון תומחר מחדש"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "לפני"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "עכשיו"
+ },
+ "cf1136492054": {
+  "en": "<1>Ingredient cost</1><2>$3.21</2>",
+  "t": "<1>עלות מרכיבים</1><2>$3.21</2>"
+ },
+ "c639f3529c33": {
+  "en": "<1>Gross profit</1><2>$10.04</2>",
+  "t": "<1>רווח גולמי</1><2>$10.04</2>"
+ },
+ "ffd9929d9d2f": {
+  "en": "<1>Ingredient margin</1><2>75.8%</2>",
+  "t": "<1>מרווח מרכיבים</1><2>75.8%</2>"
+ },
+ "8951800e397d": {
+  "en": "What if chicken keeps climbing?",
+  "t": "ומה אם העוף ימשיך להתייקר?"
+ },
+ "7f9f989de604": {
+  "en": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "t": "הזז את המחיר כדי לראות איך מרכיב אחד משנה את המרווח בכל מנה שמשתמשת בו."
+ },
+ "1f052df02370": {
+  "en": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "t": "מחיר חזה עוף<1>לפאונד · חשבונית אחרונה $2.12</1>"
+ },
+ "b4578557f597": {
+  "en": "/lb",
+  "t": "/lb",
+  "same": true
+ },
+ "e412d03e920c": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "t": "<1>שינוי ברווח הגולמי החודשי לעומת $2.12/lb</1><2>−$276</2><3>מניח כמויות חודשיות לדוגמה: 1,100 כריכים, 800 מנות סטריפס, 450 סלטים.</3>"
+ },
+ "ea085a242e62": {
+  "en": "Sample menu profitability",
+  "t": "רווחיות תפריט לדוגמה"
+ },
+ "f23d4cbe2896": {
+  "en": "Menu item",
+  "t": "פריט בתפריט"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "מחיר"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "סטטוס"
+ },
+ "8729bbd7a1d6": {
+  "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "t": "הסטטוס משווה את עלות המזון ליעד של 28%: תקין עד 28%, במעקב עד 32%, לבדיקה מעל 32%. תפריט לדוגמה, מחירים בדיוניים."
+ },
+ "55da96efdded": {
+  "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "t": "<1>יש לך חשבונית אמיתית? הסורק האונליין קורא את הקובץ שלך.</1> <2>לסרוק חשבונית משלך <3>←</3></2>"
+ },
+ "a7f126e13ea3": {
+  "en": "Menu margin calculator <1>Available now</1>",
+  "t": "מחשבון מרווח לתפריט <1>זמין עכשיו</1>"
+ },
+ "37a914dc0a3f": {
+  "en": "Price with confidence.",
+  "t": "לתמחר בביטחון."
+ },
+ "a2e81e801a97": {
+  "en": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "t": "הזן עלות מנה ומחיר בתפריט כדי לראות עלות מזון, רווח גולמי ואת המחיר שעומד ביעד שלך."
+ },
+ "26b572fb77fc": {
+  "en": "Ingredient cost per plate ($)",
+  "t": "עלות מרכיבים למנה ($)"
+ },
+ "e6af524b3b15": {
+  "en": "Menu price ($)",
+  "t": "מחיר בתפריט ($)"
+ },
+ "8e001ace4705": {
+  "en": "Target food cost (%)",
+  "t": "יעד עלות מזון (%)"
+ },
+ "ee156044ac0c": {
+  "en": "Gross profit before other expenses",
+  "t": "רווח גולמי לפני הוצאות אחרות"
+ },
+ "66438575c6dc": {
+  "en": "Ingredient-level gross margin",
+  "t": "מרווח גולמי ברמת המרכיבים"
+ },
+ "c9500815cd77": {
+  "en": "Price that hits your target",
+  "t": "המחיר שעומד ביעד שלך"
+ },
+ "0263e63b1d2c": {
+  "en": "Ready for the full picture?",
+  "t": "מוכן לתמונה המלאה?"
+ },
+ "16ec2e691416": {
+  "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "t": "תמחור מתכונים, היסטוריית מחירים ורווחיות התפריט מוכנים באפליקציה. מתחילים בתקופת ניסיון חינם של 14 יום."
+ },
+ "32e36722a23e": {
+  "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "t": "סריקת חשבוניות למסעדות: לנסות בחינם | MiseView"
+ },
+ "cdc27bc32a72": {
+  "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "t": "צלם חשבונית ספק אמיתית ו-MiseView קורא כל שורה, מחשב את המחיר שלך לפאונד, לגלון או ליחידה, ובודק את החשבון. אפשר לנסות בחינם."
+ },
+ "b292bce4522e": {
+  "en": "Selected invoice preview",
+  "t": "תצוגה מקדימה של החשבונית שנבחרה"
+ },
+ "304b14ba1a64": {
+  "en": "Remove file",
+  "t": "הסרת הקובץ"
+ },
+ "d626d497a8e0": {
+  "en": "Demonstration steps",
+  "t": "שלבי ההדגמה"
+ },
+ "44a6805a8ec4": {
+  "en": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "t": "חשבונית ספק לדוגמה מ-Harbor Foodservice, מספר 10482, חמש שורות מוצרים בסך $236.60"
+ },
+ "84ec117c2ac3": {
+  "en": "Chicken breast price slider",
+  "t": "מחוון מחיר חזה עוף"
+ },
+ "7200b37e6b14": {
+  "en": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "t": "תשובות ישירות על מה MiseView עושה, כמה הוא עולה ואיך עובד החיוב."
+ },
+ "0964cde361ef": {
+  "en": "Still curious?",
+  "t": "רוצה לדעת עוד?"
+ },
+ "616751241ad0": {
+  "en": "We read every message.",
+  "t": "אנחנו קוראים כל הודעה."
+ },
+ "3621bbf0158c": {
+  "en": "If your question isn’t here, ask us directly.",
+  "t": "אם השאלה שלך לא כאן, שאל אותנו ישירות."
+ },
+ "4832e45812a2": {
+  "en": "Contact us",
+  "t": "ליצירת קשר"
+ },
+ "e86339c2aae8": {
+  "en": "Can I upload invoices from different suppliers?",
+  "t": "אפשר להעלות חשבוניות מספקים שונים?"
+ },
+ "1dd6b9dbfaa4": {
+  "en": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "כן. הסורק לא קשור לפורמט של מפיץ אחד. הוא קורא חשבוניות ממפיצים כלליים ומספקים של ירקות ופירות, בשר, מוצרי חלב, מאפים, משקאות ומוצרי נייר. מבנים יוצאי דופן או תמונות שקשה לקרוא עשויים לדרוש יותר בדיקה."
+ },
+ "2f6c7b233d4e": {
+  "en": "Can I correct extracted information?",
+  "t": "אפשר לתקן מידע שחולץ?"
+ },
+ "29501d8ff51d": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "t": "כן. באפליקציה, כל חשבונית ש-MiseView קורא ממתינה לבדיקה שלך, ואפשר לתקן כל ערך לפני שהוא נכנס למחירים ולעלויות שלך. הסורק החינמי באתר הזה מדגיש שורות שדורשות בדיקה, ואפשר להוריד את התוצאות שלו כקובץ CSV."
+ },
+ "8bca9469b021": {
+  "en": "How are recipe costs calculated?",
+  "t": "איך מחושבות עלויות המתכונים?"
+ },
+ "70136b08c678": {
+  "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "t": "כל מרכיב במתכון מותאם למחיר האחרון שלו מחשבוניות הספקים שלך ומומר ליחידה של המתכון. עלות האצווה מחולקת בתפוקה כדי לקבל עלות למנה. תתי-מתכונים כמו רטבים מתומחרים קודם ועוברים לכל מנה שמשתמשת בהם. כשמגיעה חשבונית חדשה, המתכונים המושפעים מתומחרים מחדש."
+ },
+ "59c8840d5d42": {
+  "en": "Can I manage multiple restaurant locations?",
+  "t": "אפשר לנהל כמה סניפים של מסעדה?"
+ },
+ "388e5be3bec9": {
+  "en": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "t": "כן. כל סניף מחויב כמנוי נפרד, ואפשר לצפות בדוח הרווח וההפסד לכל סניף. לרשתות גדולות יותר, השתמש ב<1>טופס הפנייה</1> ונעבור יחד על המבנה שלך."
+ },
+ "b362508f4178": {
+  "en": "Is there an iPhone app?",
+  "t": "יש אפליקציה לאייפון?"
+ },
+ "dcc7ab213243": {
+  "en": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "t": "MiseView פועל בדפדפן של הטלפון, כך שאין מה להוריד. באייפון, פתח את <1>app.miseview.com</1> ב-Safari, הקש על ״שיתוף״ ואז על ״הוספה למסך הבית״: הוא מקבל סמל משלו ונפתח במסך מלא כמו אפליקציה, ואפשר לצלם חשבוניות ישירות מהמצלמה."
+ },
+ "588fae83bfd9": {
+  "en": "There isn’t an App Store app yet.",
+  "t": "עדיין אין אפליקציה ב-App Store."
+ },
+ "8d6190d81baa": {
+  "en": "Can I export my data?",
+  "t": "אפשר לייצא את הנתונים שלי?"
+ },
+ "64c0b81756cf": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "t": "כן. אפשר להוריד את כל הנתונים שלך כקובץ ZIP של קובצי CSV בכל עת, כך שהמידע שלך אף פעם לא נעול. סריקות מהסורק החינמי באתר הזה יורדות כקובץ CSV."
+ },
+ "68ee6b44d25e": {
+  "en": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "t": "שאלות נפוצות | MiseView, סריקת חשבוניות ותמחור מתכונים למסעדות"
+ },
+ "73b149167e97": {
+  "en": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "t": "תשובות על סריקת החשבוניות של MiseView, תמחור מתכונים, דיוק, חיבור למערכת קופה (POS), אבטחה, חיוב, ביטול וייצוא נתונים."
+ },
+ "e7160fb8ff52": {
+  "en": "About MiseView",
+  "t": "אודות MiseView"
+ },
+ "bf9ccb298c15": {
+  "en": "Financial visibility, without more work.",
+  "t": "שקיפות כספית, בלי עוד עבודה."
+ },
+ "e8b8fc735028": {
+  "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "t": "השם בא מ-<1>mise en place</1>: הכול במקומו לפני השירות. MiseView מיישם את המשמעת הזו על המספרים, עם כל עלות מול העיניים."
+ },
+ "eea07538476e": {
+  "en": "What we believe",
+  "t": "במה אנחנו מאמינים"
+ },
+ "c41379798076": {
+  "en": "Three principles.",
+  "t": "שלושה עקרונות."
+ },
+ "bfc3a6e39960": {
+  "en": "They shape every screen we build and every number we show.",
+  "t": "הם מעצבים כל מסך שאנחנו בונים וכל מספר שאנחנו מציגים."
+ },
+ "74409d87b13f": {
+  "en": "Kitchen first",
+  "t": "המטבח קודם"
+ },
+ "ba2d796e01d6": {
+  "en": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "t": "נבנה בשביל האנשים שעובדים על הליין ומנהלים את המשרד, לא בשביל רואי חשבון. אם משהו מוסיף שלבים ליום עמוס, הוא לא יוצא לאוויר."
+ },
+ "a32d69e64b69": {
+  "en": "Honest numbers",
+  "t": "מספרים כנים"
+ },
+ "126c6549005d": {
+  "en": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "t": "אפשר להתחקות אחר כל מספר עד לחשבונית ולמתכון שאישרת. הדגמות מסומנות כהדגמות, והערכות כהערכות."
+ },
+ "c7aa4d499cd2": {
+  "en": "Less typing",
+  "t": "פחות הקלדה"
+ },
+ "47c026ce5208": {
+  "en": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "t": "צלם את החשבוניות ואת ספרי המתכונים שכבר יש לך, במקום להקליד אותם פעמיים."
+ },
+ "657f11109dd6": {
+  "en": "Where we are today",
+  "t": "איפה אנחנו היום"
+ },
+ "6aaf40ee173b": {
+  "en": "Live, and built in the open.",
+  "t": "פעיל, ונבנה בשקיפות."
+ },
+ "2b2a411197a3": {
+  "en": "Company stage",
+  "t": "שלב החברה"
+ },
+ "65c821a596ce": {
+  "en": "Live",
+  "t": "פעיל"
+ },
+ "b06734447f78": {
+  "en": "Available to use now",
+  "t": "זמין לשימוש עכשיו"
+ },
+ "ec8dcad3322d": {
+  "en": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "t": "קריאת חשבוניות, תמחור מתכונים, היסטוריית מחירים, רווחיות התפריט, דוח רווח והפסד שבועי"
+ },
+ "63402aa8de91": {
+  "en": "Free without an account",
+  "t": "חינם, בלי חשבון"
+ },
+ "9069e98160e4": {
+  "en": "Customer accounts",
+  "t": "חשבונות לקוח"
+ },
+ "bc80ca69dde5": {
+  "en": "Start a 14-day free trial",
+  "t": "להתחיל תקופת ניסיון חינם של 14 יום"
+ },
+ "ed4768639a5c": {
+  "en": "$179 per location per month, or $1,948 per year",
+  "t": "$179 לסניף לחודש, או $1,948 לשנה"
+ },
+ "24cd19df207f": {
+  "en": "About MiseView | Built by a Restaurant Operator",
+  "t": "אודות MiseView | נבנה על ידי מפעיל מסעדות"
+ },
+ "d6b8aac4136e": {
+  "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "t": "את MiseView יצר מפעיל מסעדות כדי לתת לבעלים שקיפות כספית בלי עוד עבודת מנהלה."
+ },
+ "e73a133ec1a7": {
+  "en": "Your numbers are your business.",
+  "t": "המספרים שלך הם העסק שלך."
+ },
+ "546d00a3c600": {
+  "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "t": "נתונים כספיים של מסעדה ראויים לזהירות. הנה בדיוק מה שקיים היום, ומה אנחנו לא טוענים."
+ },
+ "7f8f8647e325": {
+  "en": "In place today",
+  "t": "קיים היום"
+ },
+ "9f56b83174ef": {
+  "en": "The live invoice scanner and this website.",
+  "t": "סורק החשבוניות האונליין והאתר הזה."
+ },
+ "ad117c46e559": {
+  "en": "Encrypted connections",
+  "t": "חיבורים מוצפנים"
+ },
+ "efeba8c3a7fb": {
+  "en": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "t": "האתר מוגש רק דרך HTTPS. בקשות דרך HTTP רגיל מופנות מחדש."
+ },
+ "15c1148de617": {
+  "en": "Invoices aren’t stored",
+  "t": "חשבוניות לא נשמרות"
+ },
+ "32adefdaeb1c": {
+  "en": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "t": "קבצים שאתה סורק נשלחים לספק של מודל AI, דרך ספק האחסון שלנו, רק כדי לקרוא את השורות והמחירים שלהם. MiseView לא שומר את הקובץ או את התוצאות; הם נשארים בלשונית הדפדפן שלך עד שתסגור אותה או תוריד אותם."
+ },
+ "78d5368d3477": {
+  "en": "Upload checks on the server",
+  "t": "בדיקות העלאה בשרת"
+ },
+ "ee243e7a4c64": {
+  "en": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "t": "הסורק מקבל קובצי JPEG, PNG, WebP, GIF ו-PDF עד 7 MB. סוג הקובץ, הגודל וחתימת התוכן נבדקים בשרת לפני שמשהו מעובד."
+ },
+ "e663f74edb9d": {
+  "en": "Rate limiting",
+  "t": "הגבלת קצב"
+ },
+ "45ee77bf67de": {
+  "en": "Repeated scans from the same connection are limited to prevent abuse.",
+  "t": "סריקות חוזרות מאותו חיבור מוגבלות כדי למנוע שימוש לרעה."
+ },
+ "c42a4d527308": {
+  "en": "No secrets in your browser",
+  "t": "אין סודות בדפדפן שלך"
+ },
+ "d7f555b7533c": {
+  "en": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "t": "המפתחות לשירות ה-AI נמצאים בשרת בלבד. שום דבר רגיש לא נשלח בקוד של האתר."
+ },
+ "a114b74b662f": {
+  "en": "Analytics stay out of your data",
+  "t": "כלי האנליטיקה נשארים מחוץ לנתונים שלך"
+ },
+ "01eb7c002d16": {
+  "en": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "t": "אם כלי אנליטיקה מופעלים, הם מקבלים רק ביקורים בדפים ואירועי אינטראקציה אנונימיים. תוכן חשבוניות, מתכונים, ערכי המחשבון ומה שהוזן בטפסים לעולם לא נשלחים לשירותי אנליטיקה או פרסום."
+ },
+ "73fba01302b2": {
+  "en": "Form protection",
+  "t": "הגנה על טפסים"
+ },
+ "8bb81d4e5704": {
+  "en": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "t": "טופסי יצירת הקשר והגישה משתמשים בסינון ספאם ונשמרים אצל ספק האחסון שלנו כדי שנוכל להשיב."
+ },
+ "eb30912f5b54": {
+  "en": "Your MiseView account.",
+  "t": "חשבון MiseView שלך."
+ },
+ "30d653fbfd7e": {
+  "en": "Secure sign-in",
+  "t": "כניסה מאובטחת"
+ },
+ "dafd2e571d25": {
+  "en": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "t": "כניסה עם מייל וסיסמה, עם אימות מייל ושחזור סיסמה, או עם Google."
+ },
+ "9157904988df": {
+  "en": "Customer data isolation",
+  "t": "הפרדת נתוני לקוחות"
+ },
+ "c1447dd62949": {
+  "en": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "t": "הנתונים של כל מסעדה נשמרים בנפרד במסד הנתונים עם אבטחה ברמת השורה, וההרשאות של כל בקשה נבדקות בשרת, כך שמסעדה אחת לעולם לא יכולה לראות את החשבוניות, המתכונים או המחירים של מסעדה אחרת."
+ },
+ "b3e3bbc9103b": {
+  "en": "Access control",
+  "t": "בקרת גישה"
+ },
+ "38cbe375acff": {
+  "en": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "t": "לחברי הצוות יש תפקידים (בעלים, מנהל, שף או עובד), כך שהבעלים מחליטים מי יכול לראות נתונים כספיים."
+ },
+ "44357ae55a21": {
+  "en": "Payments",
+  "t": "תשלומים"
+ },
+ "c537ab74bccf": {
+  "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "t": "המנויים מטופלים על ידי Stripe. MiseView לעולם לא רואה או שומר מספרי כרטיסים."
+ },
+ "e8cd27a50d8f": {
+  "en": "Export and deletion",
+  "t": "ייצוא ומחיקה"
+ },
+ "76231e333e8c": {
+  "en": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "t": "אפשר להוריד את כל הנתונים שלך כקובץ ZIP של קובצי CSV בכל עת, ובעלים יכול למחוק לצמיתות את המסעדה ואת הנתונים שלה מהאפליקציה."
+ },
+ "9f5b227d5c18": {
+  "en": "What we don’t claim",
+  "t": "מה אנחנו לא טוענים"
+ },
+ "f7aa2767154e": {
+  "en": "No badges we haven’t earned.",
+  "t": "בלי תגים שלא הרווחנו."
+ },
+ "200a4ec6235c": {
+  "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "t": "כרגע אין ל-MiseView אישור SOC 2 או כל הסמכת אבטחה אחרת, ואנחנו לא טוענים טענות לגבי תקני הצפנה או תוכניות תאימות מעבר למה שמתואר בדף הזה. כשזה ישתנה, נכתוב על כך כאן."
+ },
+ "76104ea56f04": {
+  "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "t": "מצאת בעיית אבטחה? אנא <1>צור איתנו קשר</1> ונגיב במהירות."
+ },
+ "7e0f0ed88b8e": {
+  "en": "Security & Customer Data | MiseView",
+  "t": "אבטחה ונתוני לקוחות | MiseView"
+ },
+ "ff4c8cf66299": {
+  "en": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "t": "איך MiseView מגן על חשבוניות, מתכונים ונתונים כספיים של מסעדות: כניסה, הפרדת נתונים, תפקידים, תשלומים, ייצוא ומחיקה."
+ },
+ "76b684eda9e4": {
+  "en": "Talk to us.",
+  "t": "דבר איתנו."
+ },
+ "4b4f7b1d0f5b": {
+  "en": "Questions, a demo request or support.",
+  "t": "שאלות, בקשה להדגמה או תמיכה."
+ },
+ "f1ab30df0c90": {
+  "en": "Helpful to include",
+  "t": "כדאי לציין"
+ },
+ "a99fd5d30f46": {
+  "en": "How many invoices you receive each week",
+  "t": "כמה חשבוניות אתה מקבל בכל שבוע"
+ },
+ "187c18167638": {
+  "en": "Roughly how many menu items you sell",
+  "t": "בערך כמה פריטים בתפריט אתה מוכר"
+ },
+ "739faf8eb5c8": {
+  "en": "How you track food cost today",
+  "t": "איך אתה עוקב היום אחר עלות המזון"
+ },
+ "b01d3510968c": {
+  "en": "The number you wish you knew",
+  "t": "המספר שהיית רוצה לדעת"
+ },
+ "670651e5b706": {
+  "en": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "t": "רשתות מסעדות, ספקים, שותפים ועיתונות: השתמש ב<1>טופס הפנייה</1>."
+ },
+ "dc2661eea803": {
+  "en": "Send a message",
+  "t": "שליחת הודעה"
+ },
+ "017d20818cc3": {
+  "en": "We reply by email, usually from the founder directly.",
+  "t": "אנחנו משיבים במייל, בדרך כלל ישירות מהמייסד."
+ },
+ "709a23220f2c": {
+  "en": "Name",
+  "t": "שם"
+ },
+ "84add5b29527": {
+  "en": "Email",
+  "t": "מייל"
+ },
+ "1cce94c03d4a": {
+  "en": "Phone <1>(optional)</1>",
+  "t": "טלפון <1>(לא חובה)</1>"
+ },
+ "3585d7553d86": {
+  "en": "Restaurant",
+  "t": "מסעדה"
+ },
+ "49d97c7a8e8d": {
+  "en": "What’s it about?",
+  "t": "במה מדובר?"
+ },
+ "6e963a69f4b8": {
+  "en": "A general question",
+  "t": "שאלה כללית"
+ },
+ "e89c5a1fe5b1": {
+  "en": "Request a demo",
+  "t": "בקשת הדגמה"
+ },
+ "37f230a7177c": {
+  "en": "Support with the MiseView app",
+  "t": "תמיכה באפליקציית MiseView"
+ },
+ "fa40b3e43621": {
+  "en": "Pricing or billing",
+  "t": "מחירים או חיוב"
+ },
+ "48f88ac322a0": {
+  "en": "Something else",
+  "t": "משהו אחר"
+ },
+ "68f4145fee7d": {
+  "en": "Message",
+  "t": "הודעה"
+ },
+ "c70a890d1411": {
+  "en": "Send message",
+  "t": "לשלוח הודעה"
+ },
+ "d80e8ef62645": {
+  "en": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "t": "אנחנו משתמשים בפרטים שלך רק כדי להשיב. ראה את <1>מדיניות הפרטיות</1> שלנו."
+ },
+ "1643ddebe87a": {
+  "en": "Message sent.",
+  "t": "ההודעה נשלחה."
+ },
+ "62f08a7341f1": {
+  "en": "Thanks for reaching out. We’ll reply by email soon.",
+  "t": "תודה שפנית אלינו. נשיב לך במייל בקרוב."
+ },
+ "d477cfb0aed5": {
+  "en": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "t": "<1>לנסות את הסורק האונליין</1><2>חזרה לדף הבית <3>←</3></2>"
+ },
+ "7cab1a5f8376": {
+  "en": "Contact MiseView | Questions, Demos and Support",
+  "t": "יצירת קשר עם MiseView | שאלות, הדגמות ותמיכה"
+ },
+ "386842561c3f": {
+  "en": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "t": "פנה ל-MiseView עם שאלה, בקשה להדגמה או בעיה שדורשת תמיכה. אנחנו קוראים כל הודעה."
+ },
+ "dacddcd92293": {
+  "en": "Enter your name.",
+  "t": "הזן את שמך."
+ },
+ "b5cf031e0611": {
+  "en": "Enter your restaurant or company name.",
+  "t": "הזן את שם המסעדה או החברה שלך."
+ },
+ "e20902bb7126": {
+  "en": "Write a short message so we know how to help.",
+  "t": "כתוב הודעה קצרה כדי שנדע איך לעזור."
+ },
+ "8f1481e26ca1": {
+  "en": "Enquiries",
+  "t": "פניות"
+ },
+ "59b768cb4545": {
+  "en": "Partners, groups and press.",
+  "t": "שותפים, רשתות ועיתונות."
+ },
+ "3e9c37e0d24b": {
+  "en": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "t": "רשתות מסעדות, ספקים, שותפי אינטגרציה ותקשורת. ספר לנו מה יש לך בראש."
+ },
+ "cc14b8c8d5b9": {
+  "en": "Good for",
+  "t": "מתאים עבור"
+ },
+ "60e540dccd76": {
+  "en": "Groups costing menus across several sites",
+  "t": "רשתות שמתמחרות תפריטים בכמה סניפים"
+ },
+ "5e157b08f334": {
+  "en": "Suppliers who want their invoices read cleanly",
+  "t": "ספקים שרוצים שהחשבוניות שלהם ייקראו בצורה נקייה"
+ },
+ "af800ec8bb4e": {
+  "en": "POS, inventory and accounting integrations",
+  "t": "אינטגרציות עם מערכות קופה (POS), מלאי והנהלת חשבונות"
+ },
+ "d9cffa2d6589": {
+  "en": "Press, podcasts and speaking requests",
+  "t": "עיתונות, פודקאסטים ובקשות להרצאות"
+ },
+ "8d608d081b5d": {
+  "en": "A quick product question? The <1>contact form</1> is faster.",
+  "t": "שאלה קצרה על המוצר? <1>טופס יצירת הקשר</1> מהיר יותר."
+ },
+ "ad01ea72e210": {
+  "en": "Send an enquiry",
+  "t": "שליחת פנייה"
+ },
+ "0f8c81e4d952": {
+  "en": "We’ll come back to you by email.",
+  "t": "נחזור אליך במייל."
+ },
+ "59f279e1f88e": {
+  "en": "Enquiry type",
+  "t": "סוג הפנייה"
+ },
+ "4238dc412264": {
+  "en": "Choose one",
+  "t": "בחר אפשרות"
+ },
+ "68922542d22b": {
+  "en": "Restaurant group or multi-site",
+  "t": "רשת מסעדות או עסק עם כמה סניפים"
+ },
+ "119e50431efc": {
+  "en": "Supplier or distributor",
+  "t": "ספק או מפיץ"
+ },
+ "ccc52a12c329": {
+  "en": "Partnership or integration",
+  "t": "שותפות או אינטגרציה"
+ },
+ "9eca045e9749": {
+  "en": "Pricing or a guided demo",
+  "t": "מחירים או הדגמה מודרכת"
+ },
+ "b19f00c09877": {
+  "en": "Press or media",
+  "t": "עיתונות או תקשורת"
+ },
+ "0401729c31ea": {
+  "en": "Investment",
+  "t": "השקעה"
+ },
+ "d8a05b05fb1e": {
+  "en": "Company or restaurant",
+  "t": "חברה או מסעדה"
+ },
+ "9e3d184d46a1": {
+  "en": "Your role <1>(optional)</1>",
+  "t": "התפקיד שלך <1>(לא חובה)</1>"
+ },
+ "67c4d0506a44": {
+  "en": "Not applicable",
+  "t": "לא רלוונטי"
+ },
+ "5d118267976b": {
+  "en": "Tell us more",
+  "t": "ספר לנו עוד"
+ },
+ "4fba49b06fc9": {
+  "en": "Send enquiry",
+  "t": "לשלוח פנייה"
+ },
+ "3946ff101709": {
+  "en": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "t": "אנחנו משתמשים בפרטים שלך רק כדי להגיב. ראה את <1>מדיניות הפרטיות</1> שלנו."
+ },
+ "128c401b986e": {
+  "en": "Enquiry received.",
+  "t": "הפנייה התקבלה."
+ },
+ "9b731b595c0c": {
+  "en": "Thanks. We’ll get back to you shortly.",
+  "t": "תודה. נחזור אליך בקרוב."
+ },
+ "dbfdb45cfa76": {
+  "en": "Partners, Groups & Press Enquiries | MiseView",
+  "t": "פניות של שותפים, רשתות ועיתונות | MiseView"
+ },
+ "177b98bb4b0e": {
+  "en": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "t": "רשתות מסעדות, ספקים, שותפי אינטגרציה ועיתונות: שלח פנייה ל-MiseView."
+ },
+ "2b964e98268d": {
+  "en": "Enter your company or restaurant.",
+  "t": "הזן את החברה או המסעדה שלך."
+ },
+ "cfccf7795553": {
+  "en": "e.g. Owner, Head chef",
+  "t": "לדוגמה: בעלים, שף ראשי"
+ },
+ "10ee1cada000": {
+  "en": "Tell us a little about your enquiry.",
+  "t": "ספר לנו קצת על הפנייה שלך."
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "תודה"
+ },
+ "fa97725633bd": {
+  "en": "Got it.",
+  "t": "קיבלנו."
+ },
+ "858f9c252895": {
+  "en": "Your details arrived safely. We’ll be in touch soon.",
+  "t": "הפרטים שלך הגיעו בשלום. ניצור איתך קשר בקרוב."
+ },
+ "786c530adb2e": {
+  "en": "<1>Back to home</1><2>Scan an invoice</2>",
+  "t": "<1>חזרה לדף הבית</1><2>לסרוק חשבונית</2>"
+ },
+ "e24f43ad4a98": {
+  "en": "Thank you | MiseView",
+  "t": "תודה | MiseView"
+ },
+ "5a66c83a555b": {
+  "en": "Your submission was received.",
+  "t": "הפנייה שלך התקבלה."
+ },
+ "1807837e70f0": {
+  "en": "This page isn’t on the menu.",
+  "t": "הדף הזה לא בתפריט."
+ },
+ "aae5c0460d61": {
+  "en": "The link may be old or mistyped. These are good places to start.",
+  "t": "ייתכן שהקישור ישן או שהוקלד בטעות. הנה כמה מקומות טובים להתחיל בהם."
+ },
+ "e110faa3e0cd": {
+  "en": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "t": "<1>דף הבית</1><2>המוצר</2><3>מחירים <4>←</4></3>"
+ },
+ "09e5187817d8": {
+  "en": "Page not found | MiseView",
+  "t": "הדף לא נמצא | MiseView"
+ },
+ "af3f69e85511": {
+  "en": "The page you were looking for could not be found.",
+  "t": "הדף שחיפשת לא נמצא."
+ },
+ "222fb16a1201": {
+  "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "t": "סרקת הרבה חשבוניות בזמן קצר. נא להמתין זמן מה ולנסות שוב."
+ },
+ "45a7a7158639": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "t": "הגעת למגבלה היומית של הסורק החינמי. כדי לסרוק עוד, התחל תקופת ניסיון חינם של MiseView בכתובת https://app.miseview.com/signup."
+ },
+ "0c65f192a173": {
+  "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "t": "הסורק החינמי הגיע למגבלה היומית שלו. נא לנסות שוב מחר."
+ },
+ "b4feb5e6fd80": {
+  "en": "The free scanner is temporarily unavailable. Please try again later.",
+  "t": "הסורק החינמי אינו זמין זמנית. נא לנסות שוב מאוחר יותר."
+ },
+ "39c5c101c45a": {
+  "en": "This scanner can only be used from miseview.com.",
+  "t": "אפשר להשתמש בסורק הזה רק מ-miseview.com."
+ },
+ "38f42dd10d48": {
+  "en": "The upload could not be read.",
+  "t": "לא ניתן היה לקרוא את הקובץ שהועלה."
+ },
+ "6af936763549": {
+  "en": "That file is too large. Please use a file under 7 MB.",
+  "t": "הקובץ גדול מדי. נא להשתמש בקובץ קטן מ-7 MB."
+ },
+ "51be37af90d2": {
+  "en": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "t": "נא להעלות תמונה (JPEG, PNG, WebP) או PDF."
+ },
+ "593dae07ecf5": {
+  "en": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "t": "הקובץ לא נראה כמו תמונה או PDF תקינים. נא לנסות קובץ אחר."
+ },
+ "1329e565b465": {
+  "en": "Please complete the verification and try again.",
+  "t": "נא להשלים את האימות ולנסות שוב."
+ },
+ "cba41814177b": {
+  "en": "lb",
+  "t": "lb",
+  "same": true
+ },
+ "526c6e03564b": {
+  "en": "oz",
+  "t": "oz",
+  "same": true
+ },
+ "212a18f0a2b1": {
+  "en": "fl oz",
+  "t": "fl oz",
+  "same": true
+ },
+ "03ec648cb18e": {
+  "en": "gal",
+  "t": "gal",
+  "same": true
+ },
+ "b6f9e6ea09c1": {
+  "en": "qt",
+  "t": "qt",
+  "same": true
+ },
+ "bc811258ae9f": {
+  "en": "pt",
+  "t": "pt",
+  "same": true
+ },
+ "2c80b2a2bbaf": {
+  "en": "ea",
+  "t": "יח׳"
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "יחידה"
+ },
+ "1389845b02c0": {
+  "en": "kg",
+  "t": "kg",
+  "same": true
+ },
+ "54fd1711209f": {
+  "en": "g",
+  "t": "g",
+  "same": true
+ },
+ "07c342be6e56": {
+  "en": "l",
+  "t": "l",
+  "same": true
+ },
+ "d160e0986aca": {
+  "en": "L",
+  "t": "L",
+  "same": true
+ },
+ "b331fc67af2f": {
+  "en": "ml",
+  "t": "ml",
+  "same": true
+ },
+ "0df9eea0bad5": {
+  "en": "unit",
+  "t": "יחידה"
+ },
+ "6406510c31e0": {
+  "en": "case",
+  "t": "ארגז"
+ },
+ "04500e0d54e0": {
+  "en": "dozen",
+  "t": "תריסר"
+ },
+ "6c9fc9908984": {
+  "en": "Close menu",
+  "t": "סגירת התפריט"
+ },
+ "ab90d9d736f9": {
+  "en": "This field is required.",
+  "t": "שדה חובה."
+ },
+ "75d15267ea4e": {
+  "en": "Enter a valid email address, like name@restaurant.com.",
+  "t": "הזן כתובת מייל תקינה, כמו name@restaurant.com."
+ },
+ "962bc148a616": {
+  "en": "Check the format of this field.",
+  "t": "בדוק את הפורמט של השדה הזה."
+ },
+ "91551fa5a2fd": {
+  "en": "This looks too short.",
+  "t": "זה נראה קצר מדי."
+ },
+ "709d64b628d0": {
+  "en": "This is too long.",
+  "t": "זה ארוך מדי."
+ },
+ "aec179948893": {
+  "en": "Please check the highlighted fields.",
+  "t": "נא לבדוק את השדות המסומנים."
+ },
+ "cf765512cc6d": {
+  "en": "Sending…",
+  "t": "שולח…"
+ },
+ "9de5a331d990": {
+  "en": "Thanks. We received your submission.",
+  "t": "תודה. קיבלנו את הפנייה שלך."
+ },
+ "b8a6a0919292": {
+  "en": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "t": "השליחה לא הצליחה. בדוק את החיבור ונסה שוב. אם זה ממשיך להיכשל, שלח לנו מייל מדף יצירת הקשר."
+ },
+ "329d1c3bd1af": {
+  "en": "Enter a whole number from {min} to {max}.",
+  "t": "הזן מספר שלם בין {min} ל-{max}."
+ },
+ "710d2f4ee941": {
+  "en": "Enter a number from {min} to {max}.",
+  "t": "הזן מספר בין {min} ל-{max}."
+ },
+ "08831924dbc1": {
+  "en": "Under 1 min",
+  "t": "פחות מ-1 דק׳"
+ },
+ "a47d8efbcf4d": {
+  "en": "{m} min",
+  "t": "{m} דק׳"
+ },
+ "c650b3cefb97": {
+  "en": "{h} hrs",
+  "t": "{h} שע׳"
+ },
+ "406f5682c2d1": {
+  "en": "{h} hr",
+  "t": "{h} שע׳"
+ },
+ "698d7aaa30dd": {
+  "en": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "t": "הערך לא יכול להיות גבוה מעלות המזון הנוכחית שלך ({fc}%). החישוב מתבסס על {fc} נק׳."
+ },
+ "5c681f9a12d5": {
+  "en": "Not from cash savings",
+  "t": "לא מהחיסכון במזומן"
+ },
+ "3516f559c3fb": {
+  "en": "Under 1 day",
+  "t": "פחות מ-1 יום"
+ },
+ "a55aaec450c5": {
+  "en": "More than a year",
+  "t": "יותר משנה"
+ },
+ "c752c6dea2f9": {
+  "en": "{n} days",
+  "t": "{n} ימים"
+ },
+ "7ee59d6fabe1": {
+  "en": "Per-location revenue × {n} locations = {total} a year.",
+  "t": "הכנסות לסניף × {n} סניפים = {total} בשנה."
+ },
+ "c6ad6c916d46": {
+  "en": "Per-location revenue × 1 location = {total} a year.",
+  "t": "הכנסות לסניף × 1 סניף = {total} בשנה."
+ },
+ "8ceb003afaf7": {
+  "en": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "t": "סך ההכנסות של כל {n} הסניפים = {total} בשנה, בלי הכפלה נוספת."
+ },
+ "71bb4287b702": {
+  "en": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "t": "סך ההכנסות של הסניף שלך = {total} בשנה, בלי הכפלה נוספת."
+ },
+ "10e654799101": {
+  "en": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "t": "פירוט שנתי: חיסכון בעלות המזון {food}, חיסכון בשכר {payroll}, זמן שהופנה מחדש {realloc}, מנוי: מינוס {sub}, תועלת כלכלית נטו {net}."
+ },
+ "039dbf6c70ce": {
+  "en": "At {price}/month and ${rate}/hour.",
+  "t": "לפי {price} לחודש ו-${rate} לשעה."
+ },
+ "e3cacdcf6ecf": {
+  "en": "Chicken breast, boneless",
+  "t": "חזה עוף, ללא עצם"
+ },
+ "2d6b29b467e0": {
+  "en": "Brioche buns, 4\"",
+  "t": "לחמניות בריוש, 4\""
+ },
+ "8dd067efd326": {
+  "en": "Mayonnaise, heavy duty",
+  "t": "מיונז, לשימוש מקצועי"
+ },
+ "1ae1d8d51021": {
+  "en": "All-purpose flour",
+  "t": "קמח לכל מטרה"
+ },
+ "a68666bdf0e8": {
+  "en": "Canola fry oil",
+  "t": "שמן קנולה לטיגון"
+ },
+ "20afaf977e12": {
+  "en": "Breading",
+  "t": "ציפוי"
+ },
+ "e9c35cbc519b": {
+  "en": "flour, buttermilk, oil",
+  "t": "קמח, חלב חמוץ, שמן"
+ },
+ "a99a6854c87d": {
+  "en": "Smash burger",
+  "t": "סמאש בורגר"
+ },
+ "95ec05297c8c": {
+  "en": "No change",
+  "t": "ללא שינוי"
+ },
+ "4753ca76c7f3": {
+  "en": "Reading sample invoice…",
+  "t": "קורא את החשבונית לדוגמה…"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "סך הכול"
+ },
+ "074ab1871c9c": {
+  "en": "Recipe costs updated",
+  "t": "עלויות המתכונים עודכנו"
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "במעקב"
+ },
+ "e29a79fe0c34": {
+  "en": "Review",
+  "t": "לבדיקה"
+ },
+ "30aa2f6018b3": {
+  "en": "No chicken",
+  "t": "ללא עוף"
+ },
+ "5558e64ba1db": {
+  "en": "Reading the invoice…",
+  "t": "קורא את החשבונית…"
+ },
+ "3416f9b80b60": {
+  "en": "Finding every line item…",
+  "t": "מאתר כל שורה…"
+ },
+ "5ad37b4f819f": {
+  "en": "Reading pack sizes…",
+  "t": "קורא את גדלי האריזה…"
+ },
+ "183dfde0b391": {
+  "en": "Working out your price per unit…",
+  "t": "מחשב את המחיר שלך ליחידה…"
+ },
+ "ff2538b7cbed": {
+  "en": "Checking the math…",
+  "t": "בודק את החשבון…"
+ },
+ "03eb00f1916e": {
+  "en": "Almost there…",
+  "t": "כמעט סיימנו…"
+ },
+ "de747d6222f2": {
+  "en": "Please choose a photo or a PDF of your invoice.",
+  "t": "נא לבחור תמונה או PDF של החשבונית שלך."
+ },
+ "4f2a21b92f34": {
+  "en": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "t": "קובץ ה-PDF גדול מ-7 MB. נסה לייצא עותק קטן יותר או לצלם את הדף."
+ },
+ "08e491317b1d": {
+  "en": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "t": "לא ניתן לפתוח את פורמט התמונה הזה בדפדפן שלך. נא להשתמש ב-JPEG או PNG, או להגדיר את המצלמה ל״התאימות הגבוהה ביותר״ (Most compatible)."
+ },
+ "40751042e595": {
+  "en": "We couldn’t scan that one.",
+  "t": "לא הצלחנו לסרוק את הקובץ הזה."
+ },
+ "36c4a06fc249": {
+  "en": "Scanning…",
+  "t": "סורק…"
+ },
+ "9a3ea0598e7f": {
+  "en": "Something went wrong. Please try again.",
+  "t": "משהו השתבש. נא לנסות שוב."
+ },
+ "5c20ad9c30cb": {
+  "en": "The scan was interrupted. Please try again.",
+  "t": "הסריקה נקטעה. נא לנסות שוב."
+ },
+ "67124f44ff88": {
+  "en": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "t": "זה לא נראה כמו חשבונית ספק. נסה תמונה של עמוד החשבונית המלא."
+ },
+ "5807972952d4": {
+  "en": "Pack size unclear",
+  "t": "גודל האריזה לא ברור"
+ },
+ "ba03aa8b94b1": {
+  "en": "Supplier invoice",
+  "t": "חשבונית ספק"
+ },
+ "f71106fefb6b": {
+  "en": "Invoice {n}",
+  "t": "חשבונית {n}"
+ },
+ "d0e61e115e0b": {
+  "en": "Invoice details not printed",
+  "t": "פרטי החשבונית לא מודפסים"
+ },
+ "4a76e9ac398a": {
+  "en": "1 item read",
+  "t": "נקרא 1 פריט"
+ },
+ "9aee2e9572ab": {
+  "en": "{n} items read",
+  "t": "פריטים שנקראו: {n}"
+ },
+ "e77e8b5fd3a3": {
+  "en": "{n} priced per unit",
+  "t": "עם מחיר ליחידה: {n}"
+ },
+ "ddf9d0a939fb": {
+  "en": "Lines add up to the subtotal",
+  "t": "סכום השורות תואם לסכום הביניים"
+ },
+ "2ce8b683121f": {
+  "en": "Lines total {lines}, invoice says {subtotal}",
+  "t": "סכום השורות {lines}, בחשבונית כתוב {subtotal}"
+ },
+ "1f4d16b001d4": {
+  "en": "{n} to review",
+  "t": "לבדיקה: {n}"
+ },
+ "ddb3cacefb82": {
+  "en": "Check flags",
+  "t": "לבדוק סימונים"
+ },
+ "9591213329cb": {
+  "en": "Math doesn’t add up",
+  "t": "החשבון לא מסתדר"
+ },
+ "99d4ceaeba01": {
+  "en": "Low confidence",
+  "t": "ביטחון נמוך"
+ },
+ "97f7359ed801": {
+  "en": "Subtotal",
+  "t": "סכום ביניים"
+ },
+ "9be70f66f8dd": {
+  "en": "Tax",
+  "t": "מס"
+ },
+ "50d6d206a126": {
+  "en": "1 ingredient",
+  "t": "1 מרכיב"
+ },
+ "175d2d030d82": {
+  "en": "{n} ingredients",
+  "t": "מרכיבים: {n}"
+ },
+ "9573c1f80d8f": {
+  "en": "Week {n}",
+  "t": "שבוע {n}"
+ },
+ "543989167732": {
+  "en": "Sales {v}",
+  "t": "מכירות {v}"
+ },
+ "d10f62616cd2": {
+  "en": "Food cost {v}",
+  "t": "עלות מזון {v}"
+ },
+ "b6e64f78009a": {
+  "en": "Kept {v}",
+  "t": "נשאר {v}"
+ },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "הושלם"
+ },
+ "ae18b70a520d": {
+  "en": "Reading…",
+  "t": "קורא…"
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "מוכן"
+ },
+ "536d1becc4f5": {
+  "en": "▲ {pct} since last invoice",
+  "t": "▲ {pct} מאז החשבונית האחרונה"
+ },
+ "e4ec86e92355": {
+  "en": "last invoice",
+  "t": "חשבונית אחרונה"
+ },
+ "ebed2e438929": {
+  "en": "{price} per pound",
+  "t": "{price} לפאונד"
+ },
+ "cef0efe31b8c": {
+  "en": "cost {cost} · food cost {fc}",
+  "t": "עלות {cost} · עלות מזון {fc}"
+ },
+ "584a3de23aee": {
+  "en": "Review price",
+  "t": "מחיר לבדיקה"
+ }
+}

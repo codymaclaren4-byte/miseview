@@ -2,7 +2,7 @@
 // an existing menu, language row and hreflang links are replaced with the current list.
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 const TRANSLATED = new Set(['index', 'product', 'pricing', 'restaurants', 'demo', 'faq', 'about', 'security', 'contact', 'enquiry', 'thanks', '404']);
-const LANGS = [['en', 'en', 'English'], ['es', 'es', 'Español'], ['fr', 'fr', 'Français'], ['de', 'de', 'Deutsch'], ['it', 'it', 'Italiano'], ['pt', 'pt-BR', 'Português'], ['ru', 'ru', 'Русский'], ['hi', 'hi', 'हिन्दी'], ['vi', 'vi', 'Tiếng Việt'], ['th', 'th', 'ไทย'], ['ja', 'ja', '日本語'], ['zh', 'zh-Hans', '中文'], ['sw', 'sw', 'Kiswahili']];
+const LANGS = [['en', 'en', 'English'], ['es', 'es', 'Español'], ['fr', 'fr', 'Français'], ['de', 'de', 'Deutsch'], ['it', 'it', 'Italiano'], ['pt', 'pt-BR', 'Português'], ['ru', 'ru', 'Русский'], ['hi', 'hi', 'हिन्दी'], ['vi', 'vi', 'Tiếng Việt'], ['th', 'th', 'ไทย'], ['ja', 'ja', '日本語'], ['zh', 'zh-Hans', '中文'], ['sw', 'sw', 'Kiswahili'], ['ar', 'ar', 'العربية'], ['el', 'el', 'Ελληνικά'], ['am', 'am', 'አማርኛ'], ['he', 'he', 'עברית']];
 const dir = new URL('../public/', import.meta.url);
 for (const f of readdirSync(dir).filter((f) => f.endsWith('.html'))) {
   const page = f.replace(/\.html$/, '');

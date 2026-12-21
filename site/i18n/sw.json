@@ -1,0 +1,3478 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "Ruka hadi maudhui"
+ },
+ "8791f32ca243": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "t": "<1>Bidhaa</1><2>Jinsi Inavyofanya Kazi</2><3>Ijaribu</3><4>Bei</4><5>Skana</5><6>Kuhusu</6>"
+ },
+ "910ff19ecd93": {
+  "en": "<1>Log In</1> <2>Get Started</2>",
+  "t": "<1>Ingia</1> <2>Anza</2>"
+ },
+ "1e0fbc1468d6": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Bidhaa</1><2>Jinsi Inavyofanya Kazi</2><3>Ijaribu</3><4>Bei</4><5>Kuhusu</5><6>Skana halisi ya ankara</6><7>Ingia</7>"
+ },
+ "c91d9bfea19a": {
+  "en": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "t": "<1>Anza</1> <2>Hesabu Akiba Yako</2>"
+ },
+ "d9d66b6cd092": {
+  "en": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "t": "<1>Kilichobaki baada ya gharama ya chakula · kabla ya gharama za wafanyakazi na kodi ya pango</1><2>$0</2>"
+ },
+ "f2c2afc23caa": {
+  "en": "<1>Food cost this week</1><2>—</2>",
+  "t": "<1>Gharama ya chakula wiki hii</1><2>—</2>"
+ },
+ "0d3c66af33fe": {
+  "en": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "t": "<1>Wiki ya 6 · bei ya kuku +10.8%</1><2>Gharama ya chakula inaruka hadi 31.4%</2>"
+ },
+ "4d7be0a5fdd1": {
+  "en": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "t": "<1>Wiki ya 8 · imewekewa alama, bei imerekebishwa</1><2>Chini ya 30% tena, na inashuka</2>"
+ },
+ "cd97a4afd6ec": {
+  "en": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "t": "<1><2></2>Kilichobaki</1><3><4></4>Gharama ya chakula</3><5><6></6>Zaidi ya 30%</5><7>Wiki 12</7>"
+ },
+ "7dd58eee3057": {
+  "en": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "t": "Kielelezo: mauzo ya wiki 12 ya mgahawa wa kubuni, yaliyogawanywa kuwa gharama ya chakula na kilichobaki. Si matokeo ya wateja."
+ },
+ "85425386629b": {
+  "en": "Photo: mediha ekici / Unsplash",
+  "t": "Picha: mediha ekici / Unsplash"
+ },
+ "9663083f6ce8": {
+  "en": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "t": "<1><2>Jua gharama zako.</2></1><3><4>Linda faida yako.</4></3>"
+ },
+ "2dbd252d3cf4": {
+  "en": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "t": "Piga picha ankara ya msambazaji. MiseView husoma kila mstari, hukokotoa unacholipa hasa kwa kila pauni, na huonyesha athari yake kwa kila sahani kwenye menyu yako."
+ },
+ "f0a07d25d159": {
+  "en": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "t": "Anza bure · kisha $179/mwezi<1> kwa kila tawi</1> <2>→</2>"
+ },
+ "b04377e557d9": {
+  "en": "Per invoice",
+  "t": "Kwa kila ankara"
+ },
+ "ce70caaad427": {
+  "en": "1 photo",
+  "t": "Picha 1"
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "Imekaguliwa"
+ },
+ "5c472d3da335": {
+  "en": "Every line",
+  "t": "Kila mstari"
+ },
+ "22357ca6e782": {
+  "en": "Free trial",
+  "t": "Jaribio la bure"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "Siku 14"
+ },
+ "3ac963a774b3": {
+  "en": "Breaks even at",
+  "t": "Hurudisha gharama yake kwa"
+ },
+ "389b217ed0b1": {
+  "en": "1 h 39 m/wk",
+  "t": "Saa 1 dak 39/wiki"
+ },
+ "d921a30f9297": {
+  "en": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "t": "<1>MiseView</1> <2>Jinsi inavyofanya kazi</2> <3>Mabadiliko ya bei</3> <4>Ijaribu</4> <5>Kilichojumuishwa</5> <6>Akiba</6> <7>Bei</7> <8>Anza</8>"
+ },
+ "9a42b8205e18": {
+  "en": "01 · Capture & extract",
+  "t": "01 · Nasa na utoe data"
+ },
+ "05e605c81d63": {
+  "en": "One photo.<1/>Every line, understood.",
+  "t": "Picha moja.<1/>Kila mstari, umeeleweka."
+ },
+ "5685bf24fd8a": {
+  "en": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "t": "MiseView hutambua msambazaji, namba ya ankara na tarehe, kila bidhaa, ukubwa wa kifurushi na bei, kisha hukokotoa unacholipa hasa kwa kila pauni, galoni au kila kimoja. Jumla za mistari hulinganishwa na ankara, ili makosa yaonekane kabla hayajaenea."
+ },
+ "2aa49fe767a3": {
+  "en": "<1><2>0</2>/6</1><3>lines read</3>",
+  "t": "<1><2>0</2>/6</1><3>mistari imesomwa</3>"
+ },
+ "5e2a86ac3687": {
+  "en": "<1>Ready</1><2>no typing</2>",
+  "t": "<1>Tayari</1><2>bila kuandika</2>"
+ },
+ "43725bffeadc": {
+  "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "t": "<1>Harbor Foodservice</1><2>#10482 · 24 Nov</2>"
+ },
+ "2443148b9c62": {
+  "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "t": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "same": true
+ },
+ "87687ec071a1": {
+  "en": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "t": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "same": true
+ },
+ "dcb6f5dd4489": {
+  "en": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "t": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "same": true
+ },
+ "cb658b4e69f7": {
+  "en": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "t": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "same": true
+ },
+ "e4a5dfdb9d3e": {
+  "en": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "t": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "same": true
+ },
+ "27b3d53c4d10": {
+  "en": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "t": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "same": true
+ },
+ "1347d74ba9bb": {
+  "en": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "t": "<1>Kidari cha kuku</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>"
+ },
+ "a8770d3c166e": {
+  "en": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "t": "<1>Mikate ya brioche</1><2>$0.60/kimoja</2><3>vipande 48</3><4>+7.1%</4>"
+ },
+ "bde940ff06a0": {
+  "en": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "t": "<1>Mayonesi</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>"
+ },
+ "4b553dddd5b4": {
+  "en": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "t": "<1>Unga wa matumizi yote</1><2>$0.43/lb</2><3>50 lb</3><4></4>"
+ },
+ "e625bf0404fe": {
+  "en": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "t": "<1>Mafuta ya canola ya kukaangia</1><2>$1.09/lb</2><3>35 lb</3><4></4>"
+ },
+ "fa61162adfa0": {
+  "en": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "t": "<1>Ada ya ziada ya mafuta</1><2>$4.95</2><3>ada</3><4></4>"
+ },
+ "250d68eed0ad": {
+  "en": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "t": "<1>✓ Jumla zinalingana</1><2>$236.60</2><3>mistari + ada = jumla ya ankara</3><4></4>"
+ },
+ "5c5fdc6dc996": {
+  "en": "Illustrative · sample invoice, fictional supplier",
+  "t": "Kielelezo · ankara ya mfano, msambazaji wa kubuni"
+ },
+ "9a4d50df353b": {
+  "en": "02 · Connect",
+  "t": "02 · Unganisha"
+ },
+ "36dbc86d8594": {
+  "en": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "t": "Bei ya kuku inapanda Jumanne. Menyu yako inajua Jumanne hiyo hiyo."
+ },
+ "5d8a3fbb48f6": {
+  "en": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "t": "<1>Kidari cha kuku, kwa lb</1> <2>$2.12</2> <3>ankara ya mwisho</3>"
+ },
+ "6d0a8fd53ede": {
+  "en": "Chicken sandwich",
+  "t": "Sandwichi ya kuku"
+ },
+ "ea562931f20e": {
+  "en": "Menu price",
+  "t": "Bei ya menyu"
+ },
+ "71ed9f155352": {
+  "en": "Plate cost",
+  "t": "Gharama kwa sahani"
+ },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "Kiwango cha faida"
+ },
+ "7fb64e3fd19d": {
+  "en": "Chicken tenders",
+  "t": "Vipande vya kuku"
+ },
+ "4cedcb229327": {
+  "en": "Grilled chicken salad",
+  "t": "Saladi ya kuku wa kuchoma"
+ },
+ "2fe8641ccfc8": {
+  "en": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "t": "Gharama ya kila mapishi yanayotumia kiungo hukokotolewa upya kutoka kwenye ankara iliyobadilisha bei yake. Hakuna lahajedwali ya kusasisha."
+ },
+ "66ce8a0413da": {
+  "en": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "t": "<1>Faida ghafi, kwa mwezi</1><2/><3>$0</3>"
+ },
+ "d4aaa2c7f858": {
+  "en": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "t": "Kielelezo · mauzo ya mfano ya sandwichi 1,100, vipande vya kuku 800 na saladi 450 kwa mwezi"
+ },
+ "3fc56b707e5c": {
+  "en": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "t": "<1>75.8%</1><2>kiwango cha faida kwa viungo</2>"
+ },
+ "c5373349e7d8": {
+  "en": "03 · Understand",
+  "t": "03 · Elewa"
+ },
+ "42f5127befdb": {
+  "en": "Know what every plate earns.",
+  "t": "Jua kila sahani inaingiza kiasi gani."
+ },
+ "55fba946cedb": {
+  "en": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "t": "Bei ya menyu, gharama ya viungo, faida ghafi na kiwango cha faida, kwa kila mlo unaouza, kutokana na bei ulizolipa kweli."
+ },
+ "680a48fbf037": {
+  "en": "<1>Menu price</1><2>$13.25</2>",
+  "t": "<1>Bei ya menyu</1><2>$13.25</2>"
+ },
+ "533f879610dc": {
+  "en": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "t": "<1>Gharama ya viungo</1><2>$3.21 · 24.2%</2>"
+ },
+ "22656ff4330b": {
+  "en": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "t": "<1>Faida ghafi kabla ya gharama nyingine</1><2>$10.04</2>"
+ },
+ "c3469c63dfa7": {
+  "en": "Illustrative · chicken sandwich, fictional restaurant",
+  "t": "Kielelezo · sandwichi ya kuku, mgahawa wa kubuni"
+ },
+ "440230808386": {
+  "en": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "t": "<1>Senti</1> <2>chache</2> <3>kwa</3> <4>pauni.</4> <5>Ankara</5> <6>baada</6> <7>ya</7> <8>ankara.</8> <9>Bei</9> <10>ya</10> <11>menyu</11> <12>inabaki</12> <13>ile</13> <14>ile,</14> <15>na</15> <16>kiwango</16> <17>chako</17> <18>cha faida</18> <19>kinatoroka</19> <20>kimyakimya</20> <21>kupitia</21> <22>mlango wa</22> <23>nyuma.</23>"
+ },
+ "754bbf8bee37": {
+  "en": "Where profit leaks",
+  "t": "Faida inapovuja"
+ },
+ "7973525183f0": {
+  "en": "Small leaks.<1/>Every single week.",
+  "t": "Uvujaji mdogo.<1/>Kila wiki, bila kukosa."
+ },
+ "ee100c8a0d23": {
+  "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "t": "Senti kwa kila sahani huwa maelfu ya dola kwa mwaka. Hivi ndivyo zinavyopotea."
+ },
+ "f8728db0112b": {
+  "en": "Prices rise without anyone noticing.",
+  "t": "Bei hupanda bila mtu kugundua."
+ },
+ "9e55dd247f17": {
+  "en": "A few cents a pound, invoice after invoice.",
+  "t": "Senti chache kwa pauni, ankara baada ya ankara."
+ },
+ "e2d2ebb21e52": {
+  "en": "Menu prices stay put.",
+  "t": "Bei za menyu hazibadiliki."
+ },
+ "59b924e3f0a6": {
+  "en": "The menu was priced against last year’s costs.",
+  "t": "Bei za menyu ziliwekwa kwa gharama za mwaka jana."
+ },
+ "5dab631b4de3": {
+  "en": "Managers type invoices.",
+  "t": "Mameneja huingiza ankara kwa kuandika."
+ },
+ "48820754682d": {
+  "en": "Hours at a desk that belong on the floor.",
+  "t": "Saa nyingi ofisini ambazo zingefaa kutumika ukumbini."
+ },
+ "a7289b529cec": {
+  "en": "Recipe spreadsheets go stale.",
+  "t": "Lahajedwali za mapishi zinapitwa na wakati."
+ },
+ "9871d7b02eb9": {
+  "en": "Costed once, then rarely touched again.",
+  "t": "Gharama hukokotolewa mara moja, kisha huguswa mara chache."
+ },
+ "d02ed2843503": {
+  "en": "Plate costs are guesses.",
+  "t": "Gharama za sahani ni makisio."
+ },
+ "2fc38887e30f": {
+  "en": "Margins are estimated, not measured.",
+  "t": "Viwango vya faida vinakadiriwa, havipimwi."
+ },
+ "80b3f2e96fd6": {
+  "en": "Orders go out blind.",
+  "t": "Oda hutumwa bila taarifa."
+ },
+ "e7e1c7f1b7a9": {
+  "en": "No idea what you paid for it last month.",
+  "t": "Hujui ulilipa kiasi gani mwezi uliopita."
+ },
+ "0425814f9f93": {
+  "en": "Paperwork becomes overtime.",
+  "t": "Makaratasi yanageuka saa za ziada."
+ },
+ "980d19ebc7e2": {
+  "en": "Finished after the shift, often at overtime rates.",
+  "t": "Hukamilishwa baada ya zamu, mara nyingi kwa malipo ya saa za ziada."
+ },
+ "b691257bc499": {
+  "en": "THE FIX",
+  "t": "SULUHISHO"
+ },
+ "9d91f8689529": {
+  "en": "See it the day it happens.",
+  "t": "Ione siku ileile inapotokea."
+ },
+ "afa3d09bbadb": {
+  "en": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "t": "MiseView hugeuza kila ankara kuwa gharama za sasa, viwango vya faida vya sasa na hatua inayofuata iliyo wazi."
+ },
+ "58c76110f09c": {
+  "en": "By the numbers",
+  "t": "Kwa takwimu"
+ },
+ "62b790d8fc5c": {
+  "en": "Built to give you time back.",
+  "t": "Imejengwa ili kukurudishia muda."
+ },
+ "c6f135b0c0f6": {
+  "en": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "t": "<1><2>1</2><3>picha</3></1><4>kunasa ankara, kutoka kwenye simu au kompyuta yako.</4>"
+ },
+ "f855c2916a44": {
+  "en": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "t": "<1>Kila<2>mstari</2></1><3>hukaguliwa dhidi ya jumla ya ankara kabla ya kufikia gharama zako.</3>"
+ },
+ "a4a9810ca870": {
+  "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "t": "<1>1<2>saa</2> <3>39</3><4>dak</4></1><5>za muda wa kulipwa zinazookolewa kila wiki hulipia mpango, kwa $25 kwa saa.</5>"
+ },
+ "c5021abb8acd": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "t": "<1><2>14</2><3>siku</3></1><4>za jaribio la bure. Kadi ya benki au ya mkopo inahitajika ili kuanza; ghairi wakati wowote.</4>"
+ },
+ "7ddd66b689c9": {
+  "en": "Try it",
+  "t": "Ijaribu"
+ },
+ "1f4e248dbe31": {
+  "en": "Drag the price of chicken.",
+  "t": "Buruta bei ya kuku."
+ },
+ "0ef10294f7c7": {
+  "en": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "t": "Tazama milo mitatu inavyoathirika. Hili ndilo swali ambalo MiseView hujibu kila ankara inapofika."
+ },
+ "44beb251d265": {
+  "en": "<1>Chicken breast, per lb</1><2/>",
+  "t": "<1>Kidari cha kuku, kwa lb</1><2/>"
+ },
+ "6a5101cb2906": {
+  "en": "last invoice $2.12 · target food cost 28%",
+  "t": "ankara ya mwisho $2.12 · lengo la gharama ya chakula 28%"
+ },
+ "4d7a8d454bc5": {
+  "en": "Chicken breast price per pound",
+  "t": "Bei ya kidari cha kuku kwa pauni"
+ },
+ "80ea156e1b83": {
+  "en": "Healthy",
+  "t": "Salama"
+ },
+ "b0d0e3564a3a": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "t": "<1>Mabadiliko ya faida ghafi kwa mwezi ukilinganisha na $2.12/lb</1> <2>−$276</2>"
+ },
+ "2036001c6db0": {
+  "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "t": "Menyu na mauzo ya mfano, bei za kubuni. Salama kwa gharama ya chakula ya 28% au chini, fuatilia hadi 32%, kagua zaidi ya hapo."
+ },
+ "3c4a18a19252": {
+  "en": "In the app today",
+  "t": "Kwenye programu leo"
+ },
+ "cd46dc380b02": {
+  "en": "Everything between the invoice and the plate.",
+  "t": "Kila kitu kati ya ankara na sahani."
+ },
+ "bb374ac52a46": {
+  "en": "Available now",
+  "t": "Inapatikana sasa"
+ },
+ "a2617a26a352": {
+  "en": "Invoice scanning",
+  "t": "Uchanganuzi wa ankara"
+ },
+ "7088b16bd035": {
+  "en": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "t": "Picha au PDF. Msambazaji, tarehe, bidhaa, ukubwa wa vifurushi na bei kwa kipimo cha msingi, huku mistari inayohitaji kuangaliwa ikiwekewa alama ili ikaguliwe."
+ },
+ "5a7e41715f86": {
+  "en": "Recipe import & costing",
+  "t": "Kuingiza mapishi na kukokotoa gharama"
+ },
+ "115d9e9eb0ce": {
+  "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "t": "Leta mapishi yako, na gharama kwa kila sehemu zinabaki za sasa kulingana na bei kwenye ankara zako."
+ },
+ "3203515b8e72": {
+  "en": "Menu profitability",
+  "t": "Faida ya menyu"
+ },
+ "e26184327c0f": {
+  "en": "Plate cost, food cost % and margin for every item.",
+  "t": "Gharama kwa sahani, % ya gharama ya chakula na kiwango cha faida kwa kila mlo."
+ },
+ "08f3939fecc7": {
+  "en": "Supplier price alerts",
+  "t": "Arifa za bei za wasambazaji"
+ },
+ "cd5b855667c0": {
+  "en": "See every increase, and compare vendors for the same item.",
+  "t": "Ona kila ongezeko la bei, na linganisha wasambazaji kwa bidhaa ileile."
+ },
+ "78915ded8e80": {
+  "en": "Weekly recap",
+  "t": "Muhtasari wa wiki"
+ },
+ "f797594b914b": {
+  "en": "Last week’s food cost and where the money went, every Monday.",
+  "t": "Gharama ya chakula ya wiki iliyopita na pesa zilikokwenda, kila Jumatatu."
+ },
+ "4f8ba77d2f2d": {
+  "en": "Inventory counts & reporting",
+  "t": "Hesabu ya stoo na ripoti"
+ },
+ "cb26d43b0cd9": {
+  "en": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "t": "Matumizi, gharama ya chakula na taarifa ya faida na hasara ya kila wiki, kutokana na ulichonunua na ulichouza."
+ },
+ "e8fabe8b9500": {
+  "en": "Square & Toast sales",
+  "t": "Mauzo ya Square na Toast"
+ },
+ "53af8aa92eea": {
+  "en": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "t": "Unganisha mfumo wako wa POS kupata mauzo ya kila siku, au pakia CSV kutoka mfumo mwingine wowote."
+ },
+ "61009291d922": {
+  "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "t": "Bado haijajengwa, kwa hiyo hatudai kuwa nayo: QuickBooks au Xero, ukokotoaji wa gharama za wafanyakazi, programu asilia ya simu, au kuagiza kutoka kwa wasambazaji. <1>Ona jukwaa lote →</1>"
+ },
+ "88535df45625": {
+  "en": "Savings calculator",
+  "t": "Kikokotoo cha akiba"
+ },
+ "88f8fd8f3837": {
+  "en": "Calculate your savings.",
+  "t": "Hesabu akiba yako."
+ },
+ "7fc44e6d6a96": {
+  "en": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "t": "Rekebisha dhana zilingane na mgahawa wako. Kila matokeo husasishwa unapoendelea."
+ },
+ "18c7434890a6": {
+  "en": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "t": "<1>Faida halisi ya kiuchumi / mwaka</1><2>$22,652</2><3>Maelezo ↓</3>"
+ },
+ "852907e53833": {
+  "en": "Your restaurant",
+  "t": "Mgahawa wako"
+ },
+ "93e061c64db2": {
+  "en": "Monthly revenue",
+  "t": "Mapato ya mwezi"
+ },
+ "de9347378458": {
+  "en": "Revenue entered as",
+  "t": "Mapato yameingizwa kama"
+ },
+ "5df81561e7b9": {
+  "en": "Per location",
+  "t": "Kwa kila tawi"
+ },
+ "797a4917230e": {
+  "en": "All locations",
+  "t": "Matawi yote"
+ },
+ "b1d1fa9c4b34": {
+  "en": "Revenue for one location × 1 location.",
+  "t": "Mapato ya tawi moja × tawi 1."
+ },
+ "a8312fd0f65e": {
+  "en": "Number of locations",
+  "t": "Idadi ya matawi"
+ },
+ "aad4cf8b6627": {
+  "en": "Administrative time",
+  "t": "Muda wa kazi za ofisi"
+ },
+ "daa8c4ba36f3": {
+  "en": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "t": "Saa za kazi za ofisi kwa wiki kwa kila tawi<1>Ankara, kusasisha bei, gharama za mapishi, ripoti</1>"
+ },
+ "a23c4292a16b": {
+  "en": "hrs",
+  "t": "saa"
+ },
+ "8041df1a90d6": {
+  "en": "Share of that work automated",
+  "t": "Sehemu ya kazi hiyo inayofanywa kiotomatiki"
+ },
+ "100235887057": {
+  "en": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "t": "Gharama kamili ya mfanyakazi kwa saa<1>Mshahara pamoja na kodi na marupurupu</1>"
+ },
+ "0c880eae6b69": {
+  "en": "/hr",
+  "t": "/saa"
+ },
+ "dbde19c6fae5": {
+  "en": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "t": "Saa zilizookolewa zinazopunguza mishahara<1>Saa chache za kulipwa au saa za ziada chache. Zinazobaki ni muda unaohamishiwa kazi nyingine.</1>"
+ },
+ "e6e1b5861255": {
+  "en": "Food cost",
+  "t": "Gharama ya chakula"
+ },
+ "1d76301c0334": {
+  "en": "Current food cost",
+  "t": "Gharama ya chakula ya sasa"
+ },
+ "d1fb16255c21": {
+  "en": "Potential food cost reduction<1>Percentage points</1>",
+  "t": "Upunguzaji unaowezekana wa gharama ya chakula<1>Pointi za asilimia</1>"
+ },
+ "4abdfc6d463e": {
+  "en": "pts",
+  "t": "pointi"
+ },
+ "f015f559f169": {
+  "en": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "t": "Makadirio yanatumia usajili mmoja wa MiseView kwa kila tawi kwa <1>$179 kwa mwezi</1>."
+ },
+ "7c30f1c4974b": {
+  "en": "Reset to the example scenario",
+  "t": "Rudisha mfano wa awali"
+ },
+ "ca1739e77cb1": {
+  "en": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "t": "<1>Jumla ya faida halisi ya kiuchumi · kwa mwaka</1> <2>$22,652</2>"
+ },
+ "a239b651a2e7": {
+  "en": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "t": "Akiba ya pesa pamoja na thamani ya muda unaohamishiwa kazi nyingine, baada ya gharama ya usajili."
+ },
+ "7cc73ad2d7f0": {
+  "en": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "t": "<1>Makadirio ya akiba halisi ya pesa</1><2>$17,452</2><3>Akiba ya mishahara + akiba ya gharama ya chakula − usajili</3>"
+ },
+ "c1d809bc6799": {
+  "en": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "t": "<1>Marejesho ya pesa</1><2>812%</2><3>Akiba halisi ya pesa ÷ usajili wa mwaka</3>"
+ },
+ "1bd506bb2cae": {
+  "en": "Where the value comes from",
+  "t": "Thamani inatoka wapi"
+ },
+ "19697c4cd329": {
+  "en": "Food cost savings",
+  "t": "Akiba ya gharama ya chakula"
+ },
+ "470f1f730236": {
+  "en": "Payroll savings",
+  "t": "Akiba ya mishahara"
+ },
+ "7bace2dbc416": {
+  "en": "Reallocated time",
+  "t": "Muda uliohamishiwa kazi nyingine"
+ },
+ "8fde48f31aff": {
+  "en": "Subscription",
+  "t": "Usajili"
+ },
+ "fba62ba11730": {
+  "en": "Net benefit",
+  "t": "Faida halisi"
+ },
+ "569e00cf33dc": {
+  "en": "Weekly hours recovered",
+  "t": "Saa zilizookolewa kwa wiki"
+ },
+ "b31e9840036f": {
+  "en": "Monthly hours recovered",
+  "t": "Saa zilizookolewa kwa mwezi"
+ },
+ "3991b9f00229": {
+  "en": "Annual hours recovered",
+  "t": "Saa zilizookolewa kwa mwaka"
+ },
+ "068eaa8a5a17": {
+  "en": "Annual labor value",
+  "t": "Thamani ya kazi kwa mwaka"
+ },
+ "6776a5048329": {
+  "en": "Estimated payroll savings",
+  "t": "Makadirio ya akiba ya mishahara"
+ },
+ "c0c9e074feb6": {
+  "en": "Reallocated time value",
+  "t": "Thamani ya muda uliohamishiwa kazi nyingine"
+ },
+ "acc1c1879b51": {
+  "en": "Annual food cost savings",
+  "t": "Akiba ya gharama ya chakula kwa mwaka"
+ },
+ "fdb44d92dc2e": {
+  "en": "Total potential annual benefit",
+  "t": "Jumla ya faida inayowezekana kwa mwaka"
+ },
+ "0baa81aff20d": {
+  "en": "Subscription for a year (monthly plan)",
+  "t": "Usajili wa mwaka mmoja (mpango wa kila mwezi)"
+ },
+ "c984411cf2ed": {
+  "en": "New food cost",
+  "t": "Gharama mpya ya chakula"
+ },
+ "9915cffa6482": {
+  "en": "Break-even, weekly paid time",
+  "t": "Kurudisha gharama, muda wa kulipwa kwa wiki"
+ },
+ "02b10d843770": {
+  "en": "1 hr 39 min",
+  "t": "Saa 1 dak 39"
+ },
+ "58eeb5ed4334": {
+  "en": "Cash savings cover a year in",
+  "t": "Akiba ya pesa inalipia mwaka mmoja ndani ya"
+ },
+ "8c54f3de952a": {
+  "en": "40 days",
+  "t": "Siku 40"
+ },
+ "83ee58341521": {
+  "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "t": "Matokeo yote ni makadirio kulingana na dhana unazoingiza. Hayajahakikishwa na si ushauri wa kifedha wala wa uhasibu. Akiba ya mishahara hupatikana tu pale saa za kulipwa au saa za ziada zinapopunguzwa kweli."
+ },
+ "e5811185f70e": {
+  "en": "Subscription break-even",
+  "t": "Kurudisha gharama ya usajili"
+ },
+ "3d99f6a7457c": {
+  "en": "How much paid time covers the subscription?",
+  "t": "Ni muda gani wa kulipwa unaolipia usajili?"
+ },
+ "3264b8dd5a8e": {
+  "en": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "t": "<1>Muda wa kulipwa unaookolewa kwa wiki ili kurudisha gharama</1> <2>Saa 1 dak 39</2> <3>Kwa $179/mwezi na $25/saa.</3>"
+ },
+ "ed9297358473": {
+  "en": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "t": "Gharama ya mfanyakazi kwa saa<1>Gharama kamili: mshahara, kodi na marupurupu</1>"
+ },
+ "7b374fddf286": {
+  "en": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "t": "Muda wa kulipwa unaookolewa kwa wiki ili kurudisha gharama ya mpango wa $179 kwa mwezi, kulingana na gharama ya mfanyakazi kwa saa"
+ },
+ "00c0afc06387": {
+  "en": "Hourly cost",
+  "t": "Gharama kwa saa"
+ },
+ "153b375a4610": {
+  "en": "Weekly break-even",
+  "t": "Kurudisha gharama kwa wiki"
+ },
+ "533e33bebdc2": {
+  "en": "$15/hr",
+  "t": "$15/saa"
+ },
+ "b1f7f0bf66f0": {
+  "en": "2 hrs 45 min",
+  "t": "Saa 2 dak 45"
+ },
+ "9b1484380d3a": {
+  "en": "$20/hr",
+  "t": "$20/saa"
+ },
+ "18ac36fb787c": {
+  "en": "2 hrs 4 min",
+  "t": "Saa 2 dak 4"
+ },
+ "8cc3cc4418f7": {
+  "en": "$25/hr",
+  "t": "$25/saa"
+ },
+ "05979cd10129": {
+  "en": "$30/hr",
+  "t": "$30/saa"
+ },
+ "345aef94c529": {
+  "en": "1 hr 23 min",
+  "t": "Saa 1 dak 23"
+ },
+ "a4a4873fa4c2": {
+  "en": "$40/hr",
+  "t": "$40/saa"
+ },
+ "f94d0bfc668f": {
+  "en": "1 hr 2 min",
+  "t": "Saa 1 dak 2"
+ },
+ "e57b82093115": {
+  "en": "$50/hr",
+  "t": "$50/saa"
+ },
+ "6542948fc996": {
+  "en": "50 min",
+  "t": "Dak 50"
+ },
+ "5eff9ef3af0c": {
+  "en": "$60/hr",
+  "t": "$60/saa"
+ },
+ "b31b28ad784f": {
+  "en": "41 min",
+  "t": "Dak 41"
+ },
+ "d8c2dd7a9a34": {
+  "en": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "t": "Saa za kurudisha gharama kwa wiki = usajili wa mwezi × 12 ÷ 52 ÷ gharama ya mfanyakazi kwa saa. Hii inadhani kwamba muda uliookolewa unapunguza kweli saa za kulipwa au saa za ziada."
+ },
+ "a0d9bbad5f93": {
+  "en": "Pricing",
+  "t": "Bei"
+ },
+ "45aa51f28063": {
+  "en": "One plan. One price.",
+  "t": "Mpango mmoja. Bei moja."
+ },
+ "504d8c5092d8": {
+  "en": "Start with a 14-day free trial. A card is required to start.",
+  "t": "Anza na jaribio la bure la siku 14. Kadi ya benki au ya mkopo inahitajika ili kuanza."
+ },
+ "b1cba2db1f69": {
+  "en": "MiseView",
+  "t": "MiseView",
+  "same": true
+ },
+ "c2ad82ce777b": {
+  "en": "<1><2>$179</2></1><3>per location per month</3>",
+  "t": "<1><2>$179</2></1><3>kwa kila tawi kwa mwezi</3>"
+ },
+ "6a1738fab59f": {
+  "en": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "t": "Au <1>$1,948</1> kwa kila tawi kwa mwaka, hivyo unaokoa $200."
+ },
+ "af376f0aedc8": {
+  "en": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "t": "Hurudisha gharama yake ikiokoa takriban <1>saa 1 dak 39</1> za muda wa kazi za ofisi unaolipwa kila wiki, kwa $25/saa."
+ },
+ "bd2cb051773a": {
+  "en": "Get Started",
+  "t": "Anza"
+ },
+ "a035ae445629": {
+  "en": "What the plan covers",
+  "t": "Mpango unajumuisha nini"
+ },
+ "679d14bbb044": {
+  "en": "Recipe import and automatic portion costing",
+  "t": "Kuingiza mapishi na kukokotoa gharama kwa kila sehemu kiotomatiki"
+ },
+ "24e4cb7cd6b8": {
+  "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "t": "Gharama za milo ya menyu, % ya gharama ya chakula na mapendekezo ya kubadilisha bei katika muhtasari wako wa wiki"
+ },
+ "58a00cb93306": {
+  "en": "Supplier price alerts and vendor comparisons",
+  "t": "Arifa za bei za wasambazaji na ulinganisho wa wasambazaji"
+ },
+ "b6df897d2a7e": {
+  "en": "Inventory counts and financial reporting",
+  "t": "Hesabu ya stoo na ripoti za kifedha"
+ },
+ "275d0d6e964a": {
+  "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "t": "Kila kitu hapo juu kinapatikana kwenye programu leo. <1>Skana halisi ya ankara</1> kwenye tovuti hii ni bure kujaribu bila akaunti."
+ },
+ "abaec4522bf6": {
+  "en": "Billing",
+  "t": "Malipo"
+ },
+ "8a0018bd1383": {
+  "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "t": "Bei ni kwa dola za Marekani, kwa kila tawi. Lipa kila mwezi ($179) au kila mwaka ($1,948, hivyo unaokoa $200). Kodi ya mauzo, inapohusika, huongezwa wakati wa kulipa."
+ },
+ "9bdf8fdc8c31": {
+  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "Kila mgahawa unapata jaribio la bure la siku 14. Kadi ya benki au ya mkopo inahitajika ili kulianza. <1>Skana halisi ya ankara</1> inabaki bure kutumia bila akaunti."
+ },
+ "319aaae4dec4": {
+  "en": "Cancellation",
+  "t": "Kughairi"
+ },
+ "0d92e132a929": {
+  "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "t": "Ghairi wakati wowote kutoka sehemu ya Malipo (Billing) kwenye programu. Mpango wako unaendelea hadi mwisho wa kipindi ulicholipia; pesa za muda uliolipia hazirejeshwi."
+ },
+ "f9e2d8c21b7b": {
+  "en": "Locations, limits & support",
+  "t": "Matawi, mipaka na msaada"
+ },
+ "456e35d96c94": {
+  "en": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "t": "Kila tawi lina usajili wake. Msaada hutolewa kupitia <1>fomu ya mawasiliano</1>."
+ },
+ "decdc5fa0ee5": {
+  "en": "Pricing details and billing questions <1>→</1>",
+  "t": "Maelezo ya bei na maswali ya malipo <1>→</1>"
+ },
+ "5a2d8eadc273": {
+  "en": "Our story",
+  "t": "Hadithi yetu"
+ },
+ "282b8870bb1d": {
+  "en": "Built in the kitchen. Not just behind a computer.",
+  "t": "Imejengwa jikoni. Si nyuma ya kompyuta tu."
+ },
+ "d94817f2d6a2": {
+  "en": "About MiseView <1>→</1>",
+  "t": "Kuhusu MiseView <1>→</1>"
+ },
+ "304370414189": {
+  "en": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "t": "Wamiliki wa migahawa hawapaswi kutumia saa nyingi kuingiza ankara, kusasisha lahajedwali na kukokotoa upya mapishi ili tu kujua kama wanapata faida."
+ },
+ "8eda8ab615ca": {
+  "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "t": "MiseView iliundwa na mwendeshaji wa mgahawa anayeelewa changamoto za kifedha, mzigo wa kazi za ofisi na shinikizo la uendeshaji ambalo jikoni za kibiashara hukabiliana nalo kila siku."
+ },
+ "fb207f8c67c1": {
+  "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "t": "Dhamira yetu ni kuwapa wamiliki wa migahawa uwazi wa kifedha wanaouhitaji bila kuongeza kazi kwenye ratiba zao ambazo tayari zimejaa."
+ },
+ "bb801892ab33": {
+  "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "t": "<1>Mwanzilishi, MiseView</1><2>Mwendeshaji wa mgahawa</2>"
+ },
+ "51b5251d8610": {
+  "en": "Made for the way your kitchen runs.",
+  "t": "Imeundwa kwa jinsi jiko lako linavyofanya kazi."
+ },
+ "e6c8c9d3b8dd": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "t": "Shughuli tofauti, swali lilelile: kila mlo unagharimu kiasi gani hasa, na unaingiza kiasi gani?"
+ },
+ "1add2969b5f6": {
+  "en": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "t": "<1>Migahawa huru</1><2>Jua gharama za sahani zako bila timu ya ofisi.</2>"
+ },
+ "6488e041fd87": {
+  "en": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "t": "<1>Magari ya chakula</1><2>Menyu ndogo, viwango finyu vya faida, ankara kutoka garini.</2>"
+ },
+ "cc280756a561": {
+  "en": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "t": "<1>Migahawa ya huduma ya haraka</1><2>Mauzo mengi hufanya kila senti kwa kila mlo kuwa muhimu.</2>"
+ },
+ "903a5127abe6": {
+  "en": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "t": "<1>Migahawa ya huduma kamili</1><2>Menyu pana na wasambazaji wengi, vyote vikiwa vya sasa.</2>"
+ },
+ "99961fed09f6": {
+  "en": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "t": "<1>Migahawa ya kahawa</1><2>Weka bei za vinywaji na keki kulingana na gharama halisi za viungo.</2>"
+ },
+ "570ba64de11b": {
+  "en": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "t": "<1>Wapishi wa sherehe</1><2>Toa bei za matukio kwa bei za leo, si za robo mwaka iliyopita.</2>"
+ },
+ "d0b26206f5ef": {
+  "en": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "t": "<1>Makundi ya matawi mengi</1><2>Linganisha manunuzi na viwango vya faida kati ya matawi.</2>"
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "t": "Maswali"
+ },
+ "b8652c0c661c": {
+  "en": "Questions, answered.",
+  "t": "Maswali, yamejibiwa."
+ },
+ "c13706131487": {
+  "en": "Straight answers about what MiseView does and how billing works.",
+  "t": "Majibu ya moja kwa moja kuhusu kile MiseView hufanya na jinsi malipo yanavyofanya kazi."
+ },
+ "15e20a398478": {
+  "en": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "t": "<1>Ona maswali yote <2>→</2></1><3>Tuulize moja kwa moja <4>→</4></3>"
+ },
+ "236ad7c16ac8": {
+  "en": "What is MiseView?",
+  "t": "MiseView ni nini?"
+ },
+ "36fb85f6191b": {
+  "en": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "t": "MiseView ni programu ya uchambuzi wa kifedha kwa migahawa. Inageuza ankara za wasambazaji, mapishi na bei za viungo kuwa takwimu zilizo wazi: kila mlo unagharimu kiasi gani kuandaa, unaingiza kiasi gani, na mabadiliko gani ya bei yanaathiri viwango vyako vya faida."
+ },
+ "e1a61c830c44": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "t": "Usomaji wa ankara, kukokotoa gharama za mapishi, kufuatilia bei, faida ya menyu na taarifa ya faida na hasara ya kila wiki vyote vinapatikana kwenye programu leo. Anza na jaribio la bure la siku 14, au jaribu skana ya bure ya ankara kwenye tovuti hii bila akaunti."
+ },
+ "a8fa5071d11c": {
+  "en": "How does invoice scanning work?",
+  "t": "Uchanganuzi wa ankara unafanyaje kazi?"
+ },
+ "22ddfafebb1b": {
+  "en": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "t": "Piga picha au pakia ankara ya msambazaji kama JPEG, PNG, WebP au PDF hadi 7 MB. MiseView husoma kila mstari (kiungo, ukubwa wa kifurushi, idadi, bei kwa kipimo na jumla ya mstari), hukokotoa bei yako kwa kila pauni, galoni au kila kimoja, na hukagua kwamba mistari inajumlika kufikia jumla za ankara."
+ },
+ "dd79a90224c9": {
+  "en": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "t": "<1>Skana halisi</1> haihifadhi faili lako wala matokeo. Yanabaki kwenye kichupo cha kivinjari chako hadi utakapokifunga au kuyapakua kama CSV."
+ },
+ "35dc88f3b071": {
+  "en": "Can I photograph handwritten recipes?",
+  "t": "Je, naweza kupiga picha mapishi yaliyoandikwa kwa mkono?"
+ },
+ "8fce5f72ea5f": {
+  "en": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "t": "Ndiyo. Pakia picha au PDF za mapishi yako, yaliyoandikwa kwa mkono au kuchapishwa, na MiseView huyaingiza ili uyakague kabla hayajahifadhiwa."
+ },
+ "6aa9d6d8c218": {
+  "en": "How accurate is the AI?",
+  "t": "AI ni sahihi kiasi gani?"
+ },
+ "bd542cb98d12": {
+  "en": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "t": "Usahihi unategemea ubora wa picha na mpangilio wa ankara, na bado hatuchapishi kiwango cha usahihi. Kila uchanganuzi hukagua kwamba idadi × bei inalingana na jumla ya kila mstari na kwamba mistari inajumlika kufikia jumla ndogo, na huweka alama kwenye mistari yenye uhakika mdogo. Daima linganisha thamani zilizotolewa na ankara halisi."
+ },
+ "825debbca58e": {
+  "en": "Does MiseView integrate with my POS system?",
+  "t": "Je, MiseView inaunganishwa na mfumo wangu wa POS?"
+ },
+ "6ada9d428bcf": {
+  "en": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "t": "Ndiyo. Square na Toast huunganishwa moja kwa moja na kusawazisha mauzo yako na milo ya menyu. POS nyingine yoyote inafanya kazi kwa kupakia CSV ya mauzo. Ikiwa ungependa muunganisho wa moja kwa moja na mfumo mwingine, <1>tuambie unatumia upi</1>."
+ },
+ "6b8fa1e6cdc6": {
+  "en": "Is my financial information secure?",
+  "t": "Je, taarifa zangu za kifedha ziko salama?"
+ },
+ "989fe311eab4": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "t": "Hiki ndicho kilicho kweli leo: tovuti na programu hutolewa kupitia HTTPS pekee; data ya kila mgahawa imetenganishwa kwenye hifadhidata kwa usalama wa ngazi ya safu (row-level security), na kila ombi huidhinishwa kwenye seva; wamiliki huamua nani anaona nini kwa kutumia majukumu ya timu; na malipo hushughulikiwa na Stripe, kwa hiyo MiseView haioni kamwe namba za kadi. Skana ya bure kwenye tovuti hii haihifadhi ankara yako wala matokeo yake."
+ },
+ "45c7d869a7e1": {
+  "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "t": "Hatudai vyeti ambavyo hatujapata. Ona <1>ukurasa wetu wa usalama</1> kwa maelezo."
+ },
+ "db37d13c1094": {
+  "en": "How does billing work?",
+  "t": "Malipo yanafanyaje kazi?"
+ },
+ "ff6a8ba79902": {
+  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "Anza na jaribio la bure la siku 14; kadi ya benki au ya mkopo inahitajika ili kuanza. Baada ya hapo, MiseView ni $179 kwa kila tawi kwa mwezi, au $1,948 kwa kila tawi kwa mwaka, hivyo unaokoa $200. Bei ni kwa dola za Marekani, na kodi ya mauzo, inapohusika, huongezwa wakati wa kulipa."
+ },
+ "69e9d117f29b": {
+  "en": "Can I cancel my subscription?",
+  "t": "Je, naweza kughairi usajili wangu?"
+ },
+ "a90eecee7563": {
+  "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "t": "Ndiyo. Ghairi wakati wowote kutoka sehemu ya Malipo (Billing) kwenye programu. Mpango wako unaendelea hadi mwisho wa kipindi ulicholipia; pesa za muda uliolipia hazirejeshwi. Ona <1>Masharti ya Huduma</1> yetu."
+ },
+ "8aab93e26963": {
+  "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "t": "<1>Kila kiungo.</1><2>Kila saa.</2><3>Kila dola.</3>"
+ },
+ "d6e16a0f73d7": {
+  "en": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "t": "Ona pesa zako zinakokwenda, elewa menyu yako inaingiza nini, na tumia muda mfupi zaidi kushughulikia takwimu."
+ },
+ "0d8bc9718feb": {
+  "en": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "t": "<1>Anza na MiseView <2>→</2></1> <3>Hesabu Akiba Yako</3>"
+ },
+ "54f052989219": {
+  "en": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "t": "<1>Ankara</1><2>Mapishi</2><3>Bei za viungo</3><4>Viwango vya faida vya menyu</4>"
+ },
+ "1affba8ab86b": {
+  "en": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "t": "Uchambuzi wa kifedha kwa migahawa. Ankara, mapishi na bei za viungo hugeuzwa kuwa takwimu zilizo wazi kuhusu gharama na mapato ya menyu yako."
+ },
+ "8842e5b44771": {
+  "en": "Leave this empty",
+  "t": "Acha hiki kitupu"
+ },
+ "67f10cb797ec": {
+  "en": "Product updates",
+  "t": "Habari za bidhaa"
+ },
+ "d6981f74767d": {
+  "en": "Subscribe",
+  "t": "Jiandikishe"
+ },
+ "dd3b86d1ef21": {
+  "en": "Product",
+  "t": "Bidhaa"
+ },
+ "123a7f2fcc9a": {
+  "en": "Platform",
+  "t": "Jukwaa"
+ },
+ "8cecc82d72d6": {
+  "en": "How It Works",
+  "t": "Jinsi Inavyofanya Kazi"
+ },
+ "65c0f53ee780": {
+  "en": "Live invoice scanner",
+  "t": "Skana halisi ya ankara"
+ },
+ "ab772c4da09d": {
+  "en": "Who it’s for",
+  "t": "Ni kwa ajili ya nani"
+ },
+ "7a1994999d18": {
+  "en": "Company",
+  "t": "Kampuni"
+ },
+ "6b21fb791ac0": {
+  "en": "About",
+  "t": "Kuhusu"
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "Wasiliana"
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "t": "Msaada"
+ },
+ "6915658d3335": {
+  "en": "Partners & groups",
+  "t": "Washirika na makundi"
+ },
+ "33a579ffc0dc": {
+  "en": "Trust",
+  "t": "Kuaminika"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "Usalama"
+ },
+ "9db108ba6b7f": {
+  "en": "Privacy Policy",
+  "t": "Sera ya Faragha"
+ },
+ "0c8a9a95e21a": {
+  "en": "Terms of Service",
+  "t": "Masharti ya Huduma"
+ },
+ "5f039f03f58c": {
+  "en": "© <1>2026</1> MiseView. All rights reserved.",
+  "t": "© <1>2026</1> MiseView. Haki zote zimehifadhiwa."
+ },
+ "bb7521504a06": {
+  "en": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "t": "<1>Faragha</1><2>Masharti</2><3>Usalama</3>"
+ },
+ "3097f59df651": {
+  "en": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "t": "MiseView | Programu ya Gharama ya Chakula na Uchanganuzi wa Ankara kwa Migahawa"
+ },
+ "7acf35e1ee1b": {
+  "en": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "t": "MiseView hugeuza ankara za wasambazaji, mapishi na bei za viungo kuwa uchambuzi wa kifedha kwa migahawa. Punguza saa za kazi za ofisi, dhibiti gharama ya chakula na linda viwango vyako vya faida."
+ },
+ "1c9e3aca225a": {
+  "en": "MiseView. Know your costs. Keep your profits.",
+  "t": "MiseView. Jua gharama zako. Linda faida yako."
+ },
+ "73ab14585493": {
+  "en": "MiseView home",
+  "t": "Ukurasa mkuu wa MiseView"
+ },
+ "a9a96ec01949": {
+  "en": "Primary",
+  "t": "Urambazaji mkuu"
+ },
+ "8a6503260eae": {
+  "en": "Language: English",
+  "t": "Lugha: Kiswahili"
+ },
+ "197101e9db29": {
+  "en": "Open menu",
+  "t": "Fungua menyu"
+ },
+ "b1d702459399": {
+  "en": "Mobile",
+  "t": "Urambazaji wa simu"
+ },
+ "89b86ab0e66f": {
+  "en": "Language",
+  "t": "Lugha"
+ },
+ "13850de74216": {
+  "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "t": "Tiketi za oda zikining’inia kwenye reli ya tiketi jikoni mwa mgahawa"
+ },
+ "7e439c353ec8": {
+  "en": "On this page",
+  "t": "Kwenye ukurasa huu"
+ },
+ "22ead348807c": {
+  "en": "Sample invoice from Harbor Foodservice, total $236.60",
+  "t": "Ankara ya mfano kutoka Harbor Foodservice, jumla $236.60"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "Tatizo"
+ },
+ "cb0824855783": {
+  "en": "Savings calculator inputs",
+  "t": "Data ya kuingiza kwenye kikokotoo cha akiba"
+ },
+ "cb42812d8e88": {
+  "en": "Monthly revenue slider",
+  "t": "Kitelezi cha mapato ya mwezi"
+ },
+ "103c1d1541da": {
+  "en": "Number of locations slider",
+  "t": "Kitelezi cha idadi ya matawi"
+ },
+ "82111bf37120": {
+  "en": "Weekly admin hours per location slider",
+  "t": "Kitelezi cha saa za kazi za ofisi kwa wiki kwa kila tawi"
+ },
+ "d93934598203": {
+  "en": "Share of that work automated slider",
+  "t": "Kitelezi cha sehemu ya kazi inayofanywa kiotomatiki"
+ },
+ "687b0b03a06f": {
+  "en": "Fully loaded hourly employee cost slider",
+  "t": "Kitelezi cha gharama kamili ya mfanyakazi kwa saa"
+ },
+ "beedf51f4f3c": {
+  "en": "Recovered hours that reduce payroll slider",
+  "t": "Kitelezi cha saa zilizookolewa zinazopunguza mishahara"
+ },
+ "f38d2db1c453": {
+  "en": "Current food cost slider",
+  "t": "Kitelezi cha gharama ya chakula ya sasa"
+ },
+ "31d8cb4413d4": {
+  "en": "Potential food cost reduction slider",
+  "t": "Kitelezi cha upunguzaji unaowezekana wa gharama ya chakula"
+ },
+ "dbde0fcabc1b": {
+  "en": "Breakdown of annual benefit",
+  "t": "Mgawanyo wa faida ya mwaka"
+ },
+ "d00215ee8715": {
+  "en": "Hourly employee cost in dollars",
+  "t": "Gharama ya mfanyakazi kwa saa kwa dola"
+ },
+ "70668a18b608": {
+  "en": "Hourly employee cost slider",
+  "t": "Kitelezi cha gharama ya mfanyakazi kwa saa"
+ },
+ "5e9c78953f13": {
+  "en": "You’re on the list. We’ll email you product updates.",
+  "t": "Umeorodheshwa. Tutakutumia habari za bidhaa kwa barua pepe."
+ },
+ "8498c090dc33": {
+  "en": "you@restaurant.com",
+  "t": "you@restaurant.com",
+  "same": true
+ },
+ "14864a386ba4": {
+  "en": "Enter your email address.",
+  "t": "Weka anwani yako ya barua pepe."
+ },
+ "902c91d94e0f": {
+  "en": "Legal",
+  "t": "Kisheria"
+ },
+ "95796acb2105": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Bidhaa</1><2>Jinsi Inavyofanya Kazi</2><3>Akiba</3><4>Bei</4><5>Kuhusu</5>"
+ },
+ "92a9f0040167": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Bidhaa</1><2>Jinsi Inavyofanya Kazi</2><3>Akiba</3><4>Bei</4><5>Kuhusu</5><6>Skana halisi ya ankara</6><7>Ingia</7>"
+ },
+ "c4643d6e97a2": {
+  "en": "The platform",
+  "t": "Jukwaa"
+ },
+ "f15828db1a64": {
+  "en": "The numbers behind your menu, kept current.",
+  "t": "Takwimu nyuma ya menyu yako, zikiwa za sasa."
+ },
+ "cd8315e3ffc1": {
+  "en": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "t": "MiseView huunganisha ankara unazopokea tayari na mapishi unayoandaa tayari na takwimu zinazoamua faida yako: gharama kwa sahani, kiwango cha faida na mabadiliko ya bei yanayoathiri hivyo viwili."
+ },
+ "31c353f1bac9": {
+  "en": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "t": "<1>Anza</1><2>Jaribu skana halisi ya ankara</2>"
+ },
+ "caf8c32e58e8": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "t": "<1>MiseView ilipo leo.</1> Usomaji wa ankara, kukokotoa gharama za mapishi, historia ya bei za viungo, faida ya menyu na ripoti vyote vinapatikana kwenye programu sasa. Chochote ambacho bado kimepangwa kwa siku zijazo kimeandikwa hivyo hapa chini. Skana ya bure ya ankara kwenye tovuti hii inafanya kazi bila akaunti."
+ },
+ "45d8d528d518": {
+  "en": "Intelligent invoice processing",
+  "t": "Uchakataji mahiri wa ankara"
+ },
+ "f6b116f20267": {
+  "en": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Piga picha au pakia ankara ya msambazaji. MiseView husoma kila mstari, hukokotoa unacholipa hasa kwa kila pauni, galoni au kila kimoja, na hukagua hesabu dhidi ya jumla za ankara."
+ },
+ "15eb30073205": {
+  "en": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "t": "<1>Piga picha au pakia ankara (picha au PDF)</1><2>Inapatikana sasa</2>"
+ },
+ "8f068b34b56d": {
+  "en": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "t": "<1>Toa msambazaji, namba ya ankara na tarehe</1><2>Inapatikana sasa</2>"
+ },
+ "b0030d62daeb": {
+  "en": "<1>Identify ingredient names</1><2>Available now</2>",
+  "t": "<1>Tambua majina ya viungo</1><2>Inapatikana sasa</2>"
+ },
+ "2a4fa8058de1": {
+  "en": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "t": "<1>Toa idadi, ukubwa wa vifurushi na vipimo</1><2>Inapatikana sasa</2>"
+ },
+ "078f6aae0376": {
+  "en": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "t": "<1>Toa bei na bei kwa kipimo cha msingi</1><2>Inapatikana sasa</2>"
+ },
+ "dca024b39f2b": {
+  "en": "<1>Flag lines that need review</1><2>Available now</2>",
+  "t": "<1>Weka alama kwenye mistari inayohitaji kukaguliwa</1><2>Inapatikana sasa</2>"
+ },
+ "ac1efe9448e4": {
+  "en": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "t": "<1>Sahihisha thamani zilizotolewa papo hapo</1><2>Inapatikana sasa</2>"
+ },
+ "5513fedb7098": {
+  "en": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "t": "<1>Hifadhi historia ya manunuzi kwenye akaunti yako</1><2>Inapatikana sasa</2>"
+ },
+ "69301d489af6": {
+  "en": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "t": "<1>Faida ya kifedha</1><2>Punguza saa za kulipwa za kuingiza data.</2>"
+ },
+ "8003f231d546": {
+  "en": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "t": "<1>Harbor Foodservice</1><2/><3>Ankara #10482 · mistari 6</3>"
+ },
+ "094651e44643": {
+  "en": "Totals match",
+  "t": "Jumla zinalingana"
+ },
+ "7ddfd264324f": {
+  "en": "Ingredient",
+  "t": "Kiungo"
+ },
+ "152a5035bf6b": {
+  "en": "Pack",
+  "t": "Kifurushi"
+ },
+ "16a067af179c": {
+  "en": "Your price",
+  "t": "Bei yako"
+ },
+ "92c658ab7c06": {
+  "en": "<1></1>Chicken breast",
+  "t": "<1></1>Kidari cha kuku"
+ },
+ "72b4bd5f7137": {
+  "en": "4/10 LB",
+  "t": "4/10 LB",
+  "same": true
+ },
+ "5d140157e31a": {
+  "en": "<1>$2.35</1>/lb",
+  "t": "<1>$2.35</1>/lb",
+  "same": true
+ },
+ "07d5c07e6967": {
+  "en": "<1></1>Brioche buns",
+  "t": "<1></1>Mikate ya brioche"
+ },
+ "414d8929ce21": {
+  "en": "4/12 CT",
+  "t": "4/12 CT",
+  "same": true
+ },
+ "b50da20a5001": {
+  "en": "<1>$0.60</1>/ea",
+  "t": "<1>$0.60</1>/kimoja"
+ },
+ "86451e9f9015": {
+  "en": "<1></1>Mayonnaise",
+  "t": "<1></1>Mayonesi"
+ },
+ "5cb051b0fe17": {
+  "en": "4/1 GAL",
+  "t": "4/1 GAL",
+  "same": true
+ },
+ "aaba8cd9fc99": {
+  "en": "<1>$12.30</1>/gal",
+  "t": "<1>$12.30</1>/gal",
+  "same": true
+ },
+ "0ac675aa7b03": {
+  "en": "<1></1>All-purpose flour",
+  "t": "<1></1>Unga wa matumizi yote"
+ },
+ "e91930370a51": {
+  "en": "50 LB",
+  "t": "50 LB",
+  "same": true
+ },
+ "b9945356ac05": {
+  "en": "<1>$0.43</1>/lb",
+  "t": "<1>$0.43</1>/lb",
+  "same": true
+ },
+ "11d146b4db0e": {
+  "en": "<1></1>Canola fry oil",
+  "t": "<1></1>Mafuta ya canola ya kukaangia"
+ },
+ "9a9bca33e417": {
+  "en": "35 LB",
+  "t": "35 LB",
+  "same": true
+ },
+ "38dc672a2108": {
+  "en": "<1>$1.09</1>/lb",
+  "t": "<1>$1.09</1>/lb",
+  "same": true
+ },
+ "f0d02e24f0b4": {
+  "en": "One line flagged for a quick review. Illustrative output.",
+  "t": "Mstari mmoja umewekewa alama kwa ukaguzi wa haraka. Matokeo ya kielelezo."
+ },
+ "68f93a08fb53": {
+  "en": "Illustrative interface with sample data.",
+  "t": "Kiolesura cha kielelezo chenye data ya mfano."
+ },
+ "8a9c6cfaa0af": {
+  "en": "Automatic recipe costing",
+  "t": "Ukokotoaji wa gharama za mapishi kiotomatiki"
+ },
+ "ed36c46acef9": {
+  "en": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "t": "Leta kitabu cha mapishi ulicho nacho tayari. Piga picha kurasa zilizoandikwa kwa mkono au kuchapishwa, au ingiza viungo moja kwa moja, na gharama ya kila mapishi hukokotolewa kutokana na bei za ankara zako za hivi karibuni."
+ },
+ "f7f6b5f4840a": {
+  "en": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "t": "<1>Piga picha vitabu vya mapishi ulivyo navyo</1><2>Inapatikana sasa</2>"
+ },
+ "1b141e48df3d": {
+  "en": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "t": "<1>Weka kidijitali mapishi yaliyoandikwa kwa mkono au kuchapishwa</1><2>Inapatikana sasa</2>"
+ },
+ "368ef30de8f9": {
+  "en": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "t": "<1>Ingiza viungo na kiasi chake</1><2>Inapatikana sasa</2>"
+ },
+ "52b458cbac17": {
+  "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "t": "<1>Kokotoa gharama za mapishi na za kila kundi la upishi</1><2>Inapatikana sasa</2>"
+ },
+ "61bb31a73e4c": {
+  "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "t": "<1>Sasisha gharama kiotomatiki bei zinapobadilika</1><2>Inapatikana sasa</2>"
+ },
+ "9790491342e3": {
+  "en": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "t": "<1>Kokotoa gharama kwa kila sehemu</1><2>Inapatikana sasa</2>"
+ },
+ "ac10738f35d0": {
+  "en": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "t": "<1>Faida ya kifedha</1><2>Punguza kazi za usimamizi zinazojirudia na uone gharama halisi za sahani.</2>"
+ },
+ "34c0da424838": {
+  "en": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "t": "<1>Sandwichi ya kuku</1><2/><3>Kutoka kitabu cha mapishi, ukurasa wa 14 · sehemu 1</3>"
+ },
+ "1e5ff9e500c2": {
+  "en": "Qty",
+  "t": "Kiasi"
+ },
+ "64ae43e8fe76": {
+  "en": "Cost",
+  "t": "Gharama"
+ },
+ "9501a9425ce7": {
+  "en": "Chicken breast",
+  "t": "Kidari cha kuku"
+ },
+ "96772d93705a": {
+  "en": "8 oz",
+  "t": "8 oz",
+  "same": true
+ },
+ "073967aa3184": {
+  "en": "Brioche bun",
+  "t": "Mkate wa brioche"
+ },
+ "b6acd13a6d98": {
+  "en": "1 ea",
+  "t": "1 kimoja"
+ },
+ "fd362cfc9ad7": {
+  "en": "Breading <1>flour, buttermilk, fry oil</1>",
+  "t": "Unga wa kupaka <1>unga, maziwa ya mtindi, mafuta ya kukaangia</1>"
+ },
+ "7f01fe787c49": {
+  "en": "batch",
+  "t": "kundi"
+ },
+ "243575238ffc": {
+  "en": "Pickles",
+  "t": "Achari"
+ },
+ "34ae80bdb6a2": {
+  "en": "2 oz",
+  "t": "2 oz",
+  "same": true
+ },
+ "499833d11fcf": {
+  "en": "Seasoning",
+  "t": "Vikolezo"
+ },
+ "a50d72d50b5e": {
+  "en": "0.4 oz",
+  "t": "0.4 oz",
+  "same": true
+ },
+ "4b1427aeddd9": {
+  "en": "Mayonnaise",
+  "t": "Mayonesi"
+ },
+ "f594b72ee707": {
+  "en": "1.5 fl oz",
+  "t": "1.5 fl oz",
+  "same": true
+ },
+ "e20bf16cd3e0": {
+  "en": "Cost per portion",
+  "t": "Gharama kwa kila sehemu"
+ },
+ "18257b32d782": {
+  "en": "Food cost at $13.25",
+  "t": "Gharama ya chakula kwa $13.25"
+ },
+ "a100e17bfcdb": {
+  "en": "Ingredient price intelligence",
+  "t": "Uchambuzi wa bei za viungo"
+ },
+ "627476a3b986": {
+  "en": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "t": "Kila ankara inakuwa rekodi ya bei. Ona jinsi gharama ya kila kiungo ilivyobadilika, linganisha wasambazaji kwa vigezo sawa, na ujue kitu muhimu kinapobadilika."
+ },
+ "311284216c4c": {
+  "en": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "t": "<1>Linganisha bei kati ya ankara zilizochanganuliwa katika kipindi kimoja</1><2>Inapatikana sasa</2>"
+ },
+ "21e1cfecf503": {
+  "en": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "t": "<1>Geuza ukubwa wa vifurushi kuwa bei kwa lb, gal au kila kimoja</1><2>Inapatikana sasa</2>"
+ },
+ "506c5d5b2a2c": {
+  "en": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "t": "<1>Fuatilia historia ya bei za viungo</1><2>Inapatikana sasa</2>"
+ },
+ "e12a1c722b9a": {
+  "en": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "t": "<1>Tambua ongezeko la bei kiotomatiki</1><2>Inapatikana sasa</2>"
+ },
+ "bd3cdcbf26b8": {
+  "en": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "t": "<1>Linganisha bei za wasambazaji kwa kipimo kimoja</1><2>Inapatikana sasa</2>"
+ },
+ "cbe7d815432d": {
+  "en": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "t": "<1>Arifa gharama za viungo muhimu zinapobadilika</1><2>Inapatikana sasa</2>"
+ },
+ "48485e006a82": {
+  "en": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "t": "<1>Faida ya kifedha</1><2>Pata fursa za kupunguza gharama za manunuzi.</2>"
+ },
+ "7712c26bede0": {
+  "en": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "t": "<1>Kidari cha kuku, bila mfupa</1><2/><3>Bei kwa lb · wiki 12 zilizopita</3>"
+ },
+ "b6a9821dd21d": {
+  "en": "Supplier · pack",
+  "t": "Msambazaji · kifurushi"
+ },
+ "9254c4bba00f": {
+  "en": "Case",
+  "t": "Boksi"
+ },
+ "410e58263ccb": {
+  "en": "Per lb",
+  "t": "Kwa lb"
+ },
+ "7c2e03121c1c": {
+  "en": "Harbor Foodservice · 4/10 lb",
+  "t": "Harbor Foodservice · 4/10 lb",
+  "same": true
+ },
+ "5211d334754f": {
+  "en": "Valley Provisions · 2/20 lb",
+  "t": "Valley Provisions · 2/20 lb",
+  "same": true
+ },
+ "a00eb9fdddd9": {
+  "en": "<1>$2.18</1> <2>Lowest</2>",
+  "t": "<1>$2.18</1> <2>Chini kabisa</2>"
+ },
+ "d484946296b0": {
+  "en": "Metro Wholesale · 10 lb",
+  "t": "Metro Wholesale · 10 lb",
+  "same": true
+ },
+ "0b415be9788a": {
+  "en": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "t": "Unganisha gharama za mapishi na bei za menyu ili kuona faida ghafi kwa viungo na gharama ya chakula ya kila mlo, na athari ya mabadiliko ya bei ya msambazaji kwa kila mmoja."
+ },
+ "653180d228d3": {
+  "en": "<1>Track menu prices</1><2>Available now</2>",
+  "t": "<1>Fuatilia bei za menyu</1><2>Inapatikana sasa</2>"
+ },
+ "4ad8d276a64d": {
+  "en": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "t": "<1>Kokotoa faida ghafi kwa viungo</1><2>Inapatikana sasa</2>"
+ },
+ "ada8234c1282": {
+  "en": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "t": "<1>Kokotoa asilimia za gharama ya chakula</1><2>Inapatikana sasa</2>"
+ },
+ "e2541b5d283b": {
+  "en": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "t": "<1>Tambua milo yenye kiwango cha faida cha juu na cha chini</1><2>Inapatikana sasa</2>"
+ },
+ "4b69982116e9": {
+  "en": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "t": "<1>Ona athari ya mabadiliko ya bei za wasambazaji</1><2>Inapatikana sasa</2>"
+ },
+ "04c9b5c1f6cc": {
+  "en": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "t": "<1>Tathmini marekebisho ya bei za menyu</1><2>Inapatikana sasa</2>"
+ },
+ "f7e27de068d6": {
+  "en": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "t": "<1>Faida ya kifedha</1><2>Fanya maamuzi ya menyu ukiwa na takwimu mbele yako.</2>"
+ },
+ "ce012eeb7c12": {
+  "en": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "t": "<1>Faida ya menyu</1><2/><3>Kiwango cha faida kwa viungo · menyu ya mfano</3>"
+ },
+ "0a50ba15911a": {
+  "en": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "t": "<1>Saladi ya kuku wa kuchoma <2>· $14.50</2></1><3>79.4%</3>"
+ },
+ "921d5ddafbfa": {
+  "en": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "t": "<1>Vipande vya kuku <2>· $12.00</2></1><3>78.3%</3>"
+ },
+ "3773d375b47b": {
+  "en": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "t": "<1>Sandwichi ya kuku <2>· $13.25</2></1><3>75.8%</3>"
+ },
+ "801e95d66b84": {
+  "en": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "t": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "same": true
+ },
+ "24e760d23f16": {
+  "en": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "t": "<1>Chipsi zenye vitoweo <2>· $13.00</2></1><3>68.0%</3>"
+ },
+ "ba284e93d176": {
+  "en": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "t": "Chipsi zenye vitoweo ziko chini ya mstari wa kiwango cha faida cha 70%: kagua bei au ukubwa wa sehemu."
+ },
+ "c8f5825395db": {
+  "en": "Financial reporting",
+  "t": "Ripoti za kifedha"
+ },
+ "53aad560fe8a": {
+  "en": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "t": "Mwenendo wa manunuzi, matumizi kwa viungo na ripoti za kiwango cha faida bila kuunganisha lahajedwali mwishoni mwa mwezi."
+ },
+ "e2d1c35d0547": {
+  "en": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "t": "<1>Hamisha data ya ankara zilizochanganuliwa kwenda CSV</1><2>Inapatikana sasa</2>"
+ },
+ "09578b01c425": {
+  "en": "<1>View purchasing trends</1><2>Available now</2>",
+  "t": "<1>Ona mwenendo wa manunuzi</1><2>Inapatikana sasa</2>"
+ },
+ "d4cdf87c3744": {
+  "en": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "t": "<1>Fuatilia matumizi kwa viungo</1><2>Inapatikana sasa</2>"
+ },
+ "aad69feba6e5": {
+  "en": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "t": "<1>Hamisha data yako yote (ZIP ya faili za CSV)</1><2>Inapatikana sasa</2>"
+ },
+ "38fcdda12854": {
+  "en": "<1>Export to Excel</1><2>Planned</2>",
+  "t": "<1>Hamisha kwenda Excel</1><2>Imepangwa</2>"
+ },
+ "981530c71ffe": {
+  "en": "<1>Location-specific performance</1><2>Planned</2>",
+  "t": "<1>Utendaji wa kila tawi</1><2>Imepangwa</2>"
+ },
+ "1c698a42f0bb": {
+  "en": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "t": "<1>Faida ya kifedha</1><2>Tumia muda mfupi kuandaa lahajedwali na ripoti.</2>"
+ },
+ "aca5c12b3dd3": {
+  "en": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "t": "<1>Manunuzi kwa aina</1><2/><3>Wiki 4 zilizopita · data ya mfano</3>"
+ },
+ "09fbed545347": {
+  "en": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "t": "<1><2></2>Protini</1><3><4></4>Mikate na vyakula vikavu</3><5><6></6>Maziwa</5><7><8></8>Mboga na matunda</7>"
+ },
+ "124f64aa37db": {
+  "en": "Data export (ZIP of CSVs)",
+  "t": "Kuhamisha data (ZIP ya faili za CSV)"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "Inapatikana"
+ },
+ "c0c7df8a284b": {
+  "en": "Excel export",
+  "t": "Kuhamisha kwenda Excel"
+ },
+ "9cbe42aaff60": {
+  "en": "Planned",
+  "t": "Imepangwa"
+ },
+ "c48006873976": {
+  "en": "Also in the app",
+  "t": "Pia kwenye programu"
+ },
+ "4a6c9f644e96": {
+  "en": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "t": "<1>Taarifa ya faida na hasara ya kila wiki: gharama halisi ya chakula dhidi ya ya kinadharia</1><2>Inapatikana sasa</2>"
+ },
+ "64c0f50cd32a": {
+  "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "t": "<1>Matumizi kwa mwezi, na tangu mwanzo wa wiki, mwezi na mwaka</1><2>Inapatikana sasa</2>"
+ },
+ "e0c2a231e1b5": {
+  "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "t": "<1>Usawazishaji wa mauzo na menyu wa Square na Toast (POS yoyote kwa kupakia CSV)</1><2>Inapatikana sasa</2>"
+ },
+ "05b1c3b99506": {
+  "en": "<1>Team members with roles</1><2>Available now</2>",
+  "t": "<1>Wanatimu wenye majukumu</1><2>Inapatikana sasa</2>"
+ },
+ "95932c8f6e66": {
+  "en": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "t": "<1>Barua pepe ya muhtasari wa wiki kila Jumatatu</1><2>Inapatikana sasa</2>"
+ },
+ "3e4ba0851b3a": {
+  "en": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "t": "<1>Bidhaa zilizouzwa au kutolewa stoo huondolewa kwenye gharama ya chakula</1><2>Inapatikana sasa</2>"
+ },
+ "a7cb4515d101": {
+  "en": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "t": "<1>Gharama ya mafuta ya kukaangia kwa kila mlo wa kukaanga</1><2>Inapatikana sasa</2>"
+ },
+ "69e68a105f54": {
+  "en": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "t": "<1>Mshauri wa AI anayejibu maswali kuhusu takwimu zako mwenyewe</1><2>Inapatikana sasa</2>"
+ },
+ "742c530fef37": {
+  "en": "How it fits together",
+  "t": "Jinsi vyote vinavyoungana"
+ },
+ "ac4289cd3a9a": {
+  "en": "One invoice. Five connected steps.",
+  "t": "Ankara moja. Hatua tano zilizounganishwa."
+ },
+ "7bd287c80f2a": {
+  "en": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "t": "Nasa, toa data, unganisha, elewa, chukua hatua. Kila hatua hulisha inayofuata, ili mabadiliko ya bei kwenye mzigo wa Jumanne yafikie maamuzi yako ya menyu siku hiyo hiyo."
+ },
+ "fd928d2636d3": {
+  "en": "01 · Capture",
+  "t": "01 · Nasa"
+ },
+ "533100edca5a": {
+  "en": "Photograph or upload a supplier invoice from your phone or computer.",
+  "t": "Piga picha au pakia ankara ya msambazaji kutoka kwenye simu au kompyuta yako."
+ },
+ "523e44cb7a5a": {
+  "en": "02 · Extract",
+  "t": "02 · Toa data"
+ },
+ "a9faae477cce": {
+  "en": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "t": "Msambazaji, maelezo ya ankara, viungo, ukubwa wa vifurushi, idadi na bei husomwa na kukaguliwa dhidi ya jumla za ankara."
+ },
+ "37520e10699e": {
+  "en": "03 · Connect",
+  "t": "03 · Unganisha"
+ },
+ "d58fdc741e5b": {
+  "en": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "t": "Bei mpya huoanishwa na viungo vilivyo kwenye mapishi yako, na gharama za mapishi yaliyoathirika husasishwa."
+ },
+ "5eb06bd31888": {
+  "en": "04 · Understand",
+  "t": "04 · Elewa"
+ },
+ "85eaf47533df": {
+  "en": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "t": "Kila mlo wa menyu unapata gharama ya viungo, faida ghafi na kiwango cha faida unachoweza kulinganisha."
+ },
+ "e7401dbb95c6": {
+  "en": "05 · Act",
+  "t": "05 · Chukua hatua"
+ },
+ "3db7e6256750": {
+  "en": "Price increases come with their effect on your menu and the options worth weighing.",
+  "t": "Ongezeko la bei huja pamoja na athari yake kwenye menyu yako na chaguo zinazofaa kufikiriwa."
+ },
+ "e23b2d169e0e": {
+  "en": "Watch it step by step <1>→</1>",
+  "t": "Itazame hatua kwa hatua <1>→</1>"
+ },
+ "13de5cf901fa": {
+  "en": "Every ingredient. Every hour. Every dollar.",
+  "t": "Kila kiungo. Kila saa. Kila dola."
+ },
+ "827457c176d0": {
+  "en": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "t": "<1>Anza na MiseView <2>→</2></1><3>Hesabu Akiba Yako</3>"
+ },
+ "709f6e106299": {
+  "en": "Restaurant Cost Management Software Platform | MiseView",
+  "t": "Jukwaa la Programu ya Kusimamia Gharama za Migahawa | MiseView"
+ },
+ "3b66f2fa03e0": {
+  "en": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "t": "Uchanganuzi wa ankara, ukokotoaji wa gharama za mapishi kiotomatiki, ufuatiliaji wa bei za viungo, uchambuzi wa faida ya menyu na ripoti kwa migahawa. Ona kinachopatikana leo."
+ },
+ "6c91c0441554": {
+  "en": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "t": "Kielelezo: bei ya kidari cha kuku ikipanda kutoka $2.12 hadi $2.35 kwa pauni katika wiki 12"
+ },
+ "ff71834961fd": {
+  "en": "Illustrative weekly purchasing: protein is the largest category every week",
+  "t": "Kielelezo cha manunuzi ya kila wiki: protini ndiyo aina kubwa zaidi kila wiki"
+ },
+ "90e40d504340": {
+  "en": "Get started",
+  "t": "Anza sasa"
+ },
+ "cb2111e2f343": {
+  "en": "Billing questions",
+  "t": "Maswali ya malipo"
+ },
+ "ce4a598c1caa": {
+  "en": "The fine print, in plain words.",
+  "t": "Masharti madogo, kwa maneno rahisi."
+ },
+ "f8847cc18c65": {
+  "en": "All questions <1>→</1>",
+  "t": "Maswali yote <1>→</1>"
+ },
+ "e5f8e75cd516": {
+  "en": "What happens to my data if I cancel?",
+  "t": "Nini kinatokea kwa data yangu nikighairi?"
+ },
+ "93f0ec41f391": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "t": "Data yako ni mali yako. Pakua kila kitu kama ZIP ya faili za CSV wakati wowote, na mmiliki anaweza kufuta kabisa mgahawa na data yake kutoka sehemu ya Akaunti (Account & data) kwenye programu. Skana ya bure kwenye tovuti hii haihifadhi ankara zako."
+ },
+ "3d317f84d6b0": {
+  "en": "How much administrative time could I save?",
+  "t": "Ninaweza kuokoa muda kiasi gani wa kazi za ofisi?"
+ },
+ "f6a52ce3050c": {
+  "en": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "t": "Inategemea ni ankara ngapi unapokea, ni mapishi mangapi unakokotolea gharama na jinsi unavyofanya kazi leo. Katika mfano wetu wa kielelezo, kazi za kila wiki za kusimamia gharama zinapungua kutoka saa 10.5 hadi saa 1.25. Tumia <1>kikokotoo cha akiba</1> kwa takwimu zako mwenyewe. Haya ni makadirio, hayajahakikishwa."
+ },
+ "da41cf65f546": {
+  "en": "Start with the numbers.",
+  "t": "Anza na takwimu."
+ },
+ "5ab5c33920aa": {
+  "en": "Start your 14-day free trial. Cancel any time.",
+  "t": "Anza jaribio lako la bure la siku 14. Ghairi wakati wowote."
+ },
+ "f3ba99580ba1": {
+  "en": "Pricing | MiseView Restaurant Cost Management Software",
+  "t": "Bei | Programu ya MiseView ya Kusimamia Gharama za Migahawa"
+ },
+ "589c4a86029e": {
+  "en": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "t": "MiseView ni $179 kwa kila tawi kwa mwezi, au $1,948 kwa kila tawi kwa mwaka (okoa $200). Anza na jaribio la bure la siku 14."
+ },
+ "8acb0f45808a": {
+  "en": "MiseView subscription",
+  "t": "Usajili wa MiseView"
+ },
+ "b1aa9b0af4ba": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "t": "Shughuli tofauti, swali lilelile: kila mlo unagharimu kiasi gani hasa, na unaingiza kiasi gani? Hivi ndivyo MiseView inavyoendana na yako."
+ },
+ "08ec8efa8183": {
+  "en": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "t": "<1>Migahawa huru</1><2>Magari ya chakula</2><3>Migahawa ya huduma ya haraka</3><4>Migahawa ya huduma kamili</4><5>Migahawa ya kahawa</5><6>Wapishi wa sherehe</6><7>Makundi ya matawi mengi</7>"
+ },
+ "41ff94c46319": {
+  "en": "Independent restaurants",
+  "t": "Migahawa huru"
+ },
+ "ee36ccbc56f7": {
+  "en": "Know your plate costs without a back-office team.",
+  "t": "Jua gharama za sahani zako bila timu ya ofisi."
+ },
+ "3b5d73c88938": {
+  "en": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "t": "Wewe ni mmiliki, mnunuzi na mara nyingi mhasibu pia. MiseView inakuondolea kazi ya kuingiza data."
+ },
+ "b162177abef3": {
+  "en": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "t": "<1>Ankara zinarundikana ofisini</1><2>Zipige picha wakati wa kupokea mzigo na bei zinasomwa kwa ajili yako.</2>"
+ },
+ "601acf041a35": {
+  "en": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "t": "<1>Gharama za sahani ni makisio ya kitaalamu</1><2>Gharama za mapishi hukokotolewa kutokana na ulicholipa kweli.</2>"
+ },
+ "5bc742f4d286": {
+  "en": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "t": "<1>Hakuna muda wa lahajedwali</1><2>Bei, mapishi na viwango vya faida mahali pamoja badala ya faili tano.</2>"
+ },
+ "5d7992d5cf0f": {
+  "en": "Get Started <1>→</1>",
+  "t": "Anza <1>→</1>"
+ },
+ "9a67ffbdec21": {
+  "en": "Food trucks",
+  "t": "Magari ya chakula"
+ },
+ "314856c21524": {
+  "en": "Small menus, tight margins, invoices from the cab.",
+  "t": "Menyu ndogo, viwango finyu vya faida, ankara kutoka garini."
+ },
+ "1dcdfa963c9e": {
+  "en": "Small menus and tight margins mean every item has to earn its spot.",
+  "t": "Menyu ndogo na viwango finyu vya faida vinamaanisha kila mlo lazima ustahili nafasi yake."
+ },
+ "77bdc259fc58": {
+  "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "t": "<1>Kununua kutoka kwa wasambazaji wa jumla na maduka ya wanachama</1><2>Changanua ankara na risiti kutoka kwa msambazaji yeyote.</2>"
+ },
+ "655528aaa563": {
+  "en": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "t": "<1>Menyu fupi isiyo na nafasi ya mlo dhaifu</1><2>Jua kiwango cha faida kwa viungo cha kila mmoja.</2>"
+ },
+ "614297b80899": {
+  "en": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "t": "<1>Bei hubadilika kati ya manunuzi</1><2>Ona viungo vipi vimebadilika bei kabla ya kununua tena.</2>"
+ },
+ "fa3a0dff89c7": {
+  "en": "Quick-service restaurants",
+  "t": "Migahawa ya huduma ya haraka"
+ },
+ "4f03b57bb0c0": {
+  "en": "High volume makes every cent per item count.",
+  "t": "Mauzo mengi hufanya kila senti kwa kila mlo kuwa muhimu."
+ },
+ "a661af86dbcc": {
+  "en": "Volume turns every cent per item into real money each month.",
+  "t": "Mauzo mengi hugeuza kila senti kwa kila mlo kuwa pesa halisi kila mwezi."
+ },
+ "d1f2080c295a": {
+  "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "t": "<1>Ongezeko la $0.10 kwenye maelfu ya oda</1><2>Ona athari ya kila mwezi ya mabadiliko ya bei kwa kila mlo.</2>"
+ },
+ "c4fb269822ce": {
+  "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "t": "<1>Maandalizi yaliyosanifishwa</1><2>Kokotoa gharama ya kila mapishi kwa usahihi, sehemu kwa sehemu.</2>"
+ },
+ "69b98f3a8eeb": {
+  "en": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "t": "<1>Bei za menyu na za ofa</1><2>Tathmini mabadiliko ya bei kabla hayajawekwa kwenye ubao.</2>"
+ },
+ "4ffb25173c94": {
+  "en": "Full-service restaurants",
+  "t": "Migahawa ya huduma kamili"
+ },
+ "fee0903d3631": {
+  "en": "Broad menus and many suppliers, kept current.",
+  "t": "Menyu pana na wasambazaji wengi, vyote vikiwa vya sasa."
+ },
+ "4c93e0cf4b8d": {
+  "en": "Broad menus, many suppliers and constant change.",
+  "t": "Menyu pana, wasambazaji wengi na mabadiliko ya kila mara."
+ },
+ "7a2c2cfdfd2b": {
+  "en": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "t": "<1>Mapishi na mapishi madogo mengi</1><2>Michuzi na maandalizi hukokotolewa gharama mara moja na kubebwa kwenye kila mlo.</2>"
+ },
+ "3b7bb10aa9bb": {
+  "en": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "t": "<1>Wasambazaji kadhaa kwa bidhaa zinazofanana</1><2>Linganisha wasambazaji kwa bei iliyosawazishwa kwa lb, gal au kila kimoja.</2>"
+ },
+ "03de9296ceb3": {
+  "en": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "t": "<1>Muda wa mpishi mkuu na meneja</1><2>Muda mfupi kwenye kazi za ofisi, muda zaidi jikoni na ukumbini.</2>"
+ },
+ "0c7184e33f1d": {
+  "en": "Cafés",
+  "t": "Migahawa ya kahawa"
+ },
+ "dd9f86c48ffa": {
+  "en": "Price drinks and pastries against real ingredient costs.",
+  "t": "Weka bei za vinywaji na keki kulingana na gharama halisi za viungo."
+ },
+ "9e2fd7ac3dbb": {
+  "en": "Small tickets and thin margins leave little room for guesswork.",
+  "t": "Oda ndogo na viwango vyembamba vya faida huacha nafasi ndogo ya kubahatisha."
+ },
+ "b875e484a394": {
+  "en": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "t": "<1>Bei za vinywaji zilizowekwa kwa mazoea</1><2>Kokotoa gharama ya kila kinywaji na keki kutokana na bei halisi za viungo.</2>"
+ },
+ "faac1ad7706d": {
+  "en": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "t": "<1>Bei za maziwa na kahawa zinazoyumba</1><2>Fuatilia viungo vinavyobadilika zaidi.</2>"
+ },
+ "36b117a97eb7": {
+  "en": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "t": "<1>Vinavyoendeshwa na mmiliki</1><2>Dakika chache za kazi za ofisi badala ya saa nyingi.</2>"
+ },
+ "e49a423783b7": {
+  "en": "Caterers",
+  "t": "Wapishi wa sherehe"
+ },
+ "4d24b3c2d534": {
+  "en": "Quote events from today’s prices, not last quarter’s.",
+  "t": "Toa bei za matukio kwa bei za leo, si za robo mwaka iliyopita."
+ },
+ "369b542768e0": {
+  "en": "Every quote is a bet on what ingredients will cost.",
+  "t": "Kila nukuu ya bei ni kamari juu ya gharama za viungo zitakavyokuwa."
+ },
+ "f8869ea572ff": {
+  "en": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "t": "<1>Nukuu za bei zilizojengwa kwa bei za zamani</1><2>Weka bei za menyu kutokana na gharama za ankara zako za hivi karibuni.</2>"
+ },
+ "0c20044e4580": {
+  "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "t": "<1>Kuongeza vipimo vya mapishi kwa ajili ya matukio</1><2>Gharama kwa kila kundi la upishi na kwa kila sehemu.</2>"
+ },
+ "058ebc1ff98e": {
+  "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "t": "<1>Manunuzi yanayotofautiana kwa kila tukio</1><2>Ona viungo vya kila tukio viligharimu kiasi gani hasa.</2>"
+ },
+ "5af74d0d826f": {
+  "en": "Multi-location groups",
+  "t": "Makundi ya matawi mengi"
+ },
+ "30ceff5aacb1": {
+  "en": "Compare purchasing and margins across sites.",
+  "t": "Linganisha manunuzi na viwango vya faida kati ya matawi."
+ },
+ "b57fadb8d95a": {
+  "en": "Consistency across sites starts with the same numbers everywhere.",
+  "t": "Uthabiti kati ya matawi huanza na takwimu zilezile kila mahali."
+ },
+ "5f0a397b4c82": {
+  "en": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "t": "<1>Kila tawi hununua kwa namna tofauti kidogo</1><2>Linganisha manunuzi kati ya matawi. Imepangwa.</2>"
+ },
+ "b13bd5439710": {
+  "en": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "t": "<1>Mapishi ya pamoja kutoka jiko kuu</1><2>Mapishi ya pamoja yenye gharama za kila tawi. Imepangwa.</2>"
+ },
+ "bc7f1a62ee24": {
+  "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "t": "<1>Ripoti kwa wamiliki</1><2>Ripoti zilizounganishwa za matawi yote. Imepangwa.</2>"
+ },
+ "a3efa082f505": {
+  "en": "Talk to us about your group <1>→</1>",
+  "t": "Zungumza nasi kuhusu kundi lako <1>→</1>"
+ },
+ "f3f8f91c8482": {
+  "en": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "t": "Programu ya Gharama ya Chakula kwa Kila Aina ya Jiko | MiseView"
+ },
+ "a72d5c2599e9": {
+  "en": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "t": "Jinsi MiseView inavyosaidia migahawa huru, magari ya chakula, migahawa ya huduma ya haraka na ya huduma kamili, migahawa ya kahawa, wapishi wa sherehe na makundi ya matawi mengi kudhibiti gharama ya chakula na muda wa kazi za ofisi."
+ },
+ "d3da76aa328a": {
+  "en": "Restaurant types",
+  "t": "Aina za migahawa"
+ },
+ "667a2a11d5ba": {
+  "en": "<1>Live</1> · Try it with a real invoice",
+  "t": "<1>Inafanya kazi</1> · Ijaribu kwa ankara halisi"
+ },
+ "05ae803557fa": {
+  "en": "Photograph an invoice. Get your real prices.",
+  "t": "Piga picha ankara. Pata bei zako halisi."
+ },
+ "e8386ddd7382": {
+  "en": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Pakia ankara ya msambazaji na MiseView husoma kila mstari, hukokotoa unacholipa hasa kwa kila pauni, galoni au kila kimoja, na hukagua hesabu dhidi ya jumla za ankara."
+ },
+ "72bda7590852": {
+  "en": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "t": "<1>Changanua ankara</1><2>Au angalia onyesho la mfano <3>→</3></2>"
+ },
+ "909f1386a2ce": {
+  "en": "01 · Upload",
+  "t": "01 · Pakia"
+ },
+ "52a70b1be7e1": {
+  "en": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "t": "<1>Piga picha au chagua faili</1><2>JPEG, PNG, WebP au PDF · hadi 7 MB · au liburute hapa</2>"
+ },
+ "c2a6c079078b": {
+  "en": "Scan invoice",
+  "t": "Changanua ankara"
+ },
+ "e43fe31e0446": {
+  "en": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "t": "Laza ankara sawasawa, ijaze kwenye fremu na epuka vivuli. Faili lako hutumwa kwa usalama kwa modeli ya AI ili kusoma bei. MiseView haihifadhi faili hilo. Tafadhali epuka nyaraka zenye taarifa binafsi au za kadi ya malipo."
+ },
+ "84cf171fe5eb": {
+  "en": "02 · Results",
+  "t": "02 · Matokeo"
+ },
+ "8407dd952665": {
+  "en": "Every line, priced per unit.",
+  "t": "Kila mstari, na bei kwa kipimo."
+ },
+ "fa7096837573": {
+  "en": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "t": "Pakia ankara ili uone kila bidhaa, ukubwa wa kifurushi chake na gharama halisi kwa kila pauni, galoni au kila kimoja, pamoja na ukaguzi wa hesabu dhidi ya jumla za ankara."
+ },
+ "8d8a6d77241f": {
+  "en": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "t": "<1>Inasoma ankara…</1><2>Inachanganua</2>"
+ },
+ "02ab23067735": {
+  "en": "This usually takes 10 to 40 seconds.",
+  "t": "Kwa kawaida huchukua sekunde 10 hadi 40."
+ },
+ "e75fa4bf0311": {
+  "en": "Extracted",
+  "t": "Imetolewa"
+ },
+ "7fd7c1ce27ce": {
+  "en": "Line total",
+  "t": "Jumla ya mstari"
+ },
+ "eaa216ad406c": {
+  "en": "Download CSV",
+  "t": "Pakua CSV"
+ },
+ "b3fe964286dd": {
+  "en": "Scan another",
+  "t": "Changanua nyingine"
+ },
+ "e1571ff18b02": {
+  "en": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "t": "Daima kagua thamani zilizotolewa dhidi ya ankara halisi. Safu zilizowekewa alama ya kukaguliwa zilikuwa na uhakika mdogo au hesabu haikulingana."
+ },
+ "ac1f0cabd1bc": {
+  "en": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "t": "<1>Orodha yako ya bei</1><2>Imejengwa kutokana na ankara zilizochanganuliwa katika ziara hii. Changanua ankara ya pili ili uone mabadiliko ya bei.</2>"
+ },
+ "55edd462872a": {
+  "en": "Supplier",
+  "t": "Msambazaji"
+ },
+ "d57abbaa0244": {
+  "en": "Latest price",
+  "t": "Bei ya karibuni"
+ },
+ "50f94286ba30": {
+  "en": "Previous",
+  "t": "Ya awali"
+ },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "Mabadiliko"
+ },
+ "841e7988e343": {
+  "en": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "t": "Inahifadhiwa kwenye kichupo hiki cha kivinjari pekee. Kuhifadhi historia ya bei ni sehemu ya <1>akaunti ya MiseView</1>: anza na jaribio la bure la siku 14."
+ },
+ "a8bde815700e": {
+  "en": "Sample demonstration",
+  "t": "Onyesho la mfano"
+ },
+ "de140434e69c": {
+  "en": "See where it’s heading.",
+  "t": "Ona inakoelekea."
+ },
+ "148185655069": {
+  "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "t": "Ankara na mapishi vikishaunganishwa, hivi ndivyo mabadiliko ya bei moja yanavyofikia menyu yako. Data ya mfano iliyowekwa tayari, na imeandikwa wazi kuwa ni ya mfano."
+ },
+ "df5c6311c73c": {
+  "en": "<1>1</1><2>Sample invoice</2>",
+  "t": "<1>1</1><2>Ankara ya mfano</2>"
+ },
+ "e78cd0da9a33": {
+  "en": "<1>2</1><2>Extracted data</2>",
+  "t": "<1>2</1><2>Data iliyotolewa</2>"
+ },
+ "ee444497a904": {
+  "en": "<1>3</1><2>Recipe cost</2>",
+  "t": "<1>3</1><2>Gharama ya mapishi</2>"
+ },
+ "95fcd943f7f4": {
+  "en": "<1>4</1><2>Menu impact</2>",
+  "t": "<1>4</1><2>Athari kwenye menyu</2>"
+ },
+ "0d06b0ac3100": {
+  "en": "Sample data · no AI processing",
+  "t": "Data ya mfano · hakuna uchakataji wa AI"
+ },
+ "be901314a481": {
+  "en": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "t": "<1>Harbor Foodservice</1><2>Usambazaji wa jumla · Njia 14</2>"
+ },
+ "75d5f4cd9330": {
+  "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "t": "<1>ANKARA</1><2>#10482</2><3/><4>24 Novemba 2026</4>"
+ },
+ "ecdda59aea5e": {
+  "en": "Item",
+  "t": "Bidhaa"
+ },
+ "82b4b0e4204e": {
+  "en": "Ext.",
+  "t": "Jumla"
+ },
+ "98dfa1aa2f4b": {
+  "en": "CHKN BRST BNLS SKLS",
+  "t": "CHKN BRST BNLS SKLS",
+  "same": true
+ },
+ "b4f336ed339f": {
+  "en": "BUN BRIOCHE 4IN",
+  "t": "BUN BRIOCHE 4IN",
+  "same": true
+ },
+ "58e272ffdfcb": {
+  "en": "MAYO HVY DTY",
+  "t": "MAYO HVY DTY",
+  "same": true
+ },
+ "2252da2b0092": {
+  "en": "FLOUR AP BLEACHED",
+  "t": "FLOUR AP BLEACHED",
+  "same": true
+ },
+ "a81dc11a3443": {
+  "en": "OIL CANOLA FRY",
+  "t": "OIL CANOLA FRY",
+  "same": true
+ },
+ "b1473a364316": {
+  "en": "FUEL SURCHARGE",
+  "t": "FUEL SURCHARGE",
+  "same": true
+ },
+ "42cd897cc035": {
+  "en": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "t": "<1>Jumla ndogo 231.65</1><2><3>Jumla $236.60</3></2>"
+ },
+ "63c33a961ca7": {
+  "en": "Run sample extraction",
+  "t": "Anzisha utoaji wa data wa mfano"
+ },
+ "44c57abd888a": {
+  "en": "Reset",
+  "t": "Anza upya"
+ },
+ "dfd4fdbf14f8": {
+  "en": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "t": "Onyesho hili linarudia matokeo yaliyowekwa tayari kwa ankara ya kubuni. Hakuna kinachopakiwa wala kuchambuliwa."
+ },
+ "8340fb8af926": {
+  "en": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "t": "<1>Anza na ankara ya mfano.</1>Endesha utoaji wa data ili uone kila mstari uliochapishwa ukigeuka kuwa data ya viungo iliyopangwa na yenye bei."
+ },
+ "b98ddd554f31": {
+  "en": "Extracted from invoice #10482",
+  "t": "Imetolewa kutoka ankara #10482"
+ },
+ "ce0ae6cf9633": {
+  "en": "Math checked",
+  "t": "Hesabu imekaguliwa"
+ },
+ "fa9efb286c81": {
+  "en": "vs #10391",
+  "t": "dhidi ya #10391"
+ },
+ "5cc2fbb8ec5b": {
+  "en": "Update recipe costs",
+  "t": "Sasisha gharama za mapishi"
+ },
+ "80e2160b218c": {
+  "en": "3 price changes affect 4 menu items.",
+  "t": "Mabadiliko 3 ya bei yanaathiri milo 4 ya menyu."
+ },
+ "5ebec63a5c1b": {
+  "en": "Chicken sandwich · per portion",
+  "t": "Sandwichi ya kuku · kwa kila sehemu"
+ },
+ "819ce1b1f2fd": {
+  "en": "Recipe re-costed",
+  "t": "Gharama ya mapishi imekokotolewa upya"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "Kabla"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "Sasa"
+ },
+ "cf1136492054": {
+  "en": "<1>Ingredient cost</1><2>$3.21</2>",
+  "t": "<1>Gharama ya viungo</1><2>$3.21</2>"
+ },
+ "c639f3529c33": {
+  "en": "<1>Gross profit</1><2>$10.04</2>",
+  "t": "<1>Faida ghafi</1><2>$10.04</2>"
+ },
+ "ffd9929d9d2f": {
+  "en": "<1>Ingredient margin</1><2>75.8%</2>",
+  "t": "<1>Kiwango cha faida kwa viungo</1><2>75.8%</2>"
+ },
+ "8951800e397d": {
+  "en": "What if chicken keeps climbing?",
+  "t": "Je, bei ya kuku ikiendelea kupanda?"
+ },
+ "7f9f989de604": {
+  "en": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "t": "Sogeza bei ili uone jinsi kiungo kimoja kinavyobadilisha kiwango cha faida kwenye kila mlo unaokitumia."
+ },
+ "1f052df02370": {
+  "en": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "t": "Bei ya kidari cha kuku<1>Kwa lb · ankara ya mwisho $2.12</1>"
+ },
+ "b4578557f597": {
+  "en": "/lb",
+  "t": "/lb",
+  "same": true
+ },
+ "e412d03e920c": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "t": "<1>Mabadiliko ya faida ghafi kwa mwezi ukilinganisha na $2.12/lb</1><2>−$276</2><3>Inadhani mauzo ya mfano ya kila mwezi: sandwichi 1,100, vipande vya kuku 800, saladi 450.</3>"
+ },
+ "ea085a242e62": {
+  "en": "Sample menu profitability",
+  "t": "Faida ya menyu ya mfano"
+ },
+ "f23d4cbe2896": {
+  "en": "Menu item",
+  "t": "Mlo wa menyu"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "Bei"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "Hali"
+ },
+ "8729bbd7a1d6": {
+  "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "t": "Hali inalinganisha gharama ya chakula na lengo la 28%: salama kwa 28% au chini, fuatilia hadi 32%, kagua zaidi ya 32%. Menyu ya mfano, bei za kubuni."
+ },
+ "55da96efdded": {
+  "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "t": "<1>Una ankara halisi? Skana halisi husoma faili lako mwenyewe.</1> <2>Changanua ankara yako <3>→</3></2>"
+ },
+ "a7f126e13ea3": {
+  "en": "Menu margin calculator <1>Available now</1>",
+  "t": "Kikokotoo cha kiwango cha faida cha menyu <1>Inapatikana sasa</1>"
+ },
+ "37a914dc0a3f": {
+  "en": "Price with confidence.",
+  "t": "Weka bei kwa uhakika."
+ },
+ "a2e81e801a97": {
+  "en": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "t": "Ingiza gharama kwa sahani na bei ya menyu ili uone gharama ya chakula, faida ghafi na bei inayofikia lengo lako."
+ },
+ "26b572fb77fc": {
+  "en": "Ingredient cost per plate ($)",
+  "t": "Gharama ya viungo kwa sahani ($)"
+ },
+ "e6af524b3b15": {
+  "en": "Menu price ($)",
+  "t": "Bei ya menyu ($)"
+ },
+ "8e001ace4705": {
+  "en": "Target food cost (%)",
+  "t": "Lengo la gharama ya chakula (%)"
+ },
+ "ee156044ac0c": {
+  "en": "Gross profit before other expenses",
+  "t": "Faida ghafi kabla ya gharama nyingine"
+ },
+ "66438575c6dc": {
+  "en": "Ingredient-level gross margin",
+  "t": "Kiwango cha faida ghafi kwa viungo"
+ },
+ "c9500815cd77": {
+  "en": "Price that hits your target",
+  "t": "Bei inayofikia lengo lako"
+ },
+ "0263e63b1d2c": {
+  "en": "Ready for the full picture?",
+  "t": "Uko tayari kwa picha kamili?"
+ },
+ "16ec2e691416": {
+  "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "t": "Ukokotoaji wa gharama za mapishi, historia ya bei na faida ya menyu viko tayari kwenye programu. Anza na jaribio la bure la siku 14."
+ },
+ "32e36722a23e": {
+  "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "t": "Uchanganuzi wa Ankara za Migahawa: Ijaribu Bure | MiseView"
+ },
+ "cdc27bc32a72": {
+  "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "t": "Piga picha ankara halisi ya msambazaji na MiseView husoma kila mstari, hukokotoa bei yako kwa kila pauni, galoni au kila kimoja, na hukagua hesabu. Ni bure kujaribu."
+ },
+ "b292bce4522e": {
+  "en": "Selected invoice preview",
+  "t": "Onyesho la ankara uliyochagua"
+ },
+ "304b14ba1a64": {
+  "en": "Remove file",
+  "t": "Ondoa faili"
+ },
+ "d626d497a8e0": {
+  "en": "Demonstration steps",
+  "t": "Hatua za onyesho"
+ },
+ "44a6805a8ec4": {
+  "en": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "t": "Ankara ya mfano ya msambazaji kutoka Harbor Foodservice, namba 10482, mistari mitano ya bidhaa yenye jumla ya $236.60"
+ },
+ "84ec117c2ac3": {
+  "en": "Chicken breast price slider",
+  "t": "Kitelezi cha bei ya kidari cha kuku"
+ },
+ "7200b37e6b14": {
+  "en": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "t": "Majibu ya moja kwa moja kuhusu kile MiseView hufanya, inagharimu kiasi gani na jinsi malipo yanavyofanya kazi."
+ },
+ "0964cde361ef": {
+  "en": "Still curious?",
+  "t": "Bado una maswali?"
+ },
+ "616751241ad0": {
+  "en": "We read every message.",
+  "t": "Tunasoma kila ujumbe."
+ },
+ "3621bbf0158c": {
+  "en": "If your question isn’t here, ask us directly.",
+  "t": "Ikiwa swali lako halipo hapa, tuulize moja kwa moja."
+ },
+ "4832e45812a2": {
+  "en": "Contact us",
+  "t": "Wasiliana nasi"
+ },
+ "e86339c2aae8": {
+  "en": "Can I upload invoices from different suppliers?",
+  "t": "Je, naweza kupakia ankara kutoka kwa wasambazaji tofauti?"
+ },
+ "1dd6b9dbfaa4": {
+  "en": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Ndiyo. Skana haifungamani na muundo wa msambazaji mmoja. Husoma ankara kutoka kwa wasambazaji wa jumla na kutoka kwa wasambazaji wa mboga na matunda, nyama, maziwa, mikate, vinywaji na bidhaa za karatasi. Mipangilio isiyo ya kawaida au picha ngumu kusoma huenda zikahitaji ukaguzi zaidi."
+ },
+ "2f6c7b233d4e": {
+  "en": "Can I correct extracted information?",
+  "t": "Je, naweza kusahihisha taarifa zilizotolewa?"
+ },
+ "29501d8ff51d": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "t": "Ndiyo. Kwenye programu, kila ankara ambayo MiseView inasoma husubiri ukaguzi wako, na unaweza kusahihisha thamani yoyote kabla haijahesabiwa kwenye bei na gharama zako. Skana ya bure kwenye tovuti hii huangazia mistari inayohitaji kukaguliwa, na unaweza kupakua matokeo yake kama CSV."
+ },
+ "8bca9469b021": {
+  "en": "How are recipe costs calculated?",
+  "t": "Gharama za mapishi hukokotolewaje?"
+ },
+ "70136b08c678": {
+  "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "t": "Kila kiungo kwenye mapishi huoanishwa na bei yake ya karibuni kutoka kwenye ankara za wasambazaji wako na kubadilishwa kuwa kipimo cha mapishi hayo. Gharama ya kundi la upishi hugawanywa kwa mavuno ili kupata gharama kwa kila sehemu. Mapishi madogo kama michuzi hukokotolewa gharama kwanza na kubebwa kwenye kila mlo unaoyatumia. Ankara mpya inapofika, gharama za mapishi yaliyoathirika hukokotolewa upya."
+ },
+ "59c8840d5d42": {
+  "en": "Can I manage multiple restaurant locations?",
+  "t": "Je, naweza kusimamia matawi mengi ya migahawa?"
+ },
+ "388e5be3bec9": {
+  "en": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "t": "Ndiyo. Kila tawi hulipiwa kama usajili wake, na taarifa ya faida na hasara inaweza kuonwa kwa kila tawi. Kwa makundi makubwa zaidi, tumia <1>fomu ya maombi</1> na tutajadili mpangilio wako."
+ },
+ "b362508f4178": {
+  "en": "Is there an iPhone app?",
+  "t": "Je, kuna programu ya iPhone?"
+ },
+ "dcc7ab213243": {
+  "en": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "t": "MiseView inafanya kazi kwenye kivinjari cha simu yako, kwa hiyo hakuna cha kupakua. Kwenye iPhone, fungua <1>app.miseview.com</1> katika Safari, gusa Share (Shiriki), kisha “Add to Home Screen” (Ongeza kwenye Skrini ya Nyumbani): inapata aikoni yake na hufunguka skrini nzima kama programu, na unaweza kupiga picha ankara moja kwa moja kutoka kwenye kamera."
+ },
+ "588fae83bfd9": {
+  "en": "There isn’t an App Store app yet.",
+  "t": "Bado hakuna programu kwenye App Store."
+ },
+ "8d6190d81baa": {
+  "en": "Can I export my data?",
+  "t": "Je, naweza kuhamisha data yangu?"
+ },
+ "64c0b81756cf": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "t": "Ndiyo. Pakua data yako yote kama ZIP ya faili za CSV wakati wowote, ili taarifa zako zisifungiwe kamwe. Uchanganuzi kutoka skana ya bure kwenye tovuti hii hupakuliwa kama CSV."
+ },
+ "68ee6b44d25e": {
+  "en": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "t": "Maswali | MiseView: Uchanganuzi wa Ankara na Gharama za Mapishi kwa Migahawa"
+ },
+ "73b149167e97": {
+  "en": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "t": "Majibu kuhusu uchanganuzi wa ankara wa MiseView, ukokotoaji wa gharama za mapishi, usahihi, muunganisho na POS, usalama, malipo, kughairi na kuhamisha data."
+ },
+ "e7160fb8ff52": {
+  "en": "About MiseView",
+  "t": "Kuhusu MiseView"
+ },
+ "bf9ccb298c15": {
+  "en": "Financial visibility, without more work.",
+  "t": "Uwazi wa kifedha, bila kazi zaidi."
+ },
+ "e8b8fc735028": {
+  "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "t": "Jina linatokana na <1>mise en place</1>: kila kitu mahali pake kabla ya huduma kuanza. MiseView inatumia nidhamu hiyo kwenye takwimu, kila gharama ikiwa inaonekana."
+ },
+ "eea07538476e": {
+  "en": "What we believe",
+  "t": "Tunachoamini"
+ },
+ "c41379798076": {
+  "en": "Three principles.",
+  "t": "Kanuni tatu."
+ },
+ "bfc3a6e39960": {
+  "en": "They shape every screen we build and every number we show.",
+  "t": "Zinaongoza kila skrini tunayojenga na kila takwimu tunayoonyesha."
+ },
+ "74409d87b13f": {
+  "en": "Kitchen first",
+  "t": "Jiko kwanza"
+ },
+ "ba2d796e01d6": {
+  "en": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "t": "Imejengwa kwa ajili ya watu wanaofanya kazi jikoni na kuendesha ofisi, si kwa ajili ya wahasibu. Kama inaongeza hatua kwenye siku yenye shughuli nyingi, haitolewi."
+ },
+ "a32d69e64b69": {
+  "en": "Honest numbers",
+  "t": "Takwimu za kweli"
+ },
+ "126c6549005d": {
+  "en": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "t": "Kila takwimu inaweza kufuatiliwa hadi kwenye ankara na mapishi uliyothibitisha. Maonyesho yanaitwa maonyesho, na makadirio yanaitwa makadirio."
+ },
+ "c7aa4d499cd2": {
+  "en": "Less typing",
+  "t": "Kuandika kidogo"
+ },
+ "47c026ce5208": {
+  "en": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "t": "Piga picha ankara na vitabu vya mapishi ulivyo navyo tayari badala ya kuviandika mara mbili."
+ },
+ "657f11109dd6": {
+  "en": "Where we are today",
+  "t": "Tulipo leo"
+ },
+ "6aaf40ee173b": {
+  "en": "Live, and built in the open.",
+  "t": "Inafanya kazi, na inajengwa hadharani."
+ },
+ "2b2a411197a3": {
+  "en": "Company stage",
+  "t": "Hatua ya kampuni"
+ },
+ "65c821a596ce": {
+  "en": "Live",
+  "t": "Inafanya kazi"
+ },
+ "b06734447f78": {
+  "en": "Available to use now",
+  "t": "Inapatikana kutumia sasa"
+ },
+ "ec8dcad3322d": {
+  "en": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "t": "Usomaji wa ankara, ukokotoaji wa gharama za mapishi, historia ya bei, faida ya menyu, taarifa ya faida na hasara ya kila wiki"
+ },
+ "63402aa8de91": {
+  "en": "Free without an account",
+  "t": "Bure bila akaunti"
+ },
+ "9069e98160e4": {
+  "en": "Customer accounts",
+  "t": "Akaunti za wateja"
+ },
+ "bc80ca69dde5": {
+  "en": "Start a 14-day free trial",
+  "t": "Anza jaribio la bure la siku 14"
+ },
+ "ed4768639a5c": {
+  "en": "$179 per location per month, or $1,948 per year",
+  "t": "$179 kwa kila tawi kwa mwezi, au $1,948 kwa mwaka"
+ },
+ "24cd19df207f": {
+  "en": "About MiseView | Built by a Restaurant Operator",
+  "t": "Kuhusu MiseView | Imejengwa na Mwendeshaji wa Mgahawa"
+ },
+ "d6b8aac4136e": {
+  "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "t": "MiseView iliundwa na mwendeshaji wa mgahawa ili kuwapa wamiliki uwazi wa kifedha bila kazi zaidi za ofisi."
+ },
+ "e73a133ec1a7": {
+  "en": "Your numbers are your business.",
+  "t": "Takwimu zako ni mambo yako."
+ },
+ "546d00a3c600": {
+  "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "t": "Data ya kifedha ya mgahawa inastahili uangalifu. Hiki ndicho hasa kilichopo leo, na kile ambacho hatudai."
+ },
+ "7f8f8647e325": {
+  "en": "In place today",
+  "t": "Kilichopo leo"
+ },
+ "9f56b83174ef": {
+  "en": "The live invoice scanner and this website.",
+  "t": "Skana halisi ya ankara na tovuti hii."
+ },
+ "ad117c46e559": {
+  "en": "Encrypted connections",
+  "t": "Miunganisho iliyosimbwa"
+ },
+ "efeba8c3a7fb": {
+  "en": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "t": "Tovuti hutolewa kupitia HTTPS pekee. Maombi kupitia HTTP ya kawaida huelekezwa upya."
+ },
+ "15c1148de617": {
+  "en": "Invoices aren’t stored",
+  "t": "Ankara hazihifadhiwi"
+ },
+ "32adefdaeb1c": {
+  "en": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "t": "Faili unazochanganua hutumwa kwa mtoa huduma wa modeli ya AI, kupitia mtoa huduma wetu wa uhifadhi wa tovuti, kwa ajili ya kusoma mistari ya bidhaa na bei zake tu. MiseView haihifadhi faili wala matokeo; yanabaki kwenye kichupo cha kivinjari chako hadi utakapokifunga au kuyapakua."
+ },
+ "78d5368d3477": {
+  "en": "Upload checks on the server",
+  "t": "Ukaguzi wa upakiaji kwenye seva"
+ },
+ "ee243e7a4c64": {
+  "en": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "t": "Skana inakubali faili za JPEG, PNG, WebP, GIF na PDF hadi 7 MB. Aina ya faili, ukubwa na saini ya maudhui hukaguliwa kwenye seva kabla ya chochote kuchakatwa."
+ },
+ "e663f74edb9d": {
+  "en": "Rate limiting",
+  "t": "Kikomo cha maombi"
+ },
+ "45ee77bf67de": {
+  "en": "Repeated scans from the same connection are limited to prevent abuse.",
+  "t": "Uchanganuzi unaorudiwa kutoka muunganisho mmoja hupunguzwa ili kuzuia matumizi mabaya."
+ },
+ "c42a4d527308": {
+  "en": "No secrets in your browser",
+  "t": "Hakuna siri kwenye kivinjari chako"
+ },
+ "d7f555b7533c": {
+  "en": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "t": "Funguo za huduma ya AI zinakaa kwenye seva pekee. Hakuna kitu nyeti kinachotumwa ndani ya msimbo wa tovuti."
+ },
+ "a114b74b662f": {
+  "en": "Analytics stay out of your data",
+  "t": "Takwimu za matumizi ya tovuti haziingii kwenye data yako"
+ },
+ "01eb7c002d16": {
+  "en": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "t": "Ikiwa takwimu za matumizi zimewashwa, hupokea tu matembeleo ya kurasa na matukio ya mwingiliano yasiyo na jina. Maudhui ya ankara, mapishi, thamani za kikokotoo na taarifa za fomu hazitumwi kamwe kwa huduma za takwimu za matumizi au za matangazo."
+ },
+ "73fba01302b2": {
+  "en": "Form protection",
+  "t": "Ulinzi wa fomu"
+ },
+ "8bb81d4e5704": {
+  "en": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "t": "Fomu za mawasiliano na za kuomba ufikiaji hutumia uchujaji wa barua taka na huhifadhiwa na mtoa huduma wetu wa uhifadhi wa tovuti ili tuweze kujibu."
+ },
+ "eb30912f5b54": {
+  "en": "Your MiseView account.",
+  "t": "Akaunti yako ya MiseView."
+ },
+ "30d653fbfd7e": {
+  "en": "Secure sign-in",
+  "t": "Kuingia kwa usalama"
+ },
+ "dafd2e571d25": {
+  "en": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "t": "Ingia kwa barua pepe na nenosiri, pamoja na uthibitishaji wa barua pepe na urejeshaji wa nenosiri, au kwa Google."
+ },
+ "9157904988df": {
+  "en": "Customer data isolation",
+  "t": "Kutenganisha data ya wateja"
+ },
+ "c1447dd62949": {
+  "en": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "t": "Data ya kila mgahawa imetenganishwa kwenye hifadhidata kwa usalama wa ngazi ya safu (row-level security), na kila ombi huidhinishwa kwenye seva, kwa hiyo mgahawa mmoja hauwezi kamwe kuona ankara, mapishi au bei za mwingine."
+ },
+ "b3e3bbc9103b": {
+  "en": "Access control",
+  "t": "Udhibiti wa ufikiaji"
+ },
+ "38cbe375acff": {
+  "en": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "t": "Wanatimu wana majukumu (mmiliki, meneja, mpishi au mfanyakazi), kwa hiyo wamiliki huamua nani anaweza kuona data ya kifedha."
+ },
+ "44357ae55a21": {
+  "en": "Payments",
+  "t": "Malipo"
+ },
+ "c537ab74bccf": {
+  "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "t": "Usajili hushughulikiwa na Stripe. MiseView haioni wala haihifadhi kamwe namba za kadi."
+ },
+ "e8cd27a50d8f": {
+  "en": "Export and deletion",
+  "t": "Kuhamisha na kufuta"
+ },
+ "76231e333e8c": {
+  "en": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "t": "Pakua data yako yote kama ZIP ya faili za CSV wakati wowote, na mmiliki anaweza kufuta kabisa mgahawa na data yake kutoka kwenye programu."
+ },
+ "9f5b227d5c18": {
+  "en": "What we don’t claim",
+  "t": "Kile ambacho hatudai"
+ },
+ "f7aa2767154e": {
+  "en": "No badges we haven’t earned.",
+  "t": "Hakuna beji ambazo hatujastahili."
+ },
+ "200a4ec6235c": {
+  "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "t": "Kwa sasa MiseView haina SOC 2 wala cheti kingine chochote cha usalama, na hatutoi madai kuhusu viwango vya usimbaji fiche au programu za uzingatiaji wa kanuni zaidi ya yaliyoelezwa kwenye ukurasa huu. Hilo litakapobadilika, tutasema hapa."
+ },
+ "76104ea56f04": {
+  "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "t": "Umegundua tatizo la usalama? Tafadhali <1>wasiliana nasi</1> na tutajibu haraka."
+ },
+ "7e0f0ed88b8e": {
+  "en": "Security & Customer Data | MiseView",
+  "t": "Usalama na Data ya Wateja | MiseView"
+ },
+ "ff4c8cf66299": {
+  "en": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "t": "Jinsi MiseView inavyolinda ankara, mapishi na data ya kifedha ya migahawa: kuingia, kutenganisha data, majukumu, malipo, kuhamisha na kufuta."
+ },
+ "76b684eda9e4": {
+  "en": "Talk to us.",
+  "t": "Zungumza nasi."
+ },
+ "4b4f7b1d0f5b": {
+  "en": "Questions, a demo request or support.",
+  "t": "Maswali, ombi la onyesho au msaada."
+ },
+ "f1ab30df0c90": {
+  "en": "Helpful to include",
+  "t": "Inasaidia kujumuisha"
+ },
+ "a99fd5d30f46": {
+  "en": "How many invoices you receive each week",
+  "t": "Unapokea ankara ngapi kila wiki"
+ },
+ "187c18167638": {
+  "en": "Roughly how many menu items you sell",
+  "t": "Takriban unauza milo mingapi ya menyu"
+ },
+ "739faf8eb5c8": {
+  "en": "How you track food cost today",
+  "t": "Jinsi unavyofuatilia gharama ya chakula leo"
+ },
+ "b01d3510968c": {
+  "en": "The number you wish you knew",
+  "t": "Takwimu ambayo ungetamani kuijua"
+ },
+ "670651e5b706": {
+  "en": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "t": "Makundi ya migahawa, wasambazaji, washirika na vyombo vya habari: tumia <1>fomu ya maombi</1>."
+ },
+ "dc2661eea803": {
+  "en": "Send a message",
+  "t": "Tuma ujumbe"
+ },
+ "017d20818cc3": {
+  "en": "We reply by email, usually from the founder directly.",
+  "t": "Tunajibu kwa barua pepe, kwa kawaida moja kwa moja kutoka kwa mwanzilishi."
+ },
+ "709a23220f2c": {
+  "en": "Name",
+  "t": "Jina"
+ },
+ "84add5b29527": {
+  "en": "Email",
+  "t": "Barua pepe"
+ },
+ "1cce94c03d4a": {
+  "en": "Phone <1>(optional)</1>",
+  "t": "Simu <1>(si lazima)</1>"
+ },
+ "3585d7553d86": {
+  "en": "Restaurant",
+  "t": "Mgahawa"
+ },
+ "49d97c7a8e8d": {
+  "en": "What’s it about?",
+  "t": "Ni kuhusu nini?"
+ },
+ "6e963a69f4b8": {
+  "en": "A general question",
+  "t": "Swali la jumla"
+ },
+ "e89c5a1fe5b1": {
+  "en": "Request a demo",
+  "t": "Omba onyesho"
+ },
+ "37f230a7177c": {
+  "en": "Support with the MiseView app",
+  "t": "Msaada kuhusu programu ya MiseView"
+ },
+ "fa40b3e43621": {
+  "en": "Pricing or billing",
+  "t": "Bei au malipo"
+ },
+ "48f88ac322a0": {
+  "en": "Something else",
+  "t": "Kitu kingine"
+ },
+ "68f4145fee7d": {
+  "en": "Message",
+  "t": "Ujumbe"
+ },
+ "c70a890d1411": {
+  "en": "Send message",
+  "t": "Tuma ujumbe"
+ },
+ "d80e8ef62645": {
+  "en": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "t": "Tunatumia taarifa zako kwa ajili ya kukujibu tu. Ona <1>sera yetu ya faragha</1>."
+ },
+ "1643ddebe87a": {
+  "en": "Message sent.",
+  "t": "Ujumbe umetumwa."
+ },
+ "62f08a7341f1": {
+  "en": "Thanks for reaching out. We’ll reply by email soon.",
+  "t": "Asante kwa kuwasiliana nasi. Tutakujibu kwa barua pepe hivi karibuni."
+ },
+ "d477cfb0aed5": {
+  "en": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Jaribu skana halisi</1><2>Rudi mwanzo <3>→</3></2>"
+ },
+ "7cab1a5f8376": {
+  "en": "Contact MiseView | Questions, Demos and Support",
+  "t": "Wasiliana na MiseView | Maswali, Maonyesho na Msaada"
+ },
+ "386842561c3f": {
+  "en": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "t": "Wasiliana na MiseView kwa swali, ombi la onyesho au tatizo linalohitaji msaada. Tunasoma kila ujumbe."
+ },
+ "dacddcd92293": {
+  "en": "Enter your name.",
+  "t": "Weka jina lako."
+ },
+ "b5cf031e0611": {
+  "en": "Enter your restaurant or company name.",
+  "t": "Weka jina la mgahawa au kampuni yako."
+ },
+ "e20902bb7126": {
+  "en": "Write a short message so we know how to help.",
+  "t": "Andika ujumbe mfupi ili tujue jinsi ya kukusaidia."
+ },
+ "8f1481e26ca1": {
+  "en": "Enquiries",
+  "t": "Maombi"
+ },
+ "59b768cb4545": {
+  "en": "Partners, groups and press.",
+  "t": "Washirika, makundi na vyombo vya habari."
+ },
+ "3e9c37e0d24b": {
+  "en": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "t": "Makundi ya migahawa, wasambazaji, washirika wa muunganisho na vyombo vya habari. Tuambie unachofikiria."
+ },
+ "cc14b8c8d5b9": {
+  "en": "Good for",
+  "t": "Inafaa kwa"
+ },
+ "60e540dccd76": {
+  "en": "Groups costing menus across several sites",
+  "t": "Makundi yanayokokotoa gharama za menyu katika matawi kadhaa"
+ },
+ "5e157b08f334": {
+  "en": "Suppliers who want their invoices read cleanly",
+  "t": "Wasambazaji wanaotaka ankara zao zisomwe kwa usahihi"
+ },
+ "af800ec8bb4e": {
+  "en": "POS, inventory and accounting integrations",
+  "t": "Miunganisho ya POS, stoo na uhasibu"
+ },
+ "d9cffa2d6589": {
+  "en": "Press, podcasts and speaking requests",
+  "t": "Vyombo vya habari, podikasti na maombi ya kuzungumza"
+ },
+ "8d608d081b5d": {
+  "en": "A quick product question? The <1>contact form</1> is faster.",
+  "t": "Swali la haraka kuhusu bidhaa? <1>Fomu ya mawasiliano</1> ni ya haraka zaidi."
+ },
+ "ad01ea72e210": {
+  "en": "Send an enquiry",
+  "t": "Tuma ombi"
+ },
+ "0f8c81e4d952": {
+  "en": "We’ll come back to you by email.",
+  "t": "Tutakujibu kwa barua pepe."
+ },
+ "59f279e1f88e": {
+  "en": "Enquiry type",
+  "t": "Aina ya ombi"
+ },
+ "4238dc412264": {
+  "en": "Choose one",
+  "t": "Chagua moja"
+ },
+ "68922542d22b": {
+  "en": "Restaurant group or multi-site",
+  "t": "Kundi la migahawa au matawi mengi"
+ },
+ "119e50431efc": {
+  "en": "Supplier or distributor",
+  "t": "Msambazaji au msambazaji wa jumla"
+ },
+ "ccc52a12c329": {
+  "en": "Partnership or integration",
+  "t": "Ushirikiano au muunganisho"
+ },
+ "9eca045e9749": {
+  "en": "Pricing or a guided demo",
+  "t": "Bei au onyesho la kuongozwa"
+ },
+ "b19f00c09877": {
+  "en": "Press or media",
+  "t": "Vyombo vya habari"
+ },
+ "0401729c31ea": {
+  "en": "Investment",
+  "t": "Uwekezaji"
+ },
+ "d8a05b05fb1e": {
+  "en": "Company or restaurant",
+  "t": "Kampuni au mgahawa"
+ },
+ "9e3d184d46a1": {
+  "en": "Your role <1>(optional)</1>",
+  "t": "Nafasi yako <1>(si lazima)</1>"
+ },
+ "67c4d0506a44": {
+  "en": "Not applicable",
+  "t": "Haihusiki"
+ },
+ "5d118267976b": {
+  "en": "Tell us more",
+  "t": "Tueleze zaidi"
+ },
+ "4fba49b06fc9": {
+  "en": "Send enquiry",
+  "t": "Tuma ombi"
+ },
+ "3946ff101709": {
+  "en": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "t": "Tunatumia taarifa zako kwa ajili ya kukujibu tu. Ona <1>sera yetu ya faragha</1>."
+ },
+ "128c401b986e": {
+  "en": "Enquiry received.",
+  "t": "Ombi limepokelewa."
+ },
+ "9b731b595c0c": {
+  "en": "Thanks. We’ll get back to you shortly.",
+  "t": "Asante. Tutakujibu hivi karibuni."
+ },
+ "dbfdb45cfa76": {
+  "en": "Partners, Groups & Press Enquiries | MiseView",
+  "t": "Maombi ya Washirika, Makundi na Vyombo vya Habari | MiseView"
+ },
+ "177b98bb4b0e": {
+  "en": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "t": "Makundi ya migahawa, wasambazaji, washirika wa muunganisho na vyombo vya habari: tuma ombi kwa MiseView."
+ },
+ "2b964e98268d": {
+  "en": "Enter your company or restaurant.",
+  "t": "Weka jina la kampuni au mgahawa wako."
+ },
+ "cfccf7795553": {
+  "en": "e.g. Owner, Head chef",
+  "t": "k.m. Mmiliki, Mpishi mkuu"
+ },
+ "10ee1cada000": {
+  "en": "Tell us a little about your enquiry.",
+  "t": "Tueleze kidogo kuhusu ombi lako."
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "Asante"
+ },
+ "fa97725633bd": {
+  "en": "Got it.",
+  "t": "Tumepokea."
+ },
+ "858f9c252895": {
+  "en": "Your details arrived safely. We’ll be in touch soon.",
+  "t": "Taarifa zako zimefika salama. Tutawasiliana nawe hivi karibuni."
+ },
+ "786c530adb2e": {
+  "en": "<1>Back to home</1><2>Scan an invoice</2>",
+  "t": "<1>Rudi mwanzo</1><2>Changanua ankara</2>"
+ },
+ "e24f43ad4a98": {
+  "en": "Thank you | MiseView",
+  "t": "Asante | MiseView"
+ },
+ "5a66c83a555b": {
+  "en": "Your submission was received.",
+  "t": "Ulichotuma kimepokelewa."
+ },
+ "1807837e70f0": {
+  "en": "This page isn’t on the menu.",
+  "t": "Ukurasa huu haupo kwenye menyu."
+ },
+ "aae5c0460d61": {
+  "en": "The link may be old or mistyped. These are good places to start.",
+  "t": "Huenda kiungo ni cha zamani au kimeandikwa vibaya. Hapa ni sehemu nzuri za kuanzia."
+ },
+ "e110faa3e0cd": {
+  "en": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "t": "<1>Mwanzo</1><2>Bidhaa</2><3>Bei <4>→</4></3>"
+ },
+ "09e5187817d8": {
+  "en": "Page not found | MiseView",
+  "t": "Ukurasa haukupatikana | MiseView"
+ },
+ "af3f69e85511": {
+  "en": "The page you were looking for could not be found.",
+  "t": "Ukurasa uliokuwa ukitafuta haukupatikana."
+ },
+ "222fb16a1201": {
+  "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "t": "Umechanganua ankara nyingi kwa muda mfupi. Tafadhali subiri kidogo kisha ujaribu tena."
+ },
+ "45a7a7158639": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "t": "Umefikia kikomo cha leo cha skana ya bure. Anza jaribio la bure la MiseView kwenye https://app.miseview.com/signup ili kuchanganua zaidi."
+ },
+ "0c65f192a173": {
+  "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "t": "Skana ya bure imefikia kikomo chake cha siku. Tafadhali jaribu tena kesho."
+ },
+ "b4feb5e6fd80": {
+  "en": "The free scanner is temporarily unavailable. Please try again later.",
+  "t": "Skana ya bure haipatikani kwa muda. Tafadhali jaribu tena baadaye."
+ },
+ "39c5c101c45a": {
+  "en": "This scanner can only be used from miseview.com.",
+  "t": "Skana hii inaweza kutumika tu kutoka miseview.com."
+ },
+ "38f42dd10d48": {
+  "en": "The upload could not be read.",
+  "t": "Faili lililopakiwa halikuweza kusomwa."
+ },
+ "6af936763549": {
+  "en": "That file is too large. Please use a file under 7 MB.",
+  "t": "Faili hilo ni kubwa mno. Tafadhali tumia faili lililo chini ya 7 MB."
+ },
+ "51be37af90d2": {
+  "en": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "t": "Tafadhali pakia picha (JPEG, PNG, WebP) au PDF."
+ },
+ "593dae07ecf5": {
+  "en": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "t": "Faili hilo halionekani kuwa picha au PDF halali. Tafadhali jaribu faili lingine."
+ },
+ "1329e565b465": {
+  "en": "Please complete the verification and try again.",
+  "t": "Tafadhali kamilisha uthibitishaji kisha ujaribu tena."
+ },
+ "cba41814177b": {
+  "en": "lb",
+  "t": "lb",
+  "same": true
+ },
+ "526c6e03564b": {
+  "en": "oz",
+  "t": "oz",
+  "same": true
+ },
+ "212a18f0a2b1": {
+  "en": "fl oz",
+  "t": "fl oz",
+  "same": true
+ },
+ "03ec648cb18e": {
+  "en": "gal",
+  "t": "gal",
+  "same": true
+ },
+ "b6f9e6ea09c1": {
+  "en": "qt",
+  "t": "qt",
+  "same": true
+ },
+ "bc811258ae9f": {
+  "en": "pt",
+  "t": "pt",
+  "same": true
+ },
+ "2c80b2a2bbaf": {
+  "en": "ea",
+  "t": "kimoja"
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "kila kimoja"
+ },
+ "1389845b02c0": {
+  "en": "kg",
+  "t": "kg",
+  "same": true
+ },
+ "54fd1711209f": {
+  "en": "g",
+  "t": "g",
+  "same": true
+ },
+ "07c342be6e56": {
+  "en": "l",
+  "t": "l",
+  "same": true
+ },
+ "d160e0986aca": {
+  "en": "L",
+  "t": "L",
+  "same": true
+ },
+ "b331fc67af2f": {
+  "en": "ml",
+  "t": "ml",
+  "same": true
+ },
+ "0df9eea0bad5": {
+  "en": "unit",
+  "t": "kipimo"
+ },
+ "6406510c31e0": {
+  "en": "case",
+  "t": "boksi"
+ },
+ "04500e0d54e0": {
+  "en": "dozen",
+  "t": "dazeni"
+ },
+ "6c9fc9908984": {
+  "en": "Close menu",
+  "t": "Funga menyu"
+ },
+ "ab90d9d736f9": {
+  "en": "This field is required.",
+  "t": "Sehemu hii inahitajika."
+ },
+ "75d15267ea4e": {
+  "en": "Enter a valid email address, like name@restaurant.com.",
+  "t": "Weka anwani sahihi ya barua pepe, kama name@restaurant.com."
+ },
+ "962bc148a616": {
+  "en": "Check the format of this field.",
+  "t": "Kagua muundo wa sehemu hii."
+ },
+ "91551fa5a2fd": {
+  "en": "This looks too short.",
+  "t": "Hii inaonekana fupi mno."
+ },
+ "709d64b628d0": {
+  "en": "This is too long.",
+  "t": "Hii ni ndefu mno."
+ },
+ "aec179948893": {
+  "en": "Please check the highlighted fields.",
+  "t": "Tafadhali kagua sehemu zilizoangaziwa."
+ },
+ "cf765512cc6d": {
+  "en": "Sending…",
+  "t": "Inatuma…"
+ },
+ "9de5a331d990": {
+  "en": "Thanks. We received your submission.",
+  "t": "Asante. Tumepokea ulichotuma."
+ },
+ "b8a6a0919292": {
+  "en": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "t": "Haikutumwa. Kagua muunganisho wako kisha ujaribu tena. Ikiendelea kushindikana, tutumie barua pepe kutoka ukurasa wa mawasiliano."
+ },
+ "329d1c3bd1af": {
+  "en": "Enter a whole number from {min} to {max}.",
+  "t": "Weka namba kamili kuanzia {min} hadi {max}."
+ },
+ "710d2f4ee941": {
+  "en": "Enter a number from {min} to {max}.",
+  "t": "Weka namba kuanzia {min} hadi {max}."
+ },
+ "08831924dbc1": {
+  "en": "Under 1 min",
+  "t": "Chini ya dak 1"
+ },
+ "a47d8efbcf4d": {
+  "en": "{m} min",
+  "t": "dak {m}"
+ },
+ "c650b3cefb97": {
+  "en": "{h} hrs",
+  "t": "Saa {h}"
+ },
+ "406f5682c2d1": {
+  "en": "{h} hr",
+  "t": "Saa {h}"
+ },
+ "698d7aaa30dd": {
+  "en": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "t": "Haiwezi kuzidi gharama yako ya chakula ya sasa ({fc}%). Tunatumia pointi {fc}."
+ },
+ "5c681f9a12d5": {
+  "en": "Not from cash savings",
+  "t": "Haitokani na akiba ya pesa"
+ },
+ "3516f559c3fb": {
+  "en": "Under 1 day",
+  "t": "Chini ya siku 1"
+ },
+ "a55aaec450c5": {
+  "en": "More than a year",
+  "t": "Zaidi ya mwaka mmoja"
+ },
+ "c752c6dea2f9": {
+  "en": "{n} days",
+  "t": "Siku {n}"
+ },
+ "7ee59d6fabe1": {
+  "en": "Per-location revenue × {n} locations = {total} a year.",
+  "t": "Mapato ya kila tawi × matawi {n} = {total} kwa mwaka."
+ },
+ "c6ad6c916d46": {
+  "en": "Per-location revenue × 1 location = {total} a year.",
+  "t": "Mapato ya kila tawi × tawi 1 = {total} kwa mwaka."
+ },
+ "8ceb003afaf7": {
+  "en": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "t": "Mapato ya pamoja ya matawi yote {n} = {total} kwa mwaka, bila kuzidishwa tena."
+ },
+ "71bb4287b702": {
+  "en": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "t": "Mapato ya pamoja ya tawi lako = {total} kwa mwaka, bila kuzidishwa tena."
+ },
+ "10e654799101": {
+  "en": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "t": "Mgawanyo wa mwaka: akiba ya gharama ya chakula {food}, akiba ya mishahara {payroll}, muda uliohamishiwa kazi nyingine {realloc}, kutoa usajili {sub}, faida halisi ya kiuchumi {net}."
+ },
+ "039dbf6c70ce": {
+  "en": "At {price}/month and ${rate}/hour.",
+  "t": "Kwa {price}/mwezi na ${rate}/saa."
+ },
+ "e3cacdcf6ecf": {
+  "en": "Chicken breast, boneless",
+  "t": "Kidari cha kuku, bila mfupa"
+ },
+ "2d6b29b467e0": {
+  "en": "Brioche buns, 4\"",
+  "t": "Mikate ya brioche, 4\""
+ },
+ "8dd067efd326": {
+  "en": "Mayonnaise, heavy duty",
+  "t": "Mayonesi, ya kazi nzito"
+ },
+ "1ae1d8d51021": {
+  "en": "All-purpose flour",
+  "t": "Unga wa matumizi yote"
+ },
+ "a68666bdf0e8": {
+  "en": "Canola fry oil",
+  "t": "Mafuta ya canola ya kukaangia"
+ },
+ "20afaf977e12": {
+  "en": "Breading",
+  "t": "Unga wa kupaka"
+ },
+ "e9c35cbc519b": {
+  "en": "flour, buttermilk, oil",
+  "t": "unga, maziwa ya mtindi, mafuta"
+ },
+ "a99a6854c87d": {
+  "en": "Smash burger",
+  "t": "Smash burger",
+  "same": true
+ },
+ "95ec05297c8c": {
+  "en": "No change",
+  "t": "Hakuna mabadiliko"
+ },
+ "4753ca76c7f3": {
+  "en": "Reading sample invoice…",
+  "t": "Inasoma ankara ya mfano…"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "Jumla"
+ },
+ "074ab1871c9c": {
+  "en": "Recipe costs updated",
+  "t": "Gharama za mapishi zimesasishwa"
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "Fuatilia"
+ },
+ "e29a79fe0c34": {
+  "en": "Review",
+  "t": "Kagua"
+ },
+ "30aa2f6018b3": {
+  "en": "No chicken",
+  "t": "Bila kuku"
+ },
+ "5558e64ba1db": {
+  "en": "Reading the invoice…",
+  "t": "Inasoma ankara…"
+ },
+ "3416f9b80b60": {
+  "en": "Finding every line item…",
+  "t": "Inatafuta kila mstari wa bidhaa…"
+ },
+ "5ad37b4f819f": {
+  "en": "Reading pack sizes…",
+  "t": "Inasoma ukubwa wa vifurushi…"
+ },
+ "183dfde0b391": {
+  "en": "Working out your price per unit…",
+  "t": "Inakokotoa bei yako kwa kila kipimo…"
+ },
+ "ff2538b7cbed": {
+  "en": "Checking the math…",
+  "t": "Inakagua hesabu…"
+ },
+ "03eb00f1916e": {
+  "en": "Almost there…",
+  "t": "Karibu kumaliza…"
+ },
+ "de747d6222f2": {
+  "en": "Please choose a photo or a PDF of your invoice.",
+  "t": "Tafadhali chagua picha au PDF ya ankara yako."
+ },
+ "4f2a21b92f34": {
+  "en": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "t": "PDF hiyo ni kubwa kuliko 7 MB. Jaribu kuhamisha nakala ndogo zaidi au kupiga picha ukurasa."
+ },
+ "08e491317b1d": {
+  "en": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "t": "Muundo huu wa picha hauwezi kufunguliwa kwenye kivinjari chako. Tafadhali tumia JPEG au PNG, au weka kamera yako kwenye “Most compatible” (Inayooana zaidi)."
+ },
+ "40751042e595": {
+  "en": "We couldn’t scan that one.",
+  "t": "Hatukuweza kuchanganua hiyo."
+ },
+ "36c4a06fc249": {
+  "en": "Scanning…",
+  "t": "Inachanganua…"
+ },
+ "9a3ea0598e7f": {
+  "en": "Something went wrong. Please try again.",
+  "t": "Kuna hitilafu. Tafadhali jaribu tena."
+ },
+ "5c20ad9c30cb": {
+  "en": "The scan was interrupted. Please try again.",
+  "t": "Uchanganuzi ulikatizwa. Tafadhali jaribu tena."
+ },
+ "67124f44ff88": {
+  "en": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "t": "Hii haionekani kuwa ankara ya msambazaji. Jaribu picha ya ukurasa mzima wa ankara."
+ },
+ "5807972952d4": {
+  "en": "Pack size unclear",
+  "t": "Ukubwa wa kifurushi haueleweki"
+ },
+ "ba03aa8b94b1": {
+  "en": "Supplier invoice",
+  "t": "Ankara ya msambazaji"
+ },
+ "f71106fefb6b": {
+  "en": "Invoice {n}",
+  "t": "Ankara {n}"
+ },
+ "d0e61e115e0b": {
+  "en": "Invoice details not printed",
+  "t": "Maelezo ya ankara hayajachapishwa"
+ },
+ "4a76e9ac398a": {
+  "en": "1 item read",
+  "t": "Bidhaa 1 imesomwa"
+ },
+ "9aee2e9572ab": {
+  "en": "{n} items read",
+  "t": "Bidhaa {n} zimesomwa"
+ },
+ "e77e8b5fd3a3": {
+  "en": "{n} priced per unit",
+  "t": "Bei kwa kipimo: {n}"
+ },
+ "ddf9d0a939fb": {
+  "en": "Lines add up to the subtotal",
+  "t": "Mistari inajumlika kufikia jumla ndogo"
+ },
+ "2ce8b683121f": {
+  "en": "Lines total {lines}, invoice says {subtotal}",
+  "t": "Jumla ya mistari ni {lines}, ankara inasema {subtotal}"
+ },
+ "1f4d16b001d4": {
+  "en": "{n} to review",
+  "t": "Za kukagua: {n}"
+ },
+ "ddb3cacefb82": {
+  "en": "Check flags",
+  "t": "Kagua alama"
+ },
+ "9591213329cb": {
+  "en": "Math doesn’t add up",
+  "t": "Hesabu hailingani"
+ },
+ "99d4ceaeba01": {
+  "en": "Low confidence",
+  "t": "Uhakika mdogo"
+ },
+ "97f7359ed801": {
+  "en": "Subtotal",
+  "t": "Jumla ndogo"
+ },
+ "9be70f66f8dd": {
+  "en": "Tax",
+  "t": "Kodi"
+ },
+ "50d6d206a126": {
+  "en": "1 ingredient",
+  "t": "Kiungo 1"
+ },
+ "175d2d030d82": {
+  "en": "{n} ingredients",
+  "t": "Viungo {n}"
+ },
+ "9573c1f80d8f": {
+  "en": "Week {n}",
+  "t": "Wiki ya {n}"
+ },
+ "543989167732": {
+  "en": "Sales {v}",
+  "t": "Mauzo {v}"
+ },
+ "d10f62616cd2": {
+  "en": "Food cost {v}",
+  "t": "Gharama ya chakula {v}"
+ },
+ "b6e64f78009a": {
+  "en": "Kept {v}",
+  "t": "Kilichobaki {v}"
+ },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "Imekamilika"
+ },
+ "ae18b70a520d": {
+  "en": "Reading…",
+  "t": "Inasoma…"
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "Tayari"
+ },
+ "536d1becc4f5": {
+  "en": "▲ {pct} since last invoice",
+  "t": "▲ {pct} tangu ankara ya mwisho"
+ },
+ "e4ec86e92355": {
+  "en": "last invoice",
+  "t": "ankara ya mwisho"
+ },
+ "ebed2e438929": {
+  "en": "{price} per pound",
+  "t": "{price} kwa pauni"
+ },
+ "cef0efe31b8c": {
+  "en": "cost {cost} · food cost {fc}",
+  "t": "gharama {cost} · gharama ya chakula {fc}"
+ },
+ "584a3de23aee": {
+  "en": "Review price",
+  "t": "Kagua bei"
+ }
+}
