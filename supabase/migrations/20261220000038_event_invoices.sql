@@ -25,6 +25,7 @@ create trigger event_invoice_settings_updated_at before update on public.event_i
 create trigger event_invoice_settings_audit after insert or update or delete on public.event_invoice_settings
   for each row when (auth.uid() is not null) execute function public.audit_row_change();
 alter table public.event_invoice_settings enable row level security;
+revoke all on public.event_invoice_settings from anon, authenticated;
 create policy event_invoice_settings_all on public.event_invoice_settings for all to authenticated
   using (public.can_manage(org_id)) with check (public.can_manage(org_id));
 grant select, insert (org_id, prefix, contact, payment_note, default_terms_days), update (prefix, contact, payment_note, default_terms_days)
@@ -93,6 +94,7 @@ revoke execute on function public.event_invoice_guard() from public, anon, authe
 create trigger event_invoices_guard before update on public.event_invoices for each row execute function public.event_invoice_guard();
 
 alter table public.event_invoices enable row level security;
+revoke all on public.event_invoices from anon, authenticated;
 create policy event_invoices_select on public.event_invoices for select to authenticated using (public.can_manage(org_id));
 create policy event_invoices_insert on public.event_invoices for insert to authenticated
   with check (public.can_manage(org_id) and exists (select 1 from public.locations l where l.id = location_id and l.org_id = event_invoices.org_id));
@@ -123,6 +125,7 @@ create table public.event_invoice_lines (
 create index event_invoice_lines_invoice on public.event_invoice_lines (invoice_id);
 create trigger event_invoice_lines_audit after insert or update or delete on public.event_invoice_lines for each row execute function public.audit_row_change();
 alter table public.event_invoice_lines enable row level security;
+revoke all on public.event_invoice_lines from anon, authenticated;
 create policy event_invoice_lines_select on public.event_invoice_lines for select to authenticated using (public.can_manage(org_id));
 -- Writes only on this restaurant's invoices that aren't void.
 create policy event_invoice_lines_insert on public.event_invoice_lines for insert to authenticated
@@ -154,6 +157,7 @@ create table public.event_invoice_payments (
 create index event_invoice_payments_invoice on public.event_invoice_payments (invoice_id);
 create trigger event_invoice_payments_audit after insert or update or delete on public.event_invoice_payments for each row execute function public.audit_row_change();
 alter table public.event_invoice_payments enable row level security;
+revoke all on public.event_invoice_payments from anon, authenticated;
 create policy event_invoice_payments_select on public.event_invoice_payments for select to authenticated using (public.can_manage(org_id));
 create policy event_invoice_payments_insert on public.event_invoice_payments for insert to authenticated
   with check (public.can_manage(org_id) and removed_at is null and exists (select 1 from public.event_invoices i where i.id = invoice_id and i.org_id = event_invoice_payments.org_id and i.status <> 'void' and i.deleted_at is null));
@@ -176,6 +180,7 @@ create table public.event_sales_changes (
 );
 create index event_sales_changes_org_date on public.event_sales_changes (org_id, sale_date);
 alter table public.event_sales_changes enable row level security;
+revoke all on public.event_sales_changes from anon, authenticated;
 create policy event_sales_changes_select on public.event_sales_changes for select to authenticated using (public.can_manage(org_id));
 grant select on public.event_sales_changes to authenticated;
 grant all on public.event_sales_changes to service_role;
