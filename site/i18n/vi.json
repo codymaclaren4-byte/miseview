@@ -1,0 +1,3479 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "Chuyển đến nội dung"
+ },
+ "8791f32ca243": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "t": "<1>Sản phẩm</1><2>Cách hoạt động</2><3>Thử ngay</3><4>Bảng giá</4><5>Quét hóa đơn</5><6>Giới thiệu</6>"
+ },
+ "910ff19ecd93": {
+  "en": "<1>Log In</1> <2>Get Started</2>",
+  "t": "<1>Đăng nhập</1> <2>Bắt đầu</2>"
+ },
+ "1e0fbc1468d6": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Sản phẩm</1><2>Cách hoạt động</2><3>Thử ngay</3><4>Bảng giá</4><5>Giới thiệu</5><6>Quét hóa đơn trực tuyến</6><7>Đăng nhập</7>"
+ },
+ "c91d9bfea19a": {
+  "en": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "t": "<1>Bắt đầu</1> <2>Tính khoản tiết kiệm</2>"
+ },
+ "d9d66b6cd092": {
+  "en": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "t": "<1>Giữ lại sau chi phí nguyên liệu · trước nhân công và tiền thuê</1><2>$0</2>"
+ },
+ "f2c2afc23caa": {
+  "en": "<1>Food cost this week</1><2>—</2>",
+  "t": "<1>Chi phí nguyên liệu tuần này</1><2>—</2>"
+ },
+ "0d3c66af33fe": {
+  "en": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "t": "<1>Tuần 6 · giá gà tăng 10.8%</1><2>Chi phí nguyên liệu vọt lên 31.4%</2>"
+ },
+ "4d7be0a5fdd1": {
+  "en": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "t": "<1>Tuần 8 · đã cảnh báo, đã chỉnh giá</1><2>Trở lại dưới 30% và tiếp tục giảm</2>"
+ },
+ "cd97a4afd6ec": {
+  "en": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "t": "<1><2></2>Giữ lại</1><3><4></4>Chi phí nguyên liệu</3><5><6></6>Trên 30%</5><7>12 tuần</7>"
+ },
+ "7dd58eee3057": {
+  "en": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "t": "Minh họa: doanh thu 12 tuần của một nhà hàng hư cấu, chia thành chi phí nguyên liệu và phần giữ lại. Không phải kết quả của khách hàng."
+ },
+ "85425386629b": {
+  "en": "Photo: mediha ekici / Unsplash",
+  "t": "Ảnh: mediha ekici / Unsplash"
+ },
+ "9663083f6ce8": {
+  "en": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "t": "<1><2>Nắm rõ chi phí.</2></1><3><4>Giữ vững lợi nhuận.</4></3>"
+ },
+ "2dbd252d3cf4": {
+  "en": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "t": "Chụp ảnh hóa đơn nhà cung cấp. MiseView đọc từng dòng, tính ra giá thực tế bạn trả cho mỗi pound và cho thấy điều đó ảnh hưởng thế nào đến từng món trong thực đơn của bạn."
+ },
+ "f0a07d25d159": {
+  "en": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "t": "Bắt đầu miễn phí · sau đó $179/tháng<1> mỗi địa điểm</1> <2>→</2>"
+ },
+ "b04377e557d9": {
+  "en": "Per invoice",
+  "t": "Mỗi hóa đơn"
+ },
+ "ce70caaad427": {
+  "en": "1 photo",
+  "t": "1 ảnh"
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "Đã kiểm tra"
+ },
+ "5c472d3da335": {
+  "en": "Every line",
+  "t": "Từng dòng"
+ },
+ "22357ca6e782": {
+  "en": "Free trial",
+  "t": "Dùng thử miễn phí"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 ngày"
+ },
+ "3ac963a774b3": {
+  "en": "Breaks even at",
+  "t": "Hòa vốn ở mức"
+ },
+ "389b217ed0b1": {
+  "en": "1 h 39 m/wk",
+  "t": "1 giờ 39 phút/tuần"
+ },
+ "d921a30f9297": {
+  "en": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "t": "<1>MiseView</1> <2>Cách hoạt động</2> <3>Biến động giá</3> <4>Thử ngay</4> <5>Có gì trong gói</5> <6>Tiết kiệm</6> <7>Bảng giá</7> <8>Bắt đầu</8>"
+ },
+ "9a42b8205e18": {
+  "en": "01 · Capture & extract",
+  "t": "01 · Chụp & trích xuất"
+ },
+ "05e605c81d63": {
+  "en": "One photo.<1/>Every line, understood.",
+  "t": "Một tấm ảnh.<1/>Hiểu rõ từng dòng."
+ },
+ "5685bf24fd8a": {
+  "en": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "t": "MiseView tìm nhà cung cấp, số hóa đơn và ngày, từng mặt hàng, quy cách đóng gói và giá, rồi tính ra giá thực tế bạn trả cho mỗi pound, gallon hoặc mỗi cái. Tổng từng dòng được đối chiếu với hóa đơn, nên sai sót lộ ra trước khi lan rộng."
+ },
+ "2aa49fe767a3": {
+  "en": "<1><2>0</2>/6</1><3>lines read</3>",
+  "t": "<1><2>0</2>/6</1><3>dòng đã đọc</3>"
+ },
+ "5e2a86ac3687": {
+  "en": "<1>Ready</1><2>no typing</2>",
+  "t": "<1>Sẵn sàng</1><2>không cần gõ</2>"
+ },
+ "43725bffeadc": {
+  "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "t": "<1>Harbor Foodservice</1><2>#10482 · 24/11</2>"
+ },
+ "2443148b9c62": {
+  "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "t": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "same": true
+ },
+ "87687ec071a1": {
+  "en": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "t": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "same": true
+ },
+ "dcb6f5dd4489": {
+  "en": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "t": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "same": true
+ },
+ "cb658b4e69f7": {
+  "en": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "t": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "same": true
+ },
+ "e4a5dfdb9d3e": {
+  "en": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "t": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "same": true
+ },
+ "27b3d53c4d10": {
+  "en": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "t": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "same": true
+ },
+ "1347d74ba9bb": {
+  "en": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "t": "<1>Ức gà</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>"
+ },
+ "a8770d3c166e": {
+  "en": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "t": "<1>Bánh brioche</1><2>$0.60/cái</2><3>48 cái</3><4>+7.1%</4>"
+ },
+ "bde940ff06a0": {
+  "en": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "t": "<1>Sốt mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>"
+ },
+ "4b553dddd5b4": {
+  "en": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "t": "<1>Bột mì đa dụng</1><2>$0.43/lb</2><3>50 lb</3><4></4>"
+ },
+ "e625bf0404fe": {
+  "en": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "t": "<1>Dầu canola chiên</1><2>$1.09/lb</2><3>35 lb</3><4></4>"
+ },
+ "fa61162adfa0": {
+  "en": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "t": "<1>Phụ phí nhiên liệu</1><2>$4.95</2><3>phí</3><4></4>"
+ },
+ "250d68eed0ad": {
+  "en": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "t": "<1>✓ Tổng khớp</1><2>$236.60</2><3>các dòng + phí = tổng hóa đơn</3><4></4>"
+ },
+ "5c5fdc6dc996": {
+  "en": "Illustrative · sample invoice, fictional supplier",
+  "t": "Minh họa · hóa đơn mẫu, nhà cung cấp hư cấu"
+ },
+ "9a4d50df353b": {
+  "en": "02 · Connect",
+  "t": "02 · Kết nối"
+ },
+ "36dbc86d8594": {
+  "en": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "t": "Gà tăng giá vào thứ Ba. Thực đơn của bạn biết ngay thứ Ba."
+ },
+ "5d8a3fbb48f6": {
+  "en": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "t": "<1>Ức gà, mỗi lb</1> <2>$2.12</2> <3>hóa đơn gần nhất</3>"
+ },
+ "6d0a8fd53ede": {
+  "en": "Chicken sandwich",
+  "t": "Bánh mì kẹp gà"
+ },
+ "ea562931f20e": {
+  "en": "Menu price",
+  "t": "Giá bán"
+ },
+ "71ed9f155352": {
+  "en": "Plate cost",
+  "t": "Chi phí mỗi phần"
+ },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "Biên lợi nhuận"
+ },
+ "7fb64e3fd19d": {
+  "en": "Chicken tenders",
+  "t": "Gà tẩm bột chiên"
+ },
+ "4cedcb229327": {
+  "en": "Grilled chicken salad",
+  "t": "Salad gà nướng"
+ },
+ "2fe8641ccfc8": {
+  "en": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "t": "Mọi công thức dùng một nguyên liệu đều được tính lại chi phí từ hóa đơn đã làm thay đổi giá. Không cần cập nhật bảng tính nào."
+ },
+ "66ce8a0413da": {
+  "en": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "t": "<1>Lợi nhuận gộp, mỗi tháng</1><2/><3>$0</3>"
+ },
+ "d4aaa2c7f858": {
+  "en": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "t": "Minh họa · sản lượng mẫu 1,100 bánh mì kẹp, 800 phần gà tẩm bột và 450 phần salad mỗi tháng"
+ },
+ "3fc56b707e5c": {
+  "en": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "t": "<1>75.8%</1><2>biên lợi nhuận theo nguyên liệu</2>"
+ },
+ "c5373349e7d8": {
+  "en": "03 · Understand",
+  "t": "03 · Thấu hiểu"
+ },
+ "42f5127befdb": {
+  "en": "Know what every plate earns.",
+  "t": "Biết rõ mỗi món mang về bao nhiêu."
+ },
+ "55fba946cedb": {
+  "en": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "t": "Giá bán, chi phí nguyên liệu, lợi nhuận gộp và biên lợi nhuận cho mọi món bạn bán, dựa trên giá bạn thực sự đã trả."
+ },
+ "680a48fbf037": {
+  "en": "<1>Menu price</1><2>$13.25</2>",
+  "t": "<1>Giá bán</1><2>$13.25</2>"
+ },
+ "533f879610dc": {
+  "en": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "t": "<1>Chi phí nguyên liệu</1><2>$3.21 · 24.2%</2>"
+ },
+ "22656ff4330b": {
+  "en": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "t": "<1>Lợi nhuận gộp trước các chi phí khác</1><2>$10.04</2>"
+ },
+ "c3469c63dfa7": {
+  "en": "Illustrative · chicken sandwich, fictional restaurant",
+  "t": "Minh họa · bánh mì kẹp gà, nhà hàng hư cấu"
+ },
+ "440230808386": {
+  "en": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "t": "<1>Vài</1> <2>xu</2> <3>mỗi</3> <4>pound.</4> <5>Hóa đơn</5> <6>này</6> <7>đến</7> <8>hóa đơn khác.</8> <9>Giá</9> <10>trên</10> <11>thực đơn</11> <12>vẫn</12> <13>giữ nguyên,</13> <14>còn</14> <15>biên lợi nhuận</15> <16>của</16> <17>bạn</17> <18>lặng lẽ</18> <19>trôi</19> <20>tuột</20> <21>ra</21> <22>cửa</22> <23>sau.</23>"
+ },
+ "754bbf8bee37": {
+  "en": "Where profit leaks",
+  "t": "Lợi nhuận thất thoát ở đâu"
+ },
+ "7973525183f0": {
+  "en": "Small leaks.<1/>Every single week.",
+  "t": "Thất thoát nhỏ.<1/>Tuần nào cũng có."
+ },
+ "ee100c8a0d23": {
+  "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "t": "Vài xu mỗi phần ăn thành hàng nghìn đô la mỗi năm. Đây là những chỗ tiền bị thất thoát."
+ },
+ "f8728db0112b": {
+  "en": "Prices rise without anyone noticing.",
+  "t": "Giá tăng mà không ai để ý."
+ },
+ "9e55dd247f17": {
+  "en": "A few cents a pound, invoice after invoice.",
+  "t": "Vài xu mỗi pound, hết hóa đơn này đến hóa đơn khác."
+ },
+ "e2d2ebb21e52": {
+  "en": "Menu prices stay put.",
+  "t": "Giá trên thực đơn vẫn đứng yên."
+ },
+ "59b924e3f0a6": {
+  "en": "The menu was priced against last year’s costs.",
+  "t": "Thực đơn được định giá theo chi phí của năm ngoái."
+ },
+ "5dab631b4de3": {
+  "en": "Managers type invoices.",
+  "t": "Quản lý ngồi gõ hóa đơn."
+ },
+ "48820754682d": {
+  "en": "Hours at a desk that belong on the floor.",
+  "t": "Hàng giờ ngồi bàn giấy lẽ ra dành cho khu phục vụ."
+ },
+ "a7289b529cec": {
+  "en": "Recipe spreadsheets go stale.",
+  "t": "Bảng tính công thức bị lỗi thời."
+ },
+ "9871d7b02eb9": {
+  "en": "Costed once, then rarely touched again.",
+  "t": "Tính chi phí một lần, rồi hiếm khi đụng lại."
+ },
+ "d02ed2843503": {
+  "en": "Plate costs are guesses.",
+  "t": "Chi phí mỗi phần chỉ là ước đoán."
+ },
+ "2fc38887e30f": {
+  "en": "Margins are estimated, not measured.",
+  "t": "Biên lợi nhuận chỉ được ước tính, không được đo lường."
+ },
+ "80b3f2e96fd6": {
+  "en": "Orders go out blind.",
+  "t": "Đặt hàng mà không nắm số liệu."
+ },
+ "e7e1c7f1b7a9": {
+  "en": "No idea what you paid for it last month.",
+  "t": "Không biết tháng trước bạn đã trả bao nhiêu."
+ },
+ "0425814f9f93": {
+  "en": "Paperwork becomes overtime.",
+  "t": "Giấy tờ thành giờ làm thêm."
+ },
+ "980d19ebc7e2": {
+  "en": "Finished after the shift, often at overtime rates.",
+  "t": "Làm sau khi hết ca, thường phải trả theo mức lương tăng ca."
+ },
+ "b691257bc499": {
+  "en": "THE FIX",
+  "t": "GIẢI PHÁP"
+ },
+ "9d91f8689529": {
+  "en": "See it the day it happens.",
+  "t": "Thấy ngay trong ngày nó xảy ra."
+ },
+ "afa3d09bbadb": {
+  "en": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "t": "MiseView biến mỗi hóa đơn thành chi phí cập nhật, biên lợi nhuận cập nhật và một bước tiếp theo rõ ràng."
+ },
+ "58c76110f09c": {
+  "en": "By the numbers",
+  "t": "Qua các con số"
+ },
+ "62b790d8fc5c": {
+  "en": "Built to give you time back.",
+  "t": "Được tạo ra để trả lại thời gian cho bạn."
+ },
+ "c6f135b0c0f6": {
+  "en": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "t": "<1><2>1</2><3>ảnh</3></1><4>để ghi lại một hóa đơn, từ điện thoại hoặc máy tính của bạn.</4>"
+ },
+ "f855c2916a44": {
+  "en": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "t": "<1>Từng<2>dòng</2></1><3>được đối chiếu với tổng hóa đơn trước khi vào chi phí của bạn.</3>"
+ },
+ "a4a9810ca870": {
+  "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "t": "<1>1<2>giờ</2> <3>39</3><4>phút</4></1><5>thời gian có trả lương tiết kiệm được mỗi tuần là đủ bù gói dịch vụ, với mức $25 một giờ.</5>"
+ },
+ "c5021abb8acd": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "t": "<1><2>14</2><3>ngày</3></1><4>dùng thử miễn phí. Cần thẻ tín dụng hoặc thẻ ghi nợ để bắt đầu; hủy bất cứ lúc nào.</4>"
+ },
+ "7ddd66b689c9": {
+  "en": "Try it",
+  "t": "Thử ngay"
+ },
+ "1f4e248dbe31": {
+  "en": "Drag the price of chicken.",
+  "t": "Kéo thanh giá gà."
+ },
+ "0ef10294f7c7": {
+  "en": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "t": "Xem ba món ăn thay đổi theo. Đây là câu hỏi MiseView trả lời mỗi khi có hóa đơn mới."
+ },
+ "44beb251d265": {
+  "en": "<1>Chicken breast, per lb</1><2/>",
+  "t": "<1>Ức gà, mỗi lb</1><2/>"
+ },
+ "6a5101cb2906": {
+  "en": "last invoice $2.12 · target food cost 28%",
+  "t": "hóa đơn gần nhất $2.12 · mục tiêu chi phí nguyên liệu 28%"
+ },
+ "4d7a8d454bc5": {
+  "en": "Chicken breast price per pound",
+  "t": "Giá ức gà mỗi pound"
+ },
+ "80ea156e1b83": {
+  "en": "Healthy",
+  "t": "Tốt"
+ },
+ "b0d0e3564a3a": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "t": "<1>Thay đổi lợi nhuận gộp hàng tháng so với $2.12/lb</1> <2>−$276</2>"
+ },
+ "2036001c6db0": {
+  "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "t": "Thực đơn và sản lượng mẫu, giá hư cấu. Tốt khi chi phí nguyên liệu từ 28% trở xuống, theo dõi khi lên đến 32%, xem lại khi vượt mức đó."
+ },
+ "3c4a18a19252": {
+  "en": "In the app today",
+  "t": "Hiện có trong ứng dụng"
+ },
+ "cd46dc380b02": {
+  "en": "Everything between the invoice and the plate.",
+  "t": "Mọi thứ từ hóa đơn đến đĩa ăn."
+ },
+ "bb374ac52a46": {
+  "en": "Available now",
+  "t": "Có sẵn ngay"
+ },
+ "a2617a26a352": {
+  "en": "Invoice scanning",
+  "t": "Quét hóa đơn"
+ },
+ "7088b16bd035": {
+  "en": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "t": "Ảnh hoặc PDF. Nhà cung cấp, ngày, mặt hàng, quy cách đóng gói và giá mỗi đơn vị cơ bản, với các dòng cần xem lại được đánh dấu để kiểm tra."
+ },
+ "5a7e41715f86": {
+  "en": "Recipe import & costing",
+  "t": "Nhập & tính chi phí công thức"
+ },
+ "115d9e9eb0ce": {
+  "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "t": "Đưa công thức vào, và chi phí mỗi phần luôn được cập nhật theo giá trên hóa đơn của bạn."
+ },
+ "3203515b8e72": {
+  "en": "Menu profitability",
+  "t": "Lợi nhuận thực đơn"
+ },
+ "e26184327c0f": {
+  "en": "Plate cost, food cost % and margin for every item.",
+  "t": "Chi phí mỗi phần, % chi phí nguyên liệu và biên lợi nhuận cho mọi món."
+ },
+ "08f3939fecc7": {
+  "en": "Supplier price alerts",
+  "t": "Cảnh báo giá nhà cung cấp"
+ },
+ "cd5b855667c0": {
+  "en": "See every increase, and compare vendors for the same item.",
+  "t": "Thấy mọi lần tăng giá và so sánh các nhà cung cấp cho cùng một mặt hàng."
+ },
+ "78915ded8e80": {
+  "en": "Weekly recap",
+  "t": "Tóm tắt hàng tuần"
+ },
+ "f797594b914b": {
+  "en": "Last week’s food cost and where the money went, every Monday.",
+  "t": "Chi phí nguyên liệu tuần trước và tiền đã đi đâu, mỗi thứ Hai."
+ },
+ "4f8ba77d2f2d": {
+  "en": "Inventory counts & reporting",
+  "t": "Kiểm kê kho & báo cáo"
+ },
+ "cb26d43b0cd9": {
+  "en": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "t": "Chi tiêu, chi phí nguyên liệu và báo cáo lãi lỗ (P&L) hàng tuần, từ những gì bạn đã mua và đã bán."
+ },
+ "e8fabe8b9500": {
+  "en": "Square & Toast sales",
+  "t": "Doanh số Square & Toast"
+ },
+ "53af8aa92eea": {
+  "en": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "t": "Kết nối hệ thống POS để lấy doanh số hàng ngày, hoặc tải lên tệp CSV từ bất kỳ hệ thống nào khác."
+ },
+ "61009291d922": {
+  "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "t": "Chưa xây dựng, nên chúng tôi không tuyên bố là có: QuickBooks hoặc Xero, tính chi phí nhân công, ứng dụng di động gốc, hoặc đặt hàng từ nhà cung cấp. <1>Xem toàn bộ nền tảng →</1>"
+ },
+ "88535df45625": {
+  "en": "Savings calculator",
+  "t": "Công cụ tính tiết kiệm"
+ },
+ "88f8fd8f3837": {
+  "en": "Calculate your savings.",
+  "t": "Tính khoản tiết kiệm của bạn."
+ },
+ "7fc44e6d6a96": {
+  "en": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "t": "Điều chỉnh các giả định cho khớp với nhà hàng của bạn. Mọi kết quả cập nhật ngay khi bạn thay đổi."
+ },
+ "18c7434890a6": {
+  "en": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "t": "<1>Lợi ích kinh tế ròng / năm</1><2>$22,652</2><3>Chi tiết ↓</3>"
+ },
+ "852907e53833": {
+  "en": "Your restaurant",
+  "t": "Nhà hàng của bạn"
+ },
+ "93e061c64db2": {
+  "en": "Monthly revenue",
+  "t": "Doanh thu hàng tháng"
+ },
+ "de9347378458": {
+  "en": "Revenue entered as",
+  "t": "Doanh thu nhập theo"
+ },
+ "5df81561e7b9": {
+  "en": "Per location",
+  "t": "Mỗi địa điểm"
+ },
+ "797a4917230e": {
+  "en": "All locations",
+  "t": "Tất cả địa điểm"
+ },
+ "b1d1fa9c4b34": {
+  "en": "Revenue for one location × 1 location.",
+  "t": "Doanh thu của một địa điểm × 1 địa điểm."
+ },
+ "a8312fd0f65e": {
+  "en": "Number of locations",
+  "t": "Số địa điểm"
+ },
+ "aad4cf8b6627": {
+  "en": "Administrative time",
+  "t": "Thời gian hành chính"
+ },
+ "daa8c4ba36f3": {
+  "en": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "t": "Số giờ hành chính mỗi tuần cho mỗi địa điểm<1>Hóa đơn, cập nhật giá, tính chi phí công thức, báo cáo</1>"
+ },
+ "a23c4292a16b": {
+  "en": "hrs",
+  "t": "giờ"
+ },
+ "8041df1a90d6": {
+  "en": "Share of that work automated",
+  "t": "Tỷ lệ công việc đó được tự động hóa"
+ },
+ "100235887057": {
+  "en": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "t": "Chi phí đầy đủ mỗi giờ của nhân viên<1>Lương cộng thuế và phúc lợi</1>"
+ },
+ "0c880eae6b69": {
+  "en": "/hr",
+  "t": "/giờ"
+ },
+ "dbde19c6fae5": {
+  "en": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "t": "Số giờ tiết kiệm được giúp giảm quỹ lương<1>Ít giờ có trả lương hơn hoặc ít tăng ca hơn. Phần còn lại là thời gian được phân bổ lại.</1>"
+ },
+ "e6e1b5861255": {
+  "en": "Food cost",
+  "t": "Chi phí nguyên liệu"
+ },
+ "1d76301c0334": {
+  "en": "Current food cost",
+  "t": "Chi phí nguyên liệu hiện tại"
+ },
+ "d1fb16255c21": {
+  "en": "Potential food cost reduction<1>Percentage points</1>",
+  "t": "Mức giảm chi phí nguyên liệu tiềm năng<1>Điểm phần trăm</1>"
+ },
+ "4abdfc6d463e": {
+  "en": "pts",
+  "t": "điểm"
+ },
+ "f015f559f169": {
+  "en": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "t": "Ước tính dựa trên một gói MiseView cho mỗi địa điểm với giá <1>$179 mỗi tháng</1>."
+ },
+ "7c30f1c4974b": {
+  "en": "Reset to the example scenario",
+  "t": "Đặt lại về kịch bản mẫu"
+ },
+ "ca1739e77cb1": {
+  "en": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "t": "<1>Tổng lợi ích kinh tế ròng · mỗi năm</1> <2>$22,652</2>"
+ },
+ "a239b651a2e7": {
+  "en": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "t": "Khoản tiết kiệm tiền mặt cộng giá trị thời gian được phân bổ lại cho công việc khác, sau khi trừ chi phí gói đăng ký."
+ },
+ "7cc73ad2d7f0": {
+  "en": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "t": "<1>Tiết kiệm tiền mặt ròng ước tính</1><2>$17,452</2><3>Tiết kiệm lương + tiết kiệm chi phí nguyên liệu − gói đăng ký</3>"
+ },
+ "c1d809bc6799": {
+  "en": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "t": "<1>Lợi suất tiền mặt</1><2>812%</2><3>Tiết kiệm tiền mặt ròng ÷ phí gói hàng năm</3>"
+ },
+ "1bd506bb2cae": {
+  "en": "Where the value comes from",
+  "t": "Giá trị đến từ đâu"
+ },
+ "19697c4cd329": {
+  "en": "Food cost savings",
+  "t": "Tiết kiệm chi phí nguyên liệu"
+ },
+ "470f1f730236": {
+  "en": "Payroll savings",
+  "t": "Tiết kiệm quỹ lương"
+ },
+ "7bace2dbc416": {
+  "en": "Reallocated time",
+  "t": "Thời gian phân bổ lại"
+ },
+ "8fde48f31aff": {
+  "en": "Subscription",
+  "t": "Gói đăng ký"
+ },
+ "fba62ba11730": {
+  "en": "Net benefit",
+  "t": "Lợi ích ròng"
+ },
+ "569e00cf33dc": {
+  "en": "Weekly hours recovered",
+  "t": "Số giờ tiết kiệm được mỗi tuần"
+ },
+ "b31e9840036f": {
+  "en": "Monthly hours recovered",
+  "t": "Số giờ tiết kiệm được mỗi tháng"
+ },
+ "3991b9f00229": {
+  "en": "Annual hours recovered",
+  "t": "Số giờ tiết kiệm được mỗi năm"
+ },
+ "068eaa8a5a17": {
+  "en": "Annual labor value",
+  "t": "Giá trị lao động hàng năm"
+ },
+ "6776a5048329": {
+  "en": "Estimated payroll savings",
+  "t": "Tiết kiệm quỹ lương ước tính"
+ },
+ "c0c9e074feb6": {
+  "en": "Reallocated time value",
+  "t": "Giá trị thời gian phân bổ lại"
+ },
+ "acc1c1879b51": {
+  "en": "Annual food cost savings",
+  "t": "Tiết kiệm chi phí nguyên liệu hàng năm"
+ },
+ "fdb44d92dc2e": {
+  "en": "Total potential annual benefit",
+  "t": "Tổng lợi ích tiềm năng hàng năm"
+ },
+ "0baa81aff20d": {
+  "en": "Subscription for a year (monthly plan)",
+  "t": "Gói đăng ký một năm (trả theo tháng)"
+ },
+ "c984411cf2ed": {
+  "en": "New food cost",
+  "t": "Chi phí nguyên liệu mới"
+ },
+ "9915cffa6482": {
+  "en": "Break-even, weekly paid time",
+  "t": "Hòa vốn, thời gian có trả lương mỗi tuần"
+ },
+ "02b10d843770": {
+  "en": "1 hr 39 min",
+  "t": "1 giờ 39 phút"
+ },
+ "58eeb5ed4334": {
+  "en": "Cash savings cover a year in",
+  "t": "Tiết kiệm tiền mặt bù đủ phí một năm trong"
+ },
+ "8c54f3de952a": {
+  "en": "40 days",
+  "t": "40 ngày"
+ },
+ "83ee58341521": {
+  "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "t": "Mọi kết quả đều là ước tính dựa trên các giả định bạn nhập. Chúng không được đảm bảo và không phải là tư vấn tài chính hay kế toán. Tiết kiệm quỹ lương chỉ xảy ra khi số giờ có trả lương hoặc giờ tăng ca thực sự giảm."
+ },
+ "e5811185f70e": {
+  "en": "Subscription break-even",
+  "t": "Hòa vốn gói đăng ký"
+ },
+ "3d99f6a7457c": {
+  "en": "How much paid time covers the subscription?",
+  "t": "Cần bao nhiêu thời gian có trả lương để bù chi phí gói đăng ký?"
+ },
+ "3264b8dd5a8e": {
+  "en": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "t": "<1>Thời gian có trả lương cần tiết kiệm mỗi tuần để hòa vốn</1> <2>1 giờ 39 phút</2> <3>Với $179/tháng và $25/giờ.</3>"
+ },
+ "ed9297358473": {
+  "en": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "t": "Chi phí mỗi giờ của nhân viên<1>Chi phí đầy đủ: lương, thuế và phúc lợi</1>"
+ },
+ "7b374fddf286": {
+  "en": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "t": "Thời gian có trả lương cần tiết kiệm mỗi tuần để hòa vốn gói $179 hàng tháng, theo chi phí mỗi giờ của nhân viên"
+ },
+ "00c0afc06387": {
+  "en": "Hourly cost",
+  "t": "Chi phí mỗi giờ"
+ },
+ "153b375a4610": {
+  "en": "Weekly break-even",
+  "t": "Hòa vốn mỗi tuần"
+ },
+ "533e33bebdc2": {
+  "en": "$15/hr",
+  "t": "$15/giờ"
+ },
+ "b1f7f0bf66f0": {
+  "en": "2 hrs 45 min",
+  "t": "2 giờ 45 phút"
+ },
+ "9b1484380d3a": {
+  "en": "$20/hr",
+  "t": "$20/giờ"
+ },
+ "18ac36fb787c": {
+  "en": "2 hrs 4 min",
+  "t": "2 giờ 4 phút"
+ },
+ "8cc3cc4418f7": {
+  "en": "$25/hr",
+  "t": "$25/giờ"
+ },
+ "05979cd10129": {
+  "en": "$30/hr",
+  "t": "$30/giờ"
+ },
+ "345aef94c529": {
+  "en": "1 hr 23 min",
+  "t": "1 giờ 23 phút"
+ },
+ "a4a4873fa4c2": {
+  "en": "$40/hr",
+  "t": "$40/giờ"
+ },
+ "f94d0bfc668f": {
+  "en": "1 hr 2 min",
+  "t": "1 giờ 2 phút"
+ },
+ "e57b82093115": {
+  "en": "$50/hr",
+  "t": "$50/giờ"
+ },
+ "6542948fc996": {
+  "en": "50 min",
+  "t": "50 phút"
+ },
+ "5eff9ef3af0c": {
+  "en": "$60/hr",
+  "t": "$60/giờ"
+ },
+ "b31b28ad784f": {
+  "en": "41 min",
+  "t": "41 phút"
+ },
+ "d8c2dd7a9a34": {
+  "en": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "t": "Số giờ hòa vốn mỗi tuần = phí gói hàng tháng × 12 ÷ 52 ÷ chi phí mỗi giờ của nhân viên. Điều này giả định thời gian tiết kiệm được thực sự làm giảm số giờ có trả lương hoặc giờ tăng ca."
+ },
+ "a0d9bbad5f93": {
+  "en": "Pricing",
+  "t": "Bảng giá"
+ },
+ "45aa51f28063": {
+  "en": "One plan. One price.",
+  "t": "Một gói. Một giá."
+ },
+ "504d8c5092d8": {
+  "en": "Start with a 14-day free trial. A card is required to start.",
+  "t": "Bắt đầu với 14 ngày dùng thử miễn phí. Cần thẻ tín dụng hoặc thẻ ghi nợ để bắt đầu."
+ },
+ "b1cba2db1f69": {
+  "en": "MiseView",
+  "t": "MiseView",
+  "same": true
+ },
+ "c2ad82ce777b": {
+  "en": "<1><2>$179</2></1><3>per location per month</3>",
+  "t": "<1><2>$179</2></1><3>mỗi địa điểm mỗi tháng</3>"
+ },
+ "6a1738fab59f": {
+  "en": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "t": "Hoặc <1>$1,948</1> mỗi địa điểm mỗi năm, tiết kiệm $200."
+ },
+ "af376f0aedc8": {
+  "en": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "t": "Hòa vốn nếu giúp tiết kiệm khoảng <1>1 giờ 39 phút</1> thời gian hành chính có trả lương mỗi tuần, với mức $25/giờ."
+ },
+ "bd2cb051773a": {
+  "en": "Get Started",
+  "t": "Bắt đầu"
+ },
+ "a035ae445629": {
+  "en": "What the plan covers",
+  "t": "Gói bao gồm những gì"
+ },
+ "679d14bbb044": {
+  "en": "Recipe import and automatic portion costing",
+  "t": "Nhập công thức và tự động tính chi phí mỗi phần"
+ },
+ "24e4cb7cd6b8": {
+  "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "t": "Tính chi phí từng món, % chi phí nguyên liệu và gợi ý điều chỉnh giá trong bản tóm tắt hàng tuần"
+ },
+ "58a00cb93306": {
+  "en": "Supplier price alerts and vendor comparisons",
+  "t": "Cảnh báo giá nhà cung cấp và so sánh nhà cung cấp"
+ },
+ "b6df897d2a7e": {
+  "en": "Inventory counts and financial reporting",
+  "t": "Kiểm kê kho và báo cáo tài chính"
+ },
+ "275d0d6e964a": {
+  "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "t": "Mọi tính năng trên hiện đều đã có trong ứng dụng. Bạn có thể thử miễn phí <1>công cụ quét hóa đơn trực tuyến</1> trên trang web này mà không cần tài khoản."
+ },
+ "abaec4522bf6": {
+  "en": "Billing",
+  "t": "Thanh toán"
+ },
+ "8a0018bd1383": {
+  "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "t": "Giá tính bằng đô la Mỹ, theo từng địa điểm. Trả hàng tháng ($179) hoặc hàng năm ($1,948, tiết kiệm $200). Thuế bán hàng, nếu có áp dụng, được cộng khi thanh toán."
+ },
+ "9bdf8fdc8c31": {
+  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "Mọi nhà hàng đều được dùng thử miễn phí 14 ngày. Cần thẻ tín dụng hoặc thẻ ghi nợ để bắt đầu dùng thử. <1>Công cụ quét hóa đơn trực tuyến</1> vẫn miễn phí, không cần tài khoản."
+ },
+ "319aaae4dec4": {
+  "en": "Cancellation",
+  "t": "Hủy gói"
+ },
+ "0d92e132a929": {
+  "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "t": "Hủy bất cứ lúc nào trong mục Thanh toán (Billing) của ứng dụng. Gói của bạn vẫn hoạt động đến hết kỳ bạn đã trả tiền; thời gian đã trả tiền không được hoàn lại."
+ },
+ "f9e2d8c21b7b": {
+  "en": "Locations, limits & support",
+  "t": "Địa điểm, giới hạn & hỗ trợ"
+ },
+ "456e35d96c94": {
+  "en": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "t": "Mỗi địa điểm là một gói đăng ký riêng. Hỗ trợ qua <1>biểu mẫu liên hệ</1>."
+ },
+ "decdc5fa0ee5": {
+  "en": "Pricing details and billing questions <1>→</1>",
+  "t": "Chi tiết giá và câu hỏi về thanh toán <1>→</1>"
+ },
+ "5a2d8eadc273": {
+  "en": "Our story",
+  "t": "Câu chuyện của chúng tôi"
+ },
+ "282b8870bb1d": {
+  "en": "Built in the kitchen. Not just behind a computer.",
+  "t": "Được xây dựng trong bếp. Không chỉ sau màn hình máy tính."
+ },
+ "d94817f2d6a2": {
+  "en": "About MiseView <1>→</1>",
+  "t": "Về MiseView <1>→</1>"
+ },
+ "304370414189": {
+  "en": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "t": "Chủ nhà hàng không nên phải mất hàng giờ nhập hóa đơn, cập nhật bảng tính và tính lại công thức chỉ để biết mình có lãi hay không."
+ },
+ "8eda8ab615ca": {
+  "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "t": "MiseView được tạo ra bởi một người vận hành nhà hàng, người hiểu những thách thức tài chính, khối lượng công việc hành chính và áp lực vận hành mà các bếp thương mại phải đối mặt mỗi ngày."
+ },
+ "fb207f8c67c1": {
+  "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "t": "Sứ mệnh của chúng tôi là mang lại cho chủ nhà hàng cái nhìn rõ ràng về tài chính mà họ cần, mà không thêm việc vào lịch làm việc vốn đã kín mít."
+ },
+ "bb801892ab33": {
+  "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "t": "<1>Nhà sáng lập, MiseView</1><2>Người vận hành nhà hàng</2>"
+ },
+ "51b5251d8610": {
+  "en": "Made for the way your kitchen runs.",
+  "t": "Phù hợp với cách bếp của bạn vận hành."
+ },
+ "e6c8c9d3b8dd": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "t": "Mô hình khác nhau, cùng một câu hỏi: mỗi món thực sự tốn bao nhiêu, và mang về bao nhiêu?"
+ },
+ "1add2969b5f6": {
+  "en": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "t": "<1>Nhà hàng độc lập</1><2>Biết chi phí mỗi phần mà không cần đội ngũ văn phòng.</2>"
+ },
+ "6488e041fd87": {
+  "en": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "t": "<1>Xe bán đồ ăn</1><2>Thực đơn nhỏ, biên lợi nhuận mỏng, hóa đơn xử lý ngay từ cabin xe.</2>"
+ },
+ "cc280756a561": {
+  "en": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "t": "<1>Nhà hàng phục vụ nhanh</1><2>Sản lượng lớn khiến từng xu trên mỗi món đều quan trọng.</2>"
+ },
+ "903a5127abe6": {
+  "en": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "t": "<1>Nhà hàng phục vụ tại bàn</1><2>Thực đơn phong phú và nhiều nhà cung cấp, luôn được cập nhật.</2>"
+ },
+ "99961fed09f6": {
+  "en": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "t": "<1>Quán cà phê</1><2>Định giá đồ uống và bánh ngọt theo chi phí nguyên liệu thực tế.</2>"
+ },
+ "570ba64de11b": {
+  "en": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "t": "<1>Dịch vụ tiệc</1><2>Báo giá sự kiện theo giá hôm nay, không phải giá quý trước.</2>"
+ },
+ "d0b26206f5ef": {
+  "en": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "t": "<1>Chuỗi nhiều địa điểm</1><2>So sánh việc mua hàng và biên lợi nhuận giữa các địa điểm.</2>"
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "t": "Câu hỏi thường gặp"
+ },
+ "b8652c0c661c": {
+  "en": "Questions, answered.",
+  "t": "Giải đáp thắc mắc."
+ },
+ "c13706131487": {
+  "en": "Straight answers about what MiseView does and how billing works.",
+  "t": "Câu trả lời thẳng thắn về những gì MiseView làm và cách tính phí."
+ },
+ "15e20a398478": {
+  "en": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "t": "<1>Xem tất cả câu hỏi <2>→</2></1><3>Hỏi trực tiếp chúng tôi <4>→</4></3>"
+ },
+ "236ad7c16ac8": {
+  "en": "What is MiseView?",
+  "t": "MiseView là gì?"
+ },
+ "36fb85f6191b": {
+  "en": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "t": "MiseView là phần mềm phân tích tài chính cho nhà hàng. Phần mềm biến hóa đơn nhà cung cấp, công thức và giá nguyên liệu thành những con số rõ ràng: mỗi món tốn bao nhiêu để làm, mang về bao nhiêu, và những thay đổi giá nào đang ảnh hưởng đến biên lợi nhuận của bạn."
+ },
+ "e1a61c830c44": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "t": "Đọc hóa đơn, tính chi phí công thức, theo dõi giá, lợi nhuận thực đơn và báo cáo lãi lỗ (P&L) hàng tuần hiện đều đã có trong ứng dụng. Bắt đầu với 14 ngày dùng thử miễn phí, hoặc thử công cụ quét hóa đơn miễn phí trên trang web này mà không cần tài khoản."
+ },
+ "a8fa5071d11c": {
+  "en": "How does invoice scanning work?",
+  "t": "Quét hóa đơn hoạt động thế nào?"
+ },
+ "22ddfafebb1b": {
+  "en": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "t": "Chụp ảnh hoặc tải lên hóa đơn nhà cung cấp dưới dạng JPEG, PNG, WebP hoặc PDF, tối đa 7 MB. MiseView đọc từng dòng (nguyên liệu, quy cách đóng gói, số lượng, đơn giá và tổng dòng), tính ra giá của bạn cho mỗi pound, gallon hoặc mỗi cái, và kiểm tra xem các dòng có cộng lại khớp với tổng hóa đơn không."
+ },
+ "dd79a90224c9": {
+  "en": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "t": "<1>Công cụ quét trực tuyến</1> không lưu tệp hay kết quả của bạn. Chúng chỉ nằm trong tab trình duyệt của bạn cho đến khi bạn đóng tab hoặc tải xuống dưới dạng CSV."
+ },
+ "35dc88f3b071": {
+  "en": "Can I photograph handwritten recipes?",
+  "t": "Tôi có thể chụp ảnh công thức viết tay không?"
+ },
+ "8fce5f72ea5f": {
+  "en": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "t": "Có. Tải lên ảnh hoặc PDF công thức của bạn, viết tay hay in sẵn, và MiseView sẽ nhập chúng để bạn xem lại trước khi lưu."
+ },
+ "6aa9d6d8c218": {
+  "en": "How accurate is the AI?",
+  "t": "AI chính xác đến mức nào?"
+ },
+ "bd542cb98d12": {
+  "en": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "t": "Độ chính xác phụ thuộc vào chất lượng ảnh và bố cục hóa đơn, và chúng tôi chưa công bố tỷ lệ chính xác. Mỗi lần quét đều kiểm tra số lượng × giá có khớp với tổng từng dòng không và các dòng có cộng lại bằng tổng phụ không, đồng thời đánh dấu các dòng có độ tin cậy thấp. Luôn so sánh các giá trị trích xuất với hóa đơn gốc."
+ },
+ "825debbca58e": {
+  "en": "Does MiseView integrate with my POS system?",
+  "t": "MiseView có tích hợp với hệ thống POS của tôi không?"
+ },
+ "6ada9d428bcf": {
+  "en": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "t": "Có. Square và Toast kết nối trực tiếp và đồng bộ doanh số cùng các món trong thực đơn. Mọi hệ thống POS khác đều dùng được bằng cách tải lên tệp CSV doanh số. Nếu bạn muốn kết nối trực tiếp với một hệ thống khác, <1>hãy cho chúng tôi biết bạn đang dùng hệ thống nào</1>."
+ },
+ "6b8fa1e6cdc6": {
+  "en": "Is my financial information secure?",
+  "t": "Thông tin tài chính của tôi có an toàn không?"
+ },
+ "989fe311eab4": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "t": "Thực tế hiện nay như sau: trang web và ứng dụng chỉ được phục vụ qua HTTPS; dữ liệu của mỗi nhà hàng được tách riêng trong cơ sở dữ liệu với bảo mật cấp dòng (row-level security), và mọi yêu cầu đều được xác thực quyền trên máy chủ; chủ nhà hàng quyết định ai được xem gì thông qua vai trò trong nhóm; và thanh toán do Stripe xử lý, nên MiseView không bao giờ thấy số thẻ. Công cụ quét miễn phí trên trang web này không lưu hóa đơn hay kết quả của bạn."
+ },
+ "45c7d869a7e1": {
+  "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "t": "Chúng tôi không tuyên bố những chứng nhận mà mình chưa đạt được. Xem <1>trang bảo mật</1> của chúng tôi để biết chi tiết."
+ },
+ "db37d13c1094": {
+  "en": "How does billing work?",
+  "t": "Cách tính phí như thế nào?"
+ },
+ "ff6a8ba79902": {
+  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "Bắt đầu với 14 ngày dùng thử miễn phí; cần thẻ tín dụng hoặc thẻ ghi nợ để bắt đầu. Sau đó, MiseView có giá $179 mỗi địa điểm mỗi tháng, hoặc $1,948 mỗi địa điểm mỗi năm, tiết kiệm $200. Giá tính bằng đô la Mỹ, và thuế bán hàng, nếu có áp dụng, được cộng khi thanh toán."
+ },
+ "69e9d117f29b": {
+  "en": "Can I cancel my subscription?",
+  "t": "Tôi có thể hủy gói đăng ký không?"
+ },
+ "a90eecee7563": {
+  "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "t": "Có. Hủy bất cứ lúc nào trong mục Thanh toán (Billing) của ứng dụng. Gói của bạn vẫn hoạt động đến hết kỳ bạn đã trả tiền; thời gian đã trả tiền không được hoàn lại. Xem <1>Điều khoản dịch vụ</1> của chúng tôi."
+ },
+ "8aab93e26963": {
+  "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "t": "<1>Từng nguyên liệu.</1><2>Từng giờ.</2><3>Từng đô la.</3>"
+ },
+ "d6e16a0f73d7": {
+  "en": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "t": "Thấy rõ tiền của bạn đi đâu, hiểu thực đơn mang về bao nhiêu, và bớt thời gian quản lý các con số."
+ },
+ "0d8bc9718feb": {
+  "en": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "t": "<1>Bắt đầu với MiseView <2>→</2></1> <3>Tính khoản tiết kiệm</3>"
+ },
+ "54f052989219": {
+  "en": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "t": "<1>Hóa đơn</1><2>Công thức</2><3>Giá nguyên liệu</3><4>Biên lợi nhuận thực đơn</4>"
+ },
+ "1affba8ab86b": {
+  "en": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "t": "Phân tích tài chính cho nhà hàng. Hóa đơn, công thức và giá nguyên liệu được biến thành những con số rõ ràng về chi phí và lợi nhuận của thực đơn."
+ },
+ "8842e5b44771": {
+  "en": "Leave this empty",
+  "t": "Để trống ô này"
+ },
+ "67f10cb797ec": {
+  "en": "Product updates",
+  "t": "Cập nhật sản phẩm"
+ },
+ "d6981f74767d": {
+  "en": "Subscribe",
+  "t": "Đăng ký nhận tin"
+ },
+ "dd3b86d1ef21": {
+  "en": "Product",
+  "t": "Sản phẩm"
+ },
+ "123a7f2fcc9a": {
+  "en": "Platform",
+  "t": "Nền tảng"
+ },
+ "8cecc82d72d6": {
+  "en": "How It Works",
+  "t": "Cách hoạt động"
+ },
+ "65c0f53ee780": {
+  "en": "Live invoice scanner",
+  "t": "Quét hóa đơn trực tuyến"
+ },
+ "ab772c4da09d": {
+  "en": "Who it’s for",
+  "t": "Dành cho ai"
+ },
+ "7a1994999d18": {
+  "en": "Company",
+  "t": "Công ty"
+ },
+ "6b21fb791ac0": {
+  "en": "About",
+  "t": "Giới thiệu"
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "Liên hệ"
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "t": "Hỗ trợ"
+ },
+ "6915658d3335": {
+  "en": "Partners & groups",
+  "t": "Đối tác & chuỗi"
+ },
+ "33a579ffc0dc": {
+  "en": "Trust",
+  "t": "Tin cậy"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "Bảo mật"
+ },
+ "9db108ba6b7f": {
+  "en": "Privacy Policy",
+  "t": "Chính sách quyền riêng tư"
+ },
+ "0c8a9a95e21a": {
+  "en": "Terms of Service",
+  "t": "Điều khoản dịch vụ"
+ },
+ "5f039f03f58c": {
+  "en": "© <1>2026</1> MiseView. All rights reserved.",
+  "t": "© <1>2026</1> MiseView. Bảo lưu mọi quyền."
+ },
+ "bb7521504a06": {
+  "en": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "t": "<1>Quyền riêng tư</1><2>Điều khoản</2><3>Bảo mật</3>"
+ },
+ "3097f59df651": {
+  "en": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "t": "MiseView | Phần mềm quét hóa đơn & chi phí nguyên liệu cho nhà hàng"
+ },
+ "7acf35e1ee1b": {
+  "en": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "t": "MiseView biến hóa đơn nhà cung cấp, công thức và giá nguyên liệu thành thông tin tài chính cho nhà hàng. Giảm giờ làm hành chính, kiểm soát chi phí nguyên liệu và bảo vệ biên lợi nhuận."
+ },
+ "1c9e3aca225a": {
+  "en": "MiseView. Know your costs. Keep your profits.",
+  "t": "MiseView. Nắm rõ chi phí. Giữ vững lợi nhuận."
+ },
+ "73ab14585493": {
+  "en": "MiseView home",
+  "t": "Trang chủ MiseView"
+ },
+ "a9a96ec01949": {
+  "en": "Primary",
+  "t": "Điều hướng chính"
+ },
+ "8a6503260eae": {
+  "en": "Language: English",
+  "t": "Ngôn ngữ: Tiếng Việt"
+ },
+ "197101e9db29": {
+  "en": "Open menu",
+  "t": "Mở menu"
+ },
+ "b1d702459399": {
+  "en": "Mobile",
+  "t": "Điều hướng di động"
+ },
+ "89b86ab0e66f": {
+  "en": "Language",
+  "t": "Ngôn ngữ"
+ },
+ "13850de74216": {
+  "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "t": "Phiếu gọi món treo trên thanh kẹp phiếu trong bếp nhà hàng"
+ },
+ "7e439c353ec8": {
+  "en": "On this page",
+  "t": "Trên trang này"
+ },
+ "22ead348807c": {
+  "en": "Sample invoice from Harbor Foodservice, total $236.60",
+  "t": "Hóa đơn mẫu từ Harbor Foodservice, tổng $236.60"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "Vấn đề"
+ },
+ "cb0824855783": {
+  "en": "Savings calculator inputs",
+  "t": "Thông số công cụ tính tiết kiệm"
+ },
+ "cb42812d8e88": {
+  "en": "Monthly revenue slider",
+  "t": "Thanh trượt doanh thu hàng tháng"
+ },
+ "103c1d1541da": {
+  "en": "Number of locations slider",
+  "t": "Thanh trượt số địa điểm"
+ },
+ "82111bf37120": {
+  "en": "Weekly admin hours per location slider",
+  "t": "Thanh trượt số giờ hành chính mỗi tuần cho mỗi địa điểm"
+ },
+ "d93934598203": {
+  "en": "Share of that work automated slider",
+  "t": "Thanh trượt tỷ lệ công việc được tự động hóa"
+ },
+ "687b0b03a06f": {
+  "en": "Fully loaded hourly employee cost slider",
+  "t": "Thanh trượt chi phí đầy đủ mỗi giờ của nhân viên"
+ },
+ "beedf51f4f3c": {
+  "en": "Recovered hours that reduce payroll slider",
+  "t": "Thanh trượt số giờ tiết kiệm được giúp giảm quỹ lương"
+ },
+ "f38d2db1c453": {
+  "en": "Current food cost slider",
+  "t": "Thanh trượt chi phí nguyên liệu hiện tại"
+ },
+ "31d8cb4413d4": {
+  "en": "Potential food cost reduction slider",
+  "t": "Thanh trượt mức giảm chi phí nguyên liệu tiềm năng"
+ },
+ "dbde0fcabc1b": {
+  "en": "Breakdown of annual benefit",
+  "t": "Phân tích lợi ích hàng năm"
+ },
+ "d00215ee8715": {
+  "en": "Hourly employee cost in dollars",
+  "t": "Chi phí mỗi giờ của nhân viên tính bằng đô la"
+ },
+ "70668a18b608": {
+  "en": "Hourly employee cost slider",
+  "t": "Thanh trượt chi phí mỗi giờ của nhân viên"
+ },
+ "5e9c78953f13": {
+  "en": "You’re on the list. We’ll email you product updates.",
+  "t": "Bạn đã có tên trong danh sách. Chúng tôi sẽ gửi email cập nhật sản phẩm cho bạn."
+ },
+ "8498c090dc33": {
+  "en": "you@restaurant.com",
+  "t": "you@restaurant.com",
+  "same": true
+ },
+ "14864a386ba4": {
+  "en": "Enter your email address.",
+  "t": "Nhập địa chỉ email của bạn."
+ },
+ "902c91d94e0f": {
+  "en": "Legal",
+  "t": "Pháp lý"
+ },
+ "95796acb2105": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Sản phẩm</1><2>Cách hoạt động</2><3>Tiết kiệm</3><4>Bảng giá</4><5>Giới thiệu</5>"
+ },
+ "92a9f0040167": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Sản phẩm</1><2>Cách hoạt động</2><3>Tiết kiệm</3><4>Bảng giá</4><5>Giới thiệu</5><6>Quét hóa đơn trực tuyến</6><7>Đăng nhập</7>"
+ },
+ "c4643d6e97a2": {
+  "en": "The platform",
+  "t": "Nền tảng"
+ },
+ "f15828db1a64": {
+  "en": "The numbers behind your menu, kept current.",
+  "t": "Những con số đằng sau thực đơn, luôn được cập nhật."
+ },
+ "cd8315e3ffc1": {
+  "en": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "t": "MiseView kết nối những hóa đơn bạn vẫn nhận và những công thức bạn vẫn nấu với các con số quyết định lợi nhuận của bạn: chi phí mỗi phần, biên lợi nhuận và những thay đổi giá làm chúng dịch chuyển."
+ },
+ "31c353f1bac9": {
+  "en": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "t": "<1>Bắt đầu</1><2>Thử công cụ quét hóa đơn trực tuyến</2>"
+ },
+ "caf8c32e58e8": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "t": "<1>MiseView hiện nay.</1> Đọc hóa đơn, tính chi phí công thức, lịch sử giá nguyên liệu, lợi nhuận thực đơn và báo cáo đều có trong ứng dụng ngay bây giờ. Những gì còn đang lên kế hoạch đều được ghi rõ bên dưới. Công cụ quét hóa đơn miễn phí trên trang web này dùng được mà không cần tài khoản."
+ },
+ "45d8d528d518": {
+  "en": "Intelligent invoice processing",
+  "t": "Xử lý hóa đơn thông minh"
+ },
+ "f6b116f20267": {
+  "en": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Chụp ảnh hoặc tải lên hóa đơn nhà cung cấp. MiseView đọc từng dòng, tính ra giá thực tế bạn đang trả cho mỗi pound, gallon hoặc mỗi cái, và đối chiếu phép tính với tổng hóa đơn."
+ },
+ "15eb30073205": {
+  "en": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "t": "<1>Chụp ảnh hoặc tải lên hóa đơn (ảnh hoặc PDF)</1><2>Có sẵn ngay</2>"
+ },
+ "8f068b34b56d": {
+  "en": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "t": "<1>Trích xuất nhà cung cấp, số hóa đơn và ngày</1><2>Có sẵn ngay</2>"
+ },
+ "b0030d62daeb": {
+  "en": "<1>Identify ingredient names</1><2>Available now</2>",
+  "t": "<1>Nhận diện tên nguyên liệu</1><2>Có sẵn ngay</2>"
+ },
+ "2a4fa8058de1": {
+  "en": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "t": "<1>Trích xuất số lượng, quy cách đóng gói và đơn vị</1><2>Có sẵn ngay</2>"
+ },
+ "078f6aae0376": {
+  "en": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "t": "<1>Trích xuất giá và giá mỗi đơn vị cơ bản</1><2>Có sẵn ngay</2>"
+ },
+ "dca024b39f2b": {
+  "en": "<1>Flag lines that need review</1><2>Available now</2>",
+  "t": "<1>Đánh dấu các dòng cần xem lại</1><2>Có sẵn ngay</2>"
+ },
+ "ac1efe9448e4": {
+  "en": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "t": "<1>Sửa trực tiếp các giá trị đã trích xuất</1><2>Có sẵn ngay</2>"
+ },
+ "5513fedb7098": {
+  "en": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "t": "<1>Lưu lịch sử mua hàng vào tài khoản của bạn</1><2>Có sẵn ngay</2>"
+ },
+ "69301d489af6": {
+  "en": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "t": "<1>Lợi ích tài chính</1><2>Giảm số giờ có trả lương cho việc nhập liệu.</2>"
+ },
+ "8003f231d546": {
+  "en": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "t": "<1>Harbor Foodservice</1><2/><3>Hóa đơn #10482 · 6 dòng</3>"
+ },
+ "094651e44643": {
+  "en": "Totals match",
+  "t": "Tổng khớp"
+ },
+ "7ddfd264324f": {
+  "en": "Ingredient",
+  "t": "Nguyên liệu"
+ },
+ "152a5035bf6b": {
+  "en": "Pack",
+  "t": "Quy cách"
+ },
+ "16a067af179c": {
+  "en": "Your price",
+  "t": "Giá của bạn"
+ },
+ "92c658ab7c06": {
+  "en": "<1></1>Chicken breast",
+  "t": "<1></1>Ức gà"
+ },
+ "72b4bd5f7137": {
+  "en": "4/10 LB",
+  "t": "4/10 LB",
+  "same": true
+ },
+ "5d140157e31a": {
+  "en": "<1>$2.35</1>/lb",
+  "t": "<1>$2.35</1>/lb",
+  "same": true
+ },
+ "07d5c07e6967": {
+  "en": "<1></1>Brioche buns",
+  "t": "<1></1>Bánh brioche"
+ },
+ "414d8929ce21": {
+  "en": "4/12 CT",
+  "t": "4/12 CT",
+  "same": true
+ },
+ "b50da20a5001": {
+  "en": "<1>$0.60</1>/ea",
+  "t": "<1>$0.60</1>/cái"
+ },
+ "86451e9f9015": {
+  "en": "<1></1>Mayonnaise",
+  "t": "<1></1>Sốt mayonnaise"
+ },
+ "5cb051b0fe17": {
+  "en": "4/1 GAL",
+  "t": "4/1 GAL",
+  "same": true
+ },
+ "aaba8cd9fc99": {
+  "en": "<1>$12.30</1>/gal",
+  "t": "<1>$12.30</1>/gal",
+  "same": true
+ },
+ "0ac675aa7b03": {
+  "en": "<1></1>All-purpose flour",
+  "t": "<1></1>Bột mì đa dụng"
+ },
+ "e91930370a51": {
+  "en": "50 LB",
+  "t": "50 LB",
+  "same": true
+ },
+ "b9945356ac05": {
+  "en": "<1>$0.43</1>/lb",
+  "t": "<1>$0.43</1>/lb",
+  "same": true
+ },
+ "11d146b4db0e": {
+  "en": "<1></1>Canola fry oil",
+  "t": "<1></1>Dầu canola chiên"
+ },
+ "9a9bca33e417": {
+  "en": "35 LB",
+  "t": "35 LB",
+  "same": true
+ },
+ "38dc672a2108": {
+  "en": "<1>$1.09</1>/lb",
+  "t": "<1>$1.09</1>/lb",
+  "same": true
+ },
+ "f0d02e24f0b4": {
+  "en": "One line flagged for a quick review. Illustrative output.",
+  "t": "Một dòng được đánh dấu để xem lại nhanh. Kết quả minh họa."
+ },
+ "68f93a08fb53": {
+  "en": "Illustrative interface with sample data.",
+  "t": "Giao diện minh họa với dữ liệu mẫu."
+ },
+ "8a9c6cfaa0af": {
+  "en": "Automatic recipe costing",
+  "t": "Tự động tính chi phí công thức"
+ },
+ "ed36c46acef9": {
+  "en": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "t": "Dùng ngay sổ công thức bạn đang có. Chụp ảnh các trang viết tay hoặc in sẵn, hoặc nhập trực tiếp nguyên liệu, và mọi công thức đều được tính chi phí theo giá trên hóa đơn mới nhất của bạn."
+ },
+ "f7f6b5f4840a": {
+  "en": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "t": "<1>Chụp ảnh sổ công thức hiện có</1><2>Có sẵn ngay</2>"
+ },
+ "1b141e48df3d": {
+  "en": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "t": "<1>Số hóa công thức viết tay hoặc in sẵn</1><2>Có sẵn ngay</2>"
+ },
+ "368ef30de8f9": {
+  "en": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "t": "<1>Nhập nguyên liệu và định lượng</1><2>Có sẵn ngay</2>"
+ },
+ "52b458cbac17": {
+  "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "t": "<1>Tính chi phí công thức và chi phí mẻ</1><2>Có sẵn ngay</2>"
+ },
+ "61bb31a73e4c": {
+  "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "t": "<1>Tự động cập nhật chi phí khi giá thay đổi</1><2>Có sẵn ngay</2>"
+ },
+ "9790491342e3": {
+  "en": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "t": "<1>Tính chi phí mỗi phần</1><2>Có sẵn ngay</2>"
+ },
+ "ac10738f35d0": {
+  "en": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "t": "<1>Lợi ích tài chính</1><2>Giảm công việc quản lý lặp đi lặp lại và thấy chi phí thực của mỗi phần.</2>"
+ },
+ "34c0da424838": {
+  "en": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "t": "<1>Bánh mì kẹp gà</1><2/><3>Từ sổ công thức, trang 14 · 1 phần</3>"
+ },
+ "1e5ff9e500c2": {
+  "en": "Qty",
+  "t": "SL"
+ },
+ "64ae43e8fe76": {
+  "en": "Cost",
+  "t": "Chi phí"
+ },
+ "9501a9425ce7": {
+  "en": "Chicken breast",
+  "t": "Ức gà"
+ },
+ "96772d93705a": {
+  "en": "8 oz",
+  "t": "8 oz",
+  "same": true
+ },
+ "073967aa3184": {
+  "en": "Brioche bun",
+  "t": "Bánh brioche"
+ },
+ "b6acd13a6d98": {
+  "en": "1 ea",
+  "t": "1 cái"
+ },
+ "fd362cfc9ad7": {
+  "en": "Breading <1>flour, buttermilk, fry oil</1>",
+  "t": "Lớp tẩm bột <1>bột mì, buttermilk, dầu chiên</1>"
+ },
+ "7f01fe787c49": {
+  "en": "batch",
+  "t": "mẻ"
+ },
+ "243575238ffc": {
+  "en": "Pickles",
+  "t": "Dưa chua"
+ },
+ "34ae80bdb6a2": {
+  "en": "2 oz",
+  "t": "2 oz",
+  "same": true
+ },
+ "499833d11fcf": {
+  "en": "Seasoning",
+  "t": "Gia vị"
+ },
+ "a50d72d50b5e": {
+  "en": "0.4 oz",
+  "t": "0.4 oz",
+  "same": true
+ },
+ "4b1427aeddd9": {
+  "en": "Mayonnaise",
+  "t": "Sốt mayonnaise"
+ },
+ "f594b72ee707": {
+  "en": "1.5 fl oz",
+  "t": "1.5 fl oz",
+  "same": true
+ },
+ "e20bf16cd3e0": {
+  "en": "Cost per portion",
+  "t": "Chi phí mỗi phần"
+ },
+ "18257b32d782": {
+  "en": "Food cost at $13.25",
+  "t": "Chi phí nguyên liệu với giá $13.25"
+ },
+ "a100e17bfcdb": {
+  "en": "Ingredient price intelligence",
+  "t": "Phân tích giá nguyên liệu"
+ },
+ "627476a3b986": {
+  "en": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "t": "Mỗi hóa đơn trở thành một bản ghi giá. Xem chi phí của từng nguyên liệu đã thay đổi ra sao, so sánh nhà cung cấp trên cùng một cơ sở, và biết khi có thay đổi quan trọng."
+ },
+ "311284216c4c": {
+  "en": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "t": "<1>So sánh giá giữa các hóa đơn quét trong một phiên</1><2>Có sẵn ngay</2>"
+ },
+ "21e1cfecf503": {
+  "en": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "t": "<1>Quy đổi quy cách đóng gói thành giá mỗi lb, gal hoặc mỗi cái</1><2>Có sẵn ngay</2>"
+ },
+ "506c5d5b2a2c": {
+  "en": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "t": "<1>Theo dõi lịch sử giá nguyên liệu</1><2>Có sẵn ngay</2>"
+ },
+ "e12a1c722b9a": {
+  "en": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "t": "<1>Tự động phát hiện tăng giá</1><2>Có sẵn ngay</2>"
+ },
+ "bd3cdcbf26b8": {
+  "en": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "t": "<1>So sánh giá nhà cung cấp đã quy đổi</1><2>Có sẵn ngay</2>"
+ },
+ "cbe7d815432d": {
+  "en": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "t": "<1>Cảnh báo khi chi phí nguyên liệu quan trọng thay đổi</1><2>Có sẵn ngay</2>"
+ },
+ "48485e006a82": {
+  "en": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "t": "<1>Lợi ích tài chính</1><2>Tìm cơ hội giảm chi phí mua hàng.</2>"
+ },
+ "7712c26bede0": {
+  "en": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "t": "<1>Ức gà, không xương</1><2/><3>Giá mỗi lb · 12 tuần qua</3>"
+ },
+ "b6a9821dd21d": {
+  "en": "Supplier · pack",
+  "t": "Nhà cung cấp · quy cách"
+ },
+ "9254c4bba00f": {
+  "en": "Case",
+  "t": "Thùng"
+ },
+ "410e58263ccb": {
+  "en": "Per lb",
+  "t": "Mỗi lb"
+ },
+ "7c2e03121c1c": {
+  "en": "Harbor Foodservice · 4/10 lb",
+  "t": "Harbor Foodservice · 4/10 lb",
+  "same": true
+ },
+ "5211d334754f": {
+  "en": "Valley Provisions · 2/20 lb",
+  "t": "Valley Provisions · 2/20 lb",
+  "same": true
+ },
+ "a00eb9fdddd9": {
+  "en": "<1>$2.18</1> <2>Lowest</2>",
+  "t": "<1>$2.18</1> <2>Thấp nhất</2>"
+ },
+ "d484946296b0": {
+  "en": "Metro Wholesale · 10 lb",
+  "t": "Metro Wholesale · 10 lb",
+  "same": true
+ },
+ "0b415be9788a": {
+  "en": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "t": "Kết nối chi phí công thức với giá bán để thấy lợi nhuận gộp theo nguyên liệu và chi phí nguyên liệu của từng món, cùng tác động của một lần thay đổi giá từ nhà cung cấp lên mỗi món."
+ },
+ "653180d228d3": {
+  "en": "<1>Track menu prices</1><2>Available now</2>",
+  "t": "<1>Theo dõi giá bán</1><2>Có sẵn ngay</2>"
+ },
+ "4ad8d276a64d": {
+  "en": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "t": "<1>Tính lợi nhuận gộp theo nguyên liệu</1><2>Có sẵn ngay</2>"
+ },
+ "ada8234c1282": {
+  "en": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "t": "<1>Tính tỷ lệ chi phí nguyên liệu</1><2>Có sẵn ngay</2>"
+ },
+ "e2541b5d283b": {
+  "en": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "t": "<1>Nhận diện món có biên lợi nhuận cao và thấp</1><2>Có sẵn ngay</2>"
+ },
+ "4b69982116e9": {
+  "en": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "t": "<1>Thấy tác động của thay đổi giá từ nhà cung cấp</1><2>Có sẵn ngay</2>"
+ },
+ "04c9b5c1f6cc": {
+  "en": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "t": "<1>Đánh giá việc điều chỉnh giá bán</1><2>Có sẵn ngay</2>"
+ },
+ "f7e27de068d6": {
+  "en": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "t": "<1>Lợi ích tài chính</1><2>Quyết định về thực đơn với các con số ngay trước mắt.</2>"
+ },
+ "ce012eeb7c12": {
+  "en": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "t": "<1>Lợi nhuận thực đơn</1><2/><3>Biên lợi nhuận theo nguyên liệu · thực đơn mẫu</3>"
+ },
+ "0a50ba15911a": {
+  "en": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "t": "<1>Salad gà nướng <2>· $14.50</2></1><3>79.4%</3>"
+ },
+ "921d5ddafbfa": {
+  "en": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "t": "<1>Gà tẩm bột chiên <2>· $12.00</2></1><3>78.3%</3>"
+ },
+ "3773d375b47b": {
+  "en": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "t": "<1>Bánh mì kẹp gà <2>· $13.25</2></1><3>75.8%</3>"
+ },
+ "801e95d66b84": {
+  "en": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "t": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "same": true
+ },
+ "24e760d23f16": {
+  "en": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "t": "<1>Khoai tây chiên phủ topping <2>· $13.00</2></1><3>68.0%</3>"
+ },
+ "ba284e93d176": {
+  "en": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "t": "Khoai tây chiên phủ topping đang dưới ngưỡng biên lợi nhuận 70%: hãy xem lại giá hoặc khẩu phần."
+ },
+ "c8f5825395db": {
+  "en": "Financial reporting",
+  "t": "Báo cáo tài chính"
+ },
+ "53aad560fe8a": {
+  "en": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "t": "Xu hướng mua hàng, chi tiêu nguyên liệu và báo cáo biên lợi nhuận mà không phải tổng hợp bảng tính vào cuối tháng."
+ },
+ "e2d1c35d0547": {
+  "en": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "t": "<1>Xuất dữ liệu hóa đơn đã quét ra CSV</1><2>Có sẵn ngay</2>"
+ },
+ "09578b01c425": {
+  "en": "<1>View purchasing trends</1><2>Available now</2>",
+  "t": "<1>Xem xu hướng mua hàng</1><2>Có sẵn ngay</2>"
+ },
+ "d4cdf87c3744": {
+  "en": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "t": "<1>Theo dõi chi tiêu nguyên liệu</1><2>Có sẵn ngay</2>"
+ },
+ "aad69feba6e5": {
+  "en": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "t": "<1>Xuất toàn bộ dữ liệu (tệp ZIP chứa các CSV)</1><2>Có sẵn ngay</2>"
+ },
+ "38fcdda12854": {
+  "en": "<1>Export to Excel</1><2>Planned</2>",
+  "t": "<1>Xuất ra Excel</1><2>Đang lên kế hoạch</2>"
+ },
+ "981530c71ffe": {
+  "en": "<1>Location-specific performance</1><2>Planned</2>",
+  "t": "<1>Hiệu quả theo từng địa điểm</1><2>Đang lên kế hoạch</2>"
+ },
+ "1c698a42f0bb": {
+  "en": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "t": "<1>Lợi ích tài chính</1><2>Bớt thời gian tổng hợp bảng tính và báo cáo.</2>"
+ },
+ "aca5c12b3dd3": {
+  "en": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "t": "<1>Mua hàng theo danh mục</1><2/><3>4 tuần qua · dữ liệu mẫu</3>"
+ },
+ "09fbed545347": {
+  "en": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "t": "<1><2></2>Đạm</1><3><4></4>Bánh & đồ khô</3><5><6></6>Sữa</5><7><8></8>Rau củ</7>"
+ },
+ "124f64aa37db": {
+  "en": "Data export (ZIP of CSVs)",
+  "t": "Xuất dữ liệu (ZIP chứa các CSV)"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "Có sẵn"
+ },
+ "c0c7df8a284b": {
+  "en": "Excel export",
+  "t": "Xuất Excel"
+ },
+ "9cbe42aaff60": {
+  "en": "Planned",
+  "t": "Đang lên kế hoạch"
+ },
+ "c48006873976": {
+  "en": "Also in the app",
+  "t": "Cũng có trong ứng dụng"
+ },
+ "4a6c9f644e96": {
+  "en": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "t": "<1>Báo cáo lãi lỗ (P&L) hàng tuần: chi phí nguyên liệu thực tế so với lý thuyết</1><2>Có sẵn ngay</2>"
+ },
+ "64c0f50cd32a": {
+  "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "t": "<1>Chi tiêu theo tháng, và lũy kế từ đầu tuần, đầu tháng, đầu năm</1><2>Có sẵn ngay</2>"
+ },
+ "e0c2a231e1b5": {
+  "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "t": "<1>Đồng bộ doanh số và thực đơn với Square và Toast (mọi POS khác qua tải lên CSV)</1><2>Có sẵn ngay</2>"
+ },
+ "05b1c3b99506": {
+  "en": "<1>Team members with roles</1><2>Available now</2>",
+  "t": "<1>Thành viên nhóm với vai trò riêng</1><2>Có sẵn ngay</2>"
+ },
+ "95932c8f6e66": {
+  "en": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "t": "<1>Email tóm tắt hàng tuần mỗi thứ Hai</1><2>Có sẵn ngay</2>"
+ },
+ "3e4ba0851b3a": {
+  "en": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "t": "<1>Hàng đã bán hoặc chuyển đi được trừ khỏi chi phí nguyên liệu</1><2>Có sẵn ngay</2>"
+ },
+ "a7cb4515d101": {
+  "en": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "t": "<1>Chi phí dầu chiên cho mỗi món chiên</1><2>Có sẵn ngay</2>"
+ },
+ "69e68a105f54": {
+  "en": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "t": "<1>Trợ lý AI trả lời câu hỏi về chính các con số của bạn</1><2>Có sẵn ngay</2>"
+ },
+ "742c530fef37": {
+  "en": "How it fits together",
+  "t": "Cách mọi thứ kết nối"
+ },
+ "ac4289cd3a9a": {
+  "en": "One invoice. Five connected steps.",
+  "t": "Một hóa đơn. Năm bước liên kết."
+ },
+ "7bd287c80f2a": {
+  "en": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "t": "Chụp, trích xuất, kết nối, thấu hiểu, hành động. Mỗi bước cung cấp dữ liệu cho bước tiếp theo, nên một thay đổi giá trong lô hàng giao thứ Ba sẽ đến với các quyết định về thực đơn của bạn ngay trong ngày."
+ },
+ "fd928d2636d3": {
+  "en": "01 · Capture",
+  "t": "01 · Chụp"
+ },
+ "533100edca5a": {
+  "en": "Photograph or upload a supplier invoice from your phone or computer.",
+  "t": "Chụp ảnh hoặc tải lên hóa đơn nhà cung cấp từ điện thoại hoặc máy tính của bạn."
+ },
+ "523e44cb7a5a": {
+  "en": "02 · Extract",
+  "t": "02 · Trích xuất"
+ },
+ "a9faae477cce": {
+  "en": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "t": "Nhà cung cấp, thông tin hóa đơn, nguyên liệu, quy cách đóng gói, số lượng và giá được đọc và đối chiếu với tổng hóa đơn."
+ },
+ "37520e10699e": {
+  "en": "03 · Connect",
+  "t": "03 · Kết nối"
+ },
+ "d58fdc741e5b": {
+  "en": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "t": "Giá mới được khớp với nguyên liệu trong công thức của bạn, và chi phí của các công thức liên quan được cập nhật."
+ },
+ "5eb06bd31888": {
+  "en": "04 · Understand",
+  "t": "04 · Thấu hiểu"
+ },
+ "85eaf47533df": {
+  "en": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "t": "Mỗi món trong thực đơn có chi phí nguyên liệu, lợi nhuận gộp và biên lợi nhuận để bạn so sánh."
+ },
+ "e7401dbb95c6": {
+  "en": "05 · Act",
+  "t": "05 · Hành động"
+ },
+ "3db7e6256750": {
+  "en": "Price increases come with their effect on your menu and the options worth weighing.",
+  "t": "Mỗi lần tăng giá đi kèm tác động lên thực đơn của bạn và những lựa chọn đáng cân nhắc."
+ },
+ "e23b2d169e0e": {
+  "en": "Watch it step by step <1>→</1>",
+  "t": "Xem từng bước <1>→</1>"
+ },
+ "13de5cf901fa": {
+  "en": "Every ingredient. Every hour. Every dollar.",
+  "t": "Từng nguyên liệu. Từng giờ. Từng đô la."
+ },
+ "827457c176d0": {
+  "en": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "t": "<1>Bắt đầu với MiseView <2>→</2></1><3>Tính khoản tiết kiệm</3>"
+ },
+ "709f6e106299": {
+  "en": "Restaurant Cost Management Software Platform | MiseView",
+  "t": "Nền tảng phần mềm quản lý chi phí nhà hàng | MiseView"
+ },
+ "3b66f2fa03e0": {
+  "en": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "t": "Quét hóa đơn, tự động tính chi phí công thức, theo dõi giá nguyên liệu, phân tích lợi nhuận thực đơn và báo cáo cho nhà hàng. Xem những gì hiện đã có."
+ },
+ "6c91c0441554": {
+  "en": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "t": "Minh họa giá ức gà tăng từ $2.12 lên $2.35 mỗi pound trong 12 tuần"
+ },
+ "ff71834961fd": {
+  "en": "Illustrative weekly purchasing: protein is the largest category every week",
+  "t": "Minh họa mua hàng hàng tuần: đạm là danh mục lớn nhất mỗi tuần"
+ },
+ "90e40d504340": {
+  "en": "Get started",
+  "t": "Bắt đầu"
+ },
+ "cb2111e2f343": {
+  "en": "Billing questions",
+  "t": "Câu hỏi về thanh toán"
+ },
+ "ce4a598c1caa": {
+  "en": "The fine print, in plain words.",
+  "t": "Điều khoản chi tiết, nói dễ hiểu."
+ },
+ "f8847cc18c65": {
+  "en": "All questions <1>→</1>",
+  "t": "Tất cả câu hỏi <1>→</1>"
+ },
+ "e5f8e75cd516": {
+  "en": "What happens to my data if I cancel?",
+  "t": "Dữ liệu của tôi sẽ ra sao nếu tôi hủy?"
+ },
+ "93f0ec41f391": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "t": "Dữ liệu là của bạn. Tải xuống toàn bộ dưới dạng tệp ZIP chứa các tệp CSV bất cứ lúc nào, và chủ nhà hàng có thể xóa vĩnh viễn nhà hàng cùng dữ liệu của nhà hàng trong mục Tài khoản (Account & data) của ứng dụng. Công cụ quét miễn phí trên trang web này không lưu hóa đơn của bạn."
+ },
+ "3d317f84d6b0": {
+  "en": "How much administrative time could I save?",
+  "t": "Tôi có thể tiết kiệm bao nhiêu thời gian hành chính?"
+ },
+ "f6a52ce3050c": {
+  "en": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "t": "Điều đó tùy vào số hóa đơn bạn nhận, số công thức bạn tính chi phí và cách bạn làm việc hiện nay. Trong ví dụ minh họa của chúng tôi, các công việc quản lý chi phí hàng tuần giảm từ 10.5 giờ xuống 1.25 giờ. Hãy dùng <1>công cụ tính tiết kiệm</1> với các con số của riêng bạn. Đây là ước tính, không phải bảo đảm."
+ },
+ "da41cf65f546": {
+  "en": "Start with the numbers.",
+  "t": "Bắt đầu từ các con số."
+ },
+ "5ab5c33920aa": {
+  "en": "Start your 14-day free trial. Cancel any time.",
+  "t": "Bắt đầu 14 ngày dùng thử miễn phí. Hủy bất cứ lúc nào."
+ },
+ "f3ba99580ba1": {
+  "en": "Pricing | MiseView Restaurant Cost Management Software",
+  "t": "Bảng giá | Phần mềm quản lý chi phí nhà hàng MiseView"
+ },
+ "589c4a86029e": {
+  "en": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "t": "MiseView có giá $179 mỗi địa điểm mỗi tháng, hoặc $1,948 mỗi địa điểm mỗi năm (tiết kiệm $200). Bắt đầu với 14 ngày dùng thử miễn phí."
+ },
+ "8acb0f45808a": {
+  "en": "MiseView subscription",
+  "t": "Gói đăng ký MiseView"
+ },
+ "b1aa9b0af4ba": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "t": "Mô hình khác nhau, cùng một câu hỏi: mỗi món thực sự tốn bao nhiêu, và mang về bao nhiêu? Đây là cách MiseView phù hợp với mô hình của bạn."
+ },
+ "08ec8efa8183": {
+  "en": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "t": "<1>Nhà hàng độc lập</1><2>Xe bán đồ ăn</2><3>Nhà hàng phục vụ nhanh</3><4>Nhà hàng phục vụ tại bàn</4><5>Quán cà phê</5><6>Dịch vụ tiệc</6><7>Chuỗi nhiều địa điểm</7>"
+ },
+ "41ff94c46319": {
+  "en": "Independent restaurants",
+  "t": "Nhà hàng độc lập"
+ },
+ "ee36ccbc56f7": {
+  "en": "Know your plate costs without a back-office team.",
+  "t": "Biết chi phí mỗi phần mà không cần đội ngũ văn phòng."
+ },
+ "3b5d73c88938": {
+  "en": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "t": "Bạn là chủ, là người mua hàng và thường kiêm luôn kế toán. MiseView gánh bớt việc nhập liệu cho bạn."
+ },
+ "b162177abef3": {
+  "en": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "t": "<1>Hóa đơn chất đống trong văn phòng</1><2>Chụp ảnh ngay khi nhận hàng và giá sẽ được đọc giúp bạn.</2>"
+ },
+ "601acf041a35": {
+  "en": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "t": "<1>Chi phí mỗi phần chỉ là phỏng đoán có cơ sở</1><2>Công thức được tính chi phí từ giá bạn thực sự đã trả.</2>"
+ },
+ "5bc742f4d286": {
+  "en": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "t": "<1>Không có thời gian cho bảng tính</1><2>Giá, công thức và biên lợi nhuận ở một nơi thay vì năm tệp.</2>"
+ },
+ "5d7992d5cf0f": {
+  "en": "Get Started <1>→</1>",
+  "t": "Bắt đầu <1>→</1>"
+ },
+ "9a67ffbdec21": {
+  "en": "Food trucks",
+  "t": "Xe bán đồ ăn"
+ },
+ "314856c21524": {
+  "en": "Small menus, tight margins, invoices from the cab.",
+  "t": "Thực đơn nhỏ, biên lợi nhuận mỏng, hóa đơn xử lý ngay từ cabin xe."
+ },
+ "1dcdfa963c9e": {
+  "en": "Small menus and tight margins mean every item has to earn its spot.",
+  "t": "Thực đơn nhỏ và biên lợi nhuận mỏng nghĩa là món nào cũng phải xứng đáng với vị trí của mình."
+ },
+ "77bdc259fc58": {
+  "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "t": "<1>Mua hàng từ nhà phân phối và cửa hàng bán sỉ</1><2>Quét hóa đơn và biên lai từ bất kỳ nhà cung cấp nào.</2>"
+ },
+ "655528aaa563": {
+  "en": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "t": "<1>Thực đơn ngắn, không có chỗ cho món yếu</1><2>Biết biên lợi nhuận nguyên liệu của từng món.</2>"
+ },
+ "614297b80899": {
+  "en": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "t": "<1>Giá thay đổi giữa các lần nhập hàng</1><2>Xem nguyên liệu nào đã đổi giá trước khi mua lần nữa.</2>"
+ },
+ "fa3a0dff89c7": {
+  "en": "Quick-service restaurants",
+  "t": "Nhà hàng phục vụ nhanh"
+ },
+ "4f03b57bb0c0": {
+  "en": "High volume makes every cent per item count.",
+  "t": "Sản lượng lớn khiến từng xu trên mỗi món đều quan trọng."
+ },
+ "a661af86dbcc": {
+  "en": "Volume turns every cent per item into real money each month.",
+  "t": "Sản lượng biến từng xu trên mỗi món thành tiền thật mỗi tháng."
+ },
+ "d1f2080c295a": {
+  "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "t": "<1>Mức tăng $0.10 trên hàng nghìn đơn hàng</1><2>Xem tác động hàng tháng của một lần thay đổi giá lên từng món.</2>"
+ },
+ "c4fb269822ce": {
+  "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "t": "<1>Công thức chế biến chuẩn hóa</1><2>Tính chi phí chính xác cho từng công thức, từng phần.</2>"
+ },
+ "69b98f3a8eeb": {
+  "en": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "t": "<1>Giá thực đơn và giá khuyến mãi</1><2>Đánh giá một lần đổi giá trước khi đưa lên bảng thực đơn.</2>"
+ },
+ "4ffb25173c94": {
+  "en": "Full-service restaurants",
+  "t": "Nhà hàng phục vụ tại bàn"
+ },
+ "fee0903d3631": {
+  "en": "Broad menus and many suppliers, kept current.",
+  "t": "Thực đơn phong phú và nhiều nhà cung cấp, luôn được cập nhật."
+ },
+ "4c93e0cf4b8d": {
+  "en": "Broad menus, many suppliers and constant change.",
+  "t": "Thực đơn phong phú, nhiều nhà cung cấp và thay đổi liên tục."
+ },
+ "7a2c2cfdfd2b": {
+  "en": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "t": "<1>Hàng chục công thức và công thức phụ</1><2>Nước sốt và phần sơ chế được tính chi phí một lần và áp vào mọi món.</2>"
+ },
+ "3b7bb10aa9bb": {
+  "en": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "t": "<1>Nhiều nhà phân phối cho các mặt hàng tương tự</1><2>So sánh nhà cung cấp theo giá đã quy đổi mỗi lb, gal hoặc mỗi cái.</2>"
+ },
+ "03de9296ceb3": {
+  "en": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "t": "<1>Thời gian của bếp trưởng và quản lý</1><2>Bớt thời gian làm hành chính, thêm thời gian trong bếp và ở khu phục vụ.</2>"
+ },
+ "0c7184e33f1d": {
+  "en": "Cafés",
+  "t": "Quán cà phê"
+ },
+ "dd9f86c48ffa": {
+  "en": "Price drinks and pastries against real ingredient costs.",
+  "t": "Định giá đồ uống và bánh ngọt theo chi phí nguyên liệu thực tế."
+ },
+ "9e2fd7ac3dbb": {
+  "en": "Small tickets and thin margins leave little room for guesswork.",
+  "t": "Hóa đơn nhỏ và biên lợi nhuận mỏng để lại rất ít chỗ cho phỏng đoán."
+ },
+ "b875e484a394": {
+  "en": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "t": "<1>Đồ uống được định giá theo thói quen</1><2>Tính chi phí từng ly đồ uống và từng chiếc bánh từ giá nguyên liệu thực tế.</2>"
+ },
+ "faac1ad7706d": {
+  "en": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "t": "<1>Giá sữa và cà phê lên xuống thất thường</1><2>Theo dõi những nguyên liệu biến động nhiều nhất.</2>"
+ },
+ "36b117a97eb7": {
+  "en": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "t": "<1>Chủ tự vận hành</1><2>Vài phút làm hành chính thay vì hàng giờ.</2>"
+ },
+ "e49a423783b7": {
+  "en": "Caterers",
+  "t": "Dịch vụ tiệc"
+ },
+ "4d24b3c2d534": {
+  "en": "Quote events from today’s prices, not last quarter’s.",
+  "t": "Báo giá sự kiện theo giá hôm nay, không phải giá quý trước."
+ },
+ "369b542768e0": {
+  "en": "Every quote is a bet on what ingredients will cost.",
+  "t": "Mỗi lần báo giá là một lần đặt cược vào chi phí nguyên liệu."
+ },
+ "f8869ea572ff": {
+  "en": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "t": "<1>Báo giá dựa trên giá cũ</1><2>Định giá thực đơn từ chi phí trên hóa đơn mới nhất của bạn.</2>"
+ },
+ "0c20044e4580": {
+  "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "t": "<1>Nhân công thức cho sự kiện</1><2>Chi phí theo mẻ và theo từng phần.</2>"
+ },
+ "058ebc1ff98e": {
+  "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "t": "<1>Mua hàng khác nhau tùy sự kiện</1><2>Xem nguyên liệu của mỗi sự kiện thực sự tốn bao nhiêu.</2>"
+ },
+ "5af74d0d826f": {
+  "en": "Multi-location groups",
+  "t": "Chuỗi nhiều địa điểm"
+ },
+ "30ceff5aacb1": {
+  "en": "Compare purchasing and margins across sites.",
+  "t": "So sánh việc mua hàng và biên lợi nhuận giữa các địa điểm."
+ },
+ "b57fadb8d95a": {
+  "en": "Consistency across sites starts with the same numbers everywhere.",
+  "t": "Sự đồng nhất giữa các địa điểm bắt đầu từ cùng một bộ số liệu ở mọi nơi."
+ },
+ "5f0a397b4c82": {
+  "en": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "t": "<1>Mỗi địa điểm mua hàng một kiểu</1><2>So sánh việc mua hàng giữa các địa điểm. Đang lên kế hoạch.</2>"
+ },
+ "b13bd5439710": {
+  "en": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "t": "<1>Công thức dùng chung từ bếp trung tâm</1><2>Công thức dùng chung với chi phí theo từng địa điểm. Đang lên kế hoạch.</2>"
+ },
+ "bc7f1a62ee24": {
+  "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "t": "<1>Báo cáo cho chủ sở hữu</1><2>Báo cáo hợp nhất cho tất cả địa điểm. Đang lên kế hoạch.</2>"
+ },
+ "a3efa082f505": {
+  "en": "Talk to us about your group <1>→</1>",
+  "t": "Trao đổi với chúng tôi về chuỗi của bạn <1>→</1>"
+ },
+ "f3f8f91c8482": {
+  "en": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "t": "Phần mềm chi phí nguyên liệu cho mọi loại hình bếp | MiseView"
+ },
+ "a72d5c2599e9": {
+  "en": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "t": "Cách MiseView giúp nhà hàng độc lập, xe bán đồ ăn, nhà hàng phục vụ nhanh, nhà hàng phục vụ tại bàn, quán cà phê, dịch vụ tiệc và chuỗi nhiều địa điểm kiểm soát chi phí nguyên liệu và thời gian hành chính."
+ },
+ "d3da76aa328a": {
+  "en": "Restaurant types",
+  "t": "Loại hình nhà hàng"
+ },
+ "667a2a11d5ba": {
+  "en": "<1>Live</1> · Try it with a real invoice",
+  "t": "<1>Trực tuyến</1> · Thử với hóa đơn thật"
+ },
+ "05ae803557fa": {
+  "en": "Photograph an invoice. Get your real prices.",
+  "t": "Chụp hóa đơn. Biết giá thật của bạn."
+ },
+ "e8386ddd7382": {
+  "en": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Tải lên hóa đơn nhà cung cấp và MiseView đọc từng dòng, tính ra giá thực tế bạn đang trả cho mỗi pound, gallon hoặc mỗi cái, và đối chiếu phép tính với tổng hóa đơn."
+ },
+ "72bda7590852": {
+  "en": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "t": "<1>Quét hóa đơn</1><2>Hoặc xem bản demo mẫu <3>→</3></2>"
+ },
+ "909f1386a2ce": {
+  "en": "01 · Upload",
+  "t": "01 · Tải lên"
+ },
+ "52a70b1be7e1": {
+  "en": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "t": "<1>Chụp ảnh hoặc chọn tệp</1><2>JPEG, PNG, WebP hoặc PDF · tối đa 7 MB · hoặc kéo thả vào đây</2>"
+ },
+ "c2a6c079078b": {
+  "en": "Scan invoice",
+  "t": "Quét hóa đơn"
+ },
+ "e43fe31e0446": {
+  "en": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "t": "Đặt hóa đơn phẳng, chụp kín khung hình và tránh bóng đổ. Tệp của bạn được gửi an toàn đến một mô hình AI để đọc giá. MiseView không lưu tệp. Vui lòng tránh tài liệu có thông tin cá nhân hoặc thông tin thẻ thanh toán."
+ },
+ "84cf171fe5eb": {
+  "en": "02 · Results",
+  "t": "02 · Kết quả"
+ },
+ "8407dd952665": {
+  "en": "Every line, priced per unit.",
+  "t": "Từng dòng, tính giá theo đơn vị."
+ },
+ "fa7096837573": {
+  "en": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "t": "Tải lên hóa đơn để xem từng mặt hàng, quy cách đóng gói và chi phí thực cho mỗi pound, gallon hoặc mỗi cái, kèm kiểm tra phép tính với tổng hóa đơn."
+ },
+ "8d8a6d77241f": {
+  "en": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "t": "<1>Đang đọc hóa đơn…</1><2>Đang quét</2>"
+ },
+ "02ab23067735": {
+  "en": "This usually takes 10 to 40 seconds.",
+  "t": "Thường mất từ 10 đến 40 giây."
+ },
+ "e75fa4bf0311": {
+  "en": "Extracted",
+  "t": "Đã trích xuất"
+ },
+ "7fd7c1ce27ce": {
+  "en": "Line total",
+  "t": "Tổng dòng"
+ },
+ "eaa216ad406c": {
+  "en": "Download CSV",
+  "t": "Tải CSV"
+ },
+ "b3fe964286dd": {
+  "en": "Scan another",
+  "t": "Quét hóa đơn khác"
+ },
+ "e1571ff18b02": {
+  "en": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "t": "Luôn kiểm tra các giá trị trích xuất với hóa đơn gốc. Các dòng được đánh dấu xem lại có độ tin cậy thấp hoặc không cộng khớp."
+ },
+ "ac1f0cabd1bc": {
+  "en": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "t": "<1>Danh sách giá của bạn</1><2>Tạo từ các hóa đơn đã quét trong lần truy cập này. Quét thêm một hóa đơn để thấy thay đổi giá.</2>"
+ },
+ "55edd462872a": {
+  "en": "Supplier",
+  "t": "Nhà cung cấp"
+ },
+ "d57abbaa0244": {
+  "en": "Latest price",
+  "t": "Giá mới nhất"
+ },
+ "50f94286ba30": {
+  "en": "Previous",
+  "t": "Trước đó"
+ },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "Thay đổi"
+ },
+ "841e7988e343": {
+  "en": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "t": "Chỉ lưu trong tab trình duyệt này. Lưu lịch sử giá là tính năng của <1>tài khoản MiseView</1>: bắt đầu với 14 ngày dùng thử miễn phí."
+ },
+ "a8bde815700e": {
+  "en": "Sample demonstration",
+  "t": "Bản demo mẫu"
+ },
+ "de140434e69c": {
+  "en": "See where it’s heading.",
+  "t": "Xem mọi thứ sẽ đi đến đâu."
+ },
+ "148185655069": {
+  "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "t": "Khi hóa đơn và công thức đã được kết nối, đây là cách một thay đổi giá đến với thực đơn của bạn. Dữ liệu mẫu cài sẵn, được ghi chú rõ ràng."
+ },
+ "df5c6311c73c": {
+  "en": "<1>1</1><2>Sample invoice</2>",
+  "t": "<1>1</1><2>Hóa đơn mẫu</2>"
+ },
+ "e78cd0da9a33": {
+  "en": "<1>2</1><2>Extracted data</2>",
+  "t": "<1>2</1><2>Dữ liệu trích xuất</2>"
+ },
+ "ee444497a904": {
+  "en": "<1>3</1><2>Recipe cost</2>",
+  "t": "<1>3</1><2>Chi phí công thức</2>"
+ },
+ "95fcd943f7f4": {
+  "en": "<1>4</1><2>Menu impact</2>",
+  "t": "<1>4</1><2>Tác động lên thực đơn</2>"
+ },
+ "0d06b0ac3100": {
+  "en": "Sample data · no AI processing",
+  "t": "Dữ liệu mẫu · không xử lý bằng AI"
+ },
+ "be901314a481": {
+  "en": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "t": "<1>Harbor Foodservice</1><2>Phân phối tổng hợp · Tuyến 14</2>"
+ },
+ "75d5f4cd9330": {
+  "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "t": "<1>HÓA ĐƠN</1><2>#10482</2><3/><4>24/11/2026</4>"
+ },
+ "ecdda59aea5e": {
+  "en": "Item",
+  "t": "Mặt hàng"
+ },
+ "82b4b0e4204e": {
+  "en": "Ext.",
+  "t": "Thành tiền"
+ },
+ "98dfa1aa2f4b": {
+  "en": "CHKN BRST BNLS SKLS",
+  "t": "CHKN BRST BNLS SKLS",
+  "same": true
+ },
+ "b4f336ed339f": {
+  "en": "BUN BRIOCHE 4IN",
+  "t": "BUN BRIOCHE 4IN",
+  "same": true
+ },
+ "58e272ffdfcb": {
+  "en": "MAYO HVY DTY",
+  "t": "MAYO HVY DTY",
+  "same": true
+ },
+ "2252da2b0092": {
+  "en": "FLOUR AP BLEACHED",
+  "t": "FLOUR AP BLEACHED",
+  "same": true
+ },
+ "a81dc11a3443": {
+  "en": "OIL CANOLA FRY",
+  "t": "OIL CANOLA FRY",
+  "same": true
+ },
+ "b1473a364316": {
+  "en": "FUEL SURCHARGE",
+  "t": "FUEL SURCHARGE",
+  "same": true
+ },
+ "42cd897cc035": {
+  "en": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "t": "<1>Tổng phụ 231.65</1><2><3>Tổng cộng $236.60</3></2>"
+ },
+ "63c33a961ca7": {
+  "en": "Run sample extraction",
+  "t": "Chạy trích xuất mẫu"
+ },
+ "44c57abd888a": {
+  "en": "Reset",
+  "t": "Đặt lại"
+ },
+ "dfd4fdbf14f8": {
+  "en": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "t": "Bản demo này phát lại kết quả cài sẵn cho một hóa đơn hư cấu. Không có gì được tải lên hay phân tích."
+ },
+ "8340fb8af926": {
+  "en": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "t": "<1>Bắt đầu với hóa đơn mẫu.</1>Chạy trích xuất để xem từng dòng in trên hóa đơn trở thành dữ liệu nguyên liệu có cấu trúc và có giá."
+ },
+ "b98ddd554f31": {
+  "en": "Extracted from invoice #10482",
+  "t": "Trích xuất từ hóa đơn #10482"
+ },
+ "ce0ae6cf9633": {
+  "en": "Math checked",
+  "t": "Đã kiểm tra phép tính"
+ },
+ "fa9efb286c81": {
+  "en": "vs #10391",
+  "t": "so với #10391"
+ },
+ "5cc2fbb8ec5b": {
+  "en": "Update recipe costs",
+  "t": "Cập nhật chi phí công thức"
+ },
+ "80e2160b218c": {
+  "en": "3 price changes affect 4 menu items.",
+  "t": "3 thay đổi giá ảnh hưởng đến 4 món trong thực đơn."
+ },
+ "5ebec63a5c1b": {
+  "en": "Chicken sandwich · per portion",
+  "t": "Bánh mì kẹp gà · mỗi phần"
+ },
+ "819ce1b1f2fd": {
+  "en": "Recipe re-costed",
+  "t": "Đã tính lại chi phí công thức"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "Trước"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "Hiện tại"
+ },
+ "cf1136492054": {
+  "en": "<1>Ingredient cost</1><2>$3.21</2>",
+  "t": "<1>Chi phí nguyên liệu</1><2>$3.21</2>"
+ },
+ "c639f3529c33": {
+  "en": "<1>Gross profit</1><2>$10.04</2>",
+  "t": "<1>Lợi nhuận gộp</1><2>$10.04</2>"
+ },
+ "ffd9929d9d2f": {
+  "en": "<1>Ingredient margin</1><2>75.8%</2>",
+  "t": "<1>Biên lợi nhuận nguyên liệu</1><2>75.8%</2>"
+ },
+ "8951800e397d": {
+  "en": "What if chicken keeps climbing?",
+  "t": "Nếu giá gà tiếp tục tăng thì sao?"
+ },
+ "7f9f989de604": {
+  "en": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "t": "Di chuyển thanh giá để xem một nguyên liệu duy nhất thay đổi biên lợi nhuận của mọi món có dùng nó như thế nào."
+ },
+ "1f052df02370": {
+  "en": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "t": "Giá ức gà<1>Mỗi lb · hóa đơn gần nhất $2.12</1>"
+ },
+ "b4578557f597": {
+  "en": "/lb",
+  "t": "/lb",
+  "same": true
+ },
+ "e412d03e920c": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "t": "<1>Thay đổi lợi nhuận gộp hàng tháng so với $2.12/lb</1><2>−$276</2><3>Giả định sản lượng mẫu hàng tháng: 1,100 bánh mì kẹp, 800 phần gà tẩm bột, 450 phần salad.</3>"
+ },
+ "ea085a242e62": {
+  "en": "Sample menu profitability",
+  "t": "Lợi nhuận thực đơn mẫu"
+ },
+ "f23d4cbe2896": {
+  "en": "Menu item",
+  "t": "Món"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "Giá"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "Trạng thái"
+ },
+ "8729bbd7a1d6": {
+  "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "t": "Trạng thái so sánh chi phí nguyên liệu với mục tiêu 28%: tốt khi từ 28% trở xuống, theo dõi khi lên đến 32%, xem lại khi trên 32%. Thực đơn mẫu, giá hư cấu."
+ },
+ "55da96efdded": {
+  "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "t": "<1>Có hóa đơn thật? Công cụ quét trực tuyến sẽ đọc chính tệp của bạn.</1> <2>Quét hóa đơn của bạn <3>→</3></2>"
+ },
+ "a7f126e13ea3": {
+  "en": "Menu margin calculator <1>Available now</1>",
+  "t": "Công cụ tính biên lợi nhuận thực đơn <1>Có sẵn ngay</1>"
+ },
+ "37a914dc0a3f": {
+  "en": "Price with confidence.",
+  "t": "Tự tin định giá."
+ },
+ "a2e81e801a97": {
+  "en": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "t": "Nhập chi phí mỗi phần và giá bán để xem chi phí nguyên liệu, lợi nhuận gộp và mức giá đạt mục tiêu của bạn."
+ },
+ "26b572fb77fc": {
+  "en": "Ingredient cost per plate ($)",
+  "t": "Chi phí nguyên liệu mỗi phần ($)"
+ },
+ "e6af524b3b15": {
+  "en": "Menu price ($)",
+  "t": "Giá bán ($)"
+ },
+ "8e001ace4705": {
+  "en": "Target food cost (%)",
+  "t": "Mục tiêu chi phí nguyên liệu (%)"
+ },
+ "ee156044ac0c": {
+  "en": "Gross profit before other expenses",
+  "t": "Lợi nhuận gộp trước các chi phí khác"
+ },
+ "66438575c6dc": {
+  "en": "Ingredient-level gross margin",
+  "t": "Biên lợi nhuận gộp theo nguyên liệu"
+ },
+ "c9500815cd77": {
+  "en": "Price that hits your target",
+  "t": "Giá đạt mục tiêu của bạn"
+ },
+ "0263e63b1d2c": {
+  "en": "Ready for the full picture?",
+  "t": "Sẵn sàng xem toàn cảnh?"
+ },
+ "16ec2e691416": {
+  "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "t": "Tính chi phí công thức, lịch sử giá và lợi nhuận thực đơn đã sẵn sàng trong ứng dụng. Bắt đầu với 14 ngày dùng thử miễn phí."
+ },
+ "32e36722a23e": {
+  "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "t": "Quét hóa đơn nhà hàng: Thử miễn phí | MiseView"
+ },
+ "cdc27bc32a72": {
+  "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "t": "Chụp ảnh một hóa đơn nhà cung cấp thật và MiseView đọc từng dòng, tính ra giá của bạn cho mỗi pound, gallon hoặc mỗi cái, và kiểm tra phép tính. Thử miễn phí."
+ },
+ "b292bce4522e": {
+  "en": "Selected invoice preview",
+  "t": "Xem trước hóa đơn đã chọn"
+ },
+ "304b14ba1a64": {
+  "en": "Remove file",
+  "t": "Xóa tệp"
+ },
+ "d626d497a8e0": {
+  "en": "Demonstration steps",
+  "t": "Các bước demo"
+ },
+ "44a6805a8ec4": {
+  "en": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "t": "Hóa đơn nhà cung cấp mẫu từ Harbor Foodservice, số 10482, năm dòng sản phẩm, tổng cộng $236.60"
+ },
+ "84ec117c2ac3": {
+  "en": "Chicken breast price slider",
+  "t": "Thanh trượt giá ức gà"
+ },
+ "7200b37e6b14": {
+  "en": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "t": "Câu trả lời thẳng thắn về những gì MiseView làm, giá bao nhiêu và cách tính phí."
+ },
+ "0964cde361ef": {
+  "en": "Still curious?",
+  "t": "Vẫn còn thắc mắc?"
+ },
+ "616751241ad0": {
+  "en": "We read every message.",
+  "t": "Chúng tôi đọc mọi tin nhắn."
+ },
+ "3621bbf0158c": {
+  "en": "If your question isn’t here, ask us directly.",
+  "t": "Nếu không thấy câu hỏi của bạn ở đây, hãy hỏi trực tiếp chúng tôi."
+ },
+ "4832e45812a2": {
+  "en": "Contact us",
+  "t": "Liên hệ với chúng tôi"
+ },
+ "e86339c2aae8": {
+  "en": "Can I upload invoices from different suppliers?",
+  "t": "Tôi có thể tải lên hóa đơn từ nhiều nhà cung cấp khác nhau không?"
+ },
+ "1dd6b9dbfaa4": {
+  "en": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Có. Công cụ quét không bị giới hạn ở định dạng của một nhà phân phối. Công cụ đọc được hóa đơn từ các nhà phân phối tổng hợp và từ nhà cung cấp rau củ, thịt, sữa, bánh, đồ uống và đồ giấy. Bố cục lạ hoặc ảnh khó đọc có thể cần xem lại nhiều hơn."
+ },
+ "2f6c7b233d4e": {
+  "en": "Can I correct extracted information?",
+  "t": "Tôi có thể sửa thông tin đã trích xuất không?"
+ },
+ "29501d8ff51d": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "t": "Có. Trong ứng dụng, mọi hóa đơn MiseView đọc đều chờ bạn xem lại, và bạn có thể sửa bất kỳ giá trị nào trước khi nó được tính vào giá và chi phí của bạn. Công cụ quét miễn phí trên trang web này tô sáng các dòng cần xem lại, và bạn có thể tải kết quả xuống dưới dạng CSV."
+ },
+ "8bca9469b021": {
+  "en": "How are recipe costs calculated?",
+  "t": "Chi phí công thức được tính như thế nào?"
+ },
+ "70136b08c678": {
+  "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "t": "Mỗi nguyên liệu trong công thức được khớp với giá mới nhất từ hóa đơn nhà cung cấp của bạn và quy đổi sang đơn vị của công thức. Chi phí cả mẻ được chia cho sản lượng thành phẩm để ra chi phí mỗi phần. Các công thức phụ như nước sốt được tính chi phí trước và áp vào mọi món có dùng chúng. Khi có hóa đơn mới, các công thức liên quan sẽ được tính lại chi phí."
+ },
+ "59c8840d5d42": {
+  "en": "Can I manage multiple restaurant locations?",
+  "t": "Tôi có thể quản lý nhiều địa điểm nhà hàng không?"
+ },
+ "388e5be3bec9": {
+  "en": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "t": "Có. Mỗi địa điểm được tính phí như một gói đăng ký riêng, và báo cáo lãi lỗ (P&L) có thể xem theo từng địa điểm. Với các chuỗi lớn hơn, hãy dùng <1>biểu mẫu yêu cầu</1> và chúng tôi sẽ cùng bạn trao đổi về cách thiết lập."
+ },
+ "b362508f4178": {
+  "en": "Is there an iPhone app?",
+  "t": "Có ứng dụng cho iPhone không?"
+ },
+ "dcc7ab213243": {
+  "en": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "t": "MiseView chạy trên trình duyệt của điện thoại, nên không cần tải gì về. Trên iPhone, mở <1>app.miseview.com</1> trong Safari, chạm vào Chia sẻ, rồi chọn “Thêm vào Màn hình chính”: ứng dụng sẽ có biểu tượng riêng, mở toàn màn hình như một ứng dụng, và bạn có thể chụp hóa đơn ngay từ camera."
+ },
+ "588fae83bfd9": {
+  "en": "There isn’t an App Store app yet.",
+  "t": "Hiện chưa có ứng dụng trên App Store."
+ },
+ "8d6190d81baa": {
+  "en": "Can I export my data?",
+  "t": "Tôi có thể xuất dữ liệu của mình không?"
+ },
+ "64c0b81756cf": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "t": "Có. Tải xuống toàn bộ dữ liệu của bạn dưới dạng tệp ZIP chứa các tệp CSV bất cứ lúc nào, nên thông tin của bạn không bao giờ bị khóa chặt. Kết quả quét từ công cụ quét miễn phí trên trang web này được tải xuống dưới dạng CSV."
+ },
+ "68ee6b44d25e": {
+  "en": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "t": "Câu hỏi thường gặp | MiseView: Quét hóa đơn & tính chi phí công thức cho nhà hàng"
+ },
+ "73b149167e97": {
+  "en": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "t": "Giải đáp về tính năng quét hóa đơn, tính chi phí công thức, độ chính xác, tích hợp POS, bảo mật, thanh toán, hủy gói và xuất dữ liệu của MiseView."
+ },
+ "e7160fb8ff52": {
+  "en": "About MiseView",
+  "t": "Về MiseView"
+ },
+ "bf9ccb298c15": {
+  "en": "Financial visibility, without more work.",
+  "t": "Nắm rõ tài chính, không thêm việc."
+ },
+ "e8b8fc735028": {
+  "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "t": "Cái tên xuất phát từ <1>mise en place</1>: mọi thứ đúng chỗ trước giờ phục vụ. MiseView áp dụng kỷ luật đó vào các con số, với mọi chi phí đều trong tầm mắt."
+ },
+ "eea07538476e": {
+  "en": "What we believe",
+  "t": "Điều chúng tôi tin"
+ },
+ "c41379798076": {
+  "en": "Three principles.",
+  "t": "Ba nguyên tắc."
+ },
+ "bfc3a6e39960": {
+  "en": "They shape every screen we build and every number we show.",
+  "t": "Chúng định hình mọi màn hình chúng tôi xây dựng và mọi con số chúng tôi hiển thị."
+ },
+ "74409d87b13f": {
+  "en": "Kitchen first",
+  "t": "Bếp là trên hết"
+ },
+ "ba2d796e01d6": {
+  "en": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "t": "Được tạo ra cho những người đứng bếp và điều hành văn phòng, không phải cho kế toán. Nếu nó thêm bước vào một ngày bận rộn, nó sẽ không được phát hành."
+ },
+ "a32d69e64b69": {
+  "en": "Honest numbers",
+  "t": "Con số trung thực"
+ },
+ "126c6549005d": {
+  "en": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "t": "Mọi con số đều truy được về một hóa đơn và một công thức bạn đã xác nhận. Bản demo được ghi rõ là bản demo, và ước tính được ghi rõ là ước tính."
+ },
+ "c7aa4d499cd2": {
+  "en": "Less typing",
+  "t": "Bớt gõ phím"
+ },
+ "47c026ce5208": {
+  "en": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "t": "Chụp ảnh những hóa đơn và sổ công thức bạn đang có thay vì nhập lại lần nữa."
+ },
+ "657f11109dd6": {
+  "en": "Where we are today",
+  "t": "Hiện trạng của chúng tôi"
+ },
+ "6aaf40ee173b": {
+  "en": "Live, and built in the open.",
+  "t": "Đã hoạt động, và xây dựng công khai."
+ },
+ "2b2a411197a3": {
+  "en": "Company stage",
+  "t": "Giai đoạn công ty"
+ },
+ "65c821a596ce": {
+  "en": "Live",
+  "t": "Đã hoạt động"
+ },
+ "b06734447f78": {
+  "en": "Available to use now",
+  "t": "Có thể dùng ngay"
+ },
+ "ec8dcad3322d": {
+  "en": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "t": "Đọc hóa đơn, tính chi phí công thức, lịch sử giá, lợi nhuận thực đơn, báo cáo lãi lỗ (P&L) hàng tuần"
+ },
+ "63402aa8de91": {
+  "en": "Free without an account",
+  "t": "Miễn phí, không cần tài khoản"
+ },
+ "9069e98160e4": {
+  "en": "Customer accounts",
+  "t": "Tài khoản khách hàng"
+ },
+ "bc80ca69dde5": {
+  "en": "Start a 14-day free trial",
+  "t": "Bắt đầu 14 ngày dùng thử miễn phí"
+ },
+ "ed4768639a5c": {
+  "en": "$179 per location per month, or $1,948 per year",
+  "t": "$179 mỗi địa điểm mỗi tháng, hoặc $1,948 mỗi năm"
+ },
+ "24cd19df207f": {
+  "en": "About MiseView | Built by a Restaurant Operator",
+  "t": "Về MiseView | Do một người vận hành nhà hàng xây dựng"
+ },
+ "d6b8aac4136e": {
+  "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "t": "MiseView được một người vận hành nhà hàng tạo ra để giúp chủ nhà hàng nắm rõ tình hình tài chính mà không thêm việc hành chính."
+ },
+ "e73a133ec1a7": {
+  "en": "Your numbers are your business.",
+  "t": "Số liệu của bạn là chuyện riêng của bạn."
+ },
+ "546d00a3c600": {
+  "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "t": "Dữ liệu tài chính của nhà hàng cần được bảo vệ cẩn thận. Dưới đây là chính xác những gì đã có hiện nay, và những gì chúng tôi không tuyên bố."
+ },
+ "7f8f8647e325": {
+  "en": "In place today",
+  "t": "Đã có hiện nay"
+ },
+ "9f56b83174ef": {
+  "en": "The live invoice scanner and this website.",
+  "t": "Công cụ quét hóa đơn trực tuyến và trang web này."
+ },
+ "ad117c46e559": {
+  "en": "Encrypted connections",
+  "t": "Kết nối được mã hóa"
+ },
+ "efeba8c3a7fb": {
+  "en": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "t": "Trang web chỉ được phục vụ qua HTTPS. Yêu cầu qua HTTP thông thường sẽ được chuyển hướng."
+ },
+ "15c1148de617": {
+  "en": "Invoices aren’t stored",
+  "t": "Hóa đơn không được lưu"
+ },
+ "32adefdaeb1c": {
+  "en": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "t": "Tệp bạn quét được gửi đến một nhà cung cấp mô hình AI, thông qua nhà cung cấp dịch vụ lưu trữ web của chúng tôi, chỉ để đọc các dòng mặt hàng và giá. MiseView không lưu tệp hay kết quả; chúng chỉ nằm trong tab trình duyệt của bạn cho đến khi bạn đóng tab hoặc tải xuống."
+ },
+ "78d5368d3477": {
+  "en": "Upload checks on the server",
+  "t": "Kiểm tra tệp tải lên trên máy chủ"
+ },
+ "ee243e7a4c64": {
+  "en": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "t": "Công cụ quét nhận tệp JPEG, PNG, WebP, GIF và PDF tối đa 7 MB. Loại tệp, kích thước và chữ ký nội dung được kiểm tra trên máy chủ trước khi xử lý bất cứ thứ gì."
+ },
+ "e663f74edb9d": {
+  "en": "Rate limiting",
+  "t": "Giới hạn tần suất"
+ },
+ "45ee77bf67de": {
+  "en": "Repeated scans from the same connection are limited to prevent abuse.",
+  "t": "Các lần quét lặp lại từ cùng một kết nối bị giới hạn để chống lạm dụng."
+ },
+ "c42a4d527308": {
+  "en": "No secrets in your browser",
+  "t": "Không có khóa bí mật trong trình duyệt"
+ },
+ "d7f555b7533c": {
+  "en": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "t": "Khóa của dịch vụ AI chỉ nằm trên máy chủ. Không có gì nhạy cảm được đưa vào mã của trang web."
+ },
+ "a114b74b662f": {
+  "en": "Analytics stay out of your data",
+  "t": "Công cụ phân tích không chạm vào dữ liệu của bạn"
+ },
+ "01eb7c002d16": {
+  "en": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "t": "Nếu công cụ phân tích được bật, chúng chỉ nhận lượt xem trang và các sự kiện tương tác ẩn danh. Nội dung hóa đơn, công thức, giá trị trong công cụ tính và nội dung biểu mẫu không bao giờ được gửi đến dịch vụ phân tích hay quảng cáo."
+ },
+ "73fba01302b2": {
+  "en": "Form protection",
+  "t": "Bảo vệ biểu mẫu"
+ },
+ "8bb81d4e5704": {
+  "en": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "t": "Biểu mẫu liên hệ và biểu mẫu đăng ký truy cập có lọc thư rác và được nhà cung cấp dịch vụ lưu trữ web của chúng tôi lưu lại để chúng tôi có thể trả lời."
+ },
+ "eb30912f5b54": {
+  "en": "Your MiseView account.",
+  "t": "Tài khoản MiseView của bạn."
+ },
+ "30d653fbfd7e": {
+  "en": "Secure sign-in",
+  "t": "Đăng nhập an toàn"
+ },
+ "dafd2e571d25": {
+  "en": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "t": "Đăng nhập bằng email và mật khẩu, có xác minh email và khôi phục mật khẩu, hoặc bằng Google."
+ },
+ "9157904988df": {
+  "en": "Customer data isolation",
+  "t": "Tách biệt dữ liệu khách hàng"
+ },
+ "c1447dd62949": {
+  "en": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "t": "Dữ liệu của mỗi nhà hàng được tách riêng trong cơ sở dữ liệu với bảo mật cấp dòng (row-level security), và mọi yêu cầu đều được xác thực quyền trên máy chủ, nên nhà hàng này không bao giờ xem được hóa đơn, công thức hay giá của nhà hàng khác."
+ },
+ "b3e3bbc9103b": {
+  "en": "Access control",
+  "t": "Kiểm soát truy cập"
+ },
+ "38cbe375acff": {
+  "en": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "t": "Thành viên nhóm có vai trò (chủ, quản lý, bếp trưởng hoặc nhân viên), nên chủ nhà hàng quyết định ai được xem dữ liệu tài chính."
+ },
+ "44357ae55a21": {
+  "en": "Payments",
+  "t": "Thanh toán"
+ },
+ "c537ab74bccf": {
+  "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "t": "Gói đăng ký do Stripe xử lý. MiseView không bao giờ thấy hay lưu số thẻ."
+ },
+ "e8cd27a50d8f": {
+  "en": "Export and deletion",
+  "t": "Xuất và xóa dữ liệu"
+ },
+ "76231e333e8c": {
+  "en": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "t": "Tải xuống toàn bộ dữ liệu của bạn dưới dạng tệp ZIP chứa các tệp CSV bất cứ lúc nào, và chủ nhà hàng có thể xóa vĩnh viễn nhà hàng cùng dữ liệu của nhà hàng ngay trong ứng dụng."
+ },
+ "9f5b227d5c18": {
+  "en": "What we don’t claim",
+  "t": "Những gì chúng tôi không tuyên bố"
+ },
+ "f7aa2767154e": {
+  "en": "No badges we haven’t earned.",
+  "t": "Không có huy hiệu nào chúng tôi chưa đạt được."
+ },
+ "200a4ec6235c": {
+  "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "t": "MiseView hiện chưa có chứng nhận SOC 2 hay bất kỳ chứng nhận bảo mật nào khác, và chúng tôi không đưa ra tuyên bố nào về tiêu chuẩn mã hóa hay chương trình tuân thủ ngoài những gì được mô tả trên trang này. Khi điều đó thay đổi, chúng tôi sẽ thông báo tại đây."
+ },
+ "76104ea56f04": {
+  "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "t": "Phát hiện vấn đề bảo mật? Vui lòng <1>liên hệ với chúng tôi</1> và chúng tôi sẽ phản hồi kịp thời."
+ },
+ "7e0f0ed88b8e": {
+  "en": "Security & Customer Data | MiseView",
+  "t": "Bảo mật & dữ liệu khách hàng | MiseView"
+ },
+ "ff4c8cf66299": {
+  "en": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "t": "Cách MiseView bảo vệ hóa đơn, công thức và dữ liệu tài chính của nhà hàng: đăng nhập, tách biệt dữ liệu, vai trò, thanh toán, xuất và xóa dữ liệu."
+ },
+ "76b684eda9e4": {
+  "en": "Talk to us.",
+  "t": "Trò chuyện với chúng tôi."
+ },
+ "4b4f7b1d0f5b": {
+  "en": "Questions, a demo request or support.",
+  "t": "Câu hỏi, yêu cầu demo hoặc hỗ trợ."
+ },
+ "f1ab30df0c90": {
+  "en": "Helpful to include",
+  "t": "Thông tin hữu ích nên kèm theo"
+ },
+ "a99fd5d30f46": {
+  "en": "How many invoices you receive each week",
+  "t": "Mỗi tuần bạn nhận bao nhiêu hóa đơn"
+ },
+ "187c18167638": {
+  "en": "Roughly how many menu items you sell",
+  "t": "Bạn bán khoảng bao nhiêu món"
+ },
+ "739faf8eb5c8": {
+  "en": "How you track food cost today",
+  "t": "Hiện nay bạn theo dõi chi phí nguyên liệu như thế nào"
+ },
+ "b01d3510968c": {
+  "en": "The number you wish you knew",
+  "t": "Con số bạn ước mình biết được"
+ },
+ "670651e5b706": {
+  "en": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "t": "Chuỗi nhà hàng, nhà cung cấp, đối tác và báo chí: hãy dùng <1>biểu mẫu yêu cầu</1>."
+ },
+ "dc2661eea803": {
+  "en": "Send a message",
+  "t": "Gửi tin nhắn"
+ },
+ "017d20818cc3": {
+  "en": "We reply by email, usually from the founder directly.",
+  "t": "Chúng tôi trả lời qua email, thường là trực tiếp từ nhà sáng lập."
+ },
+ "709a23220f2c": {
+  "en": "Name",
+  "t": "Tên"
+ },
+ "84add5b29527": {
+  "en": "Email",
+  "t": "Email",
+  "same": true
+ },
+ "1cce94c03d4a": {
+  "en": "Phone <1>(optional)</1>",
+  "t": "Số điện thoại <1>(không bắt buộc)</1>"
+ },
+ "3585d7553d86": {
+  "en": "Restaurant",
+  "t": "Nhà hàng"
+ },
+ "49d97c7a8e8d": {
+  "en": "What’s it about?",
+  "t": "Bạn cần hỏi về việc gì?"
+ },
+ "6e963a69f4b8": {
+  "en": "A general question",
+  "t": "Câu hỏi chung"
+ },
+ "e89c5a1fe5b1": {
+  "en": "Request a demo",
+  "t": "Yêu cầu demo"
+ },
+ "37f230a7177c": {
+  "en": "Support with the MiseView app",
+  "t": "Hỗ trợ sử dụng ứng dụng MiseView"
+ },
+ "fa40b3e43621": {
+  "en": "Pricing or billing",
+  "t": "Giá hoặc thanh toán"
+ },
+ "48f88ac322a0": {
+  "en": "Something else",
+  "t": "Việc khác"
+ },
+ "68f4145fee7d": {
+  "en": "Message",
+  "t": "Tin nhắn"
+ },
+ "c70a890d1411": {
+  "en": "Send message",
+  "t": "Gửi tin nhắn"
+ },
+ "d80e8ef62645": {
+  "en": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "t": "Chúng tôi chỉ dùng thông tin của bạn để trả lời. Xem <1>chính sách quyền riêng tư</1> của chúng tôi."
+ },
+ "1643ddebe87a": {
+  "en": "Message sent.",
+  "t": "Đã gửi tin nhắn."
+ },
+ "62f08a7341f1": {
+  "en": "Thanks for reaching out. We’ll reply by email soon.",
+  "t": "Cảm ơn bạn đã liên hệ. Chúng tôi sẽ sớm trả lời qua email."
+ },
+ "d477cfb0aed5": {
+  "en": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Thử công cụ quét trực tuyến</1><2>Về trang chủ <3>→</3></2>"
+ },
+ "7cab1a5f8376": {
+  "en": "Contact MiseView | Questions, Demos and Support",
+  "t": "Liên hệ MiseView | Câu hỏi, demo và hỗ trợ"
+ },
+ "386842561c3f": {
+  "en": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "t": "Liên hệ MiseView khi bạn có câu hỏi, muốn xem demo hoặc cần hỗ trợ. Chúng tôi đọc mọi tin nhắn."
+ },
+ "dacddcd92293": {
+  "en": "Enter your name.",
+  "t": "Nhập tên của bạn."
+ },
+ "b5cf031e0611": {
+  "en": "Enter your restaurant or company name.",
+  "t": "Nhập tên nhà hàng hoặc công ty của bạn."
+ },
+ "e20902bb7126": {
+  "en": "Write a short message so we know how to help.",
+  "t": "Viết vài dòng để chúng tôi biết cách giúp bạn."
+ },
+ "8f1481e26ca1": {
+  "en": "Enquiries",
+  "t": "Yêu cầu hợp tác"
+ },
+ "59b768cb4545": {
+  "en": "Partners, groups and press.",
+  "t": "Đối tác, chuỗi và báo chí."
+ },
+ "3e9c37e0d24b": {
+  "en": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "t": "Chuỗi nhà hàng, nhà cung cấp, đối tác tích hợp và truyền thông. Hãy cho chúng tôi biết bạn đang nghĩ gì."
+ },
+ "cc14b8c8d5b9": {
+  "en": "Good for",
+  "t": "Phù hợp cho"
+ },
+ "60e540dccd76": {
+  "en": "Groups costing menus across several sites",
+  "t": "Chuỗi tính chi phí thực đơn cho nhiều địa điểm"
+ },
+ "5e157b08f334": {
+  "en": "Suppliers who want their invoices read cleanly",
+  "t": "Nhà cung cấp muốn hóa đơn của mình được đọc chính xác"
+ },
+ "af800ec8bb4e": {
+  "en": "POS, inventory and accounting integrations",
+  "t": "Tích hợp POS, kho hàng và kế toán"
+ },
+ "d9cffa2d6589": {
+  "en": "Press, podcasts and speaking requests",
+  "t": "Báo chí, podcast và lời mời diễn thuyết"
+ },
+ "8d608d081b5d": {
+  "en": "A quick product question? The <1>contact form</1> is faster.",
+  "t": "Câu hỏi nhanh về sản phẩm? <1>Biểu mẫu liên hệ</1> sẽ nhanh hơn."
+ },
+ "ad01ea72e210": {
+  "en": "Send an enquiry",
+  "t": "Gửi yêu cầu"
+ },
+ "0f8c81e4d952": {
+  "en": "We’ll come back to you by email.",
+  "t": "Chúng tôi sẽ phản hồi bạn qua email."
+ },
+ "59f279e1f88e": {
+  "en": "Enquiry type",
+  "t": "Loại yêu cầu"
+ },
+ "4238dc412264": {
+  "en": "Choose one",
+  "t": "Chọn một mục"
+ },
+ "68922542d22b": {
+  "en": "Restaurant group or multi-site",
+  "t": "Chuỗi nhà hàng hoặc nhiều địa điểm"
+ },
+ "119e50431efc": {
+  "en": "Supplier or distributor",
+  "t": "Nhà cung cấp hoặc nhà phân phối"
+ },
+ "ccc52a12c329": {
+  "en": "Partnership or integration",
+  "t": "Hợp tác hoặc tích hợp"
+ },
+ "9eca045e9749": {
+  "en": "Pricing or a guided demo",
+  "t": "Giá hoặc demo có hướng dẫn"
+ },
+ "b19f00c09877": {
+  "en": "Press or media",
+  "t": "Báo chí hoặc truyền thông"
+ },
+ "0401729c31ea": {
+  "en": "Investment",
+  "t": "Đầu tư"
+ },
+ "d8a05b05fb1e": {
+  "en": "Company or restaurant",
+  "t": "Công ty hoặc nhà hàng"
+ },
+ "9e3d184d46a1": {
+  "en": "Your role <1>(optional)</1>",
+  "t": "Vai trò của bạn <1>(không bắt buộc)</1>"
+ },
+ "67c4d0506a44": {
+  "en": "Not applicable",
+  "t": "Không áp dụng"
+ },
+ "5d118267976b": {
+  "en": "Tell us more",
+  "t": "Cho chúng tôi biết thêm"
+ },
+ "4fba49b06fc9": {
+  "en": "Send enquiry",
+  "t": "Gửi yêu cầu"
+ },
+ "3946ff101709": {
+  "en": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "t": "Chúng tôi chỉ dùng thông tin của bạn để phản hồi. Xem <1>chính sách quyền riêng tư</1> của chúng tôi."
+ },
+ "128c401b986e": {
+  "en": "Enquiry received.",
+  "t": "Đã nhận yêu cầu."
+ },
+ "9b731b595c0c": {
+  "en": "Thanks. We’ll get back to you shortly.",
+  "t": "Cảm ơn bạn. Chúng tôi sẽ sớm phản hồi."
+ },
+ "dbfdb45cfa76": {
+  "en": "Partners, Groups & Press Enquiries | MiseView",
+  "t": "Yêu cầu từ đối tác, chuỗi & báo chí | MiseView"
+ },
+ "177b98bb4b0e": {
+  "en": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "t": "Chuỗi nhà hàng, nhà cung cấp, đối tác tích hợp và báo chí: gửi yêu cầu đến MiseView."
+ },
+ "2b964e98268d": {
+  "en": "Enter your company or restaurant.",
+  "t": "Nhập tên công ty hoặc nhà hàng của bạn."
+ },
+ "cfccf7795553": {
+  "en": "e.g. Owner, Head chef",
+  "t": "VD: Chủ, Bếp trưởng"
+ },
+ "10ee1cada000": {
+  "en": "Tell us a little about your enquiry.",
+  "t": "Cho chúng tôi biết đôi chút về yêu cầu của bạn."
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "Cảm ơn bạn"
+ },
+ "fa97725633bd": {
+  "en": "Got it.",
+  "t": "Đã nhận."
+ },
+ "858f9c252895": {
+  "en": "Your details arrived safely. We’ll be in touch soon.",
+  "t": "Thông tin của bạn đã được gửi đến an toàn. Chúng tôi sẽ sớm liên hệ."
+ },
+ "786c530adb2e": {
+  "en": "<1>Back to home</1><2>Scan an invoice</2>",
+  "t": "<1>Về trang chủ</1><2>Quét hóa đơn</2>"
+ },
+ "e24f43ad4a98": {
+  "en": "Thank you | MiseView",
+  "t": "Cảm ơn bạn | MiseView"
+ },
+ "5a66c83a555b": {
+  "en": "Your submission was received.",
+  "t": "Chúng tôi đã nhận được thông tin bạn gửi."
+ },
+ "1807837e70f0": {
+  "en": "This page isn’t on the menu.",
+  "t": "Trang này không có trong thực đơn."
+ },
+ "aae5c0460d61": {
+  "en": "The link may be old or mistyped. These are good places to start.",
+  "t": "Liên kết có thể đã cũ hoặc bị gõ sai. Đây là những nơi tốt để bắt đầu."
+ },
+ "e110faa3e0cd": {
+  "en": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "t": "<1>Trang chủ</1><2>Sản phẩm</2><3>Bảng giá <4>→</4></3>"
+ },
+ "09e5187817d8": {
+  "en": "Page not found | MiseView",
+  "t": "Không tìm thấy trang | MiseView"
+ },
+ "af3f69e85511": {
+  "en": "The page you were looking for could not be found.",
+  "t": "Không tìm thấy trang bạn đang tìm."
+ },
+ "222fb16a1201": {
+  "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "t": "Bạn đã quét rất nhiều hóa đơn trong thời gian ngắn. Vui lòng chờ một lúc rồi thử lại."
+ },
+ "45a7a7158639": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "t": "Bạn đã đạt giới hạn hôm nay của công cụ quét miễn phí. Bắt đầu dùng thử MiseView miễn phí tại https://app.miseview.com/signup để quét thêm."
+ },
+ "0c65f192a173": {
+  "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "t": "Công cụ quét miễn phí đã đạt giới hạn trong ngày. Vui lòng thử lại vào ngày mai."
+ },
+ "b4feb5e6fd80": {
+  "en": "The free scanner is temporarily unavailable. Please try again later.",
+  "t": "Công cụ quét miễn phí tạm thời không khả dụng. Vui lòng thử lại sau."
+ },
+ "39c5c101c45a": {
+  "en": "This scanner can only be used from miseview.com.",
+  "t": "Công cụ quét này chỉ dùng được từ miseview.com."
+ },
+ "38f42dd10d48": {
+  "en": "The upload could not be read.",
+  "t": "Không đọc được tệp tải lên."
+ },
+ "6af936763549": {
+  "en": "That file is too large. Please use a file under 7 MB.",
+  "t": "Tệp quá lớn. Vui lòng dùng tệp dưới 7 MB."
+ },
+ "51be37af90d2": {
+  "en": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "t": "Vui lòng tải lên ảnh (JPEG, PNG, WebP) hoặc tệp PDF."
+ },
+ "593dae07ecf5": {
+  "en": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "t": "Tệp này có vẻ không phải ảnh hoặc PDF hợp lệ. Vui lòng thử tệp khác."
+ },
+ "1329e565b465": {
+  "en": "Please complete the verification and try again.",
+  "t": "Vui lòng hoàn tất bước xác minh rồi thử lại."
+ },
+ "cba41814177b": {
+  "en": "lb",
+  "t": "lb",
+  "same": true
+ },
+ "526c6e03564b": {
+  "en": "oz",
+  "t": "oz",
+  "same": true
+ },
+ "212a18f0a2b1": {
+  "en": "fl oz",
+  "t": "fl oz",
+  "same": true
+ },
+ "03ec648cb18e": {
+  "en": "gal",
+  "t": "gal",
+  "same": true
+ },
+ "b6f9e6ea09c1": {
+  "en": "qt",
+  "t": "qt",
+  "same": true
+ },
+ "bc811258ae9f": {
+  "en": "pt",
+  "t": "pt",
+  "same": true
+ },
+ "2c80b2a2bbaf": {
+  "en": "ea",
+  "t": "cái"
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "mỗi cái"
+ },
+ "1389845b02c0": {
+  "en": "kg",
+  "t": "kg",
+  "same": true
+ },
+ "54fd1711209f": {
+  "en": "g",
+  "t": "g",
+  "same": true
+ },
+ "07c342be6e56": {
+  "en": "l",
+  "t": "l",
+  "same": true
+ },
+ "d160e0986aca": {
+  "en": "L",
+  "t": "L",
+  "same": true
+ },
+ "b331fc67af2f": {
+  "en": "ml",
+  "t": "ml",
+  "same": true
+ },
+ "0df9eea0bad5": {
+  "en": "unit",
+  "t": "đơn vị"
+ },
+ "6406510c31e0": {
+  "en": "case",
+  "t": "thùng"
+ },
+ "04500e0d54e0": {
+  "en": "dozen",
+  "t": "tá"
+ },
+ "6c9fc9908984": {
+  "en": "Close menu",
+  "t": "Đóng menu"
+ },
+ "ab90d9d736f9": {
+  "en": "This field is required.",
+  "t": "Trường này là bắt buộc."
+ },
+ "75d15267ea4e": {
+  "en": "Enter a valid email address, like name@restaurant.com.",
+  "t": "Nhập địa chỉ email hợp lệ, ví dụ name@restaurant.com."
+ },
+ "962bc148a616": {
+  "en": "Check the format of this field.",
+  "t": "Kiểm tra lại định dạng của trường này."
+ },
+ "91551fa5a2fd": {
+  "en": "This looks too short.",
+  "t": "Nội dung này có vẻ quá ngắn."
+ },
+ "709d64b628d0": {
+  "en": "This is too long.",
+  "t": "Nội dung này quá dài."
+ },
+ "aec179948893": {
+  "en": "Please check the highlighted fields.",
+  "t": "Vui lòng kiểm tra các trường được đánh dấu."
+ },
+ "cf765512cc6d": {
+  "en": "Sending…",
+  "t": "Đang gửi…"
+ },
+ "9de5a331d990": {
+  "en": "Thanks. We received your submission.",
+  "t": "Cảm ơn bạn. Chúng tôi đã nhận được thông tin bạn gửi."
+ },
+ "b8a6a0919292": {
+  "en": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "t": "Chưa gửi được. Kiểm tra kết nối rồi thử lại. Nếu vẫn lỗi, hãy gửi email cho chúng tôi từ trang liên hệ."
+ },
+ "329d1c3bd1af": {
+  "en": "Enter a whole number from {min} to {max}.",
+  "t": "Nhập một số nguyên từ {min} đến {max}."
+ },
+ "710d2f4ee941": {
+  "en": "Enter a number from {min} to {max}.",
+  "t": "Nhập một số từ {min} đến {max}."
+ },
+ "08831924dbc1": {
+  "en": "Under 1 min",
+  "t": "Dưới 1 phút"
+ },
+ "a47d8efbcf4d": {
+  "en": "{m} min",
+  "t": "{m} phút"
+ },
+ "c650b3cefb97": {
+  "en": "{h} hrs",
+  "t": "{h} giờ"
+ },
+ "406f5682c2d1": {
+  "en": "{h} hr",
+  "t": "{h} giờ"
+ },
+ "698d7aaa30dd": {
+  "en": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "t": "Không thể vượt quá chi phí nguyên liệu hiện tại của bạn ({fc}%). Sẽ dùng {fc} điểm."
+ },
+ "5c681f9a12d5": {
+  "en": "Not from cash savings",
+  "t": "Không bù được bằng tiết kiệm tiền mặt"
+ },
+ "3516f559c3fb": {
+  "en": "Under 1 day",
+  "t": "Dưới 1 ngày"
+ },
+ "a55aaec450c5": {
+  "en": "More than a year",
+  "t": "Hơn một năm"
+ },
+ "c752c6dea2f9": {
+  "en": "{n} days",
+  "t": "{n} ngày"
+ },
+ "7ee59d6fabe1": {
+  "en": "Per-location revenue × {n} locations = {total} a year.",
+  "t": "Doanh thu mỗi địa điểm × {n} địa điểm = {total} mỗi năm."
+ },
+ "c6ad6c916d46": {
+  "en": "Per-location revenue × 1 location = {total} a year.",
+  "t": "Doanh thu mỗi địa điểm × 1 địa điểm = {total} mỗi năm."
+ },
+ "8ceb003afaf7": {
+  "en": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "t": "Tổng doanh thu của cả {n} địa điểm = {total} mỗi năm, không nhân thêm lần nữa."
+ },
+ "71bb4287b702": {
+  "en": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "t": "Tổng doanh thu của địa điểm của bạn = {total} mỗi năm, không nhân thêm lần nữa."
+ },
+ "10e654799101": {
+  "en": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "t": "Phân tích hàng năm: tiết kiệm chi phí nguyên liệu {food}, tiết kiệm quỹ lương {payroll}, thời gian phân bổ lại {realloc}, trừ gói đăng ký {sub}, lợi ích kinh tế ròng {net}."
+ },
+ "039dbf6c70ce": {
+  "en": "At {price}/month and ${rate}/hour.",
+  "t": "Với {price}/tháng và ${rate}/giờ."
+ },
+ "e3cacdcf6ecf": {
+  "en": "Chicken breast, boneless",
+  "t": "Ức gà, không xương"
+ },
+ "2d6b29b467e0": {
+  "en": "Brioche buns, 4\"",
+  "t": "Bánh brioche, 4\""
+ },
+ "8dd067efd326": {
+  "en": "Mayonnaise, heavy duty",
+  "t": "Sốt mayonnaise, loại đặc"
+ },
+ "1ae1d8d51021": {
+  "en": "All-purpose flour",
+  "t": "Bột mì đa dụng"
+ },
+ "a68666bdf0e8": {
+  "en": "Canola fry oil",
+  "t": "Dầu canola chiên"
+ },
+ "20afaf977e12": {
+  "en": "Breading",
+  "t": "Lớp tẩm bột"
+ },
+ "e9c35cbc519b": {
+  "en": "flour, buttermilk, oil",
+  "t": "bột mì, buttermilk, dầu"
+ },
+ "a99a6854c87d": {
+  "en": "Smash burger",
+  "t": "Smash burger",
+  "same": true
+ },
+ "95ec05297c8c": {
+  "en": "No change",
+  "t": "Không đổi"
+ },
+ "4753ca76c7f3": {
+  "en": "Reading sample invoice…",
+  "t": "Đang đọc hóa đơn mẫu…"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "Tổng cộng"
+ },
+ "074ab1871c9c": {
+  "en": "Recipe costs updated",
+  "t": "Đã cập nhật chi phí công thức"
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "Theo dõi"
+ },
+ "e29a79fe0c34": {
+  "en": "Review",
+  "t": "Xem lại"
+ },
+ "30aa2f6018b3": {
+  "en": "No chicken",
+  "t": "Không có gà"
+ },
+ "5558e64ba1db": {
+  "en": "Reading the invoice…",
+  "t": "Đang đọc hóa đơn…"
+ },
+ "3416f9b80b60": {
+  "en": "Finding every line item…",
+  "t": "Đang tìm từng dòng mặt hàng…"
+ },
+ "5ad37b4f819f": {
+  "en": "Reading pack sizes…",
+  "t": "Đang đọc quy cách đóng gói…"
+ },
+ "183dfde0b391": {
+  "en": "Working out your price per unit…",
+  "t": "Đang tính giá mỗi đơn vị của bạn…"
+ },
+ "ff2538b7cbed": {
+  "en": "Checking the math…",
+  "t": "Đang kiểm tra phép tính…"
+ },
+ "03eb00f1916e": {
+  "en": "Almost there…",
+  "t": "Sắp xong…"
+ },
+ "de747d6222f2": {
+  "en": "Please choose a photo or a PDF of your invoice.",
+  "t": "Vui lòng chọn ảnh hoặc tệp PDF của hóa đơn."
+ },
+ "4f2a21b92f34": {
+  "en": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "t": "Tệp PDF này lớn hơn 7 MB. Hãy thử xuất một bản nhỏ hơn hoặc chụp ảnh trang hóa đơn."
+ },
+ "08e491317b1d": {
+  "en": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "t": "Trình duyệt của bạn không mở được định dạng ảnh này. Vui lòng dùng JPEG hoặc PNG, hoặc đặt camera ở chế độ “Tương thích nhất”."
+ },
+ "40751042e595": {
+  "en": "We couldn’t scan that one.",
+  "t": "Chúng tôi không quét được hóa đơn này."
+ },
+ "36c4a06fc249": {
+  "en": "Scanning…",
+  "t": "Đang quét…"
+ },
+ "9a3ea0598e7f": {
+  "en": "Something went wrong. Please try again.",
+  "t": "Đã xảy ra lỗi. Vui lòng thử lại."
+ },
+ "5c20ad9c30cb": {
+  "en": "The scan was interrupted. Please try again.",
+  "t": "Quá trình quét bị gián đoạn. Vui lòng thử lại."
+ },
+ "67124f44ff88": {
+  "en": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "t": "Đây có vẻ không phải hóa đơn nhà cung cấp. Hãy thử chụp toàn bộ trang hóa đơn."
+ },
+ "5807972952d4": {
+  "en": "Pack size unclear",
+  "t": "Quy cách không rõ"
+ },
+ "ba03aa8b94b1": {
+  "en": "Supplier invoice",
+  "t": "Hóa đơn nhà cung cấp"
+ },
+ "f71106fefb6b": {
+  "en": "Invoice {n}",
+  "t": "Hóa đơn {n}"
+ },
+ "d0e61e115e0b": {
+  "en": "Invoice details not printed",
+  "t": "Hóa đơn không in thông tin chi tiết"
+ },
+ "4a76e9ac398a": {
+  "en": "1 item read",
+  "t": "Đã đọc 1 mặt hàng"
+ },
+ "9aee2e9572ab": {
+  "en": "{n} items read",
+  "t": "Đã đọc {n} mặt hàng"
+ },
+ "e77e8b5fd3a3": {
+  "en": "{n} priced per unit",
+  "t": "{n} mặt hàng có giá theo đơn vị"
+ },
+ "ddf9d0a939fb": {
+  "en": "Lines add up to the subtotal",
+  "t": "Các dòng cộng lại khớp tổng phụ"
+ },
+ "2ce8b683121f": {
+  "en": "Lines total {lines}, invoice says {subtotal}",
+  "t": "Tổng các dòng {lines}, hóa đơn ghi {subtotal}"
+ },
+ "1f4d16b001d4": {
+  "en": "{n} to review",
+  "t": "{n} dòng cần xem lại"
+ },
+ "ddb3cacefb82": {
+  "en": "Check flags",
+  "t": "Cần kiểm tra"
+ },
+ "9591213329cb": {
+  "en": "Math doesn’t add up",
+  "t": "Phép tính không khớp"
+ },
+ "99d4ceaeba01": {
+  "en": "Low confidence",
+  "t": "Độ tin cậy thấp"
+ },
+ "97f7359ed801": {
+  "en": "Subtotal",
+  "t": "Tổng phụ"
+ },
+ "9be70f66f8dd": {
+  "en": "Tax",
+  "t": "Thuế"
+ },
+ "50d6d206a126": {
+  "en": "1 ingredient",
+  "t": "1 nguyên liệu"
+ },
+ "175d2d030d82": {
+  "en": "{n} ingredients",
+  "t": "{n} nguyên liệu"
+ },
+ "9573c1f80d8f": {
+  "en": "Week {n}",
+  "t": "Tuần {n}"
+ },
+ "543989167732": {
+  "en": "Sales {v}",
+  "t": "Doanh thu {v}"
+ },
+ "d10f62616cd2": {
+  "en": "Food cost {v}",
+  "t": "Chi phí nguyên liệu {v}"
+ },
+ "b6e64f78009a": {
+  "en": "Kept {v}",
+  "t": "Giữ lại {v}"
+ },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "Xong"
+ },
+ "ae18b70a520d": {
+  "en": "Reading…",
+  "t": "Đang đọc…"
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "Sẵn sàng"
+ },
+ "536d1becc4f5": {
+  "en": "▲ {pct} since last invoice",
+  "t": "▲ {pct} so với hóa đơn trước"
+ },
+ "e4ec86e92355": {
+  "en": "last invoice",
+  "t": "hóa đơn gần nhất"
+ },
+ "ebed2e438929": {
+  "en": "{price} per pound",
+  "t": "{price} mỗi pound"
+ },
+ "cef0efe31b8c": {
+  "en": "cost {cost} · food cost {fc}",
+  "t": "chi phí {cost} · chi phí nguyên liệu {fc}"
+ },
+ "584a3de23aee": {
+  "en": "Review price",
+  "t": "Xem lại giá"
+ }
+}

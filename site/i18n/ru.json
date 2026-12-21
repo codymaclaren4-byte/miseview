@@ -1,0 +1,3456 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "Перейти к содержимому"
+ },
+ "8791f32ca243": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "t": "<1>Продукт</1><2>Как это работает</2><3>Попробовать</3><4>Цены</4><5>Сканер</5><6>О нас</6>"
+ },
+ "910ff19ecd93": {
+  "en": "<1>Log In</1> <2>Get Started</2>",
+  "t": "<1>Войти</1> <2>Начать</2>"
+ },
+ "1e0fbc1468d6": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Продукт</1><2>Как это работает</2><3>Попробовать</3><4>Цены</4><5>О нас</5><6>Онлайн-сканер счетов</6><7>Войти</7>"
+ },
+ "c91d9bfea19a": {
+  "en": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "t": "<1>Начать</1> <2>Рассчитать экономию</2>"
+ },
+ "d9d66b6cd092": {
+  "en": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "t": "<1>Остаётся после себестоимости продуктов · до затрат на персонал и аренды</1><2>$0</2>"
+ },
+ "f2c2afc23caa": {
+  "en": "<1>Food cost this week</1><2>—</2>",
+  "t": "<1>Себестоимость продуктов за неделю</1><2>—</2>"
+ },
+ "0d3c66af33fe": {
+  "en": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "t": "<1>Неделя 6 · курица подорожала на 10.8%</1><2>Себестоимость продуктов подскакивает до 31.4%</2>"
+ },
+ "4d7be0a5fdd1": {
+  "en": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "t": "<1>Неделя 8 · замечено, цены пересмотрены</1><2>Снова ниже 30% и продолжает снижаться</2>"
+ },
+ "cd97a4afd6ec": {
+  "en": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "t": "<1><2></2>Остаётся</1><3><4></4>Себестоимость продуктов</3><5><6></6>Выше 30%</5><7>12 недель</7>"
+ },
+ "7dd58eee3057": {
+  "en": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "t": "Для иллюстрации: продажи вымышленного ресторана за 12 недель, разделённые на себестоимость продуктов и то, что осталось. Не результаты клиентов."
+ },
+ "85425386629b": {
+  "en": "Photo: mediha ekici / Unsplash",
+  "t": "Фото: mediha ekici / Unsplash"
+ },
+ "9663083f6ce8": {
+  "en": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "t": "<1><2>Знайте затраты.</2></1><3><4>Сохраняйте прибыль.</4></3>"
+ },
+ "2dbd252d3cf4": {
+  "en": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "t": "Сфотографируйте счёт поставщика. MiseView прочитает каждую строку, рассчитает, сколько вы на самом деле платите за фунт, и покажет, как это отражается на каждом блюде вашего меню."
+ },
+ "f0a07d25d159": {
+  "en": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "t": "Начать бесплатно · затем $179/мес.<1> за заведение</1> <2>→</2>"
+ },
+ "b04377e557d9": {
+  "en": "Per invoice",
+  "t": "На один счёт"
+ },
+ "ce70caaad427": {
+  "en": "1 photo",
+  "t": "1 фото"
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "Проверяется"
+ },
+ "5c472d3da335": {
+  "en": "Every line",
+  "t": "Каждая строка"
+ },
+ "22357ca6e782": {
+  "en": "Free trial",
+  "t": "Бесплатный пробный период"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 дней"
+ },
+ "3ac963a774b3": {
+  "en": "Breaks even at",
+  "t": "Безубыточность при"
+ },
+ "389b217ed0b1": {
+  "en": "1 h 39 m/wk",
+  "t": "1 ч 39 мин/нед."
+ },
+ "d921a30f9297": {
+  "en": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "t": "<1>MiseView</1> <2>Как это работает</2> <3>Изменения цен</3> <4>Попробовать</4> <5>Что входит</5> <6>Экономия</6> <7>Цены</7> <8>Начать</8>"
+ },
+ "9a42b8205e18": {
+  "en": "01 · Capture & extract",
+  "t": "01 · Съёмка и распознавание"
+ },
+ "05e605c81d63": {
+  "en": "One photo.<1/>Every line, understood.",
+  "t": "Одно фото.<1/>Каждая строка понятна."
+ },
+ "5685bf24fd8a": {
+  "en": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "t": "MiseView находит поставщика, номер и дату счёта, каждую позицию, фасовку и цену, а затем рассчитывает, сколько вы на самом деле платите за фунт, галлон или штуку. Суммы по строкам сверяются со счётом, поэтому ошибки обнаруживаются до того, как они распространятся."
+ },
+ "2aa49fe767a3": {
+  "en": "<1><2>0</2>/6</1><3>lines read</3>",
+  "t": "<1><2>0</2>/6</1><3>строк прочитано</3>"
+ },
+ "5e2a86ac3687": {
+  "en": "<1>Ready</1><2>no typing</2>",
+  "t": "<1>Готово</1><2>без ручного ввода</2>"
+ },
+ "43725bffeadc": {
+  "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "t": "<1>Harbor Foodservice</1><2>#10482 · 24 нояб.</2>"
+ },
+ "2443148b9c62": {
+  "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "t": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "same": true
+ },
+ "87687ec071a1": {
+  "en": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "t": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "same": true
+ },
+ "dcb6f5dd4489": {
+  "en": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "t": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "same": true
+ },
+ "cb658b4e69f7": {
+  "en": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "t": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "same": true
+ },
+ "e4a5dfdb9d3e": {
+  "en": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "t": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "same": true
+ },
+ "27b3d53c4d10": {
+  "en": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "t": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "same": true
+ },
+ "1347d74ba9bb": {
+  "en": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "t": "<1>Куриная грудка</1><2>$2.35/фунт</2><3>40 фунтов</3><4>+10.8%</4>"
+ },
+ "a8770d3c166e": {
+  "en": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "t": "<1>Булочки бриошь</1><2>$0.60/шт.</2><3>48 шт.</3><4>+7.1%</4>"
+ },
+ "bde940ff06a0": {
+  "en": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "t": "<1>Майонез</1><2>$12.30/гал.</2><3>4 гал.</3><4>+7.9%</4>"
+ },
+ "4b553dddd5b4": {
+  "en": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "t": "<1>Мука универсальная</1><2>$0.43/фунт</2><3>50 фунтов</3><4></4>"
+ },
+ "e625bf0404fe": {
+  "en": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "t": "<1>Масло рапсовое для фритюра</1><2>$1.09/фунт</2><3>35 фунтов</3><4></4>"
+ },
+ "fa61162adfa0": {
+  "en": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "t": "<1>Топливный сбор</1><2>$4.95</2><3>сбор</3><4></4>"
+ },
+ "250d68eed0ad": {
+  "en": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "t": "<1>✓ Суммы сходятся</1><2>$236.60</2><3>строки + сборы = итог по счёту</3><4></4>"
+ },
+ "5c5fdc6dc996": {
+  "en": "Illustrative · sample invoice, fictional supplier",
+  "t": "Для иллюстрации · пример счёта, вымышленный поставщик"
+ },
+ "9a4d50df353b": {
+  "en": "02 · Connect",
+  "t": "02 · Связывание"
+ },
+ "36dbc86d8594": {
+  "en": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "t": "Курица дорожает во вторник. Ваше меню узнаёт об этом во вторник."
+ },
+ "5d8a3fbb48f6": {
+  "en": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "t": "<1>Куриная грудка, за фунт</1> <2>$2.12</2> <3>последний счёт</3>"
+ },
+ "6d0a8fd53ede": {
+  "en": "Chicken sandwich",
+  "t": "Сэндвич с курицей"
+ },
+ "ea562931f20e": {
+  "en": "Menu price",
+  "t": "Цена в меню"
+ },
+ "71ed9f155352": {
+  "en": "Plate cost",
+  "t": "Себестоимость порции"
+ },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "Маржа"
+ },
+ "7fb64e3fd19d": {
+  "en": "Chicken tenders",
+  "t": "Куриные стрипсы"
+ },
+ "4cedcb229327": {
+  "en": "Grilled chicken salad",
+  "t": "Салат с курицей гриль"
+ },
+ "2fe8641ccfc8": {
+  "en": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "t": "Каждый рецепт с этим ингредиентом пересчитывается по счёту, в котором изменилась цена. Никаких таблиц, которые нужно обновлять."
+ },
+ "66ce8a0413da": {
+  "en": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "t": "<1>Валовая прибыль в месяц</1><2/><3>$0</3>"
+ },
+ "d4aaa2c7f858": {
+  "en": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "t": "Для иллюстрации · примерные объёмы: 1,100 сэндвичей, 800 порций стрипсов и 450 салатов в месяц"
+ },
+ "3fc56b707e5c": {
+  "en": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "t": "<1>75.8%</1><2>маржа по ингредиентам</2>"
+ },
+ "c5373349e7d8": {
+  "en": "03 · Understand",
+  "t": "03 · Понимание"
+ },
+ "42f5127befdb": {
+  "en": "Know what every plate earns.",
+  "t": "Знайте, сколько приносит каждое блюдо."
+ },
+ "55fba946cedb": {
+  "en": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "t": "Цена в меню, стоимость ингредиентов, валовая прибыль и маржа по каждой позиции, которую вы продаёте, на основе цен, которые вы действительно заплатили."
+ },
+ "680a48fbf037": {
+  "en": "<1>Menu price</1><2>$13.25</2>",
+  "t": "<1>Цена в меню</1><2>$13.25</2>"
+ },
+ "533f879610dc": {
+  "en": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "t": "<1>Стоимость ингредиентов</1><2>$3.21 · 24.2%</2>"
+ },
+ "22656ff4330b": {
+  "en": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "t": "<1>Валовая прибыль до прочих затрат</1><2>$10.04</2>"
+ },
+ "c3469c63dfa7": {
+  "en": "Illustrative · chicken sandwich, fictional restaurant",
+  "t": "Для иллюстрации · сэндвич с курицей, вымышленный ресторан"
+ },
+ "440230808386": {
+  "en": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "t": "<1>Всего</1> <2>несколько</2> <3>центов</3> <4>за</4> <5>фунт.</5> <6>Счёт</6> <7>за</7> <8>счётом.</8> <9>Цена</9> <10>в</10> <11>меню</11> <12>при</12> <13>этом</13> <14>не</14> <15>меняется,</15> <16>а</16> <17>ваша</17> <18>маржа</18> <19>тихо</19> <20>уходит</20> <21>через</21> <22>чёрный</22> <23>ход.</23>"
+ },
+ "754bbf8bee37": {
+  "en": "Where profit leaks",
+  "t": "Где утекает прибыль"
+ },
+ "7973525183f0": {
+  "en": "Small leaks.<1/>Every single week.",
+  "t": "Мелкие утечки.<1/>Каждую неделю."
+ },
+ "ee100c8a0d23": {
+  "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "t": "Центы на каждой порции превращаются в тысячи долларов в год. Вот куда они уходят."
+ },
+ "f8728db0112b": {
+  "en": "Prices rise without anyone noticing.",
+  "t": "Цены растут, а этого никто не замечает."
+ },
+ "9e55dd247f17": {
+  "en": "A few cents a pound, invoice after invoice.",
+  "t": "По несколько центов за фунт, счёт за счётом."
+ },
+ "e2d2ebb21e52": {
+  "en": "Menu prices stay put.",
+  "t": "Цены в меню не меняются."
+ },
+ "59b924e3f0a6": {
+  "en": "The menu was priced against last year’s costs.",
+  "t": "Меню рассчитывали по прошлогодним затратам."
+ },
+ "5dab631b4de3": {
+  "en": "Managers type invoices.",
+  "t": "Менеджеры вручную вводят счета."
+ },
+ "48820754682d": {
+  "en": "Hours at a desk that belong on the floor.",
+  "t": "Часы за столом вместо работы в зале."
+ },
+ "a7289b529cec": {
+  "en": "Recipe spreadsheets go stale.",
+  "t": "Таблицы с рецептами устаревают."
+ },
+ "9871d7b02eb9": {
+  "en": "Costed once, then rarely touched again.",
+  "t": "Один раз рассчитали и почти не трогают."
+ },
+ "d02ed2843503": {
+  "en": "Plate costs are guesses.",
+  "t": "Себестоимость порций — на глаз."
+ },
+ "2fc38887e30f": {
+  "en": "Margins are estimated, not measured.",
+  "t": "Маржа оценивается, а не измеряется."
+ },
+ "80b3f2e96fd6": {
+  "en": "Orders go out blind.",
+  "t": "Заказы делаются вслепую."
+ },
+ "e7e1c7f1b7a9": {
+  "en": "No idea what you paid for it last month.",
+  "t": "Непонятно, сколько вы платили за это в прошлом месяце."
+ },
+ "0425814f9f93": {
+  "en": "Paperwork becomes overtime.",
+  "t": "Бумажная работа превращается в переработки."
+ },
+ "980d19ebc7e2": {
+  "en": "Finished after the shift, often at overtime rates.",
+  "t": "Доделывается после смены, часто по ставке сверхурочных."
+ },
+ "b691257bc499": {
+  "en": "THE FIX",
+  "t": "РЕШЕНИЕ"
+ },
+ "9d91f8689529": {
+  "en": "See it the day it happens.",
+  "t": "Узнавайте об изменениях в тот же день."
+ },
+ "afa3d09bbadb": {
+  "en": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "t": "MiseView превращает каждый счёт в актуальные затраты, актуальную маржу и понятный следующий шаг."
+ },
+ "58c76110f09c": {
+  "en": "By the numbers",
+  "t": "В цифрах"
+ },
+ "62b790d8fc5c": {
+  "en": "Built to give you time back.",
+  "t": "Создан, чтобы вернуть вам время."
+ },
+ "c6f135b0c0f6": {
+  "en": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "t": "<1><2>1</2><3>фото</3></1><4>чтобы внести счёт — с телефона или компьютера.</4>"
+ },
+ "f855c2916a44": {
+  "en": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "t": "<1>Каждая<2>строка</2></1><3>сверяется с итогом счёта, прежде чем попасть в ваши затраты.</3>"
+ },
+ "a4a9810ca870": {
+  "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "t": "<1>1<2>ч</2> <3>39</3><4>мин</4></1><5>сэкономленного оплачиваемого времени в неделю покрывают стоимость тарифа при ставке $25 в час.</5>"
+ },
+ "c5021abb8acd": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "t": "<1><2>14</2><3>дней</3></1><4>бесплатного пробного периода. Для начала нужна банковская карта (кредитная или дебетовая); отменить можно в любой момент.</4>"
+ },
+ "7ddd66b689c9": {
+  "en": "Try it",
+  "t": "Попробуйте"
+ },
+ "1f4e248dbe31": {
+  "en": "Drag the price of chicken.",
+  "t": "Передвиньте цену курицы."
+ },
+ "0ef10294f7c7": {
+  "en": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "t": "Посмотрите, как изменятся три блюда. Именно на этот вопрос MiseView отвечает каждый раз, когда приходит счёт."
+ },
+ "44beb251d265": {
+  "en": "<1>Chicken breast, per lb</1><2/>",
+  "t": "<1>Куриная грудка, за фунт</1><2/>"
+ },
+ "6a5101cb2906": {
+  "en": "last invoice $2.12 · target food cost 28%",
+  "t": "последний счёт $2.12 · целевая себестоимость продуктов 28%"
+ },
+ "4d7a8d454bc5": {
+  "en": "Chicken breast price per pound",
+  "t": "Цена куриной грудки за фунт"
+ },
+ "80ea156e1b83": {
+  "en": "Healthy",
+  "t": "В норме"
+ },
+ "b0d0e3564a3a": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "t": "<1>Изменение валовой прибыли в месяц относительно $2.12/фунт</1> <2>−$276</2>"
+ },
+ "2036001c6db0": {
+  "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "t": "Пример меню и объёмов, вымышленные цены. «В норме» — при себестоимости продуктов до 28% включительно, «Следить» — до 32%, «Проверить» — выше."
+ },
+ "3c4a18a19252": {
+  "en": "In the app today",
+  "t": "Уже в приложении"
+ },
+ "cd46dc380b02": {
+  "en": "Everything between the invoice and the plate.",
+  "t": "Всё — от счёта до тарелки."
+ },
+ "bb374ac52a46": {
+  "en": "Available now",
+  "t": "Доступно сейчас"
+ },
+ "a2617a26a352": {
+  "en": "Invoice scanning",
+  "t": "Сканирование счетов"
+ },
+ "7088b16bd035": {
+  "en": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "t": "Фото или PDF. Поставщик, дата, позиции, фасовка и цена за базовую единицу; строки, требующие внимания, отмечаются для проверки."
+ },
+ "5a7e41715f86": {
+  "en": "Recipe import & costing",
+  "t": "Импорт и калькуляция рецептов"
+ },
+ "115d9e9eb0ce": {
+  "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "t": "Загрузите свои рецепты, и стоимость порций будет актуальной по ценам из ваших счетов."
+ },
+ "3203515b8e72": {
+  "en": "Menu profitability",
+  "t": "Прибыльность меню"
+ },
+ "e26184327c0f": {
+  "en": "Plate cost, food cost % and margin for every item.",
+  "t": "Себестоимость порции, % себестоимости продуктов и маржа по каждой позиции."
+ },
+ "08f3939fecc7": {
+  "en": "Supplier price alerts",
+  "t": "Оповещения о ценах поставщиков"
+ },
+ "cd5b855667c0": {
+  "en": "See every increase, and compare vendors for the same item.",
+  "t": "Отслеживайте каждое повышение цен и сравнивайте поставщиков по одной и той же позиции."
+ },
+ "78915ded8e80": {
+  "en": "Weekly recap",
+  "t": "Еженедельная сводка"
+ },
+ "f797594b914b": {
+  "en": "Last week’s food cost and where the money went, every Monday.",
+  "t": "Себестоимость продуктов за прошлую неделю и куда ушли деньги — каждый понедельник."
+ },
+ "4f8ba77d2f2d": {
+  "en": "Inventory counts & reporting",
+  "t": "Инвентаризация и отчёты"
+ },
+ "cb26d43b0cd9": {
+  "en": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "t": "Расходы, себестоимость продуктов и еженедельный отчёт о прибылях и убытках (P&L) — по тому, что вы купили и что продали."
+ },
+ "e8fabe8b9500": {
+  "en": "Square & Toast sales",
+  "t": "Продажи из Square и Toast"
+ },
+ "53af8aa92eea": {
+  "en": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "t": "Подключите свою POS-систему для ежедневных данных о продажах или загрузите CSV из любой другой системы."
+ },
+ "61009291d922": {
+  "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "t": "Это ещё не сделано, поэтому мы об этом не заявляем: QuickBooks или Xero, учёт затрат на персонал, нативное мобильное приложение и заказы у поставщиков. <1>Вся платформа →</1>"
+ },
+ "88535df45625": {
+  "en": "Savings calculator",
+  "t": "Калькулятор экономии"
+ },
+ "88f8fd8f3837": {
+  "en": "Calculate your savings.",
+  "t": "Рассчитайте свою экономию."
+ },
+ "7fc44e6d6a96": {
+  "en": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "t": "Настройте исходные данные под свой ресторан. Все результаты обновляются сразу."
+ },
+ "18c7434890a6": {
+  "en": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "t": "<1>Чистая экономическая выгода / год</1><2>$22,652</2><3>Подробнее ↓</3>"
+ },
+ "852907e53833": {
+  "en": "Your restaurant",
+  "t": "Ваш ресторан"
+ },
+ "93e061c64db2": {
+  "en": "Monthly revenue",
+  "t": "Выручка в месяц"
+ },
+ "de9347378458": {
+  "en": "Revenue entered as",
+  "t": "Выручка указана"
+ },
+ "5df81561e7b9": {
+  "en": "Per location",
+  "t": "На одно заведение"
+ },
+ "797a4917230e": {
+  "en": "All locations",
+  "t": "По всем заведениям"
+ },
+ "b1d1fa9c4b34": {
+  "en": "Revenue for one location × 1 location.",
+  "t": "Выручка одного заведения × 1 заведение."
+ },
+ "a8312fd0f65e": {
+  "en": "Number of locations",
+  "t": "Количество заведений"
+ },
+ "aad4cf8b6627": {
+  "en": "Administrative time",
+  "t": "Административная работа"
+ },
+ "daa8c4ba36f3": {
+  "en": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "t": "Часы административной работы в неделю на заведение<1>Счета, обновление цен, калькуляция рецептов, отчёты</1>"
+ },
+ "a23c4292a16b": {
+  "en": "hrs",
+  "t": "ч"
+ },
+ "8041df1a90d6": {
+  "en": "Share of that work automated",
+  "t": "Доля автоматизируемой работы"
+ },
+ "100235887057": {
+  "en": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "t": "Полная стоимость часа сотрудника<1>Зарплата плюс налоги и льготы</1>"
+ },
+ "0c880eae6b69": {
+  "en": "/hr",
+  "t": "/ч"
+ },
+ "dbde19c6fae5": {
+  "en": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "t": "Высвобожденные часы, снижающие фонд оплаты труда<1>Меньше оплачиваемых часов или сверхурочных. Остальное — время, перераспределённое на другую работу.</1>"
+ },
+ "e6e1b5861255": {
+  "en": "Food cost",
+  "t": "Себестоимость продуктов"
+ },
+ "1d76301c0334": {
+  "en": "Current food cost",
+  "t": "Текущая себестоимость продуктов"
+ },
+ "d1fb16255c21": {
+  "en": "Potential food cost reduction<1>Percentage points</1>",
+  "t": "Возможное снижение себестоимости продуктов<1>Процентные пункты</1>"
+ },
+ "4abdfc6d463e": {
+  "en": "pts",
+  "t": "п. п."
+ },
+ "f015f559f169": {
+  "en": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "t": "В расчётах — одна подписка MiseView на заведение по цене <1>$179 в месяц</1>."
+ },
+ "7c30f1c4974b": {
+  "en": "Reset to the example scenario",
+  "t": "Вернуться к исходному примеру"
+ },
+ "ca1739e77cb1": {
+  "en": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "t": "<1>Общая чистая экономическая выгода · в год</1> <2>$22,652</2>"
+ },
+ "a239b651a2e7": {
+  "en": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "t": "Денежная экономия плюс стоимость времени, перераспределённого на другую работу, за вычетом стоимости подписки."
+ },
+ "7cc73ad2d7f0": {
+  "en": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "t": "<1>Расчётная чистая денежная экономия</1><2>$17,452</2><3>Экономия на зарплатах + на себестоимости продуктов − подписка</3>"
+ },
+ "c1d809bc6799": {
+  "en": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "t": "<1>Денежная отдача</1><2>812%</2><3>Чистая денежная экономия ÷ годовая подписка</3>"
+ },
+ "1bd506bb2cae": {
+  "en": "Where the value comes from",
+  "t": "Откуда берётся выгода"
+ },
+ "19697c4cd329": {
+  "en": "Food cost savings",
+  "t": "Экономия на себестоимости продуктов"
+ },
+ "470f1f730236": {
+  "en": "Payroll savings",
+  "t": "Экономия на зарплатах"
+ },
+ "7bace2dbc416": {
+  "en": "Reallocated time",
+  "t": "Перераспределённое время"
+ },
+ "8fde48f31aff": {
+  "en": "Subscription",
+  "t": "Подписка"
+ },
+ "fba62ba11730": {
+  "en": "Net benefit",
+  "t": "Чистая выгода"
+ },
+ "569e00cf33dc": {
+  "en": "Weekly hours recovered",
+  "t": "Высвобожденные часы в неделю"
+ },
+ "b31e9840036f": {
+  "en": "Monthly hours recovered",
+  "t": "Высвобожденные часы в месяц"
+ },
+ "3991b9f00229": {
+  "en": "Annual hours recovered",
+  "t": "Высвобожденные часы в год"
+ },
+ "068eaa8a5a17": {
+  "en": "Annual labor value",
+  "t": "Годовая стоимость труда"
+ },
+ "6776a5048329": {
+  "en": "Estimated payroll savings",
+  "t": "Расчётная экономия на зарплатах"
+ },
+ "c0c9e074feb6": {
+  "en": "Reallocated time value",
+  "t": "Стоимость перераспределённого времени"
+ },
+ "acc1c1879b51": {
+  "en": "Annual food cost savings",
+  "t": "Годовая экономия на себестоимости продуктов"
+ },
+ "fdb44d92dc2e": {
+  "en": "Total potential annual benefit",
+  "t": "Общая возможная годовая выгода"
+ },
+ "0baa81aff20d": {
+  "en": "Subscription for a year (monthly plan)",
+  "t": "Подписка на год (помесячный тариф)"
+ },
+ "c984411cf2ed": {
+  "en": "New food cost",
+  "t": "Новая себестоимость продуктов"
+ },
+ "9915cffa6482": {
+  "en": "Break-even, weekly paid time",
+  "t": "Безубыточность, оплачиваемое время в неделю"
+ },
+ "02b10d843770": {
+  "en": "1 hr 39 min",
+  "t": "1 ч 39 мин"
+ },
+ "58eeb5ed4334": {
+  "en": "Cash savings cover a year in",
+  "t": "Денежная экономия покрывает год подписки за"
+ },
+ "8c54f3de952a": {
+  "en": "40 days",
+  "t": "40 дней"
+ },
+ "83ee58341521": {
+  "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "t": "Все результаты — оценки на основе введённых вами исходных данных. Они не гарантированы и не являются финансовой или бухгалтерской консультацией. Экономия на зарплатах возникает, только если оплачиваемые часы или сверхурочные действительно сокращаются."
+ },
+ "e5811185f70e": {
+  "en": "Subscription break-even",
+  "t": "Точка безубыточности подписки"
+ },
+ "3d99f6a7457c": {
+  "en": "How much paid time covers the subscription?",
+  "t": "Сколько оплачиваемого времени покрывает подписку?"
+ },
+ "3264b8dd5a8e": {
+  "en": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "t": "<1>Сэкономленное оплачиваемое время в неделю для безубыточности</1> <2>1 ч 39 мин</2> <3>При $179/мес. и $25/ч.</3>"
+ },
+ "ed9297358473": {
+  "en": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "t": "Стоимость часа сотрудника<1>Полная: зарплата, налоги и льготы</1>"
+ },
+ "7b374fddf286": {
+  "en": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "t": "Сэкономленное оплачиваемое время в неделю для безубыточности тарифа $179 в месяц, в зависимости от стоимости часа сотрудника"
+ },
+ "00c0afc06387": {
+  "en": "Hourly cost",
+  "t": "Стоимость часа"
+ },
+ "153b375a4610": {
+  "en": "Weekly break-even",
+  "t": "Безубыточность в неделю"
+ },
+ "533e33bebdc2": {
+  "en": "$15/hr",
+  "t": "$15/ч"
+ },
+ "b1f7f0bf66f0": {
+  "en": "2 hrs 45 min",
+  "t": "2 ч 45 мин"
+ },
+ "9b1484380d3a": {
+  "en": "$20/hr",
+  "t": "$20/ч"
+ },
+ "18ac36fb787c": {
+  "en": "2 hrs 4 min",
+  "t": "2 ч 4 мин"
+ },
+ "8cc3cc4418f7": {
+  "en": "$25/hr",
+  "t": "$25/ч"
+ },
+ "05979cd10129": {
+  "en": "$30/hr",
+  "t": "$30/ч"
+ },
+ "345aef94c529": {
+  "en": "1 hr 23 min",
+  "t": "1 ч 23 мин"
+ },
+ "a4a4873fa4c2": {
+  "en": "$40/hr",
+  "t": "$40/ч"
+ },
+ "f94d0bfc668f": {
+  "en": "1 hr 2 min",
+  "t": "1 ч 2 мин"
+ },
+ "e57b82093115": {
+  "en": "$50/hr",
+  "t": "$50/ч"
+ },
+ "6542948fc996": {
+  "en": "50 min",
+  "t": "50 мин"
+ },
+ "5eff9ef3af0c": {
+  "en": "$60/hr",
+  "t": "$60/ч"
+ },
+ "b31b28ad784f": {
+  "en": "41 min",
+  "t": "41 мин"
+ },
+ "d8c2dd7a9a34": {
+  "en": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "t": "Часы безубыточности в неделю = месячная подписка × 12 ÷ 52 ÷ стоимость часа сотрудника. Предполагается, что высвобожденное время действительно сокращает оплачиваемые часы или сверхурочные."
+ },
+ "a0d9bbad5f93": {
+  "en": "Pricing",
+  "t": "Цены"
+ },
+ "45aa51f28063": {
+  "en": "One plan. One price.",
+  "t": "Один тариф. Одна цена."
+ },
+ "504d8c5092d8": {
+  "en": "Start with a 14-day free trial. A card is required to start.",
+  "t": "Начните с 14-дневного бесплатного пробного периода. Для начала нужна банковская карта (кредитная или дебетовая)."
+ },
+ "b1cba2db1f69": {
+  "en": "MiseView",
+  "t": "MiseView",
+  "same": true
+ },
+ "c2ad82ce777b": {
+  "en": "<1><2>$179</2></1><3>per location per month</3>",
+  "t": "<1><2>$179</2></1><3>за заведение в месяц</3>"
+ },
+ "6a1738fab59f": {
+  "en": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "t": "Или <1>$1,948</1> за заведение в год — экономия $200."
+ },
+ "af376f0aedc8": {
+  "en": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "t": "Выходит на безубыточность, если экономит около <1>1 ч 39 мин</1> оплачиваемой административной работы в неделю при ставке $25/ч."
+ },
+ "bd2cb051773a": {
+  "en": "Get Started",
+  "t": "Начать"
+ },
+ "a035ae445629": {
+  "en": "What the plan covers",
+  "t": "Что входит в тариф"
+ },
+ "679d14bbb044": {
+  "en": "Recipe import and automatic portion costing",
+  "t": "Импорт рецептов и автоматическая калькуляция порций"
+ },
+ "24e4cb7cd6b8": {
+  "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "t": "Калькуляция позиций меню, % себестоимости продуктов и рекомендации по ценам в еженедельной сводке"
+ },
+ "58a00cb93306": {
+  "en": "Supplier price alerts and vendor comparisons",
+  "t": "Оповещения о ценах поставщиков и сравнение поставщиков"
+ },
+ "b6df897d2a7e": {
+  "en": "Inventory counts and financial reporting",
+  "t": "Инвентаризация и финансовая отчётность"
+ },
+ "275d0d6e964a": {
+  "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "t": "Всё перечисленное уже доступно в приложении. <1>Онлайн-сканер счетов</1> на этом сайте можно попробовать бесплатно и без аккаунта."
+ },
+ "abaec4522bf6": {
+  "en": "Billing",
+  "t": "Оплата"
+ },
+ "8a0018bd1383": {
+  "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "t": "Цены указаны в долларах США за заведение. Оплата помесячно ($179) или за год ($1,948, экономия $200). Налог с продаж, где он применяется, добавляется при оформлении заказа."
+ },
+ "9bdf8fdc8c31": {
+  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "Каждый ресторан получает 14-дневный бесплатный пробный период. Для его начала нужна банковская карта (кредитная или дебетовая). <1>Онлайн-сканер счетов</1> остаётся бесплатным и работает без аккаунта."
+ },
+ "319aaae4dec4": {
+  "en": "Cancellation",
+  "t": "Отмена"
+ },
+ "0d92e132a929": {
+  "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "t": "Отменить подписку можно в любой момент в разделе «Оплата (Billing)» в приложении. Тариф действует до конца оплаченного периода; деньги за оплаченное время не возвращаются."
+ },
+ "f9e2d8c21b7b": {
+  "en": "Locations, limits & support",
+  "t": "Заведения, ограничения и поддержка"
+ },
+ "456e35d96c94": {
+  "en": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "t": "Каждое заведение — отдельная подписка. Поддержка — через <1>форму обратной связи</1>."
+ },
+ "decdc5fa0ee5": {
+  "en": "Pricing details and billing questions <1>→</1>",
+  "t": "Подробнее о ценах и оплате <1>→</1>"
+ },
+ "5a2d8eadc273": {
+  "en": "Our story",
+  "t": "Наша история"
+ },
+ "282b8870bb1d": {
+  "en": "Built in the kitchen. Not just behind a computer.",
+  "t": "Создано на кухне. А не только за компьютером."
+ },
+ "d94817f2d6a2": {
+  "en": "About MiseView <1>→</1>",
+  "t": "О MiseView <1>→</1>"
+ },
+ "304370414189": {
+  "en": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "t": "Владельцы ресторанов не должны тратить часы на ввод счетов, обновление таблиц и пересчёт рецептов только для того, чтобы понять, зарабатывают ли они."
+ },
+ "8eda8ab615ca": {
+  "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "t": "MiseView создал ресторатор-практик, который понимает финансовые трудности, административную нагрузку и операционное давление, с которыми профессиональные кухни сталкиваются каждый день."
+ },
+ "fb207f8c67c1": {
+  "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "t": "Наша миссия — дать владельцам ресторанов нужную им финансовую прозрачность, не добавляя работы к и без того плотному графику."
+ },
+ "bb801892ab33": {
+  "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "t": "<1>Основатель MiseView</1><2>Ресторатор-практик</2>"
+ },
+ "51b5251d8610": {
+  "en": "Made for the way your kitchen runs.",
+  "t": "Создан под то, как работает ваша кухня."
+ },
+ "e6c8c9d3b8dd": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "t": "Разные форматы, один и тот же вопрос: сколько на самом деле стоит каждая позиция и сколько она приносит?"
+ },
+ "1add2969b5f6": {
+  "en": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "t": "<1>Независимые рестораны</1><2>Знайте себестоимость порций без бэк-офиса.</2>"
+ },
+ "6488e041fd87": {
+  "en": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "t": "<1>Фудтраки</1><2>Небольшое меню, низкая маржа, счета прямо в кабине.</2>"
+ },
+ "cc280756a561": {
+  "en": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "t": "<1>Рестораны быстрого обслуживания</1><2>При больших объёмах важен каждый цент на позиции.</2>"
+ },
+ "903a5127abe6": {
+  "en": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "t": "<1>Рестораны с полным обслуживанием</1><2>Большое меню и много поставщиков — всё актуально.</2>"
+ },
+ "99961fed09f6": {
+  "en": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "t": "<1>Кафе</1><2>Цены на напитки и выпечку по реальной стоимости ингредиентов.</2>"
+ },
+ "570ba64de11b": {
+  "en": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "t": "<1>Кейтеринг</1><2>Сметы на мероприятия по сегодняшним ценам, а не по ценам прошлого квартала.</2>"
+ },
+ "d0b26206f5ef": {
+  "en": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "t": "<1>Сети с несколькими заведениями</1><2>Сравнивайте закупки и маржу по всем заведениям.</2>"
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "t": "Частые вопросы"
+ },
+ "b8652c0c661c": {
+  "en": "Questions, answered.",
+  "t": "Ответы на вопросы."
+ },
+ "c13706131487": {
+  "en": "Straight answers about what MiseView does and how billing works.",
+  "t": "Прямые ответы о том, что делает MiseView и как устроена оплата."
+ },
+ "15e20a398478": {
+  "en": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "t": "<1>Все вопросы <2>→</2></1><3>Спросить нас напрямую <4>→</4></3>"
+ },
+ "236ad7c16ac8": {
+  "en": "What is MiseView?",
+  "t": "Что такое MiseView?"
+ },
+ "36fb85f6191b": {
+  "en": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "t": "MiseView — это программа финансовой аналитики для ресторанов. Она превращает счета поставщиков, рецепты и цены на ингредиенты в понятные цифры: сколько стоит приготовить каждое блюдо, сколько оно приносит и какие изменения цен влияют на вашу маржу."
+ },
+ "e1a61c830c44": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "t": "Распознавание счетов, калькуляция рецептов, отслеживание цен, прибыльность меню и еженедельный отчёт о прибылях и убытках (P&L) уже доступны в приложении. Начните с 14-дневного бесплатного пробного периода или попробуйте бесплатный сканер счетов на этом сайте без аккаунта."
+ },
+ "a8fa5071d11c": {
+  "en": "How does invoice scanning work?",
+  "t": "Как работает сканирование счетов?"
+ },
+ "22ddfafebb1b": {
+  "en": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "t": "Сфотографируйте или загрузите счёт поставщика в формате JPEG, PNG, WebP или PDF размером до 7 МБ. MiseView прочитает каждую строку (ингредиент, фасовку, количество, цену за единицу и сумму по строке), рассчитает вашу цену за фунт, галлон или штуку и проверит, что строки в сумме дают итоги по счёту."
+ },
+ "dd79a90224c9": {
+  "en": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "t": "<1>Онлайн-сканер</1> не сохраняет ни ваш файл, ни результаты. Они остаются во вкладке браузера, пока вы её не закроете или не скачаете их в формате CSV."
+ },
+ "35dc88f3b071": {
+  "en": "Can I photograph handwritten recipes?",
+  "t": "Можно ли сфотографировать рецепты, написанные от руки?"
+ },
+ "8fce5f72ea5f": {
+  "en": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "t": "Да. Загрузите фото или PDF своих рецептов, рукописных или печатных, и MiseView импортирует их, а вы проверите их перед сохранением."
+ },
+ "6aa9d6d8c218": {
+  "en": "How accurate is the AI?",
+  "t": "Насколько точен ИИ?"
+ },
+ "bd542cb98d12": {
+  "en": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "t": "Точность зависит от качества фото и макета счёта, и мы пока не публикуем показатель точности. При каждом сканировании проверяется, что количество × цена совпадает с суммой каждой строки и что строки в сумме дают промежуточный итог, а строки с низкой уверенностью отмечаются. Всегда сверяйте распознанные значения с оригиналом счёта."
+ },
+ "825debbca58e": {
+  "en": "Does MiseView integrate with my POS system?",
+  "t": "MiseView интегрируется с моей POS-системой?"
+ },
+ "6ada9d428bcf": {
+  "en": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "t": "Да. Square и Toast подключаются напрямую и синхронизируют ваши продажи и позиции меню. С любой другой POS-системой можно работать, загружая CSV с продажами. Если вам нужно прямое подключение к другой системе, <1>напишите нам, какой системой вы пользуетесь</1>."
+ },
+ "6b8fa1e6cdc6": {
+  "en": "Is my financial information secure?",
+  "t": "Защищена ли моя финансовая информация?"
+ },
+ "989fe311eab4": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "t": "Вот что есть на сегодня: сайт и приложение работают только по HTTPS; данные каждого ресторана хранятся в базе данных отдельно, с защитой на уровне строк, и каждый запрос проходит авторизацию на сервере; владельцы сами решают, кто что видит, с помощью ролей в команде; платежи обрабатывает Stripe, поэтому MiseView никогда не видит номера карт. Бесплатный сканер на этом сайте не сохраняет ни ваш счёт, ни результаты."
+ },
+ "45c7d869a7e1": {
+  "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "t": "Мы не заявляем о сертификатах, которых не получили. Подробности — на нашей <1>странице о безопасности</1>."
+ },
+ "db37d13c1094": {
+  "en": "How does billing work?",
+  "t": "Как устроена оплата?"
+ },
+ "ff6a8ba79902": {
+  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "Начните с 14-дневного бесплатного пробного периода; для начала нужна банковская карта (кредитная или дебетовая). После этого MiseView стоит $179 за заведение в месяц или $1,948 за заведение в год — экономия $200. Цены указаны в долларах США, а налог с продаж, где он применяется, добавляется при оформлении заказа."
+ },
+ "69e9d117f29b": {
+  "en": "Can I cancel my subscription?",
+  "t": "Можно ли отменить подписку?"
+ },
+ "a90eecee7563": {
+  "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "t": "Да. Отменить можно в любой момент в разделе «Оплата (Billing)» в приложении. Тариф действует до конца оплаченного периода; деньги за оплаченное время не возвращаются. См. наши <1>Условия использования</1>."
+ },
+ "8aab93e26963": {
+  "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "t": "<1>Каждый ингредиент.</1><2>Каждый час.</2><3>Каждый доллар.</3>"
+ },
+ "d6e16a0f73d7": {
+  "en": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "t": "Смотрите, куда уходят деньги, понимайте, сколько приносит ваше меню, и тратьте меньше времени на цифры."
+ },
+ "0d8bc9718feb": {
+  "en": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "t": "<1>Начать работу с MiseView <2>→</2></1> <3>Рассчитать экономию</3>"
+ },
+ "54f052989219": {
+  "en": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "t": "<1>Счета</1><2>Рецепты</2><3>Цены на ингредиенты</3><4>Маржа меню</4>"
+ },
+ "1affba8ab86b": {
+  "en": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "t": "Финансовая аналитика для ресторанов. Счета, рецепты и цены на ингредиенты превращаются в понятные цифры: сколько стоит и сколько приносит ваше меню."
+ },
+ "8842e5b44771": {
+  "en": "Leave this empty",
+  "t": "Оставьте это поле пустым"
+ },
+ "67f10cb797ec": {
+  "en": "Product updates",
+  "t": "Новости продукта"
+ },
+ "d6981f74767d": {
+  "en": "Subscribe",
+  "t": "Подписаться"
+ },
+ "dd3b86d1ef21": {
+  "en": "Product",
+  "t": "Продукт"
+ },
+ "123a7f2fcc9a": {
+  "en": "Platform",
+  "t": "Платформа"
+ },
+ "8cecc82d72d6": {
+  "en": "How It Works",
+  "t": "Как это работает"
+ },
+ "65c0f53ee780": {
+  "en": "Live invoice scanner",
+  "t": "Онлайн-сканер счетов"
+ },
+ "ab772c4da09d": {
+  "en": "Who it’s for",
+  "t": "Для кого"
+ },
+ "7a1994999d18": {
+  "en": "Company",
+  "t": "Компания"
+ },
+ "6b21fb791ac0": {
+  "en": "About",
+  "t": "О нас"
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "Контакты"
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "t": "Поддержка"
+ },
+ "6915658d3335": {
+  "en": "Partners & groups",
+  "t": "Партнёрам и сетям"
+ },
+ "33a579ffc0dc": {
+  "en": "Trust",
+  "t": "Доверие"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "Безопасность"
+ },
+ "9db108ba6b7f": {
+  "en": "Privacy Policy",
+  "t": "Политика конфиденциальности"
+ },
+ "0c8a9a95e21a": {
+  "en": "Terms of Service",
+  "t": "Условия использования"
+ },
+ "5f039f03f58c": {
+  "en": "© <1>2026</1> MiseView. All rights reserved.",
+  "t": "© <1>2026</1> MiseView. Все права защищены."
+ },
+ "bb7521504a06": {
+  "en": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "t": "<1>Конфиденциальность</1><2>Условия</2><3>Безопасность</3>"
+ },
+ "3097f59df651": {
+  "en": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "t": "MiseView | Программа для учёта себестоимости продуктов и сканирования счетов в ресторане"
+ },
+ "7acf35e1ee1b": {
+  "en": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "t": "MiseView превращает счета поставщиков, рецепты и цены на ингредиенты в финансовую аналитику для ресторана. Меньше административной работы, контроль себестоимости продуктов и защита маржи."
+ },
+ "1c9e3aca225a": {
+  "en": "MiseView. Know your costs. Keep your profits.",
+  "t": "MiseView. Знайте затраты. Сохраняйте прибыль."
+ },
+ "73ab14585493": {
+  "en": "MiseView home",
+  "t": "Главная MiseView"
+ },
+ "a9a96ec01949": {
+  "en": "Primary",
+  "t": "Основное меню"
+ },
+ "8a6503260eae": {
+  "en": "Language: English",
+  "t": "Язык: русский"
+ },
+ "197101e9db29": {
+  "en": "Open menu",
+  "t": "Открыть меню"
+ },
+ "b1d702459399": {
+  "en": "Mobile",
+  "t": "Мобильное меню"
+ },
+ "89b86ab0e66f": {
+  "en": "Language",
+  "t": "Язык"
+ },
+ "13850de74216": {
+  "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "t": "Чеки заказов на держателе на ресторанной кухне"
+ },
+ "7e439c353ec8": {
+  "en": "On this page",
+  "t": "На этой странице"
+ },
+ "22ead348807c": {
+  "en": "Sample invoice from Harbor Foodservice, total $236.60",
+  "t": "Пример счёта от Harbor Foodservice, итог $236.60"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "Проблема"
+ },
+ "cb0824855783": {
+  "en": "Savings calculator inputs",
+  "t": "Исходные данные калькулятора экономии"
+ },
+ "cb42812d8e88": {
+  "en": "Monthly revenue slider",
+  "t": "Ползунок выручки в месяц"
+ },
+ "103c1d1541da": {
+  "en": "Number of locations slider",
+  "t": "Ползунок количества заведений"
+ },
+ "82111bf37120": {
+  "en": "Weekly admin hours per location slider",
+  "t": "Ползунок часов административной работы в неделю на заведение"
+ },
+ "d93934598203": {
+  "en": "Share of that work automated slider",
+  "t": "Ползунок доли автоматизируемой работы"
+ },
+ "687b0b03a06f": {
+  "en": "Fully loaded hourly employee cost slider",
+  "t": "Ползунок полной стоимости часа сотрудника"
+ },
+ "beedf51f4f3c": {
+  "en": "Recovered hours that reduce payroll slider",
+  "t": "Ползунок высвобожденных часов, снижающих фонд оплаты труда"
+ },
+ "f38d2db1c453": {
+  "en": "Current food cost slider",
+  "t": "Ползунок текущей себестоимости продуктов"
+ },
+ "31d8cb4413d4": {
+  "en": "Potential food cost reduction slider",
+  "t": "Ползунок возможного снижения себестоимости продуктов"
+ },
+ "dbde0fcabc1b": {
+  "en": "Breakdown of annual benefit",
+  "t": "Структура годовой выгоды"
+ },
+ "d00215ee8715": {
+  "en": "Hourly employee cost in dollars",
+  "t": "Стоимость часа сотрудника в долларах"
+ },
+ "70668a18b608": {
+  "en": "Hourly employee cost slider",
+  "t": "Ползунок стоимости часа сотрудника"
+ },
+ "5e9c78953f13": {
+  "en": "You’re on the list. We’ll email you product updates.",
+  "t": "Вы в списке. Мы будем присылать вам новости продукта по электронной почте."
+ },
+ "8498c090dc33": {
+  "en": "you@restaurant.com",
+  "t": "you@restaurant.com",
+  "same": true
+ },
+ "14864a386ba4": {
+  "en": "Enter your email address.",
+  "t": "Введите адрес электронной почты."
+ },
+ "902c91d94e0f": {
+  "en": "Legal",
+  "t": "Правовая информация"
+ },
+ "95796acb2105": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Продукт</1><2>Как это работает</2><3>Экономия</3><4>Цены</4><5>О нас</5>"
+ },
+ "92a9f0040167": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Продукт</1><2>Как это работает</2><3>Экономия</3><4>Цены</4><5>О нас</5><6>Онлайн-сканер счетов</6><7>Войти</7>"
+ },
+ "c4643d6e97a2": {
+  "en": "The platform",
+  "t": "Платформа"
+ },
+ "f15828db1a64": {
+  "en": "The numbers behind your menu, kept current.",
+  "t": "Цифры за вашим меню — всегда актуальные."
+ },
+ "cd8315e3ffc1": {
+  "en": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "t": "MiseView связывает счета, которые вы уже получаете, и рецепты, по которым вы уже готовите, с цифрами, от которых зависит ваша прибыль: себестоимостью порции, маржой и изменениями цен, которые на них влияют."
+ },
+ "31c353f1bac9": {
+  "en": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "t": "<1>Начать</1><2>Попробовать онлайн-сканер счетов</2>"
+ },
+ "caf8c32e58e8": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "t": "<1>Что MiseView умеет сегодня.</1> Распознавание счетов, калькуляция рецептов, история цен на ингредиенты, прибыльность меню и отчёты уже доступны в приложении. Всё, что ещё в планах, отмечено ниже. Бесплатный сканер счетов на этом сайте работает без аккаунта."
+ },
+ "45d8d528d518": {
+  "en": "Intelligent invoice processing",
+  "t": "Умная обработка счетов"
+ },
+ "f6b116f20267": {
+  "en": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Сфотографируйте или загрузите счёт поставщика. MiseView прочитает каждую строку, рассчитает, сколько вы на самом деле платите за фунт, галлон или штуку, и сверит расчёты с итогами по счёту."
+ },
+ "15eb30073205": {
+  "en": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "t": "<1>Фото или загрузка счетов (фото или PDF)</1><2>Доступно сейчас</2>"
+ },
+ "8f068b34b56d": {
+  "en": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "t": "<1>Распознавание поставщика, номера и даты счёта</1><2>Доступно сейчас</2>"
+ },
+ "b0030d62daeb": {
+  "en": "<1>Identify ingredient names</1><2>Available now</2>",
+  "t": "<1>Определение названий ингредиентов</1><2>Доступно сейчас</2>"
+ },
+ "2a4fa8058de1": {
+  "en": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "t": "<1>Распознавание количества, фасовки и единиц</1><2>Доступно сейчас</2>"
+ },
+ "078f6aae0376": {
+  "en": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "t": "<1>Распознавание цен и цены за базовую единицу</1><2>Доступно сейчас</2>"
+ },
+ "dca024b39f2b": {
+  "en": "<1>Flag lines that need review</1><2>Available now</2>",
+  "t": "<1>Отметка строк, требующих проверки</1><2>Доступно сейчас</2>"
+ },
+ "ac1efe9448e4": {
+  "en": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "t": "<1>Исправление распознанных значений на месте</1><2>Доступно сейчас</2>"
+ },
+ "5513fedb7098": {
+  "en": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "t": "<1>Сохранение истории закупок в аккаунте</1><2>Доступно сейчас</2>"
+ },
+ "69301d489af6": {
+  "en": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "t": "<1>Финансовая выгода</1><2>Меньше оплачиваемых часов на ввод данных.</2>"
+ },
+ "8003f231d546": {
+  "en": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "t": "<1>Harbor Foodservice</1><2/><3>Счёт #10482 · 6 строк</3>"
+ },
+ "094651e44643": {
+  "en": "Totals match",
+  "t": "Суммы сходятся"
+ },
+ "7ddfd264324f": {
+  "en": "Ingredient",
+  "t": "Ингредиент"
+ },
+ "152a5035bf6b": {
+  "en": "Pack",
+  "t": "Фасовка"
+ },
+ "16a067af179c": {
+  "en": "Your price",
+  "t": "Ваша цена"
+ },
+ "92c658ab7c06": {
+  "en": "<1></1>Chicken breast",
+  "t": "<1></1>Куриная грудка"
+ },
+ "72b4bd5f7137": {
+  "en": "4/10 LB",
+  "t": "4/10 LB",
+  "same": true
+ },
+ "5d140157e31a": {
+  "en": "<1>$2.35</1>/lb",
+  "t": "<1>$2.35</1>/фунт"
+ },
+ "07d5c07e6967": {
+  "en": "<1></1>Brioche buns",
+  "t": "<1></1>Булочки бриошь"
+ },
+ "414d8929ce21": {
+  "en": "4/12 CT",
+  "t": "4/12 CT",
+  "same": true
+ },
+ "b50da20a5001": {
+  "en": "<1>$0.60</1>/ea",
+  "t": "<1>$0.60</1>/шт."
+ },
+ "86451e9f9015": {
+  "en": "<1></1>Mayonnaise",
+  "t": "<1></1>Майонез"
+ },
+ "5cb051b0fe17": {
+  "en": "4/1 GAL",
+  "t": "4/1 GAL",
+  "same": true
+ },
+ "aaba8cd9fc99": {
+  "en": "<1>$12.30</1>/gal",
+  "t": "<1>$12.30</1>/гал."
+ },
+ "0ac675aa7b03": {
+  "en": "<1></1>All-purpose flour",
+  "t": "<1></1>Мука универсальная"
+ },
+ "e91930370a51": {
+  "en": "50 LB",
+  "t": "50 LB",
+  "same": true
+ },
+ "b9945356ac05": {
+  "en": "<1>$0.43</1>/lb",
+  "t": "<1>$0.43</1>/фунт"
+ },
+ "11d146b4db0e": {
+  "en": "<1></1>Canola fry oil",
+  "t": "<1></1>Масло рапсовое для фритюра"
+ },
+ "9a9bca33e417": {
+  "en": "35 LB",
+  "t": "35 LB",
+  "same": true
+ },
+ "38dc672a2108": {
+  "en": "<1>$1.09</1>/lb",
+  "t": "<1>$1.09</1>/фунт"
+ },
+ "f0d02e24f0b4": {
+  "en": "One line flagged for a quick review. Illustrative output.",
+  "t": "Одна строка отмечена для быстрой проверки. Пример результата для иллюстрации."
+ },
+ "68f93a08fb53": {
+  "en": "Illustrative interface with sample data.",
+  "t": "Интерфейс для иллюстрации с демонстрационными данными."
+ },
+ "8a9c6cfaa0af": {
+  "en": "Automatic recipe costing",
+  "t": "Автоматическая калькуляция рецептов"
+ },
+ "ed36c46acef9": {
+  "en": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "t": "Используйте свою книгу рецептов. Сфотографируйте рукописные или печатные страницы или введите ингредиенты вручную — и каждый рецепт будет рассчитан по последним ценам из ваших счетов."
+ },
+ "f7f6b5f4840a": {
+  "en": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "t": "<1>Фото существующих книг рецептов</1><2>Доступно сейчас</2>"
+ },
+ "1b141e48df3d": {
+  "en": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "t": "<1>Оцифровка рукописных и печатных рецептов</1><2>Доступно сейчас</2>"
+ },
+ "368ef30de8f9": {
+  "en": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "t": "<1>Ввод ингредиентов и количества</1><2>Доступно сейчас</2>"
+ },
+ "52b458cbac17": {
+  "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "t": "<1>Расчёт стоимости рецептов и партий</1><2>Доступно сейчас</2>"
+ },
+ "61bb31a73e4c": {
+  "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "t": "<1>Автоматическое обновление стоимости при изменении цен</1><2>Доступно сейчас</2>"
+ },
+ "9790491342e3": {
+  "en": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "t": "<1>Расчёт стоимости порции</1><2>Доступно сейчас</2>"
+ },
+ "ac10738f35d0": {
+  "en": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "t": "<1>Финансовая выгода</1><2>Меньше рутинной управленческой работы и реальная себестоимость порций.</2>"
+ },
+ "34c0da424838": {
+  "en": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "t": "<1>Сэндвич с курицей</1><2/><3>Из книги рецептов, стр. 14 · 1 порция</3>"
+ },
+ "1e5ff9e500c2": {
+  "en": "Qty",
+  "t": "Кол-во"
+ },
+ "64ae43e8fe76": {
+  "en": "Cost",
+  "t": "Стоимость"
+ },
+ "9501a9425ce7": {
+  "en": "Chicken breast",
+  "t": "Куриная грудка"
+ },
+ "96772d93705a": {
+  "en": "8 oz",
+  "t": "8 унц."
+ },
+ "073967aa3184": {
+  "en": "Brioche bun",
+  "t": "Булочка бриошь"
+ },
+ "b6acd13a6d98": {
+  "en": "1 ea",
+  "t": "1 шт."
+ },
+ "fd362cfc9ad7": {
+  "en": "Breading <1>flour, buttermilk, fry oil</1>",
+  "t": "Панировка <1>мука, пахта, масло для фритюра</1>"
+ },
+ "7f01fe787c49": {
+  "en": "batch",
+  "t": "партия"
+ },
+ "243575238ffc": {
+  "en": "Pickles",
+  "t": "Маринованные огурцы"
+ },
+ "34ae80bdb6a2": {
+  "en": "2 oz",
+  "t": "2 унц."
+ },
+ "499833d11fcf": {
+  "en": "Seasoning",
+  "t": "Приправа"
+ },
+ "a50d72d50b5e": {
+  "en": "0.4 oz",
+  "t": "0.4 унц."
+ },
+ "4b1427aeddd9": {
+  "en": "Mayonnaise",
+  "t": "Майонез"
+ },
+ "f594b72ee707": {
+  "en": "1.5 fl oz",
+  "t": "1.5 жидк. унц."
+ },
+ "e20bf16cd3e0": {
+  "en": "Cost per portion",
+  "t": "Стоимость порции"
+ },
+ "18257b32d782": {
+  "en": "Food cost at $13.25",
+  "t": "Себестоимость продуктов при цене $13.25"
+ },
+ "a100e17bfcdb": {
+  "en": "Ingredient price intelligence",
+  "t": "Аналитика цен на ингредиенты"
+ },
+ "627476a3b986": {
+  "en": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "t": "Каждый счёт становится записью о ценах. Смотрите, как менялась стоимость каждого ингредиента, сравнивайте поставщиков в сопоставимых единицах и узнавайте, когда меняется что-то важное."
+ },
+ "311284216c4c": {
+  "en": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "t": "<1>Сравнение цен по счетам, отсканированным за один сеанс</1><2>Доступно сейчас</2>"
+ },
+ "21e1cfecf503": {
+  "en": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "t": "<1>Приведение фасовки к цене за фунт, галлон или штуку</1><2>Доступно сейчас</2>"
+ },
+ "506c5d5b2a2c": {
+  "en": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "t": "<1>История цен на ингредиенты</1><2>Доступно сейчас</2>"
+ },
+ "e12a1c722b9a": {
+  "en": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "t": "<1>Автоматическое выявление повышения цен</1><2>Доступно сейчас</2>"
+ },
+ "bd3cdcbf26b8": {
+  "en": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "t": "<1>Сравнение приведённых цен поставщиков</1><2>Доступно сейчас</2>"
+ },
+ "cbe7d815432d": {
+  "en": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "t": "<1>Оповещения об изменении стоимости важных ингредиентов</1><2>Доступно сейчас</2>"
+ },
+ "48485e006a82": {
+  "en": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "t": "<1>Финансовая выгода</1><2>Возможности снизить затраты на закупки.</2>"
+ },
+ "7712c26bede0": {
+  "en": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "t": "<1>Куриная грудка без кости</1><2/><3>Цена за фунт · последние 12 недель</3>"
+ },
+ "b6a9821dd21d": {
+  "en": "Supplier · pack",
+  "t": "Поставщик · фасовка"
+ },
+ "9254c4bba00f": {
+  "en": "Case",
+  "t": "Ящик"
+ },
+ "410e58263ccb": {
+  "en": "Per lb",
+  "t": "За фунт"
+ },
+ "7c2e03121c1c": {
+  "en": "Harbor Foodservice · 4/10 lb",
+  "t": "Harbor Foodservice · 4/10 lb",
+  "same": true
+ },
+ "5211d334754f": {
+  "en": "Valley Provisions · 2/20 lb",
+  "t": "Valley Provisions · 2/20 lb",
+  "same": true
+ },
+ "a00eb9fdddd9": {
+  "en": "<1>$2.18</1> <2>Lowest</2>",
+  "t": "<1>$2.18</1> <2>Самая низкая</2>"
+ },
+ "d484946296b0": {
+  "en": "Metro Wholesale · 10 lb",
+  "t": "Metro Wholesale · 10 lb",
+  "same": true
+ },
+ "0b415be9788a": {
+  "en": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "t": "Свяжите стоимость рецептов с ценами в меню, чтобы видеть валовую прибыль по ингредиентам и себестоимость продуктов каждой позиции, а также то, как на каждую из них влияет изменение цены у поставщика."
+ },
+ "653180d228d3": {
+  "en": "<1>Track menu prices</1><2>Available now</2>",
+  "t": "<1>Отслеживание цен в меню</1><2>Доступно сейчас</2>"
+ },
+ "4ad8d276a64d": {
+  "en": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "t": "<1>Расчёт валовой прибыли по ингредиентам</1><2>Доступно сейчас</2>"
+ },
+ "ada8234c1282": {
+  "en": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "t": "<1>Расчёт % себестоимости продуктов</1><2>Доступно сейчас</2>"
+ },
+ "e2541b5d283b": {
+  "en": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "t": "<1>Выявление позиций с высокой и низкой маржой</1><2>Доступно сейчас</2>"
+ },
+ "4b69982116e9": {
+  "en": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "t": "<1>Влияние изменения цен поставщиков</1><2>Доступно сейчас</2>"
+ },
+ "04c9b5c1f6cc": {
+  "en": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "t": "<1>Оценка изменения цен в меню</1><2>Доступно сейчас</2>"
+ },
+ "f7e27de068d6": {
+  "en": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "t": "<1>Финансовая выгода</1><2>Решения по меню, когда цифры перед глазами.</2>"
+ },
+ "ce012eeb7c12": {
+  "en": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "t": "<1>Прибыльность меню</1><2/><3>Маржа по ингредиентам · пример меню</3>"
+ },
+ "0a50ba15911a": {
+  "en": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "t": "<1>Салат с курицей гриль <2>· $14.50</2></1><3>79.4%</3>"
+ },
+ "921d5ddafbfa": {
+  "en": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "t": "<1>Куриные стрипсы <2>· $12.00</2></1><3>78.3%</3>"
+ },
+ "3773d375b47b": {
+  "en": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "t": "<1>Сэндвич с курицей <2>· $13.25</2></1><3>75.8%</3>"
+ },
+ "801e95d66b84": {
+  "en": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "t": "<1>Смэш-бургер <2>· $14.00</2></1><3>71.8%</3>"
+ },
+ "24e760d23f16": {
+  "en": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "t": "<1>Картофель фри с топпингами <2>· $13.00</2></1><3>68.0%</3>"
+ },
+ "ba284e93d176": {
+  "en": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "t": "Картофель фри с топпингами ниже порога маржи 70%: проверьте цену или размер порции."
+ },
+ "c8f5825395db": {
+  "en": "Financial reporting",
+  "t": "Финансовая отчётность"
+ },
+ "53aad560fe8a": {
+  "en": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "t": "Тенденции закупок, расходы на ингредиенты и отчёты о марже — без сведения таблиц в конце месяца."
+ },
+ "e2d1c35d0547": {
+  "en": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "t": "<1>Экспорт данных отсканированных счетов в CSV</1><2>Доступно сейчас</2>"
+ },
+ "09578b01c425": {
+  "en": "<1>View purchasing trends</1><2>Available now</2>",
+  "t": "<1>Тенденции закупок</1><2>Доступно сейчас</2>"
+ },
+ "d4cdf87c3744": {
+  "en": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "t": "<1>Учёт расходов на ингредиенты</1><2>Доступно сейчас</2>"
+ },
+ "aad69feba6e5": {
+  "en": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "t": "<1>Экспорт всех данных (ZIP с файлами CSV)</1><2>Доступно сейчас</2>"
+ },
+ "38fcdda12854": {
+  "en": "<1>Export to Excel</1><2>Planned</2>",
+  "t": "<1>Экспорт в Excel</1><2>Запланировано</2>"
+ },
+ "981530c71ffe": {
+  "en": "<1>Location-specific performance</1><2>Planned</2>",
+  "t": "<1>Показатели по каждому заведению</1><2>Запланировано</2>"
+ },
+ "1c698a42f0bb": {
+  "en": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "t": "<1>Финансовая выгода</1><2>Меньше времени на сведение таблиц и отчётов.</2>"
+ },
+ "aca5c12b3dd3": {
+  "en": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "t": "<1>Закупки по категориям</1><2/><3>Последние 4 недели · демонстрационные данные</3>"
+ },
+ "09fbed545347": {
+  "en": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "t": "<1><2></2>Белковые продукты</1><3><4></4>Выпечка и бакалея</3><5><6></6>Молочные продукты</5><7><8></8>Овощи и фрукты</7>"
+ },
+ "124f64aa37db": {
+  "en": "Data export (ZIP of CSVs)",
+  "t": "Экспорт данных (ZIP с файлами CSV)"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "Доступно"
+ },
+ "c0c7df8a284b": {
+  "en": "Excel export",
+  "t": "Экспорт в Excel"
+ },
+ "9cbe42aaff60": {
+  "en": "Planned",
+  "t": "Запланировано"
+ },
+ "c48006873976": {
+  "en": "Also in the app",
+  "t": "Также в приложении"
+ },
+ "4a6c9f644e96": {
+  "en": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "t": "<1>Еженедельный P&L: фактическая и теоретическая себестоимость продуктов</1><2>Доступно сейчас</2>"
+ },
+ "64c0f50cd32a": {
+  "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "t": "<1>Расходы по месяцам, а также с начала недели, месяца и года</1><2>Доступно сейчас</2>"
+ },
+ "e0c2a231e1b5": {
+  "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "t": "<1>Синхронизация продаж и меню со Square и Toast (любая POS-система — через загрузку CSV)</1><2>Доступно сейчас</2>"
+ },
+ "05b1c3b99506": {
+  "en": "<1>Team members with roles</1><2>Available now</2>",
+  "t": "<1>Командный доступ с ролями</1><2>Доступно сейчас</2>"
+ },
+ "95932c8f6e66": {
+  "en": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "t": "<1>Еженедельная сводка по почте каждый понедельник</1><2>Доступно сейчас</2>"
+ },
+ "3e4ba0851b3a": {
+  "en": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "t": "<1>Проданные или переданные запасы исключаются из себестоимости продуктов</1><2>Доступно сейчас</2>"
+ },
+ "a7cb4515d101": {
+  "en": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "t": "<1>Стоимость фритюрного масла на каждое жареное блюдо</1><2>Доступно сейчас</2>"
+ },
+ "69e68a105f54": {
+  "en": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "t": "<1>ИИ-консультант, который отвечает на вопросы о ваших собственных цифрах</1><2>Доступно сейчас</2>"
+ },
+ "742c530fef37": {
+  "en": "How it fits together",
+  "t": "Как всё связано"
+ },
+ "ac4289cd3a9a": {
+  "en": "One invoice. Five connected steps.",
+  "t": "Один счёт. Пять связанных шагов."
+ },
+ "7bd287c80f2a": {
+  "en": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "t": "Съёмка, распознавание, связывание, понимание, действие. Каждый шаг передаёт данные следующему, поэтому изменение цены во вторничной поставке доходит до ваших решений по меню в тот же день."
+ },
+ "fd928d2636d3": {
+  "en": "01 · Capture",
+  "t": "01 · Съёмка"
+ },
+ "533100edca5a": {
+  "en": "Photograph or upload a supplier invoice from your phone or computer.",
+  "t": "Сфотографируйте или загрузите счёт поставщика с телефона или компьютера."
+ },
+ "523e44cb7a5a": {
+  "en": "02 · Extract",
+  "t": "02 · Распознавание"
+ },
+ "a9faae477cce": {
+  "en": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "t": "Поставщик, реквизиты счёта, ингредиенты, фасовка, количество и цены считываются и сверяются с итогами по счёту."
+ },
+ "37520e10699e": {
+  "en": "03 · Connect",
+  "t": "03 · Связывание"
+ },
+ "d58fdc741e5b": {
+  "en": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "t": "Новые цены сопоставляются с ингредиентами в ваших рецептах, и стоимость затронутых рецептов обновляется."
+ },
+ "5eb06bd31888": {
+  "en": "04 · Understand",
+  "t": "04 · Понимание"
+ },
+ "85eaf47533df": {
+  "en": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "t": "Каждая позиция меню получает стоимость ингредиентов, валовую прибыль и маржу, которые можно сравнивать."
+ },
+ "e7401dbb95c6": {
+  "en": "05 · Act",
+  "t": "05 · Действие"
+ },
+ "3db7e6256750": {
+  "en": "Price increases come with their effect on your menu and the options worth weighing.",
+  "t": "Повышение цен показывается вместе с его влиянием на ваше меню и вариантами, которые стоит рассмотреть."
+ },
+ "e23b2d169e0e": {
+  "en": "Watch it step by step <1>→</1>",
+  "t": "Посмотреть по шагам <1>→</1>"
+ },
+ "13de5cf901fa": {
+  "en": "Every ingredient. Every hour. Every dollar.",
+  "t": "Каждый ингредиент. Каждый час. Каждый доллар."
+ },
+ "827457c176d0": {
+  "en": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "t": "<1>Начать работу с MiseView <2>→</2></1><3>Рассчитать экономию</3>"
+ },
+ "709f6e106299": {
+  "en": "Restaurant Cost Management Software Platform | MiseView",
+  "t": "Платформа для управления затратами ресторана | MiseView"
+ },
+ "3b66f2fa03e0": {
+  "en": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "t": "Сканирование счетов, автоматическая калькуляция рецептов, отслеживание цен на ингредиенты, анализ прибыльности меню и отчёты для ресторанов. Узнайте, что доступно уже сегодня."
+ },
+ "6c91c0441554": {
+  "en": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "t": "Пример для иллюстрации: цена куриной грудки растёт с $2.12 до $2.35 за фунт за 12 недель"
+ },
+ "ff71834961fd": {
+  "en": "Illustrative weekly purchasing: protein is the largest category every week",
+  "t": "Пример закупок по неделям для иллюстрации: белковые продукты — крупнейшая категория каждую неделю"
+ },
+ "90e40d504340": {
+  "en": "Get started",
+  "t": "Начать"
+ },
+ "cb2111e2f343": {
+  "en": "Billing questions",
+  "t": "Вопросы об оплате"
+ },
+ "ce4a598c1caa": {
+  "en": "The fine print, in plain words.",
+  "t": "Условия мелким шрифтом — простыми словами."
+ },
+ "f8847cc18c65": {
+  "en": "All questions <1>→</1>",
+  "t": "Все вопросы <1>→</1>"
+ },
+ "e5f8e75cd516": {
+  "en": "What happens to my data if I cancel?",
+  "t": "Что будет с моими данными, если я отменю подписку?"
+ },
+ "93f0ec41f391": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "t": "Ваши данные принадлежат вам. В любой момент можно скачать всё в виде ZIP-архива с файлами CSV, а владелец может безвозвратно удалить ресторан и его данные в разделе «Аккаунт (Account & data)» в приложении. Бесплатный сканер на этом сайте не хранит ваши счета."
+ },
+ "3d317f84d6b0": {
+  "en": "How much administrative time could I save?",
+  "t": "Сколько административного времени я могу сэкономить?"
+ },
+ "f6a52ce3050c": {
+  "en": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "t": "Это зависит от того, сколько счетов вы получаете, сколько рецептов рассчитываете и как вы работаете сейчас. В нашем примере для иллюстрации еженедельные задачи по управлению затратами сокращаются с 10.5 до 1.25 часа. Воспользуйтесь <1>калькулятором экономии</1> со своими цифрами. Это оценки, а не гарантии."
+ },
+ "da41cf65f546": {
+  "en": "Start with the numbers.",
+  "t": "Начните с цифр."
+ },
+ "5ab5c33920aa": {
+  "en": "Start your 14-day free trial. Cancel any time.",
+  "t": "Начните 14-дневный бесплатный пробный период. Отменить можно в любой момент."
+ },
+ "f3ba99580ba1": {
+  "en": "Pricing | MiseView Restaurant Cost Management Software",
+  "t": "Цены | MiseView — программа для управления затратами ресторана"
+ },
+ "589c4a86029e": {
+  "en": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "t": "MiseView стоит $179 за заведение в месяц или $1,948 за заведение в год (экономия $200). Начните с 14-дневного бесплатного пробного периода."
+ },
+ "8acb0f45808a": {
+  "en": "MiseView subscription",
+  "t": "Подписка MiseView"
+ },
+ "b1aa9b0af4ba": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "t": "Разные форматы, один и тот же вопрос: сколько на самом деле стоит каждая позиция и сколько она приносит? Вот как MiseView подходит именно вам."
+ },
+ "08ec8efa8183": {
+  "en": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "t": "<1>Независимые рестораны</1><2>Фудтраки</2><3>Рестораны быстрого обслуживания</3><4>Рестораны с полным обслуживанием</4><5>Кафе</5><6>Кейтеринг</6><7>Сети с несколькими заведениями</7>"
+ },
+ "41ff94c46319": {
+  "en": "Independent restaurants",
+  "t": "Независимые рестораны"
+ },
+ "ee36ccbc56f7": {
+  "en": "Know your plate costs without a back-office team.",
+  "t": "Знайте себестоимость порций без бэк-офиса."
+ },
+ "3b5d73c88938": {
+  "en": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "t": "Вы и владелец, и закупщик, а часто ещё и бухгалтер. MiseView снимает с вас ввод данных."
+ },
+ "b162177abef3": {
+  "en": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "t": "<1>Счета копятся в офисе</1><2>Сфотографируйте их при приёмке — цены будут считаны за вас.</2>"
+ },
+ "601acf041a35": {
+  "en": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "t": "<1>Себестоимость порций — примерная прикидка</1><2>Рецепты рассчитаны по тому, что вы действительно заплатили.</2>"
+ },
+ "5bc742f4d286": {
+  "en": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "t": "<1>Нет времени на таблицы</1><2>Цены, рецепты и маржа в одном месте вместо пяти файлов.</2>"
+ },
+ "5d7992d5cf0f": {
+  "en": "Get Started <1>→</1>",
+  "t": "Начать <1>→</1>"
+ },
+ "9a67ffbdec21": {
+  "en": "Food trucks",
+  "t": "Фудтраки"
+ },
+ "314856c21524": {
+  "en": "Small menus, tight margins, invoices from the cab.",
+  "t": "Небольшое меню, низкая маржа, счета прямо в кабине."
+ },
+ "1dcdfa963c9e": {
+  "en": "Small menus and tight margins mean every item has to earn its spot.",
+  "t": "При небольшом меню и низкой марже каждая позиция должна оправдывать своё место."
+ },
+ "77bdc259fc58": {
+  "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "t": "<1>Закупки у дистрибьюторов и в оптовых клубах</1><2>Сканируйте счета и чеки от любого поставщика.</2>"
+ },
+ "655528aaa563": {
+  "en": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "t": "<1>Короткое меню, где нет места слабой позиции</1><2>Знайте маржу по ингредиентам для каждой.</2>"
+ },
+ "614297b80899": {
+  "en": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "t": "<1>Цены меняются между закупками</1><2>Смотрите, какие ингредиенты подорожали или подешевели, прежде чем покупать снова.</2>"
+ },
+ "fa3a0dff89c7": {
+  "en": "Quick-service restaurants",
+  "t": "Рестораны быстрого обслуживания"
+ },
+ "4f03b57bb0c0": {
+  "en": "High volume makes every cent per item count.",
+  "t": "При больших объёмах важен каждый цент на позиции."
+ },
+ "a661af86dbcc": {
+  "en": "Volume turns every cent per item into real money each month.",
+  "t": "Объём превращает каждый цент на позиции в реальные деньги каждый месяц."
+ },
+ "d1f2080c295a": {
+  "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "t": "<1>Повышение на $0.10 на тысячах заказов</1><2>Смотрите, как изменение цены влияет на каждую позицию за месяц.</2>"
+ },
+ "c4fb269822ce": {
+  "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "t": "<1>Стандартизированная сборка</1><2>Точная калькуляция каждого рецепта, порция за порцией.</2>"
+ },
+ "69b98f3a8eeb": {
+  "en": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "t": "<1>Цены в меню и на акции</1><2>Оцените изменение цены до того, как оно появится в меню.</2>"
+ },
+ "4ffb25173c94": {
+  "en": "Full-service restaurants",
+  "t": "Рестораны с полным обслуживанием"
+ },
+ "fee0903d3631": {
+  "en": "Broad menus and many suppliers, kept current.",
+  "t": "Большое меню и много поставщиков — всё актуально."
+ },
+ "4c93e0cf4b8d": {
+  "en": "Broad menus, many suppliers and constant change.",
+  "t": "Большое меню, много поставщиков и постоянные изменения."
+ },
+ "7a2c2cfdfd2b": {
+  "en": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "t": "<1>Десятки рецептов и полуфабрикатов</1><2>Соусы и заготовки рассчитываются один раз и переносятся в каждое блюдо.</2>"
+ },
+ "3b7bb10aa9bb": {
+  "en": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "t": "<1>Несколько дистрибьюторов для похожих позиций</1><2>Сравнивайте поставщиков по приведённой цене за фунт, галлон или штуку.</2>"
+ },
+ "03de9296ceb3": {
+  "en": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "t": "<1>Время шефа и менеджера</1><2>Меньше времени на администрирование, больше — на кухне и в зале.</2>"
+ },
+ "0c7184e33f1d": {
+  "en": "Cafés",
+  "t": "Кафе"
+ },
+ "dd9f86c48ffa": {
+  "en": "Price drinks and pastries against real ingredient costs.",
+  "t": "Цены на напитки и выпечку по реальной стоимости ингредиентов."
+ },
+ "9e2fd7ac3dbb": {
+  "en": "Small tickets and thin margins leave little room for guesswork.",
+  "t": "Небольшой средний чек и низкая маржа почти не оставляют места для догадок."
+ },
+ "b875e484a394": {
+  "en": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "t": "<1>Цены на напитки — по привычке</1><2>Рассчитывайте каждый напиток и выпечку по реальным ценам ингредиентов.</2>"
+ },
+ "faac1ad7706d": {
+  "en": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "t": "<1>Скачущие цены на молочные продукты и кофе</1><2>Следите за ингредиентами, цены на которые меняются сильнее всего.</2>"
+ },
+ "36b117a97eb7": {
+  "en": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "t": "<1>Владелец сам управляет заведением</1><2>Минуты на администрирование вместо часов.</2>"
+ },
+ "e49a423783b7": {
+  "en": "Caterers",
+  "t": "Кейтеринг"
+ },
+ "4d24b3c2d534": {
+  "en": "Quote events from today’s prices, not last quarter’s.",
+  "t": "Сметы на мероприятия по сегодняшним ценам, а не по ценам прошлого квартала."
+ },
+ "369b542768e0": {
+  "en": "Every quote is a bet on what ingredients will cost.",
+  "t": "Каждая смета — это ставка на то, сколько будут стоить ингредиенты."
+ },
+ "f8869ea572ff": {
+  "en": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "t": "<1>Сметы на старых ценах</1><2>Рассчитывайте меню по ценам из ваших последних счетов.</2>"
+ },
+ "0c20044e4580": {
+  "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "t": "<1>Масштабирование рецептов под мероприятия</1><2>Стоимость партии и порции.</2>"
+ },
+ "058ebc1ff98e": {
+  "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "t": "<1>Закупки, которые зависят от мероприятия</1><2>Смотрите, сколько на самом деле стоили ингредиенты для каждого мероприятия.</2>"
+ },
+ "5af74d0d826f": {
+  "en": "Multi-location groups",
+  "t": "Сети с несколькими заведениями"
+ },
+ "30ceff5aacb1": {
+  "en": "Compare purchasing and margins across sites.",
+  "t": "Сравнивайте закупки и маржу по всем заведениям."
+ },
+ "b57fadb8d95a": {
+  "en": "Consistency across sites starts with the same numbers everywhere.",
+  "t": "Единообразие во всех заведениях начинается с одинаковых цифр везде."
+ },
+ "5f0a397b4c82": {
+  "en": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "t": "<1>Каждое заведение закупает немного по-своему</1><2>Сравнение закупок между заведениями. Запланировано.</2>"
+ },
+ "b13bd5439710": {
+  "en": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "t": "<1>Общие рецепты с центральной кухни</1><2>Общие рецепты со стоимостью для каждого заведения. Запланировано.</2>"
+ },
+ "bc7f1a62ee24": {
+  "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "t": "<1>Отчётность для собственников</1><2>Сводная отчётность по всем заведениям. Запланировано.</2>"
+ },
+ "a3efa082f505": {
+  "en": "Talk to us about your group <1>→</1>",
+  "t": "Расскажите нам о своей сети <1>→</1>"
+ },
+ "f3f8f91c8482": {
+  "en": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "t": "Программа учёта себестоимости продуктов для любой кухни | MiseView"
+ },
+ "a72d5c2599e9": {
+  "en": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "t": "Как MiseView помогает независимым ресторанам, фудтракам, ресторанам быстрого и полного обслуживания, кафе, кейтерингу и сетям с несколькими заведениями контролировать себестоимость продуктов и время на администрирование."
+ },
+ "d3da76aa328a": {
+  "en": "Restaurant types",
+  "t": "Типы заведений"
+ },
+ "667a2a11d5ba": {
+  "en": "<1>Live</1> · Try it with a real invoice",
+  "t": "<1>Онлайн</1> · Попробуйте на реальном счёте"
+ },
+ "05ae803557fa": {
+  "en": "Photograph an invoice. Get your real prices.",
+  "t": "Сфотографируйте счёт. Узнайте свои реальные цены."
+ },
+ "e8386ddd7382": {
+  "en": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Загрузите счёт поставщика, и MiseView прочитает каждую строку, рассчитает, сколько вы на самом деле платите за фунт, галлон или штуку, и сверит расчёты с итогами по счёту."
+ },
+ "72bda7590852": {
+  "en": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "t": "<1>Сканировать счёт</1><2>Или посмотрите демо на примере <3>→</3></2>"
+ },
+ "909f1386a2ce": {
+  "en": "01 · Upload",
+  "t": "01 · Загрузка"
+ },
+ "52a70b1be7e1": {
+  "en": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "t": "<1>Сделайте фото или выберите файл</1><2>JPEG, PNG, WebP или PDF · до 7 МБ · или перетащите сюда</2>"
+ },
+ "c2a6c079078b": {
+  "en": "Scan invoice",
+  "t": "Сканировать счёт"
+ },
+ "e43fe31e0446": {
+  "en": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "t": "Положите счёт ровно, заполните им кадр и избегайте теней. Ваш файл безопасно передаётся модели ИИ для чтения цен. MiseView его не сохраняет. Пожалуйста, не загружайте документы с личными данными или данными платёжных карт."
+ },
+ "84cf171fe5eb": {
+  "en": "02 · Results",
+  "t": "02 · Результаты"
+ },
+ "8407dd952665": {
+  "en": "Every line, priced per unit.",
+  "t": "Каждая строка — с ценой за единицу."
+ },
+ "fa7096837573": {
+  "en": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "t": "Загрузите счёт, чтобы увидеть каждую позицию, её фасовку и реальную стоимость за фунт, галлон или штуку, с проверкой расчётов по итогам счёта."
+ },
+ "8d8a6d77241f": {
+  "en": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "t": "<1>Читаем счёт…</1><2>Сканирование</2>"
+ },
+ "02ab23067735": {
+  "en": "This usually takes 10 to 40 seconds.",
+  "t": "Обычно это занимает от 10 до 40 секунд."
+ },
+ "e75fa4bf0311": {
+  "en": "Extracted",
+  "t": "Распознано"
+ },
+ "7fd7c1ce27ce": {
+  "en": "Line total",
+  "t": "Сумма строки"
+ },
+ "eaa216ad406c": {
+  "en": "Download CSV",
+  "t": "Скачать CSV"
+ },
+ "b3fe964286dd": {
+  "en": "Scan another",
+  "t": "Сканировать ещё"
+ },
+ "e1571ff18b02": {
+  "en": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "t": "Всегда сверяйте распознанные значения с оригиналом счёта. Строки, отмеченные для проверки, распознаны с низкой уверенностью или не сходятся по сумме."
+ },
+ "ac1f0cabd1bc": {
+  "en": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "t": "<1>Ваш прайс-лист</1><2>Составлен по счетам, отсканированным за это посещение. Отсканируйте второй счёт, чтобы увидеть изменения цен.</2>"
+ },
+ "55edd462872a": {
+  "en": "Supplier",
+  "t": "Поставщик"
+ },
+ "d57abbaa0244": {
+  "en": "Latest price",
+  "t": "Последняя цена"
+ },
+ "50f94286ba30": {
+  "en": "Previous",
+  "t": "Предыдущая"
+ },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "Изменение"
+ },
+ "841e7988e343": {
+  "en": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "t": "Хранится только в этой вкладке браузера. Сохранение истории цен входит в <1>аккаунт MiseView</1>: начните с 14-дневного бесплатного пробного периода."
+ },
+ "a8bde815700e": {
+  "en": "Sample demonstration",
+  "t": "Демонстрация на примере"
+ },
+ "de140434e69c": {
+  "en": "See where it’s heading.",
+  "t": "Посмотрите, к чему это ведёт."
+ },
+ "148185655069": {
+  "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "t": "Когда счета и рецепты связаны, одно изменение цены доходит до вашего меню вот так. Заранее подготовленные демонстрационные данные с чёткой пометкой."
+ },
+ "df5c6311c73c": {
+  "en": "<1>1</1><2>Sample invoice</2>",
+  "t": "<1>1</1><2>Пример счёта</2>"
+ },
+ "e78cd0da9a33": {
+  "en": "<1>2</1><2>Extracted data</2>",
+  "t": "<1>2</1><2>Распознанные данные</2>"
+ },
+ "ee444497a904": {
+  "en": "<1>3</1><2>Recipe cost</2>",
+  "t": "<1>3</1><2>Стоимость рецепта</2>"
+ },
+ "95fcd943f7f4": {
+  "en": "<1>4</1><2>Menu impact</2>",
+  "t": "<1>4</1><2>Влияние на меню</2>"
+ },
+ "0d06b0ac3100": {
+  "en": "Sample data · no AI processing",
+  "t": "Демонстрационные данные · без обработки ИИ"
+ },
+ "be901314a481": {
+  "en": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "t": "<1>Harbor Foodservice</1><2>Широкопрофильная дистрибуция · Маршрут 14</2>"
+ },
+ "75d5f4cd9330": {
+  "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "t": "<1>СЧЁТ</1><2>#10482</2><3/><4>24 нояб. 2026</4>"
+ },
+ "ecdda59aea5e": {
+  "en": "Item",
+  "t": "Позиция"
+ },
+ "82b4b0e4204e": {
+  "en": "Ext.",
+  "t": "Сумма"
+ },
+ "98dfa1aa2f4b": {
+  "en": "CHKN BRST BNLS SKLS",
+  "t": "CHKN BRST BNLS SKLS",
+  "same": true
+ },
+ "b4f336ed339f": {
+  "en": "BUN BRIOCHE 4IN",
+  "t": "BUN BRIOCHE 4IN",
+  "same": true
+ },
+ "58e272ffdfcb": {
+  "en": "MAYO HVY DTY",
+  "t": "MAYO HVY DTY",
+  "same": true
+ },
+ "2252da2b0092": {
+  "en": "FLOUR AP BLEACHED",
+  "t": "FLOUR AP BLEACHED",
+  "same": true
+ },
+ "a81dc11a3443": {
+  "en": "OIL CANOLA FRY",
+  "t": "OIL CANOLA FRY",
+  "same": true
+ },
+ "b1473a364316": {
+  "en": "FUEL SURCHARGE",
+  "t": "FUEL SURCHARGE",
+  "same": true
+ },
+ "42cd897cc035": {
+  "en": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "t": "<1>Промежуточный итог 231.65</1><2><3>Итого $236.60</3></2>"
+ },
+ "63c33a961ca7": {
+  "en": "Run sample extraction",
+  "t": "Запустить пример распознавания"
+ },
+ "44c57abd888a": {
+  "en": "Reset",
+  "t": "Сбросить"
+ },
+ "dfd4fdbf14f8": {
+  "en": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "t": "Эта демонстрация воспроизводит заранее подготовленные результаты для вымышленного счёта. Ничего не загружается и не анализируется."
+ },
+ "8340fb8af926": {
+  "en": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "t": "<1>Начните с примера счёта.</1>Запустите распознавание, чтобы увидеть, как каждая напечатанная строка превращается в структурированные данные об ингредиентах с ценами."
+ },
+ "b98ddd554f31": {
+  "en": "Extracted from invoice #10482",
+  "t": "Распознано из счёта #10482"
+ },
+ "ce0ae6cf9633": {
+  "en": "Math checked",
+  "t": "Расчёты проверены"
+ },
+ "fa9efb286c81": {
+  "en": "vs #10391",
+  "t": "по сравнению с #10391"
+ },
+ "5cc2fbb8ec5b": {
+  "en": "Update recipe costs",
+  "t": "Обновить стоимость рецептов"
+ },
+ "80e2160b218c": {
+  "en": "3 price changes affect 4 menu items.",
+  "t": "3 изменения цен затрагивают 4 позиции меню."
+ },
+ "5ebec63a5c1b": {
+  "en": "Chicken sandwich · per portion",
+  "t": "Сэндвич с курицей · на порцию"
+ },
+ "819ce1b1f2fd": {
+  "en": "Recipe re-costed",
+  "t": "Рецепт пересчитан"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "До"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "Сейчас"
+ },
+ "cf1136492054": {
+  "en": "<1>Ingredient cost</1><2>$3.21</2>",
+  "t": "<1>Стоимость ингредиентов</1><2>$3.21</2>"
+ },
+ "c639f3529c33": {
+  "en": "<1>Gross profit</1><2>$10.04</2>",
+  "t": "<1>Валовая прибыль</1><2>$10.04</2>"
+ },
+ "ffd9929d9d2f": {
+  "en": "<1>Ingredient margin</1><2>75.8%</2>",
+  "t": "<1>Маржа по ингредиентам</1><2>75.8%</2>"
+ },
+ "8951800e397d": {
+  "en": "What if chicken keeps climbing?",
+  "t": "А если курица продолжит дорожать?"
+ },
+ "7f9f989de604": {
+  "en": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "t": "Передвиньте цену, чтобы увидеть, как один ингредиент меняет маржу каждого блюда, в котором он используется."
+ },
+ "1f052df02370": {
+  "en": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "t": "Цена куриной грудки<1>За фунт · последний счёт $2.12</1>"
+ },
+ "b4578557f597": {
+  "en": "/lb",
+  "t": "/фунт"
+ },
+ "e412d03e920c": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "t": "<1>Изменение валовой прибыли в месяц относительно $2.12/фунт</1><2>−$276</2><3>При примерных объёмах в месяц: 1,100 сэндвичей, 800 порций стрипсов, 450 салатов.</3>"
+ },
+ "ea085a242e62": {
+  "en": "Sample menu profitability",
+  "t": "Пример прибыльности меню"
+ },
+ "f23d4cbe2896": {
+  "en": "Menu item",
+  "t": "Позиция меню"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "Цена"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "Статус"
+ },
+ "8729bbd7a1d6": {
+  "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "t": "Статус сравнивает себестоимость продуктов с целью 28%: «В норме» — до 28% включительно, «Следить» — до 32%, «Проверить» — выше 32%. Пример меню, вымышленные цены."
+ },
+ "55da96efdded": {
+  "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "t": "<1>Есть настоящий счёт? Онлайн-сканер прочитает ваш собственный файл.</1> <2>Отсканируйте свой счёт <3>→</3></2>"
+ },
+ "a7f126e13ea3": {
+  "en": "Menu margin calculator <1>Available now</1>",
+  "t": "Калькулятор маржи меню <1>Доступно сейчас</1>"
+ },
+ "37a914dc0a3f": {
+  "en": "Price with confidence.",
+  "t": "Назначайте цены уверенно."
+ },
+ "a2e81e801a97": {
+  "en": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "t": "Введите себестоимость порции и цену в меню, чтобы увидеть себестоимость продуктов, валовую прибыль и цену, при которой достигается ваша цель."
+ },
+ "26b572fb77fc": {
+  "en": "Ingredient cost per plate ($)",
+  "t": "Стоимость ингредиентов на порцию ($)"
+ },
+ "e6af524b3b15": {
+  "en": "Menu price ($)",
+  "t": "Цена в меню ($)"
+ },
+ "8e001ace4705": {
+  "en": "Target food cost (%)",
+  "t": "Целевая себестоимость продуктов (%)"
+ },
+ "ee156044ac0c": {
+  "en": "Gross profit before other expenses",
+  "t": "Валовая прибыль до прочих расходов"
+ },
+ "66438575c6dc": {
+  "en": "Ingredient-level gross margin",
+  "t": "Валовая маржа по ингредиентам"
+ },
+ "c9500815cd77": {
+  "en": "Price that hits your target",
+  "t": "Цена для достижения цели"
+ },
+ "0263e63b1d2c": {
+  "en": "Ready for the full picture?",
+  "t": "Готовы увидеть полную картину?"
+ },
+ "16ec2e691416": {
+  "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "t": "Калькуляция рецептов, история цен и прибыльность меню уже доступны в приложении. Начните с 14-дневного бесплатного пробного периода."
+ },
+ "32e36722a23e": {
+  "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "t": "Сканирование счетов ресторана: попробуйте бесплатно | MiseView"
+ },
+ "cdc27bc32a72": {
+  "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "t": "Сфотографируйте настоящий счёт поставщика, и MiseView прочитает каждую строку, рассчитает вашу цену за фунт, галлон или штуку и проверит расчёты. Попробовать можно бесплатно."
+ },
+ "b292bce4522e": {
+  "en": "Selected invoice preview",
+  "t": "Предпросмотр выбранного счёта"
+ },
+ "304b14ba1a64": {
+  "en": "Remove file",
+  "t": "Удалить файл"
+ },
+ "d626d497a8e0": {
+  "en": "Demonstration steps",
+  "t": "Шаги демонстрации"
+ },
+ "44a6805a8ec4": {
+  "en": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "t": "Пример счёта поставщика Harbor Foodservice, номер 10482, пять товарных строк на сумму $236.60"
+ },
+ "84ec117c2ac3": {
+  "en": "Chicken breast price slider",
+  "t": "Ползунок цены куриной грудки"
+ },
+ "7200b37e6b14": {
+  "en": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "t": "Прямые ответы о том, что делает MiseView, сколько стоит и как устроена оплата."
+ },
+ "0964cde361ef": {
+  "en": "Still curious?",
+  "t": "Остались вопросы?"
+ },
+ "616751241ad0": {
+  "en": "We read every message.",
+  "t": "Мы читаем каждое сообщение."
+ },
+ "3621bbf0158c": {
+  "en": "If your question isn’t here, ask us directly.",
+  "t": "Если вашего вопроса здесь нет, спросите нас напрямую."
+ },
+ "4832e45812a2": {
+  "en": "Contact us",
+  "t": "Связаться с нами"
+ },
+ "e86339c2aae8": {
+  "en": "Can I upload invoices from different suppliers?",
+  "t": "Можно ли загружать счета от разных поставщиков?"
+ },
+ "1dd6b9dbfaa4": {
+  "en": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Да. Сканер не привязан к формату одного дистрибьютора. Он читает счета от широкопрофильных дистрибьюторов, а также от поставщиков овощей и фруктов, мяса, молочных продуктов, выпечки, напитков и бумажной продукции. Счета с необычным макетом или плохо читаемые фото могут потребовать более тщательной проверки."
+ },
+ "2f6c7b233d4e": {
+  "en": "Can I correct extracted information?",
+  "t": "Можно ли исправить распознанную информацию?"
+ },
+ "29501d8ff51d": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "t": "Да. В приложении каждый счёт, прочитанный MiseView, ждёт вашей проверки, и вы можете исправить любое значение, прежде чем оно повлияет на ваши цены и затраты. Бесплатный сканер на этом сайте выделяет строки, требующие проверки, а его результаты можно скачать в формате CSV."
+ },
+ "8bca9469b021": {
+  "en": "How are recipe costs calculated?",
+  "t": "Как рассчитывается стоимость рецептов?"
+ },
+ "70136b08c678": {
+  "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "t": "Каждый ингредиент рецепта сопоставляется с его последней ценой из счетов ваших поставщиков и пересчитывается в единицу измерения рецепта. Стоимость партии делится на выход, что даёт стоимость порции. Полуфабрикаты, например соусы, рассчитываются первыми и переносятся в каждое блюдо, где они используются. Когда приходит новый счёт, затронутые рецепты пересчитываются."
+ },
+ "59c8840d5d42": {
+  "en": "Can I manage multiple restaurant locations?",
+  "t": "Можно ли управлять несколькими заведениями?"
+ },
+ "388e5be3bec9": {
+  "en": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "t": "Да. Каждое заведение оплачивается как отдельная подписка, а P&L можно смотреть по каждому заведению. Для крупных сетей воспользуйтесь <1>формой запроса</1>, и мы обсудим вашу ситуацию."
+ },
+ "b362508f4178": {
+  "en": "Is there an iPhone app?",
+  "t": "Есть ли приложение для iPhone?"
+ },
+ "dcc7ab213243": {
+  "en": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "t": "MiseView работает в браузере вашего телефона, поэтому ничего скачивать не нужно. На iPhone откройте <1>app.miseview.com</1> в Safari, нажмите «Поделиться», затем «На экран „Домой“»: у приложения появится своя иконка, оно будет открываться на весь экран, как обычное приложение, и вы сможете фотографировать счета прямо камерой."
+ },
+ "588fae83bfd9": {
+  "en": "There isn’t an App Store app yet.",
+  "t": "Приложения в App Store пока нет."
+ },
+ "8d6190d81baa": {
+  "en": "Can I export my data?",
+  "t": "Можно ли экспортировать мои данные?"
+ },
+ "64c0b81756cf": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "t": "Да. В любой момент можно скачать все свои данные в виде ZIP-архива с файлами CSV, поэтому ваша информация никогда не оказывается взаперти. Результаты бесплатного сканера на этом сайте скачиваются в формате CSV."
+ },
+ "68ee6b44d25e": {
+  "en": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "t": "Частые вопросы | MiseView: сканирование счетов и калькуляция рецептов для ресторанов"
+ },
+ "73b149167e97": {
+  "en": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "t": "Ответы о сканировании счетов в MiseView, калькуляции рецептов, точности, интеграции с POS-системами, безопасности, оплате, отмене подписки и экспорте данных."
+ },
+ "e7160fb8ff52": {
+  "en": "About MiseView",
+  "t": "О MiseView"
+ },
+ "bf9ccb298c15": {
+  "en": "Financial visibility, without more work.",
+  "t": "Финансовая прозрачность без лишней работы."
+ },
+ "e8b8fc735028": {
+  "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "t": "Название происходит от <1>mise en place</1>: всё на своих местах до начала сервиса. MiseView применяет ту же дисциплину к цифрам — каждая статья затрат на виду."
+ },
+ "eea07538476e": {
+  "en": "What we believe",
+  "t": "Во что мы верим"
+ },
+ "c41379798076": {
+  "en": "Three principles.",
+  "t": "Три принципа."
+ },
+ "bfc3a6e39960": {
+  "en": "They shape every screen we build and every number we show.",
+  "t": "Они определяют каждый экран, который мы создаём, и каждую цифру, которую показываем."
+ },
+ "74409d87b13f": {
+  "en": "Kitchen first",
+  "t": "Кухня прежде всего"
+ },
+ "ba2d796e01d6": {
+  "en": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "t": "Для тех, кто стоит у плиты и ведёт офис, а не для бухгалтеров. Если функция добавляет шагов в загруженный день, мы её не выпускаем."
+ },
+ "a32d69e64b69": {
+  "en": "Honest numbers",
+  "t": "Честные цифры"
+ },
+ "126c6549005d": {
+  "en": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "t": "Каждую цифру можно проследить до счёта и рецепта, которые вы подтвердили. Демонстрации помечены как демонстрации, а оценки — как оценки."
+ },
+ "c7aa4d499cd2": {
+  "en": "Less typing",
+  "t": "Меньше ручного ввода"
+ },
+ "47c026ce5208": {
+  "en": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "t": "Фотографируйте счета и книги рецептов, которые у вас уже есть, вместо того чтобы вводить всё дважды."
+ },
+ "657f11109dd6": {
+  "en": "Where we are today",
+  "t": "Где мы сейчас"
+ },
+ "6aaf40ee173b": {
+  "en": "Live, and built in the open.",
+  "t": "Работаем. И развиваемся открыто."
+ },
+ "2b2a411197a3": {
+  "en": "Company stage",
+  "t": "Стадия компании"
+ },
+ "65c821a596ce": {
+  "en": "Live",
+  "t": "Работает"
+ },
+ "b06734447f78": {
+  "en": "Available to use now",
+  "t": "Уже доступно"
+ },
+ "ec8dcad3322d": {
+  "en": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "t": "Распознавание счетов, калькуляция рецептов, история цен, прибыльность меню, еженедельный P&L"
+ },
+ "63402aa8de91": {
+  "en": "Free without an account",
+  "t": "Бесплатно и без аккаунта"
+ },
+ "9069e98160e4": {
+  "en": "Customer accounts",
+  "t": "Аккаунты клиентов"
+ },
+ "bc80ca69dde5": {
+  "en": "Start a 14-day free trial",
+  "t": "Начните 14-дневный бесплатный пробный период"
+ },
+ "ed4768639a5c": {
+  "en": "$179 per location per month, or $1,948 per year",
+  "t": "$179 за заведение в месяц или $1,948 в год"
+ },
+ "24cd19df207f": {
+  "en": "About MiseView | Built by a Restaurant Operator",
+  "t": "О MiseView | Создано ресторатором-практиком"
+ },
+ "d6b8aac4136e": {
+  "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "t": "MiseView создал ресторатор-практик, чтобы дать владельцам финансовую прозрачность без лишней административной работы."
+ },
+ "e73a133ec1a7": {
+  "en": "Your numbers are your business.",
+  "t": "Ваши цифры — ваше дело."
+ },
+ "546d00a3c600": {
+  "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "t": "Финансовые данные ресторана требуют бережного отношения. Вот что именно работает сегодня и о чём мы не заявляем."
+ },
+ "7f8f8647e325": {
+  "en": "In place today",
+  "t": "Уже работает"
+ },
+ "9f56b83174ef": {
+  "en": "The live invoice scanner and this website.",
+  "t": "Онлайн-сканер счетов и этот сайт."
+ },
+ "ad117c46e559": {
+  "en": "Encrypted connections",
+  "t": "Зашифрованные соединения"
+ },
+ "efeba8c3a7fb": {
+  "en": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "t": "Сайт работает только по HTTPS. Запросы по обычному HTTP перенаправляются."
+ },
+ "15c1148de617": {
+  "en": "Invoices aren’t stored",
+  "t": "Счета не сохраняются"
+ },
+ "32adefdaeb1c": {
+  "en": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "t": "Файлы, которые вы сканируете, передаются поставщику модели ИИ через нашего хостинг-провайдера только для того, чтобы прочитать строки и цены. MiseView не сохраняет ни файл, ни результаты; они остаются во вкладке браузера, пока вы её не закроете или не скачаете их."
+ },
+ "78d5368d3477": {
+  "en": "Upload checks on the server",
+  "t": "Проверка загрузок на сервере"
+ },
+ "ee243e7a4c64": {
+  "en": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "t": "Сканер принимает файлы JPEG, PNG, WebP, GIF и PDF размером до 7 МБ. Тип, размер и сигнатура содержимого файла проверяются на сервере до какой-либо обработки."
+ },
+ "e663f74edb9d": {
+  "en": "Rate limiting",
+  "t": "Ограничение частоты запросов"
+ },
+ "45ee77bf67de": {
+  "en": "Repeated scans from the same connection are limited to prevent abuse.",
+  "t": "Повторные сканирования с одного и того же подключения ограничены для защиты от злоупотреблений."
+ },
+ "c42a4d527308": {
+  "en": "No secrets in your browser",
+  "t": "Никаких секретов в вашем браузере"
+ },
+ "d7f555b7533c": {
+  "en": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "t": "Ключи сервиса ИИ хранятся только на сервере. В коде сайта нет ничего конфиденциального."
+ },
+ "a114b74b662f": {
+  "en": "Analytics stay out of your data",
+  "t": "Аналитика не касается ваших данных"
+ },
+ "01eb7c002d16": {
+  "en": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "t": "Если аналитика включена, она получает только посещения страниц и анонимные события взаимодействия. Содержимое счетов, рецепты, значения калькулятора и данные форм никогда не передаются в сервисы аналитики или рекламы."
+ },
+ "73fba01302b2": {
+  "en": "Form protection",
+  "t": "Защита форм"
+ },
+ "8bb81d4e5704": {
+  "en": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "t": "Формы обратной связи и запроса доступа используют фильтрацию спама и хранятся у нашего хостинг-провайдера, чтобы мы могли ответить."
+ },
+ "eb30912f5b54": {
+  "en": "Your MiseView account.",
+  "t": "Ваш аккаунт MiseView."
+ },
+ "30d653fbfd7e": {
+  "en": "Secure sign-in",
+  "t": "Безопасный вход"
+ },
+ "dafd2e571d25": {
+  "en": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "t": "Вход по электронной почте и паролю — с подтверждением почты и восстановлением пароля — или через Google."
+ },
+ "9157904988df": {
+  "en": "Customer data isolation",
+  "t": "Изоляция данных клиентов"
+ },
+ "c1447dd62949": {
+  "en": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "t": "Данные каждого ресторана хранятся в базе данных отдельно, с защитой на уровне строк, и каждый запрос проходит авторизацию на сервере, поэтому один ресторан никогда не увидит счета, рецепты или цены другого."
+ },
+ "b3e3bbc9103b": {
+  "en": "Access control",
+  "t": "Управление доступом"
+ },
+ "38cbe375acff": {
+  "en": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "t": "У участников команды есть роли (владелец, менеджер, шеф или сотрудник), поэтому владельцы решают, кто может видеть финансовые данные."
+ },
+ "44357ae55a21": {
+  "en": "Payments",
+  "t": "Платежи"
+ },
+ "c537ab74bccf": {
+  "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "t": "Подписки обрабатывает Stripe. MiseView никогда не видит и не хранит номера карт."
+ },
+ "e8cd27a50d8f": {
+  "en": "Export and deletion",
+  "t": "Экспорт и удаление"
+ },
+ "76231e333e8c": {
+  "en": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "t": "В любой момент можно скачать все свои данные в виде ZIP-архива с файлами CSV, а владелец может безвозвратно удалить ресторан и его данные в приложении."
+ },
+ "9f5b227d5c18": {
+  "en": "What we don’t claim",
+  "t": "О чём мы не заявляем"
+ },
+ "f7aa2767154e": {
+  "en": "No badges we haven’t earned.",
+  "t": "Никаких незаслуженных значков."
+ },
+ "200a4ec6235c": {
+  "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "t": "У MiseView сейчас нет сертификата SOC 2 или любого другого сертификата безопасности, и мы не делаем заявлений о стандартах шифрования или программах соответствия сверх того, что описано на этой странице. Когда это изменится, мы сообщим об этом здесь."
+ },
+ "76104ea56f04": {
+  "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "t": "Обнаружили проблему с безопасностью? Пожалуйста, <1>свяжитесь с нами</1>, и мы оперативно ответим."
+ },
+ "7e0f0ed88b8e": {
+  "en": "Security & Customer Data | MiseView",
+  "t": "Безопасность и данные клиентов | MiseView"
+ },
+ "ff4c8cf66299": {
+  "en": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "t": "Как MiseView защищает счета, рецепты и финансовые данные ресторанов: вход, разделение данных, роли, платежи, экспорт и удаление."
+ },
+ "76b684eda9e4": {
+  "en": "Talk to us.",
+  "t": "Напишите нам."
+ },
+ "4b4f7b1d0f5b": {
+  "en": "Questions, a demo request or support.",
+  "t": "Вопросы, запрос демо или поддержка."
+ },
+ "f1ab30df0c90": {
+  "en": "Helpful to include",
+  "t": "Полезно указать"
+ },
+ "a99fd5d30f46": {
+  "en": "How many invoices you receive each week",
+  "t": "Сколько счетов вы получаете в неделю"
+ },
+ "187c18167638": {
+  "en": "Roughly how many menu items you sell",
+  "t": "Примерно сколько позиций меню вы продаёте"
+ },
+ "739faf8eb5c8": {
+  "en": "How you track food cost today",
+  "t": "Как вы сейчас отслеживаете себестоимость продуктов"
+ },
+ "b01d3510968c": {
+  "en": "The number you wish you knew",
+  "t": "Какую цифру вам хотелось бы знать"
+ },
+ "670651e5b706": {
+  "en": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "t": "Ресторанные сети, поставщики, партнёры и пресса: воспользуйтесь <1>формой запроса</1>."
+ },
+ "dc2661eea803": {
+  "en": "Send a message",
+  "t": "Отправить сообщение"
+ },
+ "017d20818cc3": {
+  "en": "We reply by email, usually from the founder directly.",
+  "t": "Мы отвечаем по электронной почте, обычно лично основатель."
+ },
+ "709a23220f2c": {
+  "en": "Name",
+  "t": "Имя"
+ },
+ "84add5b29527": {
+  "en": "Email",
+  "t": "Эл. почта"
+ },
+ "1cce94c03d4a": {
+  "en": "Phone <1>(optional)</1>",
+  "t": "Телефон <1>(необязательно)</1>"
+ },
+ "3585d7553d86": {
+  "en": "Restaurant",
+  "t": "Ресторан"
+ },
+ "49d97c7a8e8d": {
+  "en": "What’s it about?",
+  "t": "Тема обращения"
+ },
+ "6e963a69f4b8": {
+  "en": "A general question",
+  "t": "Общий вопрос"
+ },
+ "e89c5a1fe5b1": {
+  "en": "Request a demo",
+  "t": "Запросить демо"
+ },
+ "37f230a7177c": {
+  "en": "Support with the MiseView app",
+  "t": "Поддержка по приложению MiseView"
+ },
+ "fa40b3e43621": {
+  "en": "Pricing or billing",
+  "t": "Цены или оплата"
+ },
+ "48f88ac322a0": {
+  "en": "Something else",
+  "t": "Другое"
+ },
+ "68f4145fee7d": {
+  "en": "Message",
+  "t": "Сообщение"
+ },
+ "c70a890d1411": {
+  "en": "Send message",
+  "t": "Отправить сообщение"
+ },
+ "d80e8ef62645": {
+  "en": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "t": "Мы используем ваши данные только для ответа. См. нашу <1>политику конфиденциальности</1>."
+ },
+ "1643ddebe87a": {
+  "en": "Message sent.",
+  "t": "Сообщение отправлено."
+ },
+ "62f08a7341f1": {
+  "en": "Thanks for reaching out. We’ll reply by email soon.",
+  "t": "Спасибо, что написали. Мы скоро ответим по электронной почте."
+ },
+ "d477cfb0aed5": {
+  "en": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Попробовать онлайн-сканер</1><2>На главную <3>→</3></2>"
+ },
+ "7cab1a5f8376": {
+  "en": "Contact MiseView | Questions, Demos and Support",
+  "t": "Связаться с MiseView | Вопросы, демо и поддержка"
+ },
+ "386842561c3f": {
+  "en": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "t": "Свяжитесь с MiseView, если у вас есть вопрос, запрос демо или проблема, требующая поддержки. Мы читаем каждое сообщение."
+ },
+ "dacddcd92293": {
+  "en": "Enter your name.",
+  "t": "Введите своё имя."
+ },
+ "b5cf031e0611": {
+  "en": "Enter your restaurant or company name.",
+  "t": "Введите название ресторана или компании."
+ },
+ "e20902bb7126": {
+  "en": "Write a short message so we know how to help.",
+  "t": "Напишите короткое сообщение, чтобы мы знали, чем помочь."
+ },
+ "8f1481e26ca1": {
+  "en": "Enquiries",
+  "t": "Запросы"
+ },
+ "59b768cb4545": {
+  "en": "Partners, groups and press.",
+  "t": "Партнёры, сети и пресса."
+ },
+ "3e9c37e0d24b": {
+  "en": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "t": "Ресторанные сети, поставщики, партнёры по интеграции и СМИ. Расскажите, что вы задумали."
+ },
+ "cc14b8c8d5b9": {
+  "en": "Good for",
+  "t": "Подходит для"
+ },
+ "60e540dccd76": {
+  "en": "Groups costing menus across several sites",
+  "t": "Сетей, которые рассчитывают меню для нескольких заведений"
+ },
+ "5e157b08f334": {
+  "en": "Suppliers who want their invoices read cleanly",
+  "t": "Поставщиков, которые хотят, чтобы их счета читались без ошибок"
+ },
+ "af800ec8bb4e": {
+  "en": "POS, inventory and accounting integrations",
+  "t": "Интеграций с POS-системами, учётом запасов и бухгалтерией"
+ },
+ "d9cffa2d6589": {
+  "en": "Press, podcasts and speaking requests",
+  "t": "Прессы, подкастов и приглашений выступить"
+ },
+ "8d608d081b5d": {
+  "en": "A quick product question? The <1>contact form</1> is faster.",
+  "t": "Короткий вопрос о продукте? <1>Форма обратной связи</1> — быстрее."
+ },
+ "ad01ea72e210": {
+  "en": "Send an enquiry",
+  "t": "Отправить запрос"
+ },
+ "0f8c81e4d952": {
+  "en": "We’ll come back to you by email.",
+  "t": "Мы ответим вам по электронной почте."
+ },
+ "59f279e1f88e": {
+  "en": "Enquiry type",
+  "t": "Тип запроса"
+ },
+ "4238dc412264": {
+  "en": "Choose one",
+  "t": "Выберите вариант"
+ },
+ "68922542d22b": {
+  "en": "Restaurant group or multi-site",
+  "t": "Ресторанная сеть или несколько заведений"
+ },
+ "119e50431efc": {
+  "en": "Supplier or distributor",
+  "t": "Поставщик или дистрибьютор"
+ },
+ "ccc52a12c329": {
+  "en": "Partnership or integration",
+  "t": "Партнёрство или интеграция"
+ },
+ "9eca045e9749": {
+  "en": "Pricing or a guided demo",
+  "t": "Цены или демо с сопровождением"
+ },
+ "b19f00c09877": {
+  "en": "Press or media",
+  "t": "Пресса или СМИ"
+ },
+ "0401729c31ea": {
+  "en": "Investment",
+  "t": "Инвестиции"
+ },
+ "d8a05b05fb1e": {
+  "en": "Company or restaurant",
+  "t": "Компания или ресторан"
+ },
+ "9e3d184d46a1": {
+  "en": "Your role <1>(optional)</1>",
+  "t": "Ваша должность <1>(необязательно)</1>"
+ },
+ "67c4d0506a44": {
+  "en": "Not applicable",
+  "t": "Не применимо"
+ },
+ "5d118267976b": {
+  "en": "Tell us more",
+  "t": "Расскажите подробнее"
+ },
+ "4fba49b06fc9": {
+  "en": "Send enquiry",
+  "t": "Отправить запрос"
+ },
+ "3946ff101709": {
+  "en": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "t": "Мы используем ваши данные только для ответа. См. нашу <1>политику конфиденциальности</1>."
+ },
+ "128c401b986e": {
+  "en": "Enquiry received.",
+  "t": "Запрос получен."
+ },
+ "9b731b595c0c": {
+  "en": "Thanks. We’ll get back to you shortly.",
+  "t": "Спасибо. Мы скоро свяжемся с вами."
+ },
+ "dbfdb45cfa76": {
+  "en": "Partners, Groups & Press Enquiries | MiseView",
+  "t": "Запросы от партнёров, сетей и прессы | MiseView"
+ },
+ "177b98bb4b0e": {
+  "en": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "t": "Ресторанные сети, поставщики, партнёры по интеграции и пресса: отправьте запрос в MiseView."
+ },
+ "2b964e98268d": {
+  "en": "Enter your company or restaurant.",
+  "t": "Введите название компании или ресторана."
+ },
+ "cfccf7795553": {
+  "en": "e.g. Owner, Head chef",
+  "t": "например, владелец, шеф-повар"
+ },
+ "10ee1cada000": {
+  "en": "Tell us a little about your enquiry.",
+  "t": "Расскажите немного о своём запросе."
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "Спасибо"
+ },
+ "fa97725633bd": {
+  "en": "Got it.",
+  "t": "Получено."
+ },
+ "858f9c252895": {
+  "en": "Your details arrived safely. We’ll be in touch soon.",
+  "t": "Ваши данные успешно получены. Мы скоро свяжемся с вами."
+ },
+ "786c530adb2e": {
+  "en": "<1>Back to home</1><2>Scan an invoice</2>",
+  "t": "<1>На главную</1><2>Сканировать счёт</2>"
+ },
+ "e24f43ad4a98": {
+  "en": "Thank you | MiseView",
+  "t": "Спасибо | MiseView"
+ },
+ "5a66c83a555b": {
+  "en": "Your submission was received.",
+  "t": "Ваша заявка получена."
+ },
+ "1807837e70f0": {
+  "en": "This page isn’t on the menu.",
+  "t": "Этой страницы нет в меню."
+ },
+ "aae5c0460d61": {
+  "en": "The link may be old or mistyped. These are good places to start.",
+  "t": "Возможно, ссылка устарела или в ней опечатка. С этих страниц удобно начать."
+ },
+ "e110faa3e0cd": {
+  "en": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "t": "<1>Главная</1><2>Продукт</2><3>Цены <4>→</4></3>"
+ },
+ "09e5187817d8": {
+  "en": "Page not found | MiseView",
+  "t": "Страница не найдена | MiseView"
+ },
+ "af3f69e85511": {
+  "en": "The page you were looking for could not be found.",
+  "t": "Страница, которую вы искали, не найдена."
+ },
+ "222fb16a1201": {
+  "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "t": "Вы отсканировали много счетов за короткое время. Пожалуйста, подождите немного и попробуйте снова."
+ },
+ "45a7a7158639": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "t": "Вы достигли сегодняшнего лимита бесплатного сканера. Начните бесплатный пробный период MiseView на https://app.miseview.com/signup, чтобы сканировать больше."
+ },
+ "0c65f192a173": {
+  "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "t": "Бесплатный сканер достиг дневного лимита. Пожалуйста, попробуйте завтра."
+ },
+ "b4feb5e6fd80": {
+  "en": "The free scanner is temporarily unavailable. Please try again later.",
+  "t": "Бесплатный сканер временно недоступен. Пожалуйста, попробуйте позже."
+ },
+ "39c5c101c45a": {
+  "en": "This scanner can only be used from miseview.com.",
+  "t": "Этим сканером можно пользоваться только с miseview.com."
+ },
+ "38f42dd10d48": {
+  "en": "The upload could not be read.",
+  "t": "Не удалось прочитать загруженный файл."
+ },
+ "6af936763549": {
+  "en": "That file is too large. Please use a file under 7 MB.",
+  "t": "Файл слишком большой. Пожалуйста, используйте файл меньше 7 МБ."
+ },
+ "51be37af90d2": {
+  "en": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "t": "Пожалуйста, загрузите фото (JPEG, PNG, WebP) или PDF."
+ },
+ "593dae07ecf5": {
+  "en": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "t": "Этот файл не похож на корректное фото или PDF. Пожалуйста, попробуйте другой файл."
+ },
+ "1329e565b465": {
+  "en": "Please complete the verification and try again.",
+  "t": "Пожалуйста, пройдите проверку и попробуйте снова."
+ },
+ "cba41814177b": {
+  "en": "lb",
+  "t": "фунт"
+ },
+ "526c6e03564b": {
+  "en": "oz",
+  "t": "унц."
+ },
+ "212a18f0a2b1": {
+  "en": "fl oz",
+  "t": "жидк. унц."
+ },
+ "03ec648cb18e": {
+  "en": "gal",
+  "t": "гал."
+ },
+ "b6f9e6ea09c1": {
+  "en": "qt",
+  "t": "кварта"
+ },
+ "bc811258ae9f": {
+  "en": "pt",
+  "t": "пинта"
+ },
+ "2c80b2a2bbaf": {
+  "en": "ea",
+  "t": "шт."
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "шт."
+ },
+ "1389845b02c0": {
+  "en": "kg",
+  "t": "кг"
+ },
+ "54fd1711209f": {
+  "en": "g",
+  "t": "г"
+ },
+ "07c342be6e56": {
+  "en": "l",
+  "t": "л"
+ },
+ "d160e0986aca": {
+  "en": "L",
+  "t": "л"
+ },
+ "b331fc67af2f": {
+  "en": "ml",
+  "t": "мл"
+ },
+ "0df9eea0bad5": {
+  "en": "unit",
+  "t": "ед."
+ },
+ "6406510c31e0": {
+  "en": "case",
+  "t": "ящик"
+ },
+ "04500e0d54e0": {
+  "en": "dozen",
+  "t": "дюжина"
+ },
+ "6c9fc9908984": {
+  "en": "Close menu",
+  "t": "Закрыть меню"
+ },
+ "ab90d9d736f9": {
+  "en": "This field is required.",
+  "t": "Это поле обязательно."
+ },
+ "75d15267ea4e": {
+  "en": "Enter a valid email address, like name@restaurant.com.",
+  "t": "Введите корректный адрес электронной почты, например name@restaurant.com."
+ },
+ "962bc148a616": {
+  "en": "Check the format of this field.",
+  "t": "Проверьте формат этого поля."
+ },
+ "91551fa5a2fd": {
+  "en": "This looks too short.",
+  "t": "Слишком коротко."
+ },
+ "709d64b628d0": {
+  "en": "This is too long.",
+  "t": "Слишком длинно."
+ },
+ "aec179948893": {
+  "en": "Please check the highlighted fields.",
+  "t": "Пожалуйста, проверьте выделенные поля."
+ },
+ "cf765512cc6d": {
+  "en": "Sending…",
+  "t": "Отправка…"
+ },
+ "9de5a331d990": {
+  "en": "Thanks. We received your submission.",
+  "t": "Спасибо. Мы получили вашу заявку."
+ },
+ "b8a6a0919292": {
+  "en": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "t": "Не удалось отправить. Проверьте подключение и попробуйте снова. Если ошибка повторяется, напишите нам со страницы контактов."
+ },
+ "329d1c3bd1af": {
+  "en": "Enter a whole number from {min} to {max}.",
+  "t": "Введите целое число от {min} до {max}."
+ },
+ "710d2f4ee941": {
+  "en": "Enter a number from {min} to {max}.",
+  "t": "Введите число от {min} до {max}."
+ },
+ "08831924dbc1": {
+  "en": "Under 1 min",
+  "t": "Меньше 1 мин"
+ },
+ "a47d8efbcf4d": {
+  "en": "{m} min",
+  "t": "{m} мин"
+ },
+ "c650b3cefb97": {
+  "en": "{h} hrs",
+  "t": "{h} ч"
+ },
+ "406f5682c2d1": {
+  "en": "{h} hr",
+  "t": "{h} ч"
+ },
+ "698d7aaa30dd": {
+  "en": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "t": "Не может превышать вашу текущую себестоимость продуктов ({fc}%). Используется {fc} п. п."
+ },
+ "5c681f9a12d5": {
+  "en": "Not from cash savings",
+  "t": "Не из денежной экономии"
+ },
+ "3516f559c3fb": {
+  "en": "Under 1 day",
+  "t": "Меньше 1 дня"
+ },
+ "a55aaec450c5": {
+  "en": "More than a year",
+  "t": "Больше года"
+ },
+ "c752c6dea2f9": {
+  "en": "{n} days",
+  "t": "{n} дн."
+ },
+ "7ee59d6fabe1": {
+  "en": "Per-location revenue × {n} locations = {total} a year.",
+  "t": "Выручка одного заведения × число заведений ({n}) = {total} в год."
+ },
+ "c6ad6c916d46": {
+  "en": "Per-location revenue × 1 location = {total} a year.",
+  "t": "Выручка одного заведения × 1 заведение = {total} в год."
+ },
+ "8ceb003afaf7": {
+  "en": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "t": "Общая выручка всех заведений ({n}) = {total} в год, без повторного умножения."
+ },
+ "71bb4287b702": {
+  "en": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "t": "Общая выручка вашего заведения = {total} в год, без повторного умножения."
+ },
+ "10e654799101": {
+  "en": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "t": "Структура за год: экономия на себестоимости продуктов {food}, экономия на зарплатах {payroll}, перераспределённое время {realloc}, подписка минус {sub}, чистая экономическая выгода {net}."
+ },
+ "039dbf6c70ce": {
+  "en": "At {price}/month and ${rate}/hour.",
+  "t": "При {price}/мес. и ${rate}/ч."
+ },
+ "e3cacdcf6ecf": {
+  "en": "Chicken breast, boneless",
+  "t": "Куриная грудка без кости"
+ },
+ "2d6b29b467e0": {
+  "en": "Brioche buns, 4\"",
+  "t": "Булочки бриошь, 4\""
+ },
+ "8dd067efd326": {
+  "en": "Mayonnaise, heavy duty",
+  "t": "Майонез повышенной плотности"
+ },
+ "1ae1d8d51021": {
+  "en": "All-purpose flour",
+  "t": "Мука универсальная"
+ },
+ "a68666bdf0e8": {
+  "en": "Canola fry oil",
+  "t": "Масло рапсовое для фритюра"
+ },
+ "20afaf977e12": {
+  "en": "Breading",
+  "t": "Панировка"
+ },
+ "e9c35cbc519b": {
+  "en": "flour, buttermilk, oil",
+  "t": "мука, пахта, масло"
+ },
+ "a99a6854c87d": {
+  "en": "Smash burger",
+  "t": "Смэш-бургер"
+ },
+ "95ec05297c8c": {
+  "en": "No change",
+  "t": "Без изменений"
+ },
+ "4753ca76c7f3": {
+  "en": "Reading sample invoice…",
+  "t": "Читаем пример счёта…"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "Итого"
+ },
+ "074ab1871c9c": {
+  "en": "Recipe costs updated",
+  "t": "Стоимость рецептов обновлена"
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "Следить"
+ },
+ "e29a79fe0c34": {
+  "en": "Review",
+  "t": "Проверить"
+ },
+ "30aa2f6018b3": {
+  "en": "No chicken",
+  "t": "Без курицы"
+ },
+ "5558e64ba1db": {
+  "en": "Reading the invoice…",
+  "t": "Читаем счёт…"
+ },
+ "3416f9b80b60": {
+  "en": "Finding every line item…",
+  "t": "Находим каждую строку…"
+ },
+ "5ad37b4f819f": {
+  "en": "Reading pack sizes…",
+  "t": "Читаем фасовку…"
+ },
+ "183dfde0b391": {
+  "en": "Working out your price per unit…",
+  "t": "Рассчитываем цену за единицу…"
+ },
+ "ff2538b7cbed": {
+  "en": "Checking the math…",
+  "t": "Проверяем расчёты…"
+ },
+ "03eb00f1916e": {
+  "en": "Almost there…",
+  "t": "Почти готово…"
+ },
+ "de747d6222f2": {
+  "en": "Please choose a photo or a PDF of your invoice.",
+  "t": "Пожалуйста, выберите фото или PDF своего счёта."
+ },
+ "4f2a21b92f34": {
+  "en": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "t": "Этот PDF больше 7 МБ. Попробуйте экспортировать копию меньшего размера или сфотографировать страницу."
+ },
+ "08e491317b1d": {
+  "en": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "t": "Этот формат фото не открывается в вашем браузере. Пожалуйста, используйте JPEG или PNG или выберите в настройках камеры «Наиболее совместимый»."
+ },
+ "40751042e595": {
+  "en": "We couldn’t scan that one.",
+  "t": "Не удалось отсканировать этот файл."
+ },
+ "36c4a06fc249": {
+  "en": "Scanning…",
+  "t": "Сканирование…"
+ },
+ "9a3ea0598e7f": {
+  "en": "Something went wrong. Please try again.",
+  "t": "Что-то пошло не так. Пожалуйста, попробуйте снова."
+ },
+ "5c20ad9c30cb": {
+  "en": "The scan was interrupted. Please try again.",
+  "t": "Сканирование прервано. Пожалуйста, попробуйте снова."
+ },
+ "67124f44ff88": {
+  "en": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "t": "Это не похоже на счёт поставщика. Попробуйте сфотографировать всю страницу счёта."
+ },
+ "5807972952d4": {
+  "en": "Pack size unclear",
+  "t": "Фасовка неясна"
+ },
+ "ba03aa8b94b1": {
+  "en": "Supplier invoice",
+  "t": "Счёт поставщика"
+ },
+ "f71106fefb6b": {
+  "en": "Invoice {n}",
+  "t": "Счёт {n}"
+ },
+ "d0e61e115e0b": {
+  "en": "Invoice details not printed",
+  "t": "Реквизиты счёта не напечатаны"
+ },
+ "4a76e9ac398a": {
+  "en": "1 item read",
+  "t": "Прочитана 1 позиция"
+ },
+ "9aee2e9572ab": {
+  "en": "{n} items read",
+  "t": "Прочитано позиций: {n}"
+ },
+ "e77e8b5fd3a3": {
+  "en": "{n} priced per unit",
+  "t": "С ценой за единицу: {n}"
+ },
+ "ddf9d0a939fb": {
+  "en": "Lines add up to the subtotal",
+  "t": "Строки сходятся с промежуточным итогом"
+ },
+ "2ce8b683121f": {
+  "en": "Lines total {lines}, invoice says {subtotal}",
+  "t": "Сумма строк {lines}, в счёте {subtotal}"
+ },
+ "1f4d16b001d4": {
+  "en": "{n} to review",
+  "t": "На проверку: {n}"
+ },
+ "ddb3cacefb82": {
+  "en": "Check flags",
+  "t": "Проверьте отметки"
+ },
+ "9591213329cb": {
+  "en": "Math doesn’t add up",
+  "t": "Расчёты не сходятся"
+ },
+ "99d4ceaeba01": {
+  "en": "Low confidence",
+  "t": "Низкая уверенность"
+ },
+ "97f7359ed801": {
+  "en": "Subtotal",
+  "t": "Промежуточный итог"
+ },
+ "9be70f66f8dd": {
+  "en": "Tax",
+  "t": "Налог"
+ },
+ "50d6d206a126": {
+  "en": "1 ingredient",
+  "t": "1 ингредиент"
+ },
+ "175d2d030d82": {
+  "en": "{n} ingredients",
+  "t": "Ингредиентов: {n}"
+ },
+ "9573c1f80d8f": {
+  "en": "Week {n}",
+  "t": "Неделя {n}"
+ },
+ "543989167732": {
+  "en": "Sales {v}",
+  "t": "Продажи {v}"
+ },
+ "d10f62616cd2": {
+  "en": "Food cost {v}",
+  "t": "Себестоимость продуктов {v}"
+ },
+ "b6e64f78009a": {
+  "en": "Kept {v}",
+  "t": "Остаётся {v}"
+ },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "Завершено"
+ },
+ "ae18b70a520d": {
+  "en": "Reading…",
+  "t": "Читаем…"
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "Готово"
+ },
+ "536d1becc4f5": {
+  "en": "▲ {pct} since last invoice",
+  "t": "▲ {pct} с последнего счёта"
+ },
+ "e4ec86e92355": {
+  "en": "last invoice",
+  "t": "последний счёт"
+ },
+ "ebed2e438929": {
+  "en": "{price} per pound",
+  "t": "{price} за фунт"
+ },
+ "cef0efe31b8c": {
+  "en": "cost {cost} · food cost {fc}",
+  "t": "стоимость {cost} · себестоимость продуктов {fc}"
+ },
+ "584a3de23aee": {
+  "en": "Review price",
+  "t": "Проверить цену"
+ }
+}

@@ -1,0 +1,3434 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "跳到主要内容"
+ },
+ "8791f32ca243": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "t": "<1>产品</1><2>工作原理</2><3>动手试试</3><4>价格</4><5>扫描工具</5><6>关于我们</6>"
+ },
+ "910ff19ecd93": {
+  "en": "<1>Log In</1> <2>Get Started</2>",
+  "t": "<1>登录</1> <2>立即开始</2>"
+ },
+ "1e0fbc1468d6": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>产品</1><2>工作原理</2><3>动手试试</3><4>价格</4><5>关于我们</5><6>在线发票扫描工具</6><7>登录</7>"
+ },
+ "c91d9bfea19a": {
+  "en": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "t": "<1>立即开始</1> <2>计算您能省多少</2>"
+ },
+ "d9d66b6cd092": {
+  "en": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "t": "<1>扣除食材成本后留存 · 未扣人工和租金</1><2>$0</2>"
+ },
+ "f2c2afc23caa": {
+  "en": "<1>Food cost this week</1><2>—</2>",
+  "t": "<1>本周食材成本率</1><2>—</2>"
+ },
+ "0d3c66af33fe": {
+  "en": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "t": "<1>第6周 · 鸡肉涨价10.8%</1><2>食材成本率升至31.4%</2>"
+ },
+ "4d7be0a5fdd1": {
+  "en": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "t": "<1>第8周 · 发现问题，重新定价</1><2>回到30%以下，并持续下降</2>"
+ },
+ "cd97a4afd6ec": {
+  "en": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "t": "<1><2></2>留存</1><3><4></4>食材成本</3><5><6></6>超过30%</5><7>12周</7>"
+ },
+ "7dd58eee3057": {
+  "en": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "t": "示意：一家虚构餐厅12周的销售额，分为食材成本和留存部分。并非客户实际结果。"
+ },
+ "85425386629b": {
+  "en": "Photo: mediha ekici / Unsplash",
+  "t": "照片：mediha ekici / Unsplash"
+ },
+ "9663083f6ce8": {
+  "en": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "t": "<1><2>看清成本。</2></1><3><4>守住利润。</4></3>"
+ },
+ "2dbd252d3cf4": {
+  "en": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "t": "拍下供应商发票，MiseView会读取每一行，算出您每磅实际支付的价格，并显示这对菜单上每道菜品的影响。"
+ },
+ "f0a07d25d159": {
+  "en": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "t": "免费开始 · 之后每月$179<1>（每家门店）</1> <2>→</2>"
+ },
+ "b04377e557d9": {
+  "en": "Per invoice",
+  "t": "每张发票"
+ },
+ "ce70caaad427": {
+  "en": "1 photo",
+  "t": "1张照片"
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "已核对"
+ },
+ "5c472d3da335": {
+  "en": "Every line",
+  "t": "每一行"
+ },
+ "22357ca6e782": {
+  "en": "Free trial",
+  "t": "免费试用"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14天"
+ },
+ "3ac963a774b3": {
+  "en": "Breaks even at",
+  "t": "盈亏平衡点"
+ },
+ "389b217ed0b1": {
+  "en": "1 h 39 m/wk",
+  "t": "每周1小时39分钟"
+ },
+ "d921a30f9297": {
+  "en": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "t": "<1>MiseView</1> <2>工作原理</2> <3>价格变动</3> <4>动手试试</4> <5>功能一览</5> <6>节省测算</6> <7>价格</7> <8>立即开始</8>"
+ },
+ "9a42b8205e18": {
+  "en": "01 · Capture & extract",
+  "t": "01 · 拍摄与提取"
+ },
+ "05e605c81d63": {
+  "en": "One photo.<1/>Every line, understood.",
+  "t": "一张照片。<1/>每一行都读懂。"
+ },
+ "5685bf24fd8a": {
+  "en": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "t": "MiseView会识别供应商、发票号和日期，以及每个品项、包装规格和价格，然后算出您每磅、每加仑或每个实际支付的价格。每行合计都会与发票核对，错误在扩散之前就会显现出来。"
+ },
+ "2aa49fe767a3": {
+  "en": "<1><2>0</2>/6</1><3>lines read</3>",
+  "t": "<1><2>0</2>/6</1><3>行已读取</3>"
+ },
+ "5e2a86ac3687": {
+  "en": "<1>Ready</1><2>no typing</2>",
+  "t": "<1>就绪</1><2>无需手动输入</2>"
+ },
+ "43725bffeadc": {
+  "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "t": "<1>Harbor Foodservice</1><2>#10482 · 11月24日</2>"
+ },
+ "2443148b9c62": {
+  "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "t": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>"
+ },
+ "87687ec071a1": {
+  "en": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "t": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>"
+ },
+ "dcb6f5dd4489": {
+  "en": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "t": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>"
+ },
+ "cb658b4e69f7": {
+  "en": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "t": "<1>FLOUR AP 50LB</1><2>21.50</2>"
+ },
+ "e4a5dfdb9d3e": {
+  "en": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "t": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>"
+ },
+ "27b3d53c4d10": {
+  "en": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "t": "<1>FUEL SURCHARGE</1><2>4.95</2>"
+ },
+ "1347d74ba9bb": {
+  "en": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "t": "<1>鸡胸肉</1><2>$2.35/磅</2><3>40磅</3><4>+10.8%</4>"
+ },
+ "a8770d3c166e": {
+  "en": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "t": "<1>布里欧修面包</1><2>$0.60/个</2><3>48个</3><4>+7.1%</4>"
+ },
+ "bde940ff06a0": {
+  "en": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "t": "<1>蛋黄酱</1><2>$12.30/加仑</2><3>4加仑</3><4>+7.9%</4>"
+ },
+ "4b553dddd5b4": {
+  "en": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "t": "<1>中筋面粉</1><2>$0.43/磅</2><3>50磅</3><4></4>"
+ },
+ "e625bf0404fe": {
+  "en": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "t": "<1>芥花籽炸油</1><2>$1.09/磅</2><3>35磅</3><4></4>"
+ },
+ "fa61162adfa0": {
+  "en": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "t": "<1>燃油附加费</1><2>$4.95</2><3>费用</3><4></4>"
+ },
+ "250d68eed0ad": {
+  "en": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "t": "<1>✓ 合计相符</1><2>$236.60</2><3>明细行 + 费用 = 发票总额</3><4></4>"
+ },
+ "5c5fdc6dc996": {
+  "en": "Illustrative · sample invoice, fictional supplier",
+  "t": "示意 · 示例发票，虚构供应商"
+ },
+ "9a4d50df353b": {
+  "en": "02 · Connect",
+  "t": "02 · 关联"
+ },
+ "36dbc86d8594": {
+  "en": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "t": "鸡肉周二涨价，您的菜单周二就知道。"
+ },
+ "5d8a3fbb48f6": {
+  "en": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "t": "<1>鸡胸肉，每磅</1> <2>$2.12</2> <3>上一张发票</3>"
+ },
+ "6d0a8fd53ede": {
+  "en": "Chicken sandwich",
+  "t": "鸡肉三明治"
+ },
+ "ea562931f20e": {
+  "en": "Menu price",
+  "t": "菜单价格"
+ },
+ "71ed9f155352": {
+  "en": "Plate cost",
+  "t": "每份成本"
+ },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "毛利率"
+ },
+ "7fb64e3fd19d": {
+  "en": "Chicken tenders",
+  "t": "炸鸡柳"
+ },
+ "4cedcb229327": {
+  "en": "Grilled chicken salad",
+  "t": "烤鸡沙拉"
+ },
+ "2fe8641ccfc8": {
+  "en": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "t": "凡是用到某种食材的配方，都会根据带来变动的那张发票重新核算成本。无需更新任何电子表格。"
+ },
+ "66ce8a0413da": {
+  "en": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "t": "<1>每月毛利</1><2/><3>$0</3>"
+ },
+ "d4aaa2c7f858": {
+  "en": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "t": "示意 · 示例销量：每月1,100份三明治、800份鸡柳和450份沙拉"
+ },
+ "3fc56b707e5c": {
+  "en": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "t": "<1>75.8%</1><2>食材层面毛利率</2>"
+ },
+ "c5373349e7d8": {
+  "en": "03 · Understand",
+  "t": "03 · 洞察"
+ },
+ "42f5127befdb": {
+  "en": "Know what every plate earns.",
+  "t": "清楚每道菜品赚多少。"
+ },
+ "55fba946cedb": {
+  "en": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "t": "每道菜品的菜单价格、食材成本、毛利和毛利率，全部基于您实际支付的价格。"
+ },
+ "680a48fbf037": {
+  "en": "<1>Menu price</1><2>$13.25</2>",
+  "t": "<1>菜单价格</1><2>$13.25</2>"
+ },
+ "533f879610dc": {
+  "en": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "t": "<1>食材成本</1><2>$3.21 · 24.2%</2>"
+ },
+ "22656ff4330b": {
+  "en": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "t": "<1>未扣其他成本前的毛利</1><2>$10.04</2>"
+ },
+ "c3469c63dfa7": {
+  "en": "Illustrative · chicken sandwich, fictional restaurant",
+  "t": "示意 · 鸡肉三明治，虚构餐厅"
+ },
+ "440230808386": {
+  "en": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "t": "<1>每磅</1><2>只贵</2><3>几</3><4>美分。</4><5>一张</5><6>又一张</6><7>发票，</7><8>都是如此。</8><9>菜单</9><10>价格</10><11>一直</11><12>没变，</12><13>您的</13><14>利润</14><15>就</15><16>这样</16><17>悄悄地</17><18>从</18><19>后门</19><20>溜</20><21>走</21><22>了</22><23>。</23>"
+ },
+ "754bbf8bee37": {
+  "en": "Where profit leaks",
+  "t": "利润从哪里流失"
+ },
+ "7973525183f0": {
+  "en": "Small leaks.<1/>Every single week.",
+  "t": "漏洞虽小，<1/>却每周都在发生。"
+ },
+ "ee100c8a0d23": {
+  "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "t": "每份菜品上的几美分，一年累积下来就是数千美元。下面看看这些钱都去了哪里。"
+ },
+ "f8728db0112b": {
+  "en": "Prices rise without anyone noticing.",
+  "t": "价格上涨，却没人注意到。"
+ },
+ "9e55dd247f17": {
+  "en": "A few cents a pound, invoice after invoice.",
+  "t": "每磅涨几美分，一张发票接一张发票。"
+ },
+ "e2d2ebb21e52": {
+  "en": "Menu prices stay put.",
+  "t": "菜单价格一成不变。"
+ },
+ "59b924e3f0a6": {
+  "en": "The menu was priced against last year’s costs.",
+  "t": "菜单是按去年的成本定价的。"
+ },
+ "5dab631b4de3": {
+  "en": "Managers type invoices.",
+  "t": "经理手动录入发票。"
+ },
+ "48820754682d": {
+  "en": "Hours at a desk that belong on the floor.",
+  "t": "本该在前场的时间，耗在了办公桌前。"
+ },
+ "a7289b529cec": {
+  "en": "Recipe spreadsheets go stale.",
+  "t": "配方电子表格早已过时。"
+ },
+ "9871d7b02eb9": {
+  "en": "Costed once, then rarely touched again.",
+  "t": "成本核算过一次，之后就很少再动。"
+ },
+ "d02ed2843503": {
+  "en": "Plate costs are guesses.",
+  "t": "每份成本全靠猜。"
+ },
+ "2fc38887e30f": {
+  "en": "Margins are estimated, not measured.",
+  "t": "毛利率是估算的，不是实测的。"
+ },
+ "80b3f2e96fd6": {
+  "en": "Orders go out blind.",
+  "t": "订货全凭感觉。"
+ },
+ "e7e1c7f1b7a9": {
+  "en": "No idea what you paid for it last month.",
+  "t": "不清楚上个月进价是多少。"
+ },
+ "0425814f9f93": {
+  "en": "Paperwork becomes overtime.",
+  "t": "文书工作变成加班。"
+ },
+ "980d19ebc7e2": {
+  "en": "Finished after the shift, often at overtime rates.",
+  "t": "下班后才做完，常常还要按加班费率支付工资。"
+ },
+ "b691257bc499": {
+  "en": "THE FIX",
+  "t": "解决办法"
+ },
+ "9d91f8689529": {
+  "en": "See it the day it happens.",
+  "t": "当天发生，当天看到。"
+ },
+ "afa3d09bbadb": {
+  "en": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "t": "MiseView把每张发票转化为最新成本、最新毛利率和清晰的下一步行动。"
+ },
+ "58c76110f09c": {
+  "en": "By the numbers",
+  "t": "用数字说话"
+ },
+ "62b790d8fc5c": {
+  "en": "Built to give you time back.",
+  "t": "为帮您节省时间而打造。"
+ },
+ "c6f135b0c0f6": {
+  "en": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "t": "<1><2>1</2><3>张照片</3></1><4>即可录入一张发票，手机或电脑都行。</4>"
+ },
+ "f855c2916a44": {
+  "en": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "t": "<1>每一<2>行</2></1><3>在计入成本之前，都会与发票总额核对。</3>"
+ },
+ "a4a9810ca870": {
+  "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "t": "<1>1<2>小时</2> <3>39</3><4>分钟</4></1><5>每周节省的带薪工时即可抵消套餐费用（按每小时$25计）。</5>"
+ },
+ "c5021abb8acd": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "t": "<1><2>14</2><3>天</3></1><4>免费试用。开始试用需绑定信用卡或借记卡；可随时取消。</4>"
+ },
+ "7ddd66b689c9": {
+  "en": "Try it",
+  "t": "动手试试"
+ },
+ "1f4e248dbe31": {
+  "en": "Drag the price of chicken.",
+  "t": "拖动鸡肉价格。"
+ },
+ "0ef10294f7c7": {
+  "en": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "t": "看看三道菜品如何随之变化。每当有发票到来，MiseView回答的就是这个问题。"
+ },
+ "44beb251d265": {
+  "en": "<1>Chicken breast, per lb</1><2/>",
+  "t": "<1>鸡胸肉，每磅</1><2/>"
+ },
+ "6a5101cb2906": {
+  "en": "last invoice $2.12 · target food cost 28%",
+  "t": "上一张发票$2.12 · 目标食材成本率28%"
+ },
+ "4d7a8d454bc5": {
+  "en": "Chicken breast price per pound",
+  "t": "鸡胸肉每磅价格"
+ },
+ "80ea156e1b83": {
+  "en": "Healthy",
+  "t": "健康"
+ },
+ "b0d0e3564a3a": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "t": "<1>每月毛利变化（对比$2.12/磅）</1> <2>−$276</2>"
+ },
+ "2036001c6db0": {
+  "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "t": "示例菜单和销量，价格为虚构。食材成本率不超过28%为健康，不超过32%为关注，超出则为需复核。"
+ },
+ "3c4a18a19252": {
+  "en": "In the app today",
+  "t": "应用中现已提供"
+ },
+ "cd46dc380b02": {
+  "en": "Everything between the invoice and the plate.",
+  "t": "从发票到餐盘之间的一切。"
+ },
+ "bb374ac52a46": {
+  "en": "Available now",
+  "t": "现已推出"
+ },
+ "a2617a26a352": {
+  "en": "Invoice scanning",
+  "t": "发票扫描"
+ },
+ "7088b16bd035": {
+  "en": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "t": "照片或PDF均可。识别供应商、日期、品项、包装规格和单价，需要查看的明细行会被标记出来，供您核对。"
+ },
+ "5a7e41715f86": {
+  "en": "Recipe import & costing",
+  "t": "配方导入与成本核算"
+ },
+ "115d9e9eb0ce": {
+  "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "t": "导入配方后，每份成本会根据发票上的价格保持最新。"
+ },
+ "3203515b8e72": {
+  "en": "Menu profitability",
+  "t": "菜单盈利分析"
+ },
+ "e26184327c0f": {
+  "en": "Plate cost, food cost % and margin for every item.",
+  "t": "每道菜品的每份成本、食材成本率和毛利率。"
+ },
+ "08f3939fecc7": {
+  "en": "Supplier price alerts",
+  "t": "供应商价格提醒"
+ },
+ "cd5b855667c0": {
+  "en": "See every increase, and compare vendors for the same item.",
+  "t": "查看每一次涨价，并对比不同供应商同一品项的价格。"
+ },
+ "78915ded8e80": {
+  "en": "Weekly recap",
+  "t": "每周回顾"
+ },
+ "f797594b914b": {
+  "en": "Last week’s food cost and where the money went, every Monday.",
+  "t": "每周一告诉您上周的食材成本，以及钱花在了哪里。"
+ },
+ "4f8ba77d2f2d": {
+  "en": "Inventory counts & reporting",
+  "t": "库存盘点与报表"
+ },
+ "cb26d43b0cd9": {
+  "en": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "t": "根据您的采购和销售，生成支出、食材成本和每周损益表。"
+ },
+ "e8fabe8b9500": {
+  "en": "Square & Toast sales",
+  "t": "Square和Toast销售数据"
+ },
+ "53af8aa92eea": {
+  "en": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "t": "关联收银系统（POS）获取每日销售数据，或从其他任何系统上传CSV文件。"
+ },
+ "61009291d922": {
+  "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "t": "以下功能尚未开发，因此我们不作宣称：QuickBooks或Xero对接、人工成本核算、原生手机应用，以及向供应商下单。<1>查看完整平台 →</1>"
+ },
+ "88535df45625": {
+  "en": "Savings calculator",
+  "t": "节省计算器"
+ },
+ "88f8fd8f3837": {
+  "en": "Calculate your savings.",
+  "t": "计算您能节省多少。"
+ },
+ "7fc44e6d6a96": {
+  "en": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "t": "根据您餐厅的情况调整假设条件，所有结果会随之实时更新。"
+ },
+ "18c7434890a6": {
+  "en": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "t": "<1>年度净经济收益</1><2>$22,652</2><3>详情 ↓</3>"
+ },
+ "852907e53833": {
+  "en": "Your restaurant",
+  "t": "您的餐厅"
+ },
+ "93e061c64db2": {
+  "en": "Monthly revenue",
+  "t": "月营业额"
+ },
+ "de9347378458": {
+  "en": "Revenue entered as",
+  "t": "营业额填写方式"
+ },
+ "5df81561e7b9": {
+  "en": "Per location",
+  "t": "每家门店"
+ },
+ "797a4917230e": {
+  "en": "All locations",
+  "t": "所有门店"
+ },
+ "b1d1fa9c4b34": {
+  "en": "Revenue for one location × 1 location.",
+  "t": "单家门店营业额 × 1家门店。"
+ },
+ "a8312fd0f65e": {
+  "en": "Number of locations",
+  "t": "门店数量"
+ },
+ "aad4cf8b6627": {
+  "en": "Administrative time",
+  "t": "行政工作时间"
+ },
+ "daa8c4ba36f3": {
+  "en": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "t": "每家门店每周行政工时<1>发票、价格更新、配方成本核算、报表</1>"
+ },
+ "a23c4292a16b": {
+  "en": "hrs",
+  "t": "小时"
+ },
+ "8041df1a90d6": {
+  "en": "Share of that work automated",
+  "t": "其中可自动化的比例"
+ },
+ "100235887057": {
+  "en": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "t": "员工每小时综合用工成本<1>工资加税费和福利</1>"
+ },
+ "0c880eae6b69": {
+  "en": "/hr",
+  "t": "/小时"
+ },
+ "dbde19c6fae5": {
+  "en": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "t": "可减少工资支出的节省工时<1>减少带薪工时或加班。其余为重新分配的时间。</1>"
+ },
+ "e6e1b5861255": {
+  "en": "Food cost",
+  "t": "食材成本"
+ },
+ "1d76301c0334": {
+  "en": "Current food cost",
+  "t": "当前食材成本率"
+ },
+ "d1fb16255c21": {
+  "en": "Potential food cost reduction<1>Percentage points</1>",
+  "t": "食材成本率可降低幅度<1>百分点</1>"
+ },
+ "4abdfc6d463e": {
+  "en": "pts",
+  "t": "个百分点"
+ },
+ "f015f559f169": {
+  "en": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "t": "估算按每家门店一个MiseView订阅计算，价格为<1>每月$179</1>。"
+ },
+ "7c30f1c4974b": {
+  "en": "Reset to the example scenario",
+  "t": "恢复为示例场景"
+ },
+ "ca1739e77cb1": {
+  "en": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "t": "<1>年度总净经济收益</1> <2>$22,652</2>"
+ },
+ "a239b651a2e7": {
+  "en": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "t": "现金节省加上重新分配到其他工作的时间价值，已扣除订阅费用。"
+ },
+ "7cc73ad2d7f0": {
+  "en": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "t": "<1>预计净现金节省</1><2>$17,452</2><3>工资节省 + 食材成本节省 − 订阅费</3>"
+ },
+ "c1d809bc6799": {
+  "en": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "t": "<1>现金回报率</1><2>812%</2><3>净现金节省 ÷ 年订阅费</3>"
+ },
+ "1bd506bb2cae": {
+  "en": "Where the value comes from",
+  "t": "价值来源"
+ },
+ "19697c4cd329": {
+  "en": "Food cost savings",
+  "t": "食材成本节省"
+ },
+ "470f1f730236": {
+  "en": "Payroll savings",
+  "t": "工资节省"
+ },
+ "7bace2dbc416": {
+  "en": "Reallocated time",
+  "t": "重新分配的时间"
+ },
+ "8fde48f31aff": {
+  "en": "Subscription",
+  "t": "订阅费"
+ },
+ "fba62ba11730": {
+  "en": "Net benefit",
+  "t": "净收益"
+ },
+ "569e00cf33dc": {
+  "en": "Weekly hours recovered",
+  "t": "每周节省工时"
+ },
+ "b31e9840036f": {
+  "en": "Monthly hours recovered",
+  "t": "每月节省工时"
+ },
+ "3991b9f00229": {
+  "en": "Annual hours recovered",
+  "t": "每年节省工时"
+ },
+ "068eaa8a5a17": {
+  "en": "Annual labor value",
+  "t": "年度人工价值"
+ },
+ "6776a5048329": {
+  "en": "Estimated payroll savings",
+  "t": "预计工资节省"
+ },
+ "c0c9e074feb6": {
+  "en": "Reallocated time value",
+  "t": "重新分配的时间价值"
+ },
+ "acc1c1879b51": {
+  "en": "Annual food cost savings",
+  "t": "年度食材成本节省"
+ },
+ "fdb44d92dc2e": {
+  "en": "Total potential annual benefit",
+  "t": "年度潜在总收益"
+ },
+ "0baa81aff20d": {
+  "en": "Subscription for a year (monthly plan)",
+  "t": "一年订阅费（月付套餐）"
+ },
+ "c984411cf2ed": {
+  "en": "New food cost",
+  "t": "新食材成本率"
+ },
+ "9915cffa6482": {
+  "en": "Break-even, weekly paid time",
+  "t": "盈亏平衡所需的每周带薪工时"
+ },
+ "02b10d843770": {
+  "en": "1 hr 39 min",
+  "t": "1小时39分钟"
+ },
+ "58eeb5ed4334": {
+  "en": "Cash savings cover a year in",
+  "t": "现金节省覆盖一年订阅费所需时间"
+ },
+ "8c54f3de952a": {
+  "en": "40 days",
+  "t": "40天"
+ },
+ "83ee58341521": {
+  "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "t": "所有结果均为根据您输入的假设得出的估算，不予保证，也不构成财务或会计建议。只有在带薪工时或加班确实减少时，才会产生工资节省。"
+ },
+ "e5811185f70e": {
+  "en": "Subscription break-even",
+  "t": "订阅费盈亏平衡"
+ },
+ "3d99f6a7457c": {
+  "en": "How much paid time covers the subscription?",
+  "t": "节省多少带薪工时才能抵消订阅费？"
+ },
+ "3264b8dd5a8e": {
+  "en": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "t": "<1>达到盈亏平衡每周需节省的带薪工时</1> <2>1小时39分钟</2> <3>按每月$179、每小时$25计算。</3>"
+ },
+ "ed9297358473": {
+  "en": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "t": "员工每小时成本<1>综合成本：工资、税费和福利</1>"
+ },
+ "7b374fddf286": {
+  "en": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "t": "按员工每小时成本计算，$179月付套餐达到盈亏平衡每周需节省的带薪工时"
+ },
+ "00c0afc06387": {
+  "en": "Hourly cost",
+  "t": "每小时成本"
+ },
+ "153b375a4610": {
+  "en": "Weekly break-even",
+  "t": "每周盈亏平衡"
+ },
+ "533e33bebdc2": {
+  "en": "$15/hr",
+  "t": "$15/小时"
+ },
+ "b1f7f0bf66f0": {
+  "en": "2 hrs 45 min",
+  "t": "2小时45分钟"
+ },
+ "9b1484380d3a": {
+  "en": "$20/hr",
+  "t": "$20/小时"
+ },
+ "18ac36fb787c": {
+  "en": "2 hrs 4 min",
+  "t": "2小时4分钟"
+ },
+ "8cc3cc4418f7": {
+  "en": "$25/hr",
+  "t": "$25/小时"
+ },
+ "05979cd10129": {
+  "en": "$30/hr",
+  "t": "$30/小时"
+ },
+ "345aef94c529": {
+  "en": "1 hr 23 min",
+  "t": "1小时23分钟"
+ },
+ "a4a4873fa4c2": {
+  "en": "$40/hr",
+  "t": "$40/小时"
+ },
+ "f94d0bfc668f": {
+  "en": "1 hr 2 min",
+  "t": "1小时2分钟"
+ },
+ "e57b82093115": {
+  "en": "$50/hr",
+  "t": "$50/小时"
+ },
+ "6542948fc996": {
+  "en": "50 min",
+  "t": "50分钟"
+ },
+ "5eff9ef3af0c": {
+  "en": "$60/hr",
+  "t": "$60/小时"
+ },
+ "b31b28ad784f": {
+  "en": "41 min",
+  "t": "41分钟"
+ },
+ "d8c2dd7a9a34": {
+  "en": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "t": "每周盈亏平衡工时 = 每月订阅费 × 12 ÷ 52 ÷ 员工每小时成本。此计算假设节省下来的时间确实减少了带薪工时或加班。"
+ },
+ "a0d9bbad5f93": {
+  "en": "Pricing",
+  "t": "价格"
+ },
+ "45aa51f28063": {
+  "en": "One plan. One price.",
+  "t": "一个套餐，一个价格。"
+ },
+ "504d8c5092d8": {
+  "en": "Start with a 14-day free trial. A card is required to start.",
+  "t": "先享14天免费试用。开始试用需绑定信用卡或借记卡。"
+ },
+ "b1cba2db1f69": {
+  "en": "MiseView",
+  "t": "MiseView"
+ },
+ "c2ad82ce777b": {
+  "en": "<1><2>$179</2></1><3>per location per month</3>",
+  "t": "<1><2>$179</2></1><3>每家门店每月</3>"
+ },
+ "6a1738fab59f": {
+  "en": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "t": "或每家门店每年<1>$1,948</1>，可节省$200。"
+ },
+ "af376f0aedc8": {
+  "en": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "t": "按每小时$25计算，只要每周节省约<1>1小时39分钟</1>的带薪行政工时，即可达到盈亏平衡。"
+ },
+ "bd2cb051773a": {
+  "en": "Get Started",
+  "t": "立即开始"
+ },
+ "a035ae445629": {
+  "en": "What the plan covers",
+  "t": "套餐包含"
+ },
+ "679d14bbb044": {
+  "en": "Recipe import and automatic portion costing",
+  "t": "配方导入与每份成本自动核算"
+ },
+ "24e4cb7cd6b8": {
+  "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "t": "菜品成本核算、食材成本率，以及每周回顾中的调价建议"
+ },
+ "58a00cb93306": {
+  "en": "Supplier price alerts and vendor comparisons",
+  "t": "供应商价格提醒与供应商比价"
+ },
+ "b6df897d2a7e": {
+  "en": "Inventory counts and financial reporting",
+  "t": "库存盘点与财务报表"
+ },
+ "275d0d6e964a": {
+  "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "t": "以上功能如今都已在应用中提供。本网站上的<1>在线发票扫描工具</1>无需注册账户即可免费体验。"
+ },
+ "abaec4522bf6": {
+  "en": "Billing",
+  "t": "账单"
+ },
+ "8a0018bd1383": {
+  "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "t": "价格以美元计，按每家门店收取。可按月付（$179）或按年付（$1,948，可节省$200）。如适用销售税，将在结账时另行加收。"
+ },
+ "9bdf8fdc8c31": {
+  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "每家餐厅均可享受14天免费试用，开始试用需绑定信用卡或借记卡。<1>在线发票扫描工具</1>仍可免费使用，无需账户。"
+ },
+ "319aaae4dec4": {
+  "en": "Cancellation",
+  "t": "取消订阅"
+ },
+ "0d92e132a929": {
+  "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "t": "可随时在应用的“账单”（Billing）中取消。您的套餐将持续到已付费周期结束；已付费的时间不予退款。"
+ },
+ "f9e2d8c21b7b": {
+  "en": "Locations, limits & support",
+  "t": "门店、限制与支持"
+ },
+ "456e35d96c94": {
+  "en": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "t": "每家门店单独订阅。如需支持，请通过<1>联系表单</1>与我们联系。"
+ },
+ "decdc5fa0ee5": {
+  "en": "Pricing details and billing questions <1>→</1>",
+  "t": "价格详情与账单问题<1>→</1>"
+ },
+ "5a2d8eadc273": {
+  "en": "Our story",
+  "t": "我们的故事"
+ },
+ "282b8870bb1d": {
+  "en": "Built in the kitchen. Not just behind a computer.",
+  "t": "诞生于厨房，而不只是电脑前。"
+ },
+ "d94817f2d6a2": {
+  "en": "About MiseView <1>→</1>",
+  "t": "关于MiseView<1>→</1>"
+ },
+ "304370414189": {
+  "en": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "t": "餐厅老板不应该为了弄清自己是否赚钱，就花上好几个小时录入发票、更新电子表格、重新计算配方成本。"
+ },
+ "8eda8ab615ca": {
+  "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "t": "MiseView的创始人是一位餐厅经营者，深知商业厨房每天面临的财务挑战、行政工作负担和运营压力。"
+ },
+ "fb207f8c67c1": {
+  "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "t": "我们的使命是让餐厅老板看清所需的财务状况，同时不给他们本已繁忙的日程再添工作。"
+ },
+ "bb801892ab33": {
+  "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "t": "<1>MiseView创始人</1><2>餐厅经营者</2>"
+ },
+ "51b5251d8610": {
+  "en": "Made for the way your kitchen runs.",
+  "t": "贴合您厨房的运作方式。"
+ },
+ "e6c8c9d3b8dd": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "t": "经营形式各不相同，问题却是同一个：每道菜品的真实成本是多少，又赚了多少？"
+ },
+ "1add2969b5f6": {
+  "en": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "t": "<1>独立餐厅</1><2>无需后台团队，也能掌握每份成本。</2>"
+ },
+ "6488e041fd87": {
+  "en": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "t": "<1>餐车</1><2>菜单小、利润薄，在驾驶室里就能处理发票。</2>"
+ },
+ "cc280756a561": {
+  "en": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "t": "<1>快餐店</1><2>销量大，每道菜品的每一美分都很关键。</2>"
+ },
+ "903a5127abe6": {
+  "en": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "t": "<1>正餐餐厅</1><2>菜单丰富、供应商众多，成本始终保持最新。</2>"
+ },
+ "99961fed09f6": {
+  "en": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "t": "<1>咖啡馆</1><2>按真实食材成本为饮品和糕点定价。</2>"
+ },
+ "570ba64de11b": {
+  "en": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "t": "<1>宴会承办商</1><2>按今天的价格为活动报价，而不是上季度的价格。</2>"
+ },
+ "d0b26206f5ef": {
+  "en": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "t": "<1>多门店餐饮集团</1><2>跨门店对比采购和毛利率。</2>"
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "t": "常见问题"
+ },
+ "b8652c0c661c": {
+  "en": "Questions, answered.",
+  "t": "您的问题，我们来解答。"
+ },
+ "c13706131487": {
+  "en": "Straight answers about what MiseView does and how billing works.",
+  "t": "直截了当地说明MiseView能做什么，以及如何计费。"
+ },
+ "15e20a398478": {
+  "en": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "t": "<1>查看全部问题<2>→</2></1><3>直接咨询我们<4>→</4></3>"
+ },
+ "236ad7c16ac8": {
+  "en": "What is MiseView?",
+  "t": "MiseView是什么？"
+ },
+ "36fb85f6191b": {
+  "en": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "t": "MiseView是一款餐厅财务智能软件。它把供应商发票、配方和食材价格转化为清晰的数字：每道菜品的制作成本是多少、赚了多少，以及哪些价格变动正在影响您的毛利率。"
+ },
+ "e1a61c830c44": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "t": "发票读取、配方成本核算、价格追踪、菜单盈利分析和每周损益表，如今都已在应用中提供。您可以先开始14天免费试用，或者无需账户，直接在本网站试用免费发票扫描工具。"
+ },
+ "a8fa5071d11c": {
+  "en": "How does invoice scanning work?",
+  "t": "发票扫描是如何运作的？"
+ },
+ "22ddfafebb1b": {
+  "en": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "t": "拍摄或上传供应商发票，支持JPEG、PNG、WebP或PDF格式，大小不超过7 MB。MiseView会读取每一行（食材、包装规格、数量、单价和行合计），算出您每磅、每加仑或每个的价格，并核对各行加总是否与发票总额相符。"
+ },
+ "dd79a90224c9": {
+  "en": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "t": "<1>在线扫描工具</1>不会存储您的文件或结果。它们只保留在您的浏览器标签页中，直到您关闭标签页或将其下载为CSV文件。"
+ },
+ "35dc88f3b071": {
+  "en": "Can I photograph handwritten recipes?",
+  "t": "可以拍摄手写配方吗？"
+ },
+ "8fce5f72ea5f": {
+  "en": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "t": "可以。上传配方的照片或PDF，手写或打印的都行，MiseView会将其导入，供您在保存前核对。"
+ },
+ "6aa9d6d8c218": {
+  "en": "How accurate is the AI?",
+  "t": "AI的准确度如何？"
+ },
+ "bd542cb98d12": {
+  "en": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "t": "准确度取决于照片质量和发票版式，我们目前尚未公布准确率。每次扫描都会核对每行的数量 × 单价是否等于该行合计，以及各行加总是否等于小计，并标记置信度低的明细行。请务必将提取的数值与原始发票进行比对。"
+ },
+ "825debbca58e": {
+  "en": "Does MiseView integrate with my POS system?",
+  "t": "MiseView能与我的收银系统（POS）集成吗？"
+ },
+ "6ada9d428bcf": {
+  "en": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "t": "可以。Square和Toast可直接关联，同步您的销售数据和菜品。其他任何收银系统可通过上传销售CSV文件使用。如果您希望直接关联其他系统，<1>请告诉我们您使用的是哪一个</1>。"
+ },
+ "6b8fa1e6cdc6": {
+  "en": "Is my financial information secure?",
+  "t": "我的财务信息安全吗？"
+ },
+ "989fe311eab4": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "t": "以下是目前的实际情况：网站和应用仅通过HTTPS提供服务；每家餐厅的数据在数据库中通过行级安全机制相互隔离，每个请求都在服务器端进行授权；老板可通过团队角色决定谁能看到哪些内容；付款由Stripe处理，因此MiseView永远不会看到卡号。本网站上的免费扫描工具不会存储您的发票或其结果。"
+ },
+ "45c7d869a7e1": {
+  "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "t": "我们不宣称未获得的认证。详情请参阅我们的<1>安全页面</1>。"
+ },
+ "db37d13c1094": {
+  "en": "How does billing work?",
+  "t": "如何计费？"
+ },
+ "ff6a8ba79902": {
+  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "先享14天免费试用；开始试用需绑定信用卡或借记卡。之后，MiseView的价格为每家门店每月$179，或每家门店每年$1,948，可节省$200。价格以美元计，如适用销售税，将在结账时另行加收。"
+ },
+ "69e9d117f29b": {
+  "en": "Can I cancel my subscription?",
+  "t": "可以取消订阅吗？"
+ },
+ "a90eecee7563": {
+  "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "t": "可以。可随时在应用的“账单”（Billing）中取消。您的套餐将持续到已付费周期结束；已付费的时间不予退款。请参阅我们的<1>服务条款</1>。"
+ },
+ "8aab93e26963": {
+  "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "t": "<1>每一种食材。</1><2>每一个小时。</2><3>每一美元。</3>"
+ },
+ "d6e16a0f73d7": {
+  "en": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "t": "看清钱花在了哪里，了解菜单赚了多少，并减少管理数字所花的时间。"
+ },
+ "0d8bc9718feb": {
+  "en": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "t": "<1>立即开始使用MiseView<2>→</2></1> <3>计算您能省多少</3>"
+ },
+ "54f052989219": {
+  "en": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "t": "<1>发票</1><2>配方</2><3>食材价格</3><4>菜单毛利率</4>"
+ },
+ "1affba8ab86b": {
+  "en": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "t": "餐厅财务智能。把发票、配方和食材价格转化为清晰的数字，告诉您菜单的成本和收益。"
+ },
+ "8842e5b44771": {
+  "en": "Leave this empty",
+  "t": "此项请留空"
+ },
+ "67f10cb797ec": {
+  "en": "Product updates",
+  "t": "产品动态"
+ },
+ "d6981f74767d": {
+  "en": "Subscribe",
+  "t": "订阅"
+ },
+ "dd3b86d1ef21": {
+  "en": "Product",
+  "t": "产品"
+ },
+ "123a7f2fcc9a": {
+  "en": "Platform",
+  "t": "平台"
+ },
+ "8cecc82d72d6": {
+  "en": "How It Works",
+  "t": "工作原理"
+ },
+ "65c0f53ee780": {
+  "en": "Live invoice scanner",
+  "t": "在线发票扫描工具"
+ },
+ "ab772c4da09d": {
+  "en": "Who it’s for",
+  "t": "适用对象"
+ },
+ "7a1994999d18": {
+  "en": "Company",
+  "t": "公司"
+ },
+ "6b21fb791ac0": {
+  "en": "About",
+  "t": "关于我们"
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "联系我们"
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "t": "支持"
+ },
+ "6915658d3335": {
+  "en": "Partners & groups",
+  "t": "合作伙伴与餐饮集团"
+ },
+ "33a579ffc0dc": {
+  "en": "Trust",
+  "t": "信任"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "安全"
+ },
+ "9db108ba6b7f": {
+  "en": "Privacy Policy",
+  "t": "隐私政策"
+ },
+ "0c8a9a95e21a": {
+  "en": "Terms of Service",
+  "t": "服务条款"
+ },
+ "5f039f03f58c": {
+  "en": "© <1>2026</1> MiseView. All rights reserved.",
+  "t": "© <1>2026</1> MiseView。保留所有权利。"
+ },
+ "bb7521504a06": {
+  "en": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "t": "<1>隐私</1><2>条款</2><3>安全</3>"
+ },
+ "3097f59df651": {
+  "en": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "t": "MiseView | 餐厅食材成本与发票扫描软件"
+ },
+ "7acf35e1ee1b": {
+  "en": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "t": "MiseView把供应商发票、配方和食材价格转化为餐厅财务智能。减少行政工时，控制食材成本，守住您的毛利率。"
+ },
+ "1c9e3aca225a": {
+  "en": "MiseView. Know your costs. Keep your profits.",
+  "t": "MiseView。看清成本，守住利润。"
+ },
+ "73ab14585493": {
+  "en": "MiseView home",
+  "t": "MiseView首页"
+ },
+ "a9a96ec01949": {
+  "en": "Primary",
+  "t": "主导航"
+ },
+ "8a6503260eae": {
+  "en": "Language: English",
+  "t": "语言：中文"
+ },
+ "197101e9db29": {
+  "en": "Open menu",
+  "t": "打开菜单"
+ },
+ "b1d702459399": {
+  "en": "Mobile",
+  "t": "移动端导航"
+ },
+ "89b86ab0e66f": {
+  "en": "Language",
+  "t": "语言"
+ },
+ "13850de74216": {
+  "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "t": "餐厅厨房挂单架上挂着的点餐单"
+ },
+ "7e439c353ec8": {
+  "en": "On this page",
+  "t": "本页内容"
+ },
+ "22ead348807c": {
+  "en": "Sample invoice from Harbor Foodservice, total $236.60",
+  "t": "Harbor Foodservice的示例发票，总额$236.60"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "问题所在"
+ },
+ "cb0824855783": {
+  "en": "Savings calculator inputs",
+  "t": "节省计算器输入项"
+ },
+ "cb42812d8e88": {
+  "en": "Monthly revenue slider",
+  "t": "月营业额滑块"
+ },
+ "103c1d1541da": {
+  "en": "Number of locations slider",
+  "t": "门店数量滑块"
+ },
+ "82111bf37120": {
+  "en": "Weekly admin hours per location slider",
+  "t": "每家门店每周行政工时滑块"
+ },
+ "d93934598203": {
+  "en": "Share of that work automated slider",
+  "t": "可自动化比例滑块"
+ },
+ "687b0b03a06f": {
+  "en": "Fully loaded hourly employee cost slider",
+  "t": "员工每小时综合用工成本滑块"
+ },
+ "beedf51f4f3c": {
+  "en": "Recovered hours that reduce payroll slider",
+  "t": "可减少工资支出的节省工时滑块"
+ },
+ "f38d2db1c453": {
+  "en": "Current food cost slider",
+  "t": "当前食材成本率滑块"
+ },
+ "31d8cb4413d4": {
+  "en": "Potential food cost reduction slider",
+  "t": "食材成本率可降低幅度滑块"
+ },
+ "dbde0fcabc1b": {
+  "en": "Breakdown of annual benefit",
+  "t": "年度收益明细"
+ },
+ "d00215ee8715": {
+  "en": "Hourly employee cost in dollars",
+  "t": "员工每小时成本（美元）"
+ },
+ "70668a18b608": {
+  "en": "Hourly employee cost slider",
+  "t": "员工每小时成本滑块"
+ },
+ "5e9c78953f13": {
+  "en": "You’re on the list. We’ll email you product updates.",
+  "t": "您已成功订阅。我们会通过电子邮件向您发送产品动态。"
+ },
+ "8498c090dc33": {
+  "en": "you@restaurant.com",
+  "t": "you@restaurant.com"
+ },
+ "14864a386ba4": {
+  "en": "Enter your email address.",
+  "t": "请输入您的电子邮件地址。"
+ },
+ "902c91d94e0f": {
+  "en": "Legal",
+  "t": "法律信息"
+ },
+ "95796acb2105": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "t": "<1>产品</1><2>工作原理</2><3>节省测算</3><4>价格</4><5>关于我们</5>"
+ },
+ "92a9f0040167": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>产品</1><2>工作原理</2><3>节省测算</3><4>价格</4><5>关于我们</5><6>在线发票扫描工具</6><7>登录</7>"
+ },
+ "c4643d6e97a2": {
+  "en": "The platform",
+  "t": "平台"
+ },
+ "f15828db1a64": {
+  "en": "The numbers behind your menu, kept current.",
+  "t": "菜单背后的数字，始终保持最新。"
+ },
+ "cd8315e3ffc1": {
+  "en": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "t": "MiseView把您已经收到的发票和已经在做的配方，与决定利润的数字连接起来：每份成本、毛利率，以及影响它们的价格变动。"
+ },
+ "31c353f1bac9": {
+  "en": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "t": "<1>立即开始</1><2>试用在线发票扫描工具</2>"
+ },
+ "caf8c32e58e8": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "t": "<1>MiseView目前的状态。</1>发票读取、配方成本核算、食材价格历史、菜单盈利分析和报表，如今都已在应用中提供。仍在计划中的功能会在下方标明。本网站上的免费发票扫描工具无需账户即可使用。"
+ },
+ "45d8d528d518": {
+  "en": "Intelligent invoice processing",
+  "t": "智能发票处理"
+ },
+ "f6b116f20267": {
+  "en": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "拍摄或上传供应商发票。MiseView会读取每一行，算出您每磅、每加仑或每个实际支付的价格，并与发票总额核对计算是否正确。"
+ },
+ "15eb30073205": {
+  "en": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "t": "<1>拍摄或上传发票（照片或PDF）</1><2>现已推出</2>"
+ },
+ "8f068b34b56d": {
+  "en": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "t": "<1>提取供应商、发票号和日期</1><2>现已推出</2>"
+ },
+ "b0030d62daeb": {
+  "en": "<1>Identify ingredient names</1><2>Available now</2>",
+  "t": "<1>识别食材名称</1><2>现已推出</2>"
+ },
+ "2a4fa8058de1": {
+  "en": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "t": "<1>提取数量、包装规格和单位</1><2>现已推出</2>"
+ },
+ "078f6aae0376": {
+  "en": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "t": "<1>提取价格和单价</1><2>现已推出</2>"
+ },
+ "dca024b39f2b": {
+  "en": "<1>Flag lines that need review</1><2>Available now</2>",
+  "t": "<1>标记需要核对的明细行</1><2>现已推出</2>"
+ },
+ "ac1efe9448e4": {
+  "en": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "t": "<1>直接修正提取的数值</1><2>现已推出</2>"
+ },
+ "5513fedb7098": {
+  "en": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "t": "<1>将采购历史保存到您的账户</1><2>现已推出</2>"
+ },
+ "69301d489af6": {
+  "en": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "t": "<1>财务收益</1><2>减少带薪数据录入工时。</2>"
+ },
+ "8003f231d546": {
+  "en": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "t": "<1>Harbor Foodservice</1><2/><3>发票#10482 · 6行</3>"
+ },
+ "094651e44643": {
+  "en": "Totals match",
+  "t": "合计相符"
+ },
+ "7ddfd264324f": {
+  "en": "Ingredient",
+  "t": "食材"
+ },
+ "152a5035bf6b": {
+  "en": "Pack",
+  "t": "包装规格"
+ },
+ "16a067af179c": {
+  "en": "Your price",
+  "t": "您的单价"
+ },
+ "92c658ab7c06": {
+  "en": "<1></1>Chicken breast",
+  "t": "<1></1>鸡胸肉"
+ },
+ "72b4bd5f7137": {
+  "en": "4/10 LB",
+  "t": "4/10 LB"
+ },
+ "5d140157e31a": {
+  "en": "<1>$2.35</1>/lb",
+  "t": "<1>$2.35</1>/磅"
+ },
+ "07d5c07e6967": {
+  "en": "<1></1>Brioche buns",
+  "t": "<1></1>布里欧修面包"
+ },
+ "414d8929ce21": {
+  "en": "4/12 CT",
+  "t": "4/12 CT"
+ },
+ "b50da20a5001": {
+  "en": "<1>$0.60</1>/ea",
+  "t": "<1>$0.60</1>/个"
+ },
+ "86451e9f9015": {
+  "en": "<1></1>Mayonnaise",
+  "t": "<1></1>蛋黄酱"
+ },
+ "5cb051b0fe17": {
+  "en": "4/1 GAL",
+  "t": "4/1 GAL"
+ },
+ "aaba8cd9fc99": {
+  "en": "<1>$12.30</1>/gal",
+  "t": "<1>$12.30</1>/加仑"
+ },
+ "0ac675aa7b03": {
+  "en": "<1></1>All-purpose flour",
+  "t": "<1></1>中筋面粉"
+ },
+ "e91930370a51": {
+  "en": "50 LB",
+  "t": "50 LB"
+ },
+ "b9945356ac05": {
+  "en": "<1>$0.43</1>/lb",
+  "t": "<1>$0.43</1>/磅"
+ },
+ "11d146b4db0e": {
+  "en": "<1></1>Canola fry oil",
+  "t": "<1></1>芥花籽炸油"
+ },
+ "9a9bca33e417": {
+  "en": "35 LB",
+  "t": "35 LB"
+ },
+ "38dc672a2108": {
+  "en": "<1>$1.09</1>/lb",
+  "t": "<1>$1.09</1>/磅"
+ },
+ "f0d02e24f0b4": {
+  "en": "One line flagged for a quick review. Illustrative output.",
+  "t": "有一行被标记，需快速核对。输出结果仅为示意。"
+ },
+ "68f93a08fb53": {
+  "en": "Illustrative interface with sample data.",
+  "t": "示意界面，使用示例数据。"
+ },
+ "8a9c6cfaa0af": {
+  "en": "Automatic recipe costing",
+  "t": "自动配方成本核算"
+ },
+ "ed36c46acef9": {
+  "en": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "t": "直接使用您现有的配方本。拍摄手写或打印的页面，或直接输入食材，每个配方都会按您最新的发票价格核算成本。"
+ },
+ "f7f6b5f4840a": {
+  "en": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "t": "<1>拍摄现有配方本</1><2>现已推出</2>"
+ },
+ "1b141e48df3d": {
+  "en": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "t": "<1>将手写或打印的配方数字化</1><2>现已推出</2>"
+ },
+ "368ef30de8f9": {
+  "en": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "t": "<1>输入食材和用量</1><2>现已推出</2>"
+ },
+ "52b458cbac17": {
+  "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "t": "<1>计算配方和整批成本</1><2>现已推出</2>"
+ },
+ "61bb31a73e4c": {
+  "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "t": "<1>价格变动时自动更新成本</1><2>现已推出</2>"
+ },
+ "9790491342e3": {
+  "en": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "t": "<1>计算每份成本</1><2>现已推出</2>"
+ },
+ "ac10738f35d0": {
+  "en": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "t": "<1>财务收益</1><2>减少重复性管理工作，看清真实的每份成本。</2>"
+ },
+ "34c0da424838": {
+  "en": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "t": "<1>鸡肉三明治</1><2/><3>来自配方本第14页 · 1份</3>"
+ },
+ "1e5ff9e500c2": {
+  "en": "Qty",
+  "t": "用量"
+ },
+ "64ae43e8fe76": {
+  "en": "Cost",
+  "t": "成本"
+ },
+ "9501a9425ce7": {
+  "en": "Chicken breast",
+  "t": "鸡胸肉"
+ },
+ "96772d93705a": {
+  "en": "8 oz",
+  "t": "8盎司"
+ },
+ "073967aa3184": {
+  "en": "Brioche bun",
+  "t": "布里欧修面包"
+ },
+ "b6acd13a6d98": {
+  "en": "1 ea",
+  "t": "1个"
+ },
+ "fd362cfc9ad7": {
+  "en": "Breading <1>flour, buttermilk, fry oil</1>",
+  "t": "裹粉<1>面粉、酪乳、炸油</1>"
+ },
+ "7f01fe787c49": {
+  "en": "batch",
+  "t": "按批"
+ },
+ "243575238ffc": {
+  "en": "Pickles",
+  "t": "酸黄瓜"
+ },
+ "34ae80bdb6a2": {
+  "en": "2 oz",
+  "t": "2盎司"
+ },
+ "499833d11fcf": {
+  "en": "Seasoning",
+  "t": "调味料"
+ },
+ "a50d72d50b5e": {
+  "en": "0.4 oz",
+  "t": "0.4盎司"
+ },
+ "4b1427aeddd9": {
+  "en": "Mayonnaise",
+  "t": "蛋黄酱"
+ },
+ "f594b72ee707": {
+  "en": "1.5 fl oz",
+  "t": "1.5液量盎司"
+ },
+ "e20bf16cd3e0": {
+  "en": "Cost per portion",
+  "t": "每份成本"
+ },
+ "18257b32d782": {
+  "en": "Food cost at $13.25",
+  "t": "售价$13.25时的食材成本率"
+ },
+ "a100e17bfcdb": {
+  "en": "Ingredient price intelligence",
+  "t": "食材价格洞察"
+ },
+ "627476a3b986": {
+  "en": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "t": "每张发票都会成为一条价格记录。查看每种食材的成本变化，在同等基础上对比供应商，并在重要变化发生时及时知晓。"
+ },
+ "311284216c4c": {
+  "en": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "t": "<1>对比同一次扫描中多张发票的价格</1><2>现已推出</2>"
+ },
+ "21e1cfecf503": {
+  "en": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "t": "<1>将包装规格统一换算为每磅、每加仑或每个的价格</1><2>现已推出</2>"
+ },
+ "506c5d5b2a2c": {
+  "en": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "t": "<1>追踪食材历史价格</1><2>现已推出</2>"
+ },
+ "e12a1c722b9a": {
+  "en": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "t": "<1>自动识别涨价</1><2>现已推出</2>"
+ },
+ "bd3cdcbf26b8": {
+  "en": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "t": "<1>对比换算后的供应商价格</1><2>现已推出</2>"
+ },
+ "cbe7d815432d": {
+  "en": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "t": "<1>重要食材成本变动时发送提醒</1><2>现已推出</2>"
+ },
+ "48485e006a82": {
+  "en": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "t": "<1>财务收益</1><2>发现降低采购成本的机会。</2>"
+ },
+ "7712c26bede0": {
+  "en": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "t": "<1>去骨鸡胸肉</1><2/><3>每磅价格 · 最近12周</3>"
+ },
+ "b6a9821dd21d": {
+  "en": "Supplier · pack",
+  "t": "供应商 · 包装规格"
+ },
+ "9254c4bba00f": {
+  "en": "Case",
+  "t": "每箱"
+ },
+ "410e58263ccb": {
+  "en": "Per lb",
+  "t": "每磅"
+ },
+ "7c2e03121c1c": {
+  "en": "Harbor Foodservice · 4/10 lb",
+  "t": "Harbor Foodservice · 4/10磅"
+ },
+ "5211d334754f": {
+  "en": "Valley Provisions · 2/20 lb",
+  "t": "Valley Provisions · 2/20磅"
+ },
+ "a00eb9fdddd9": {
+  "en": "<1>$2.18</1> <2>Lowest</2>",
+  "t": "<1>$2.18</1> <2>最低</2>"
+ },
+ "d484946296b0": {
+  "en": "Metro Wholesale · 10 lb",
+  "t": "Metro Wholesale · 10磅"
+ },
+ "0b415be9788a": {
+  "en": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "t": "把配方成本与菜单价格关联起来，查看每道菜品的食材层面毛利和食材成本率，以及供应商价格变动对每道菜品的影响。"
+ },
+ "653180d228d3": {
+  "en": "<1>Track menu prices</1><2>Available now</2>",
+  "t": "<1>追踪菜单价格</1><2>现已推出</2>"
+ },
+ "4ad8d276a64d": {
+  "en": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "t": "<1>计算食材层面毛利</1><2>现已推出</2>"
+ },
+ "ada8234c1282": {
+  "en": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "t": "<1>计算食材成本率</1><2>现已推出</2>"
+ },
+ "e2541b5d283b": {
+  "en": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "t": "<1>找出高毛利和低毛利菜品</1><2>现已推出</2>"
+ },
+ "4b69982116e9": {
+  "en": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "t": "<1>查看供应商价格变动的影响</1><2>现已推出</2>"
+ },
+ "04c9b5c1f6cc": {
+  "en": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "t": "<1>评估菜单调价方案</1><2>现已推出</2>"
+ },
+ "f7e27de068d6": {
+  "en": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "t": "<1>财务收益</1><2>有数字摆在眼前，做菜单决策更有依据。</2>"
+ },
+ "ce012eeb7c12": {
+  "en": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "t": "<1>菜单盈利分析</1><2/><3>食材层面毛利率 · 示例菜单</3>"
+ },
+ "0a50ba15911a": {
+  "en": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "t": "<1>烤鸡沙拉<2> · $14.50</2></1><3>79.4%</3>"
+ },
+ "921d5ddafbfa": {
+  "en": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "t": "<1>炸鸡柳<2> · $12.00</2></1><3>78.3%</3>"
+ },
+ "3773d375b47b": {
+  "en": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "t": "<1>鸡肉三明治<2> · $13.25</2></1><3>75.8%</3>"
+ },
+ "801e95d66b84": {
+  "en": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "t": "<1>压扁牛肉汉堡<2> · $14.00</2></1><3>71.8%</3>"
+ },
+ "24e760d23f16": {
+  "en": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "t": "<1>满料薯条<2> · $13.00</2></1><3>68.0%</3>"
+ },
+ "ba284e93d176": {
+  "en": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "t": "满料薯条低于70%毛利率线：请重新审视价格或份量。"
+ },
+ "c8f5825395db": {
+  "en": "Financial reporting",
+  "t": "财务报表"
+ },
+ "53aad560fe8a": {
+  "en": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "t": "采购趋势、食材支出和毛利率报表，月底无需再拼凑电子表格。"
+ },
+ "e2d1c35d0547": {
+  "en": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "t": "<1>将扫描的发票数据导出为CSV</1><2>现已推出</2>"
+ },
+ "09578b01c425": {
+  "en": "<1>View purchasing trends</1><2>Available now</2>",
+  "t": "<1>查看采购趋势</1><2>现已推出</2>"
+ },
+ "d4cdf87c3744": {
+  "en": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "t": "<1>追踪食材支出</1><2>现已推出</2>"
+ },
+ "aad69feba6e5": {
+  "en": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "t": "<1>导出您的全部数据（CSV文件ZIP压缩包）</1><2>现已推出</2>"
+ },
+ "38fcdda12854": {
+  "en": "<1>Export to Excel</1><2>Planned</2>",
+  "t": "<1>导出到Excel</1><2>计划中</2>"
+ },
+ "981530c71ffe": {
+  "en": "<1>Location-specific performance</1><2>Planned</2>",
+  "t": "<1>按门店查看经营表现</1><2>计划中</2>"
+ },
+ "1c698a42f0bb": {
+  "en": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "t": "<1>财务收益</1><2>减少整理电子表格和报表的时间。</2>"
+ },
+ "aca5c12b3dd3": {
+  "en": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "t": "<1>按类别统计采购</1><2/><3>最近4周 · 示例数据</3>"
+ },
+ "09fbed545347": {
+  "en": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "t": "<1><2></2>蛋白类</1><3><4></4>烘焙与干货</3><5><6></6>乳制品</5><7><8></8>蔬果</7>"
+ },
+ "124f64aa37db": {
+  "en": "Data export (ZIP of CSVs)",
+  "t": "数据导出（CSV文件ZIP压缩包）"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "已推出"
+ },
+ "c0c7df8a284b": {
+  "en": "Excel export",
+  "t": "Excel导出"
+ },
+ "9cbe42aaff60": {
+  "en": "Planned",
+  "t": "计划中"
+ },
+ "c48006873976": {
+  "en": "Also in the app",
+  "t": "应用中还有"
+ },
+ "4a6c9f644e96": {
+  "en": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "t": "<1>每周损益表：实际与理论食材成本对比</1><2>现已推出</2>"
+ },
+ "64c0f50cd32a": {
+  "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "t": "<1>按月统计支出，以及本周、本月、本年累计支出</1><2>现已推出</2>"
+ },
+ "e0c2a231e1b5": {
+  "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "t": "<1>Square和Toast销售数据与菜品同步（任何收银系统均可通过上传CSV使用）</1><2>现已推出</2>"
+ },
+ "05b1c3b99506": {
+  "en": "<1>Team members with roles</1><2>Available now</2>",
+  "t": "<1>团队成员与角色权限</1><2>现已推出</2>"
+ },
+ "95932c8f6e66": {
+  "en": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "t": "<1>每周一发送每周回顾电子邮件</1><2>现已推出</2>"
+ },
+ "3e4ba0851b3a": {
+  "en": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "t": "<1>已售出或调出的库存从食材成本中扣除</1><2>现已推出</2>"
+ },
+ "a7cb4515d101": {
+  "en": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "t": "<1>每道油炸菜品的炸油成本</1><2>现已推出</2>"
+ },
+ "69e68a105f54": {
+  "en": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "t": "<1>AI顾问，解答关于您自己数据的问题</1><2>现已推出</2>"
+ },
+ "742c530fef37": {
+  "en": "How it fits together",
+  "t": "整体如何衔接"
+ },
+ "ac4289cd3a9a": {
+  "en": "One invoice. Five connected steps.",
+  "t": "一张发票，五个相连的步骤。"
+ },
+ "7bd287c80f2a": {
+  "en": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "t": "拍摄、提取、关联、洞察、行动。每一步都为下一步提供数据，因此周二到货的价格变动，当天就能影响您的菜单决策。"
+ },
+ "fd928d2636d3": {
+  "en": "01 · Capture",
+  "t": "01 · 拍摄"
+ },
+ "533100edca5a": {
+  "en": "Photograph or upload a supplier invoice from your phone or computer.",
+  "t": "用手机或电脑拍摄或上传供应商发票。"
+ },
+ "523e44cb7a5a": {
+  "en": "02 · Extract",
+  "t": "02 · 提取"
+ },
+ "a9faae477cce": {
+  "en": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "t": "读取供应商、发票信息、食材、包装规格、数量和价格，并与发票总额核对。"
+ },
+ "37520e10699e": {
+  "en": "03 · Connect",
+  "t": "03 · 关联"
+ },
+ "d58fdc741e5b": {
+  "en": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "t": "新价格会与您配方中的食材匹配，受影响的配方成本随之更新。"
+ },
+ "5eb06bd31888": {
+  "en": "04 · Understand",
+  "t": "04 · 洞察"
+ },
+ "85eaf47533df": {
+  "en": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "t": "每道菜品都有可供比较的食材成本、毛利和毛利率。"
+ },
+ "e7401dbb95c6": {
+  "en": "05 · Act",
+  "t": "05 · 行动"
+ },
+ "3db7e6256750": {
+  "en": "Price increases come with their effect on your menu and the options worth weighing.",
+  "t": "涨价信息会附带它对菜单的影响，以及值得考虑的应对方案。"
+ },
+ "e23b2d169e0e": {
+  "en": "Watch it step by step <1>→</1>",
+  "t": "一步步观看演示<1>→</1>"
+ },
+ "13de5cf901fa": {
+  "en": "Every ingredient. Every hour. Every dollar.",
+  "t": "每一种食材。每一个小时。每一美元。"
+ },
+ "827457c176d0": {
+  "en": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "t": "<1>立即开始使用MiseView<2>→</2></1><3>计算您能省多少</3>"
+ },
+ "709f6e106299": {
+  "en": "Restaurant Cost Management Software Platform | MiseView",
+  "t": "餐厅成本管理软件平台 | MiseView"
+ },
+ "3b66f2fa03e0": {
+  "en": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "t": "为餐厅提供发票扫描、自动配方成本核算、食材价格追踪、菜单盈利分析和报表。查看目前已提供的功能。"
+ },
+ "6c91c0441554": {
+  "en": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "t": "示意：12周内鸡胸肉价格从每磅$2.12涨至$2.35"
+ },
+ "ff71834961fd": {
+  "en": "Illustrative weekly purchasing: protein is the largest category every week",
+  "t": "示意：每周采购情况，蛋白类每周都是最大类别"
+ },
+ "90e40d504340": {
+  "en": "Get started",
+  "t": "立即开始"
+ },
+ "cb2111e2f343": {
+  "en": "Billing questions",
+  "t": "账单问题"
+ },
+ "ce4a598c1caa": {
+  "en": "The fine print, in plain words.",
+  "t": "细则条款，用大白话说清楚。"
+ },
+ "f8847cc18c65": {
+  "en": "All questions <1>→</1>",
+  "t": "全部问题<1>→</1>"
+ },
+ "e5f8e75cd516": {
+  "en": "What happens to my data if I cancel?",
+  "t": "如果取消订阅，我的数据会怎样？"
+ },
+ "93f0ec41f391": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "t": "您的数据归您所有。您可以随时将全部数据下载为CSV文件的ZIP压缩包，老板也可以在应用的“账户”（Account & data）中永久删除餐厅及其数据。本网站上的免费扫描工具不会保留您的发票。"
+ },
+ "3d317f84d6b0": {
+  "en": "How much administrative time could I save?",
+  "t": "我能节省多少行政工作时间？"
+ },
+ "f6a52ce3050c": {
+  "en": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "t": "这取决于您收到多少发票、要核算多少配方的成本，以及您目前的工作方式。在我们的示意案例中，每周的成本管理工作从10.5小时减少到1.25小时。请用您自己的数字试试<1>节省计算器</1>。这些只是估算，并非保证。"
+ },
+ "da41cf65f546": {
+  "en": "Start with the numbers.",
+  "t": "从数字开始。"
+ },
+ "5ab5c33920aa": {
+  "en": "Start your 14-day free trial. Cancel any time.",
+  "t": "开始您的14天免费试用。可随时取消。"
+ },
+ "f3ba99580ba1": {
+  "en": "Pricing | MiseView Restaurant Cost Management Software",
+  "t": "价格 | MiseView餐厅成本管理软件"
+ },
+ "589c4a86029e": {
+  "en": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "t": "MiseView的价格为每家门店每月$179，或每家门店每年$1,948（节省$200）。先享14天免费试用。"
+ },
+ "8acb0f45808a": {
+  "en": "MiseView subscription",
+  "t": "MiseView订阅"
+ },
+ "b1aa9b0af4ba": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "t": "经营形式各不相同，问题却是同一个：每道菜品的真实成本是多少，又赚了多少？下面看看MiseView如何适合您的经营。"
+ },
+ "08ec8efa8183": {
+  "en": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "t": "<1>独立餐厅</1><2>餐车</2><3>快餐店</3><4>正餐餐厅</4><5>咖啡馆</5><6>宴会承办商</6><7>多门店餐饮集团</7>"
+ },
+ "41ff94c46319": {
+  "en": "Independent restaurants",
+  "t": "独立餐厅"
+ },
+ "ee36ccbc56f7": {
+  "en": "Know your plate costs without a back-office team.",
+  "t": "无需后台团队，也能掌握每份成本。"
+ },
+ "3b5d73c88938": {
+  "en": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "t": "您既是老板，又是采购，往往还要兼做账。MiseView帮您卸下数据录入的工作。"
+ },
+ "b162177abef3": {
+  "en": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "t": "<1>发票在办公室越堆越多</1><2>到货时拍下发票，价格自动读取。</2>"
+ },
+ "601acf041a35": {
+  "en": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "t": "<1>每份成本全凭经验估算</1><2>按您实际支付的价格核算配方成本。</2>"
+ },
+ "5bc742f4d286": {
+  "en": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "t": "<1>没时间折腾电子表格</1><2>价格、配方和毛利率集中在一处，不用再分散在五个文件里。</2>"
+ },
+ "5d7992d5cf0f": {
+  "en": "Get Started <1>→</1>",
+  "t": "立即开始<1>→</1>"
+ },
+ "9a67ffbdec21": {
+  "en": "Food trucks",
+  "t": "餐车"
+ },
+ "314856c21524": {
+  "en": "Small menus, tight margins, invoices from the cab.",
+  "t": "菜单小、利润薄，在驾驶室里就能处理发票。"
+ },
+ "1dcdfa963c9e": {
+  "en": "Small menus and tight margins mean every item has to earn its spot.",
+  "t": "菜单小、利润薄，意味着每道菜品都必须靠实力在菜单上占有一席之地。"
+ },
+ "77bdc259fc58": {
+  "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "t": "<1>从批发商和会员制仓储店采购</1><2>扫描任何供应商的发票和收据。</2>"
+ },
+ "655528aaa563": {
+  "en": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "t": "<1>菜单短，容不下表现差的菜品</1><2>了解每道菜品的食材毛利率。</2>"
+ },
+ "614297b80899": {
+  "en": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "t": "<1>每次补货之间价格都在变</1><2>再次采购前，先看哪些食材价格有变动。</2>"
+ },
+ "fa3a0dff89c7": {
+  "en": "Quick-service restaurants",
+  "t": "快餐店"
+ },
+ "4f03b57bb0c0": {
+  "en": "High volume makes every cent per item count.",
+  "t": "销量大，每道菜品的每一美分都很关键。"
+ },
+ "a661af86dbcc": {
+  "en": "Volume turns every cent per item into real money each month.",
+  "t": "销量一大，每道菜品的每一美分每月都会变成真金白银。"
+ },
+ "d1f2080c295a": {
+  "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "t": "<1>数千份订单，每份涨$0.10</1><2>查看价格变动对每道菜品每月的影响。</2>"
+ },
+ "c4fb269822ce": {
+  "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "t": "<1>标准化出品</1><2>逐份精确核算每个配方的成本。</2>"
+ },
+ "69b98f3a8eeb": {
+  "en": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "t": "<1>菜单与促销定价</1><2>在新价格上菜单牌之前先做评估。</2>"
+ },
+ "4ffb25173c94": {
+  "en": "Full-service restaurants",
+  "t": "正餐餐厅"
+ },
+ "fee0903d3631": {
+  "en": "Broad menus and many suppliers, kept current.",
+  "t": "菜单丰富、供应商众多，成本始终保持最新。"
+ },
+ "4c93e0cf4b8d": {
+  "en": "Broad menus, many suppliers and constant change.",
+  "t": "菜单丰富、供应商众多，而且变化不断。"
+ },
+ "7a2c2cfdfd2b": {
+  "en": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "t": "<1>几十个配方和子配方</1><2>酱汁和预制品只需核算一次成本，即可带入每道菜品。</2>"
+ },
+ "3b7bb10aa9bb": {
+  "en": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "t": "<1>同类品项有多家批发商</1><2>按换算后的每磅、每加仑或每个价格对比供应商。</2>"
+ },
+ "03de9296ceb3": {
+  "en": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "t": "<1>主厨和经理的时间</1><2>少花时间在行政工作上，多花时间在厨房和前场。</2>"
+ },
+ "0c7184e33f1d": {
+  "en": "Cafés",
+  "t": "咖啡馆"
+ },
+ "dd9f86c48ffa": {
+  "en": "Price drinks and pastries against real ingredient costs.",
+  "t": "按真实食材成本为饮品和糕点定价。"
+ },
+ "9e2fd7ac3dbb": {
+  "en": "Small tickets and thin margins leave little room for guesswork.",
+  "t": "客单价低、利润薄，容不得凭感觉。"
+ },
+ "b875e484a394": {
+  "en": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "t": "<1>饮品定价全凭习惯</1><2>按真实食材价格核算每杯饮品和每份糕点的成本。</2>"
+ },
+ "faac1ad7706d": {
+  "en": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "t": "<1>乳制品和咖啡价格波动大</1><2>密切关注变动最大的食材。</2>"
+ },
+ "36b117a97eb7": {
+  "en": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "t": "<1>老板亲自经营</1><2>行政工作只需几分钟，而不是几个小时。</2>"
+ },
+ "e49a423783b7": {
+  "en": "Caterers",
+  "t": "宴会承办商"
+ },
+ "4d24b3c2d534": {
+  "en": "Quote events from today’s prices, not last quarter’s.",
+  "t": "按今天的价格为活动报价，而不是上季度的价格。"
+ },
+ "369b542768e0": {
+  "en": "Every quote is a bet on what ingredients will cost.",
+  "t": "每一次报价，都是在押注食材的成本。"
+ },
+ "f8869ea572ff": {
+  "en": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "t": "<1>报价基于旧价格</1><2>按最近一张发票的成本为菜单定价。</2>"
+ },
+ "0c20044e4580": {
+  "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "t": "<1>为活动放大配方用量</1><2>整批成本和每份成本。</2>"
+ },
+ "058ebc1ff98e": {
+  "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "t": "<1>每场活动的采购都不同</1><2>查看每场活动食材的实际成本。</2>"
+ },
+ "5af74d0d826f": {
+  "en": "Multi-location groups",
+  "t": "多门店餐饮集团"
+ },
+ "30ceff5aacb1": {
+  "en": "Compare purchasing and margins across sites.",
+  "t": "跨门店对比采购和毛利率。"
+ },
+ "b57fadb8d95a": {
+  "en": "Consistency across sites starts with the same numbers everywhere.",
+  "t": "各门店要保持一致，首先每家都要用同一套数字。"
+ },
+ "5f0a397b4c82": {
+  "en": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "t": "<1>每家门店的采购方式都略有不同</1><2>跨门店对比采购。计划中。</2>"
+ },
+ "b13bd5439710": {
+  "en": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "t": "<1>中央厨房共享配方</1><2>共享配方，按门店核算成本。计划中。</2>"
+ },
+ "bc7f1a62ee24": {
+  "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "t": "<1>面向老板的报表</1><2>跨门店合并报表。计划中。</2>"
+ },
+ "a3efa082f505": {
+  "en": "Talk to us about your group <1>→</1>",
+  "t": "和我们聊聊您的餐饮集团<1>→</1>"
+ },
+ "f3f8f91c8482": {
+  "en": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "t": "适用于各类厨房的餐厅食材成本软件 | MiseView"
+ },
+ "a72d5c2599e9": {
+  "en": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "t": "MiseView如何帮助独立餐厅、餐车、快餐店、正餐餐厅、咖啡馆、宴会承办商和多门店餐饮集团控制食材成本和行政工作时间。"
+ },
+ "d3da76aa328a": {
+  "en": "Restaurant types",
+  "t": "餐厅类型"
+ },
+ "667a2a11d5ba": {
+  "en": "<1>Live</1> · Try it with a real invoice",
+  "t": "<1>实时</1> · 用真实发票试一试"
+ },
+ "05ae803557fa": {
+  "en": "Photograph an invoice. Get your real prices.",
+  "t": "拍下发票，得到您的真实价格。"
+ },
+ "e8386ddd7382": {
+  "en": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "上传供应商发票，MiseView会读取每一行，算出您每磅、每加仑或每个实际支付的价格，并与发票总额核对计算是否正确。"
+ },
+ "72bda7590852": {
+  "en": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "t": "<1>扫描发票</1><2>或浏览示例演示<3>→</3></2>"
+ },
+ "909f1386a2ce": {
+  "en": "01 · Upload",
+  "t": "01 · 上传"
+ },
+ "52a70b1be7e1": {
+  "en": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "t": "<1>拍照或选择文件</1><2>JPEG、PNG、WebP或PDF · 不超过7 MB · 也可拖放到此处</2>"
+ },
+ "c2a6c079078b": {
+  "en": "Scan invoice",
+  "t": "扫描发票"
+ },
+ "e43fe31e0446": {
+  "en": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "t": "请将发票平放，让它占满画面，并避免阴影。您的文件会安全地发送给AI模型以读取价格。MiseView不会存储该文件。请避免上传含有个人信息或银行卡信息的文件。"
+ },
+ "84cf171fe5eb": {
+  "en": "02 · Results",
+  "t": "02 · 结果"
+ },
+ "8407dd952665": {
+  "en": "Every line, priced per unit.",
+  "t": "每一行，都换算成单价。"
+ },
+ "fa7096837573": {
+  "en": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "t": "上传发票后，即可看到每个品项、其包装规格，以及每磅、每加仑或每个的真实成本，并与发票总额进行计算核对。"
+ },
+ "8d8a6d77241f": {
+  "en": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "t": "<1>正在读取发票…</1><2>扫描中</2>"
+ },
+ "02ab23067735": {
+  "en": "This usually takes 10 to 40 seconds.",
+  "t": "通常需要10到40秒。"
+ },
+ "e75fa4bf0311": {
+  "en": "Extracted",
+  "t": "已提取"
+ },
+ "7fd7c1ce27ce": {
+  "en": "Line total",
+  "t": "行合计"
+ },
+ "eaa216ad406c": {
+  "en": "Download CSV",
+  "t": "下载CSV"
+ },
+ "b3fe964286dd": {
+  "en": "Scan another",
+  "t": "再扫一张"
+ },
+ "e1571ff18b02": {
+  "en": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "t": "请务必将提取的数值与原始发票进行核对。标记为需核对的行，置信度较低或加总不符。"
+ },
+ "ac1f0cabd1bc": {
+  "en": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "t": "<1>您的价格清单</1><2>根据本次访问中扫描的发票生成。再扫描一张发票即可查看价格变动。</2>"
+ },
+ "55edd462872a": {
+  "en": "Supplier",
+  "t": "供应商"
+ },
+ "d57abbaa0244": {
+  "en": "Latest price",
+  "t": "最新价格"
+ },
+ "50f94286ba30": {
+  "en": "Previous",
+  "t": "上次价格"
+ },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "变动"
+ },
+ "841e7988e343": {
+  "en": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "t": "仅保存在此浏览器标签页中。保存价格历史是<1>MiseView账户</1>的功能：先开始14天免费试用。"
+ },
+ "a8bde815700e": {
+  "en": "Sample demonstration",
+  "t": "示例演示"
+ },
+ "de140434e69c": {
+  "en": "See where it’s heading.",
+  "t": "看看接下来会怎样。"
+ },
+ "148185655069": {
+  "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "t": "当发票和配方关联起来后，一次价格变动就是这样传导到您的菜单的。使用预设的示例数据，并明确标注。"
+ },
+ "df5c6311c73c": {
+  "en": "<1>1</1><2>Sample invoice</2>",
+  "t": "<1>1</1><2>示例发票</2>"
+ },
+ "e78cd0da9a33": {
+  "en": "<1>2</1><2>Extracted data</2>",
+  "t": "<1>2</1><2>提取的数据</2>"
+ },
+ "ee444497a904": {
+  "en": "<1>3</1><2>Recipe cost</2>",
+  "t": "<1>3</1><2>配方成本</2>"
+ },
+ "95fcd943f7f4": {
+  "en": "<1>4</1><2>Menu impact</2>",
+  "t": "<1>4</1><2>对菜单的影响</2>"
+ },
+ "0d06b0ac3100": {
+  "en": "Sample data · no AI processing",
+  "t": "示例数据 · 未经AI处理"
+ },
+ "be901314a481": {
+  "en": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "t": "<1>Harbor Foodservice</1><2>综合食品配送 · 14号线路</2>"
+ },
+ "75d5f4cd9330": {
+  "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "t": "<1>发票</1><2>#10482</2><3/><4>2026年11月24日</4>"
+ },
+ "ecdda59aea5e": {
+  "en": "Item",
+  "t": "品项"
+ },
+ "82b4b0e4204e": {
+  "en": "Ext.",
+  "t": "金额"
+ },
+ "98dfa1aa2f4b": {
+  "en": "CHKN BRST BNLS SKLS",
+  "t": "CHKN BRST BNLS SKLS"
+ },
+ "b4f336ed339f": {
+  "en": "BUN BRIOCHE 4IN",
+  "t": "BUN BRIOCHE 4IN"
+ },
+ "58e272ffdfcb": {
+  "en": "MAYO HVY DTY",
+  "t": "MAYO HVY DTY"
+ },
+ "2252da2b0092": {
+  "en": "FLOUR AP BLEACHED",
+  "t": "FLOUR AP BLEACHED"
+ },
+ "a81dc11a3443": {
+  "en": "OIL CANOLA FRY",
+  "t": "OIL CANOLA FRY"
+ },
+ "b1473a364316": {
+  "en": "FUEL SURCHARGE",
+  "t": "FUEL SURCHARGE"
+ },
+ "42cd897cc035": {
+  "en": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "t": "<1>小计 231.65</1><2><3>总计 $236.60</3></2>"
+ },
+ "63c33a961ca7": {
+  "en": "Run sample extraction",
+  "t": "运行示例提取"
+ },
+ "44c57abd888a": {
+  "en": "Reset",
+  "t": "重置"
+ },
+ "dfd4fdbf14f8": {
+  "en": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "t": "本演示回放的是一张虚构发票的预设结果。不会上传或分析任何内容。"
+ },
+ "8340fb8af926": {
+  "en": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "t": "<1>从示例发票开始。</1>运行提取，看看每一行印刷文字如何变成结构化、带价格的食材数据。"
+ },
+ "b98ddd554f31": {
+  "en": "Extracted from invoice #10482",
+  "t": "提取自发票#10482"
+ },
+ "ce0ae6cf9633": {
+  "en": "Math checked",
+  "t": "计算已核对"
+ },
+ "fa9efb286c81": {
+  "en": "vs #10391",
+  "t": "对比#10391"
+ },
+ "5cc2fbb8ec5b": {
+  "en": "Update recipe costs",
+  "t": "更新配方成本"
+ },
+ "80e2160b218c": {
+  "en": "3 price changes affect 4 menu items.",
+  "t": "3项价格变动影响4道菜品。"
+ },
+ "5ebec63a5c1b": {
+  "en": "Chicken sandwich · per portion",
+  "t": "鸡肉三明治 · 每份"
+ },
+ "819ce1b1f2fd": {
+  "en": "Recipe re-costed",
+  "t": "配方已重新核算成本"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "之前"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "现在"
+ },
+ "cf1136492054": {
+  "en": "<1>Ingredient cost</1><2>$3.21</2>",
+  "t": "<1>食材成本</1><2>$3.21</2>"
+ },
+ "c639f3529c33": {
+  "en": "<1>Gross profit</1><2>$10.04</2>",
+  "t": "<1>毛利</1><2>$10.04</2>"
+ },
+ "ffd9929d9d2f": {
+  "en": "<1>Ingredient margin</1><2>75.8%</2>",
+  "t": "<1>食材毛利率</1><2>75.8%</2>"
+ },
+ "8951800e397d": {
+  "en": "What if chicken keeps climbing?",
+  "t": "如果鸡肉继续涨价呢？"
+ },
+ "7f9f989de604": {
+  "en": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "t": "拖动价格，看看单一食材如何改变每道用到它的菜品的毛利率。"
+ },
+ "1f052df02370": {
+  "en": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "t": "鸡胸肉价格<1>每磅 · 上一张发票$2.12</1>"
+ },
+ "b4578557f597": {
+  "en": "/lb",
+  "t": "/磅"
+ },
+ "e412d03e920c": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "t": "<1>每月毛利变化（对比$2.12/磅）</1><2>−$276</2><3>按示例月销量计算：1,100份三明治、800份鸡柳、450份沙拉。</3>"
+ },
+ "ea085a242e62": {
+  "en": "Sample menu profitability",
+  "t": "示例菜单盈利分析"
+ },
+ "f23d4cbe2896": {
+  "en": "Menu item",
+  "t": "菜品"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "价格"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "状态"
+ },
+ "8729bbd7a1d6": {
+  "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "t": "状态以28%的目标食材成本率为基准：不超过28%为健康，不超过32%为关注，高于32%为需复核。示例菜单，价格为虚构。"
+ },
+ "55da96efdded": {
+  "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "t": "<1>手上有真实发票？在线扫描工具可以读取您自己的文件。</1> <2>扫描您自己的发票<3>→</3></2>"
+ },
+ "a7f126e13ea3": {
+  "en": "Menu margin calculator <1>Available now</1>",
+  "t": "菜单毛利率计算器<1>现已推出</1>"
+ },
+ "37a914dc0a3f": {
+  "en": "Price with confidence.",
+  "t": "定价更有底气。"
+ },
+ "a2e81e801a97": {
+  "en": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "t": "输入每份成本和菜单价格，即可查看食材成本率、毛利，以及达到目标所需的价格。"
+ },
+ "26b572fb77fc": {
+  "en": "Ingredient cost per plate ($)",
+  "t": "每份食材成本（$）"
+ },
+ "e6af524b3b15": {
+  "en": "Menu price ($)",
+  "t": "菜单价格（$）"
+ },
+ "8e001ace4705": {
+  "en": "Target food cost (%)",
+  "t": "目标食材成本率（%）"
+ },
+ "ee156044ac0c": {
+  "en": "Gross profit before other expenses",
+  "t": "未扣其他费用前的毛利"
+ },
+ "66438575c6dc": {
+  "en": "Ingredient-level gross margin",
+  "t": "食材层面毛利率"
+ },
+ "c9500815cd77": {
+  "en": "Price that hits your target",
+  "t": "达到目标的价格"
+ },
+ "0263e63b1d2c": {
+  "en": "Ready for the full picture?",
+  "t": "想看全貌吗？"
+ },
+ "16ec2e691416": {
+  "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "t": "配方成本核算、价格历史和菜单盈利分析，都已在应用中就绪。先开始14天免费试用。"
+ },
+ "32e36722a23e": {
+  "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "t": "餐厅发票扫描：免费体验 | MiseView"
+ },
+ "cdc27bc32a72": {
+  "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "t": "拍下一张真实的供应商发票，MiseView会读取每一行，算出您每磅、每加仑或每个的价格，并核对计算。可免费体验。"
+ },
+ "b292bce4522e": {
+  "en": "Selected invoice preview",
+  "t": "所选发票预览"
+ },
+ "304b14ba1a64": {
+  "en": "Remove file",
+  "t": "移除文件"
+ },
+ "d626d497a8e0": {
+  "en": "Demonstration steps",
+  "t": "演示步骤"
+ },
+ "44a6805a8ec4": {
+  "en": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "t": "Harbor Foodservice的示例供应商发票，编号10482，共五行商品，总额$236.60"
+ },
+ "84ec117c2ac3": {
+  "en": "Chicken breast price slider",
+  "t": "鸡胸肉价格滑块"
+ },
+ "7200b37e6b14": {
+  "en": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "t": "直截了当地说明MiseView能做什么、收费多少，以及如何计费。"
+ },
+ "0964cde361ef": {
+  "en": "Still curious?",
+  "t": "还有疑问？"
+ },
+ "616751241ad0": {
+  "en": "We read every message.",
+  "t": "每条留言我们都会认真阅读。"
+ },
+ "3621bbf0158c": {
+  "en": "If your question isn’t here, ask us directly.",
+  "t": "如果这里没有您要问的问题，请直接问我们。"
+ },
+ "4832e45812a2": {
+  "en": "Contact us",
+  "t": "联系我们"
+ },
+ "e86339c2aae8": {
+  "en": "Can I upload invoices from different suppliers?",
+  "t": "可以上传来自不同供应商的发票吗？"
+ },
+ "1dd6b9dbfaa4": {
+  "en": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "可以。扫描工具不限于某一家批发商的格式。它可以读取综合食品批发商的发票，以及蔬果、肉类、乳制品、烘焙、饮料和纸品供应商的发票。版式特殊或照片难以辨认的发票，可能需要更多核对。"
+ },
+ "2f6c7b233d4e": {
+  "en": "Can I correct extracted information?",
+  "t": "可以修正提取的信息吗？"
+ },
+ "29501d8ff51d": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "t": "可以。在应用中，MiseView读取的每张发票都会等待您核对，在计入价格和成本之前，您可以修正任何数值。本网站上的免费扫描工具会突出显示需要核对的明细行，您还可以将结果下载为CSV文件。"
+ },
+ "8bca9469b021": {
+  "en": "How are recipe costs calculated?",
+  "t": "配方成本是如何计算的？"
+ },
+ "70136b08c678": {
+  "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "t": "配方中的每种食材都会与您供应商发票上的最新价格匹配，并换算为配方所用的单位。整批成本除以出品量，即得出每份成本。酱汁等子配方会先核算成本，再带入每道用到它们的菜品。新发票到来时，受影响的配方会重新核算成本。"
+ },
+ "59c8840d5d42": {
+  "en": "Can I manage multiple restaurant locations?",
+  "t": "可以管理多家餐厅门店吗？"
+ },
+ "388e5be3bec9": {
+  "en": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "t": "可以。每家门店单独订阅计费，损益表也可按门店查看。规模较大的餐饮集团，请使用<1>咨询表单</1>，我们会与您详细沟通您的配置需求。"
+ },
+ "b362508f4178": {
+  "en": "Is there an iPhone app?",
+  "t": "有iPhone应用吗？"
+ },
+ "dcc7ab213243": {
+  "en": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "t": "MiseView在手机浏览器中运行，无需下载任何东西。在iPhone上，用Safari打开<1>app.miseview.com</1>，点按“共享”，再点“添加到主屏幕”：它会拥有自己的图标，像应用一样全屏打开，您还可以直接用相机拍摄发票。"
+ },
+ "588fae83bfd9": {
+  "en": "There isn’t an App Store app yet.",
+  "t": "目前App Store中还没有应用。"
+ },
+ "8d6190d81baa": {
+  "en": "Can I export my data?",
+  "t": "可以导出我的数据吗？"
+ },
+ "64c0b81756cf": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "t": "可以。您可以随时将全部数据下载为CSV文件的ZIP压缩包，您的信息永远不会被锁定。本网站上免费扫描工具的扫描结果可下载为CSV文件。"
+ },
+ "68ee6b44d25e": {
+  "en": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "t": "常见问题 | MiseView餐厅发票扫描与配方成本核算"
+ },
+ "73b149167e97": {
+  "en": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "t": "关于MiseView发票扫描、配方成本核算、准确度、收银系统集成、安全、账单、取消订阅和数据导出的解答。"
+ },
+ "e7160fb8ff52": {
+  "en": "About MiseView",
+  "t": "关于MiseView"
+ },
+ "bf9ccb298c15": {
+  "en": "Financial visibility, without more work.",
+  "t": "看清财务，无需增加工作。"
+ },
+ "e8b8fc735028": {
+  "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "t": "这个名字来自<1>mise en place</1>：开餐前，一切各就其位。MiseView把这种严谨用在数字上，让每一项成本都一目了然。"
+ },
+ "eea07538476e": {
+  "en": "What we believe",
+  "t": "我们的信念"
+ },
+ "c41379798076": {
+  "en": "Three principles.",
+  "t": "三项原则。"
+ },
+ "bfc3a6e39960": {
+  "en": "They shape every screen we build and every number we show.",
+  "t": "它们决定了我们打造的每个界面和展示的每个数字。"
+ },
+ "74409d87b13f": {
+  "en": "Kitchen first",
+  "t": "厨房优先"
+ },
+ "ba2d796e01d6": {
+  "en": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "t": "为在灶台前忙碌、在办公室管事的人打造，而不是为会计师。如果它会让忙碌的一天多出步骤，我们就不会发布。"
+ },
+ "a32d69e64b69": {
+  "en": "Honest numbers",
+  "t": "诚实的数字"
+ },
+ "126c6549005d": {
+  "en": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "t": "每个数字都可以追溯到您确认过的发票和配方。演示会标明是演示，估算会标明是估算。"
+ },
+ "c7aa4d499cd2": {
+  "en": "Less typing",
+  "t": "少打字"
+ },
+ "47c026ce5208": {
+  "en": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "t": "直接拍下您已有的发票和配方本，不用再重复手动录入。"
+ },
+ "657f11109dd6": {
+  "en": "Where we are today",
+  "t": "我们的现状"
+ },
+ "6aaf40ee173b": {
+  "en": "Live, and built in the open.",
+  "t": "已上线，公开透明地开发。"
+ },
+ "2b2a411197a3": {
+  "en": "Company stage",
+  "t": "公司阶段"
+ },
+ "65c821a596ce": {
+  "en": "Live",
+  "t": "已上线"
+ },
+ "b06734447f78": {
+  "en": "Available to use now",
+  "t": "现在即可使用"
+ },
+ "ec8dcad3322d": {
+  "en": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "t": "发票读取、配方成本核算、价格历史、菜单盈利分析、每周损益表"
+ },
+ "63402aa8de91": {
+  "en": "Free without an account",
+  "t": "无需账户，免费使用"
+ },
+ "9069e98160e4": {
+  "en": "Customer accounts",
+  "t": "客户账户"
+ },
+ "bc80ca69dde5": {
+  "en": "Start a 14-day free trial",
+  "t": "开始14天免费试用"
+ },
+ "ed4768639a5c": {
+  "en": "$179 per location per month, or $1,948 per year",
+  "t": "每家门店每月$179，或每年$1,948"
+ },
+ "24cd19df207f": {
+  "en": "About MiseView | Built by a Restaurant Operator",
+  "t": "关于MiseView | 由餐厅经营者打造"
+ },
+ "d6b8aac4136e": {
+  "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "t": "MiseView由一位餐厅经营者创立，旨在让老板看清财务状况，而无需增加行政工作。"
+ },
+ "e73a133ec1a7": {
+  "en": "Your numbers are your business.",
+  "t": "您的数字，只属于您。"
+ },
+ "546d00a3c600": {
+  "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "t": "餐厅财务数据值得认真对待。以下如实列出我们目前已落实的措施，以及我们不作宣称的内容。"
+ },
+ "7f8f8647e325": {
+  "en": "In place today",
+  "t": "目前已落实"
+ },
+ "9f56b83174ef": {
+  "en": "The live invoice scanner and this website.",
+  "t": "在线发票扫描工具和本网站。"
+ },
+ "ad117c46e559": {
+  "en": "Encrypted connections",
+  "t": "加密连接"
+ },
+ "efeba8c3a7fb": {
+  "en": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "t": "本网站仅通过HTTPS提供服务。通过普通HTTP发出的请求会被重定向。"
+ },
+ "15c1148de617": {
+  "en": "Invoices aren’t stored",
+  "t": "不存储发票"
+ },
+ "32adefdaeb1c": {
+  "en": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "t": "您扫描的文件会经由我们的托管服务商发送给AI模型服务商，仅用于读取其中的明细项和价格。MiseView不会保存文件或结果；它们只保留在您的浏览器标签页中，直到您关闭标签页或将其下载。"
+ },
+ "78d5368d3477": {
+  "en": "Upload checks on the server",
+  "t": "服务器端上传检查"
+ },
+ "ee243e7a4c64": {
+  "en": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "t": "扫描工具接受不超过7 MB的JPEG、PNG、WebP、GIF和PDF文件。在进行任何处理之前，服务器会检查文件类型、大小和内容签名。"
+ },
+ "e663f74edb9d": {
+  "en": "Rate limiting",
+  "t": "频率限制"
+ },
+ "45ee77bf67de": {
+  "en": "Repeated scans from the same connection are limited to prevent abuse.",
+  "t": "同一连接的重复扫描会受到限制，以防滥用。"
+ },
+ "c42a4d527308": {
+  "en": "No secrets in your browser",
+  "t": "浏览器中没有密钥"
+ },
+ "d7f555b7533c": {
+  "en": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "t": "AI服务的密钥只保存在服务器上。网站代码中不包含任何敏感信息。"
+ },
+ "a114b74b662f": {
+  "en": "Analytics stay out of your data",
+  "t": "分析工具不接触您的数据"
+ },
+ "01eb7c002d16": {
+  "en": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "t": "如果启用了分析工具，它们只会收到页面访问和匿名交互事件。发票内容、配方、计算器数值和表单填写内容，绝不会发送给分析或广告服务。"
+ },
+ "73fba01302b2": {
+  "en": "Form protection",
+  "t": "表单保护"
+ },
+ "8bb81d4e5704": {
+  "en": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "t": "联系表单和访问申请表单采用垃圾信息过滤，并由我们的托管服务商存储，以便我们回复。"
+ },
+ "eb30912f5b54": {
+  "en": "Your MiseView account.",
+  "t": "您的MiseView账户。"
+ },
+ "30d653fbfd7e": {
+  "en": "Secure sign-in",
+  "t": "安全登录"
+ },
+ "dafd2e571d25": {
+  "en": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "t": "使用电子邮件和密码登录（支持邮箱验证和密码找回），或使用Google登录。"
+ },
+ "9157904988df": {
+  "en": "Customer data isolation",
+  "t": "客户数据隔离"
+ },
+ "c1447dd62949": {
+  "en": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "t": "每家餐厅的数据在数据库中通过行级安全机制相互隔离，每个请求都在服务器端进行授权，因此任何一家餐厅都无法看到另一家餐厅的发票、配方或价格。"
+ },
+ "b3e3bbc9103b": {
+  "en": "Access control",
+  "t": "访问控制"
+ },
+ "38cbe375acff": {
+  "en": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "t": "团队成员有各自的角色（老板、经理、厨师或员工），由老板决定谁可以查看财务数据。"
+ },
+ "44357ae55a21": {
+  "en": "Payments",
+  "t": "付款"
+ },
+ "c537ab74bccf": {
+  "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "t": "订阅由Stripe处理。MiseView永远不会看到或存储卡号。"
+ },
+ "e8cd27a50d8f": {
+  "en": "Export and deletion",
+  "t": "导出与删除"
+ },
+ "76231e333e8c": {
+  "en": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "t": "您可以随时将全部数据下载为CSV文件的ZIP压缩包，老板也可以在应用中永久删除餐厅及其数据。"
+ },
+ "9f5b227d5c18": {
+  "en": "What we don’t claim",
+  "t": "我们不作宣称的内容"
+ },
+ "f7aa2767154e": {
+  "en": "No badges we haven’t earned.",
+  "t": "不展示我们未获得的认证。"
+ },
+ "200a4ec6235c": {
+  "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "t": "MiseView目前未持有SOC 2或任何其他安全认证，除本页所述内容外，我们不对加密标准或合规计划作任何宣称。一旦情况有变，我们会在此说明。"
+ },
+ "76104ea56f04": {
+  "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "t": "发现安全问题？请<1>联系我们</1>，我们会尽快回复。"
+ },
+ "7e0f0ed88b8e": {
+  "en": "Security & Customer Data | MiseView",
+  "t": "安全与客户数据 | MiseView"
+ },
+ "ff4c8cf66299": {
+  "en": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "t": "MiseView如何保护发票、配方和餐厅财务数据：登录、数据隔离、角色、付款、导出和删除。"
+ },
+ "76b684eda9e4": {
+  "en": "Talk to us.",
+  "t": "和我们聊聊。"
+ },
+ "4b4f7b1d0f5b": {
+  "en": "Questions, a demo request or support.",
+  "t": "提问、预约演示或获取支持。"
+ },
+ "f1ab30df0c90": {
+  "en": "Helpful to include",
+  "t": "建议附上的信息"
+ },
+ "a99fd5d30f46": {
+  "en": "How many invoices you receive each week",
+  "t": "您每周收到多少张发票"
+ },
+ "187c18167638": {
+  "en": "Roughly how many menu items you sell",
+  "t": "您大约销售多少道菜品"
+ },
+ "739faf8eb5c8": {
+  "en": "How you track food cost today",
+  "t": "您目前如何追踪食材成本"
+ },
+ "b01d3510968c": {
+  "en": "The number you wish you knew",
+  "t": "您最想知道的那个数字"
+ },
+ "670651e5b706": {
+  "en": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "t": "餐饮集团、供应商、合作伙伴和媒体：请使用<1>咨询表单</1>。"
+ },
+ "dc2661eea803": {
+  "en": "Send a message",
+  "t": "发送留言"
+ },
+ "017d20818cc3": {
+  "en": "We reply by email, usually from the founder directly.",
+  "t": "我们会通过电子邮件回复，通常由创始人亲自回复。"
+ },
+ "709a23220f2c": {
+  "en": "Name",
+  "t": "姓名"
+ },
+ "84add5b29527": {
+  "en": "Email",
+  "t": "电子邮件"
+ },
+ "1cce94c03d4a": {
+  "en": "Phone <1>(optional)</1>",
+  "t": "电话<1>（选填）</1>"
+ },
+ "3585d7553d86": {
+  "en": "Restaurant",
+  "t": "餐厅"
+ },
+ "49d97c7a8e8d": {
+  "en": "What’s it about?",
+  "t": "关于什么事？"
+ },
+ "6e963a69f4b8": {
+  "en": "A general question",
+  "t": "一般问题"
+ },
+ "e89c5a1fe5b1": {
+  "en": "Request a demo",
+  "t": "预约演示"
+ },
+ "37f230a7177c": {
+  "en": "Support with the MiseView app",
+  "t": "MiseView应用使用支持"
+ },
+ "fa40b3e43621": {
+  "en": "Pricing or billing",
+  "t": "价格或账单"
+ },
+ "48f88ac322a0": {
+  "en": "Something else",
+  "t": "其他"
+ },
+ "68f4145fee7d": {
+  "en": "Message",
+  "t": "留言内容"
+ },
+ "c70a890d1411": {
+  "en": "Send message",
+  "t": "发送留言"
+ },
+ "d80e8ef62645": {
+  "en": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "t": "您的信息仅用于回复您。请参阅我们的<1>隐私政策</1>。"
+ },
+ "1643ddebe87a": {
+  "en": "Message sent.",
+  "t": "留言已发送。"
+ },
+ "62f08a7341f1": {
+  "en": "Thanks for reaching out. We’ll reply by email soon.",
+  "t": "感谢您的联系。我们会尽快通过电子邮件回复您。"
+ },
+ "d477cfb0aed5": {
+  "en": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "t": "<1>试用在线扫描工具</1><2>返回首页<3>→</3></2>"
+ },
+ "7cab1a5f8376": {
+  "en": "Contact MiseView | Questions, Demos and Support",
+  "t": "联系MiseView | 咨询、演示与支持"
+ },
+ "386842561c3f": {
+  "en": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "t": "如有问题、想预约演示或需要支持，请联系MiseView。每条留言我们都会认真阅读。"
+ },
+ "dacddcd92293": {
+  "en": "Enter your name.",
+  "t": "请输入您的姓名。"
+ },
+ "b5cf031e0611": {
+  "en": "Enter your restaurant or company name.",
+  "t": "请输入您的餐厅或公司名称。"
+ },
+ "e20902bb7126": {
+  "en": "Write a short message so we know how to help.",
+  "t": "请简单写几句留言，以便我们了解如何帮助您。"
+ },
+ "8f1481e26ca1": {
+  "en": "Enquiries",
+  "t": "合作咨询"
+ },
+ "59b768cb4545": {
+  "en": "Partners, groups and press.",
+  "t": "合作伙伴、餐饮集团与媒体。"
+ },
+ "3e9c37e0d24b": {
+  "en": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "t": "餐饮集团、供应商、集成合作伙伴和媒体。请告诉我们您的想法。"
+ },
+ "cc14b8c8d5b9": {
+  "en": "Good for",
+  "t": "适用于"
+ },
+ "60e540dccd76": {
+  "en": "Groups costing menus across several sites",
+  "t": "在多家门店核算菜单成本的餐饮集团"
+ },
+ "5e157b08f334": {
+  "en": "Suppliers who want their invoices read cleanly",
+  "t": "希望自家发票能被准确读取的供应商"
+ },
+ "af800ec8bb4e": {
+  "en": "POS, inventory and accounting integrations",
+  "t": "收银系统、库存和会计系统集成"
+ },
+ "d9cffa2d6589": {
+  "en": "Press, podcasts and speaking requests",
+  "t": "媒体采访、播客和演讲邀请"
+ },
+ "8d608d081b5d": {
+  "en": "A quick product question? The <1>contact form</1> is faster.",
+  "t": "只是简单的产品问题？使用<1>联系表单</1>会更快。"
+ },
+ "ad01ea72e210": {
+  "en": "Send an enquiry",
+  "t": "发送咨询"
+ },
+ "0f8c81e4d952": {
+  "en": "We’ll come back to you by email.",
+  "t": "我们会通过电子邮件回复您。"
+ },
+ "59f279e1f88e": {
+  "en": "Enquiry type",
+  "t": "咨询类型"
+ },
+ "4238dc412264": {
+  "en": "Choose one",
+  "t": "请选择"
+ },
+ "68922542d22b": {
+  "en": "Restaurant group or multi-site",
+  "t": "餐饮集团或多门店"
+ },
+ "119e50431efc": {
+  "en": "Supplier or distributor",
+  "t": "供应商或批发商"
+ },
+ "ccc52a12c329": {
+  "en": "Partnership or integration",
+  "t": "合作或集成"
+ },
+ "9eca045e9749": {
+  "en": "Pricing or a guided demo",
+  "t": "价格或专人演示"
+ },
+ "b19f00c09877": {
+  "en": "Press or media",
+  "t": "新闻或媒体"
+ },
+ "0401729c31ea": {
+  "en": "Investment",
+  "t": "投资"
+ },
+ "d8a05b05fb1e": {
+  "en": "Company or restaurant",
+  "t": "公司或餐厅"
+ },
+ "9e3d184d46a1": {
+  "en": "Your role <1>(optional)</1>",
+  "t": "您的职位<1>（选填）</1>"
+ },
+ "67c4d0506a44": {
+  "en": "Not applicable",
+  "t": "不适用"
+ },
+ "5d118267976b": {
+  "en": "Tell us more",
+  "t": "详细说明"
+ },
+ "4fba49b06fc9": {
+  "en": "Send enquiry",
+  "t": "发送咨询"
+ },
+ "3946ff101709": {
+  "en": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "t": "您的信息仅用于回复您。请参阅我们的<1>隐私政策</1>。"
+ },
+ "128c401b986e": {
+  "en": "Enquiry received.",
+  "t": "咨询已收到。"
+ },
+ "9b731b595c0c": {
+  "en": "Thanks. We’ll get back to you shortly.",
+  "t": "谢谢。我们会尽快回复您。"
+ },
+ "dbfdb45cfa76": {
+  "en": "Partners, Groups & Press Enquiries | MiseView",
+  "t": "合作伙伴、餐饮集团与媒体咨询 | MiseView"
+ },
+ "177b98bb4b0e": {
+  "en": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "t": "餐饮集团、供应商、集成合作伙伴和媒体：向MiseView发送咨询。"
+ },
+ "2b964e98268d": {
+  "en": "Enter your company or restaurant.",
+  "t": "请输入您的公司或餐厅。"
+ },
+ "cfccf7795553": {
+  "en": "e.g. Owner, Head chef",
+  "t": "例如：老板、行政主厨"
+ },
+ "10ee1cada000": {
+  "en": "Tell us a little about your enquiry.",
+  "t": "请简单介绍一下您的咨询内容。"
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "谢谢"
+ },
+ "fa97725633bd": {
+  "en": "Got it.",
+  "t": "已收到。"
+ },
+ "858f9c252895": {
+  "en": "Your details arrived safely. We’ll be in touch soon.",
+  "t": "您的信息已成功送达。我们会尽快与您联系。"
+ },
+ "786c530adb2e": {
+  "en": "<1>Back to home</1><2>Scan an invoice</2>",
+  "t": "<1>返回首页</1><2>扫描发票</2>"
+ },
+ "e24f43ad4a98": {
+  "en": "Thank you | MiseView",
+  "t": "谢谢 | MiseView"
+ },
+ "5a66c83a555b": {
+  "en": "Your submission was received.",
+  "t": "您的提交已收到。"
+ },
+ "1807837e70f0": {
+  "en": "This page isn’t on the menu.",
+  "t": "菜单上没有这一页。"
+ },
+ "aae5c0460d61": {
+  "en": "The link may be old or mistyped. These are good places to start.",
+  "t": "链接可能已过期或输入有误。可以从这些地方开始。"
+ },
+ "e110faa3e0cd": {
+  "en": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "t": "<1>首页</1><2>产品</2><3>价格<4>→</4></3>"
+ },
+ "09e5187817d8": {
+  "en": "Page not found | MiseView",
+  "t": "页面未找到 | MiseView"
+ },
+ "af3f69e85511": {
+  "en": "The page you were looking for could not be found.",
+  "t": "找不到您要查找的页面。"
+ },
+ "222fb16a1201": {
+  "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "t": "您在短时间内扫描了大量发票。请稍等一会儿再试。"
+ },
+ "45a7a7158639": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "t": "您已达到免费扫描工具今天的使用上限。请在https://app.miseview.com/signup开始MiseView免费试用，以扫描更多发票。"
+ },
+ "0c65f192a173": {
+  "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "t": "免费扫描工具已达到每日上限。请明天再试。"
+ },
+ "b4feb5e6fd80": {
+  "en": "The free scanner is temporarily unavailable. Please try again later.",
+  "t": "免费扫描工具暂时无法使用。请稍后再试。"
+ },
+ "39c5c101c45a": {
+  "en": "This scanner can only be used from miseview.com.",
+  "t": "此扫描工具只能在miseview.com上使用。"
+ },
+ "38f42dd10d48": {
+  "en": "The upload could not be read.",
+  "t": "无法读取上传的文件。"
+ },
+ "6af936763549": {
+  "en": "That file is too large. Please use a file under 7 MB.",
+  "t": "文件太大。请使用小于7 MB的文件。"
+ },
+ "51be37af90d2": {
+  "en": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "t": "请上传照片（JPEG、PNG、WebP）或PDF。"
+ },
+ "593dae07ecf5": {
+  "en": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "t": "该文件似乎不是有效的照片或PDF。请换一个文件试试。"
+ },
+ "1329e565b465": {
+  "en": "Please complete the verification and try again.",
+  "t": "请完成验证后再试。"
+ },
+ "cba41814177b": {
+  "en": "lb",
+  "t": "磅"
+ },
+ "526c6e03564b": {
+  "en": "oz",
+  "t": "盎司"
+ },
+ "212a18f0a2b1": {
+  "en": "fl oz",
+  "t": "液量盎司"
+ },
+ "03ec648cb18e": {
+  "en": "gal",
+  "t": "加仑"
+ },
+ "b6f9e6ea09c1": {
+  "en": "qt",
+  "t": "夸脱"
+ },
+ "bc811258ae9f": {
+  "en": "pt",
+  "t": "品脱"
+ },
+ "2c80b2a2bbaf": {
+  "en": "ea",
+  "t": "个"
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "每个"
+ },
+ "1389845b02c0": {
+  "en": "kg",
+  "t": "千克"
+ },
+ "54fd1711209f": {
+  "en": "g",
+  "t": "克"
+ },
+ "07c342be6e56": {
+  "en": "l",
+  "t": "升"
+ },
+ "d160e0986aca": {
+  "en": "L",
+  "t": "升"
+ },
+ "b331fc67af2f": {
+  "en": "ml",
+  "t": "毫升"
+ },
+ "0df9eea0bad5": {
+  "en": "unit",
+  "t": "单位"
+ },
+ "6406510c31e0": {
+  "en": "case",
+  "t": "箱"
+ },
+ "04500e0d54e0": {
+  "en": "dozen",
+  "t": "打"
+ },
+ "6c9fc9908984": {
+  "en": "Close menu",
+  "t": "关闭菜单"
+ },
+ "ab90d9d736f9": {
+  "en": "This field is required.",
+  "t": "此项为必填项。"
+ },
+ "75d15267ea4e": {
+  "en": "Enter a valid email address, like name@restaurant.com.",
+  "t": "请输入有效的电子邮件地址，例如name@restaurant.com。"
+ },
+ "962bc148a616": {
+  "en": "Check the format of this field.",
+  "t": "请检查此项的格式。"
+ },
+ "91551fa5a2fd": {
+  "en": "This looks too short.",
+  "t": "内容似乎太短。"
+ },
+ "709d64b628d0": {
+  "en": "This is too long.",
+  "t": "内容太长。"
+ },
+ "aec179948893": {
+  "en": "Please check the highlighted fields.",
+  "t": "请检查突出显示的字段。"
+ },
+ "cf765512cc6d": {
+  "en": "Sending…",
+  "t": "正在发送…"
+ },
+ "9de5a331d990": {
+  "en": "Thanks. We received your submission.",
+  "t": "谢谢。我们已收到您的提交。"
+ },
+ "b8a6a0919292": {
+  "en": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "t": "发送失败。请检查网络连接后重试。如果仍然失败，请通过联系页面给我们发电子邮件。"
+ },
+ "329d1c3bd1af": {
+  "en": "Enter a whole number from {min} to {max}.",
+  "t": "请输入{min}到{max}之间的整数。"
+ },
+ "710d2f4ee941": {
+  "en": "Enter a number from {min} to {max}.",
+  "t": "请输入{min}到{max}之间的数字。"
+ },
+ "08831924dbc1": {
+  "en": "Under 1 min",
+  "t": "不到1分钟"
+ },
+ "a47d8efbcf4d": {
+  "en": "{m} min",
+  "t": "{m}分钟"
+ },
+ "c650b3cefb97": {
+  "en": "{h} hrs",
+  "t": "{h}小时"
+ },
+ "406f5682c2d1": {
+  "en": "{h} hr",
+  "t": "{h}小时"
+ },
+ "698d7aaa30dd": {
+  "en": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "t": "不能超过您当前的食材成本率（{fc}%）。将按{fc}个百分点计算。"
+ },
+ "5c681f9a12d5": {
+  "en": "Not from cash savings",
+  "t": "无法通过现金节省回本"
+ },
+ "3516f559c3fb": {
+  "en": "Under 1 day",
+  "t": "不到1天"
+ },
+ "a55aaec450c5": {
+  "en": "More than a year",
+  "t": "超过一年"
+ },
+ "c752c6dea2f9": {
+  "en": "{n} days",
+  "t": "{n}天"
+ },
+ "7ee59d6fabe1": {
+  "en": "Per-location revenue × {n} locations = {total} a year.",
+  "t": "单家门店营业额 × {n}家门店 = 每年{total}。"
+ },
+ "c6ad6c916d46": {
+  "en": "Per-location revenue × 1 location = {total} a year.",
+  "t": "单家门店营业额 × 1家门店 = 每年{total}。"
+ },
+ "8ceb003afaf7": {
+  "en": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "t": "全部{n}家门店的合计营业额 = 每年{total}，不再重复相乘。"
+ },
+ "71bb4287b702": {
+  "en": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "t": "您门店的合计营业额 = 每年{total}，不再重复相乘。"
+ },
+ "10e654799101": {
+  "en": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "t": "年度明细：食材成本节省{food}，工资节省{payroll}，重新分配的时间{realloc}，减去订阅费{sub}，净经济收益{net}。"
+ },
+ "039dbf6c70ce": {
+  "en": "At {price}/month and ${rate}/hour.",
+  "t": "按每月{price}、每小时${rate}计算。"
+ },
+ "e3cacdcf6ecf": {
+  "en": "Chicken breast, boneless",
+  "t": "去骨鸡胸肉"
+ },
+ "2d6b29b467e0": {
+  "en": "Brioche buns, 4\"",
+  "t": "布里欧修面包，4英寸"
+ },
+ "8dd067efd326": {
+  "en": "Mayonnaise, heavy duty",
+  "t": "蛋黄酱，高稠度"
+ },
+ "1ae1d8d51021": {
+  "en": "All-purpose flour",
+  "t": "中筋面粉"
+ },
+ "a68666bdf0e8": {
+  "en": "Canola fry oil",
+  "t": "芥花籽炸油"
+ },
+ "20afaf977e12": {
+  "en": "Breading",
+  "t": "裹粉"
+ },
+ "e9c35cbc519b": {
+  "en": "flour, buttermilk, oil",
+  "t": "面粉、酪乳、油"
+ },
+ "a99a6854c87d": {
+  "en": "Smash burger",
+  "t": "压扁牛肉汉堡"
+ },
+ "95ec05297c8c": {
+  "en": "No change",
+  "t": "无变化"
+ },
+ "4753ca76c7f3": {
+  "en": "Reading sample invoice…",
+  "t": "正在读取示例发票…"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "合计"
+ },
+ "074ab1871c9c": {
+  "en": "Recipe costs updated",
+  "t": "配方成本已更新"
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "关注"
+ },
+ "e29a79fe0c34": {
+  "en": "Review",
+  "t": "需复核"
+ },
+ "30aa2f6018b3": {
+  "en": "No chicken",
+  "t": "不含鸡肉"
+ },
+ "5558e64ba1db": {
+  "en": "Reading the invoice…",
+  "t": "正在读取发票…"
+ },
+ "3416f9b80b60": {
+  "en": "Finding every line item…",
+  "t": "正在查找每个明细项…"
+ },
+ "5ad37b4f819f": {
+  "en": "Reading pack sizes…",
+  "t": "正在读取包装规格…"
+ },
+ "183dfde0b391": {
+  "en": "Working out your price per unit…",
+  "t": "正在计算您的单价…"
+ },
+ "ff2538b7cbed": {
+  "en": "Checking the math…",
+  "t": "正在核对计算…"
+ },
+ "03eb00f1916e": {
+  "en": "Almost there…",
+  "t": "马上就好…"
+ },
+ "de747d6222f2": {
+  "en": "Please choose a photo or a PDF of your invoice.",
+  "t": "请选择发票的照片或PDF。"
+ },
+ "4f2a21b92f34": {
+  "en": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "t": "该PDF大于7 MB。请尝试导出一个较小的副本，或直接拍摄该页面。"
+ },
+ "08e491317b1d": {
+  "en": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "t": "您的浏览器无法打开这种照片格式。请使用JPEG或PNG，或将相机设置为“兼容性最佳”。"
+ },
+ "40751042e595": {
+  "en": "We couldn’t scan that one.",
+  "t": "这张无法扫描。"
+ },
+ "36c4a06fc249": {
+  "en": "Scanning…",
+  "t": "扫描中…"
+ },
+ "9a3ea0598e7f": {
+  "en": "Something went wrong. Please try again.",
+  "t": "出了点问题。请重试。"
+ },
+ "5c20ad9c30cb": {
+  "en": "The scan was interrupted. Please try again.",
+  "t": "扫描被中断。请重试。"
+ },
+ "67124f44ff88": {
+  "en": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "t": "这看起来不像供应商发票。请尝试拍摄完整的发票页面。"
+ },
+ "5807972952d4": {
+  "en": "Pack size unclear",
+  "t": "包装规格不明确"
+ },
+ "ba03aa8b94b1": {
+  "en": "Supplier invoice",
+  "t": "供应商发票"
+ },
+ "f71106fefb6b": {
+  "en": "Invoice {n}",
+  "t": "发票{n}"
+ },
+ "d0e61e115e0b": {
+  "en": "Invoice details not printed",
+  "t": "未印有发票号或日期"
+ },
+ "4a76e9ac398a": {
+  "en": "1 item read",
+  "t": "已读取1个品项"
+ },
+ "9aee2e9572ab": {
+  "en": "{n} items read",
+  "t": "已读取{n}个品项"
+ },
+ "e77e8b5fd3a3": {
+  "en": "{n} priced per unit",
+  "t": "{n}个已换算单价"
+ },
+ "ddf9d0a939fb": {
+  "en": "Lines add up to the subtotal",
+  "t": "各行加总与小计相符"
+ },
+ "2ce8b683121f": {
+  "en": "Lines total {lines}, invoice says {subtotal}",
+  "t": "各行合计{lines}，发票显示{subtotal}"
+ },
+ "1f4d16b001d4": {
+  "en": "{n} to review",
+  "t": "{n}项待核对"
+ },
+ "ddb3cacefb82": {
+  "en": "Check flags",
+  "t": "请查看标记"
+ },
+ "9591213329cb": {
+  "en": "Math doesn’t add up",
+  "t": "计算对不上"
+ },
+ "99d4ceaeba01": {
+  "en": "Low confidence",
+  "t": "置信度低"
+ },
+ "97f7359ed801": {
+  "en": "Subtotal",
+  "t": "小计"
+ },
+ "9be70f66f8dd": {
+  "en": "Tax",
+  "t": "税费"
+ },
+ "50d6d206a126": {
+  "en": "1 ingredient",
+  "t": "1种食材"
+ },
+ "175d2d030d82": {
+  "en": "{n} ingredients",
+  "t": "{n}种食材"
+ },
+ "9573c1f80d8f": {
+  "en": "Week {n}",
+  "t": "第{n}周"
+ },
+ "543989167732": {
+  "en": "Sales {v}",
+  "t": "销售额{v}"
+ },
+ "d10f62616cd2": {
+  "en": "Food cost {v}",
+  "t": "食材成本率{v}"
+ },
+ "b6e64f78009a": {
+  "en": "Kept {v}",
+  "t": "留存{v}"
+ },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "完成"
+ },
+ "ae18b70a520d": {
+  "en": "Reading…",
+  "t": "读取中…"
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "就绪"
+ },
+ "536d1becc4f5": {
+  "en": "▲ {pct} since last invoice",
+  "t": "▲ 较上一张发票上涨{pct}"
+ },
+ "e4ec86e92355": {
+  "en": "last invoice",
+  "t": "上一张发票"
+ },
+ "ebed2e438929": {
+  "en": "{price} per pound",
+  "t": "每磅{price}"
+ },
+ "cef0efe31b8c": {
+  "en": "cost {cost} · food cost {fc}",
+  "t": "成本{cost} · 食材成本率{fc}"
+ },
+ "584a3de23aee": {
+  "en": "Review price",
+  "t": "需复核售价"
+ }
+}

@@ -1,0 +1,6465 @@
+[
+ {
+  "id": "0a4470d64e9d",
+  "text": "Skip to content",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "8791f32ca243",
+  "text": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "910ff19ecd93",
+  "text": "<1>Log In</1> <2>Get Started</2>",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "1e0fbc1468d6",
+  "text": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "c91d9bfea19a",
+  "text": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "d9d66b6cd092",
+  "text": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "f2c2afc23caa",
+  "text": "<1>Food cost this week</1><2>—</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "0d3c66af33fe",
+  "text": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "4d7be0a5fdd1",
+  "text": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "cd97a4afd6ec",
+  "text": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "7dd58eee3057",
+  "text": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "85425386629b",
+  "text": "Photo: mediha ekici / Unsplash",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "9663083f6ce8",
+  "text": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "2dbd252d3cf4",
+  "text": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "f0a07d25d159",
+  "text": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "b04377e557d9",
+  "text": "Per invoice",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "ce70caaad427",
+  "text": "1 photo",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "b2bc0c005f30",
+  "text": "Checked",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "5c472d3da335",
+  "text": "Every line",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "22357ca6e782",
+  "text": "Free trial",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "176e595a08b4",
+  "text": "14 days",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "3ac963a774b3",
+  "text": "Breaks even at",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "389b217ed0b1",
+  "text": "1 h 39 m/wk",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "d921a30f9297",
+  "text": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "9a42b8205e18",
+  "text": "01 · Capture & extract",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "05e605c81d63",
+  "text": "One photo.<1/>Every line, understood.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "5685bf24fd8a",
+  "text": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "2aa49fe767a3",
+  "text": "<1><2>0</2>/6</1><3>lines read</3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "5e2a86ac3687",
+  "text": "<1>Ready</1><2>no typing</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "43725bffeadc",
+  "text": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "2443148b9c62",
+  "text": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "87687ec071a1",
+  "text": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "dcb6f5dd4489",
+  "text": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "cb658b4e69f7",
+  "text": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "e4a5dfdb9d3e",
+  "text": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "27b3d53c4d10",
+  "text": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "1347d74ba9bb",
+  "text": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "a8770d3c166e",
+  "text": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "bde940ff06a0",
+  "text": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "4b553dddd5b4",
+  "text": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "e625bf0404fe",
+  "text": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "fa61162adfa0",
+  "text": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "250d68eed0ad",
+  "text": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "5c5fdc6dc996",
+  "text": "Illustrative · sample invoice, fictional supplier",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "9a4d50df353b",
+  "text": "02 · Connect",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "36dbc86d8594",
+  "text": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "5d8a3fbb48f6",
+  "text": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "6d0a8fd53ede",
+  "text": "Chicken sandwich",
+  "pages": [
+   "index"
+  ],
+  "script": true
+ },
+ {
+  "id": "ea562931f20e",
+  "text": "Menu price",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "71ed9f155352",
+  "text": "Plate cost",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "792fe4aaafb2",
+  "text": "Margin",
+  "pages": [
+   "index",
+   "demo"
+  ]
+ },
+ {
+  "id": "7fb64e3fd19d",
+  "text": "Chicken tenders",
+  "pages": [
+   "index"
+  ],
+  "script": true
+ },
+ {
+  "id": "4cedcb229327",
+  "text": "Grilled chicken salad",
+  "pages": [
+   "index"
+  ],
+  "script": true
+ },
+ {
+  "id": "2fe8641ccfc8",
+  "text": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "66ce8a0413da",
+  "text": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "d4aaa2c7f858",
+  "text": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "3fc56b707e5c",
+  "text": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "c5373349e7d8",
+  "text": "03 · Understand",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "42f5127befdb",
+  "text": "Know what every plate earns.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "55fba946cedb",
+  "text": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "680a48fbf037",
+  "text": "<1>Menu price</1><2>$13.25</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "533f879610dc",
+  "text": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "22656ff4330b",
+  "text": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "c3469c63dfa7",
+  "text": "Illustrative · chicken sandwich, fictional restaurant",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "440230808386",
+  "text": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "754bbf8bee37",
+  "text": "Where profit leaks",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "7973525183f0",
+  "text": "Small leaks.<1/>Every single week.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "ee100c8a0d23",
+  "text": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "f8728db0112b",
+  "text": "Prices rise without anyone noticing.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "9e55dd247f17",
+  "text": "A few cents a pound, invoice after invoice.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "e2d2ebb21e52",
+  "text": "Menu prices stay put.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "59b924e3f0a6",
+  "text": "The menu was priced against last year’s costs.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "5dab631b4de3",
+  "text": "Managers type invoices.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "48820754682d",
+  "text": "Hours at a desk that belong on the floor.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "a7289b529cec",
+  "text": "Recipe spreadsheets go stale.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "9871d7b02eb9",
+  "text": "Costed once, then rarely touched again.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "d02ed2843503",
+  "text": "Plate costs are guesses.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "2fc38887e30f",
+  "text": "Margins are estimated, not measured.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "80b3f2e96fd6",
+  "text": "Orders go out blind.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "e7e1c7f1b7a9",
+  "text": "No idea what you paid for it last month.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "0425814f9f93",
+  "text": "Paperwork becomes overtime.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "980d19ebc7e2",
+  "text": "Finished after the shift, often at overtime rates.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "b691257bc499",
+  "text": "THE FIX",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "9d91f8689529",
+  "text": "See it the day it happens.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "afa3d09bbadb",
+  "text": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "58c76110f09c",
+  "text": "By the numbers",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "62b790d8fc5c",
+  "text": "Built to give you time back.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "c6f135b0c0f6",
+  "text": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "f855c2916a44",
+  "text": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "a4a9810ca870",
+  "text": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "c5021abb8acd",
+  "text": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "7ddd66b689c9",
+  "text": "Try it",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "1f4e248dbe31",
+  "text": "Drag the price of chicken.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "0ef10294f7c7",
+  "text": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "44beb251d265",
+  "text": "<1>Chicken breast, per lb</1><2/>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "6a5101cb2906",
+  "text": "last invoice $2.12 · target food cost 28%",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "4d7a8d454bc5",
+  "text": "Chicken breast price per pound",
+  "pages": [
+   "index",
+   "demo"
+  ]
+ },
+ {
+  "id": "80ea156e1b83",
+  "text": "Healthy",
+  "pages": [
+   "index"
+  ],
+  "script": true
+ },
+ {
+  "id": "b0d0e3564a3a",
+  "text": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "2036001c6db0",
+  "text": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "3c4a18a19252",
+  "text": "In the app today",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "cd46dc380b02",
+  "text": "Everything between the invoice and the plate.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "bb374ac52a46",
+  "text": "Available now",
+  "pages": [
+   "index",
+   "product"
+  ]
+ },
+ {
+  "id": "a2617a26a352",
+  "text": "Invoice scanning",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "7088b16bd035",
+  "text": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "5a7e41715f86",
+  "text": "Recipe import & costing",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "115d9e9eb0ce",
+  "text": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "3203515b8e72",
+  "text": "Menu profitability",
+  "pages": [
+   "index",
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "e26184327c0f",
+  "text": "Plate cost, food cost % and margin for every item.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "08f3939fecc7",
+  "text": "Supplier price alerts",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "cd5b855667c0",
+  "text": "See every increase, and compare vendors for the same item.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "78915ded8e80",
+  "text": "Weekly recap",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "f797594b914b",
+  "text": "Last week’s food cost and where the money went, every Monday.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "4f8ba77d2f2d",
+  "text": "Inventory counts & reporting",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "cb26d43b0cd9",
+  "text": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "e8fabe8b9500",
+  "text": "Square & Toast sales",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "53af8aa92eea",
+  "text": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "61009291d922",
+  "text": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "88535df45625",
+  "text": "Savings calculator",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "88f8fd8f3837",
+  "text": "Calculate your savings.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "7fc44e6d6a96",
+  "text": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "18c7434890a6",
+  "text": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "852907e53833",
+  "text": "Your restaurant",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "93e061c64db2",
+  "text": "Monthly revenue",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "de9347378458",
+  "text": "Revenue entered as",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "5df81561e7b9",
+  "text": "Per location",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "797a4917230e",
+  "text": "All locations",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "b1d1fa9c4b34",
+  "text": "Revenue for one location × 1 location.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "a8312fd0f65e",
+  "text": "Number of locations",
+  "pages": [
+   "index",
+   "enquiry"
+  ]
+ },
+ {
+  "id": "aad4cf8b6627",
+  "text": "Administrative time",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "daa8c4ba36f3",
+  "text": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "a23c4292a16b",
+  "text": "hrs",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "8041df1a90d6",
+  "text": "Share of that work automated",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "100235887057",
+  "text": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "0c880eae6b69",
+  "text": "/hr",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "dbde19c6fae5",
+  "text": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "e6e1b5861255",
+  "text": "Food cost",
+  "pages": [
+   "index",
+   "demo"
+  ]
+ },
+ {
+  "id": "1d76301c0334",
+  "text": "Current food cost",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "d1fb16255c21",
+  "text": "Potential food cost reduction<1>Percentage points</1>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "4abdfc6d463e",
+  "text": "pts",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "f015f559f169",
+  "text": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "7c30f1c4974b",
+  "text": "Reset to the example scenario",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "ca1739e77cb1",
+  "text": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "a239b651a2e7",
+  "text": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "7cc73ad2d7f0",
+  "text": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "c1d809bc6799",
+  "text": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "1bd506bb2cae",
+  "text": "Where the value comes from",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "19697c4cd329",
+  "text": "Food cost savings",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "470f1f730236",
+  "text": "Payroll savings",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "7bace2dbc416",
+  "text": "Reallocated time",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "8fde48f31aff",
+  "text": "Subscription",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "fba62ba11730",
+  "text": "Net benefit",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "569e00cf33dc",
+  "text": "Weekly hours recovered",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "b31e9840036f",
+  "text": "Monthly hours recovered",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "3991b9f00229",
+  "text": "Annual hours recovered",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "068eaa8a5a17",
+  "text": "Annual labor value",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "6776a5048329",
+  "text": "Estimated payroll savings",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "c0c9e074feb6",
+  "text": "Reallocated time value",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "acc1c1879b51",
+  "text": "Annual food cost savings",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "fdb44d92dc2e",
+  "text": "Total potential annual benefit",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "0baa81aff20d",
+  "text": "Subscription for a year (monthly plan)",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "c984411cf2ed",
+  "text": "New food cost",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "9915cffa6482",
+  "text": "Break-even, weekly paid time",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "02b10d843770",
+  "text": "1 hr 39 min",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "58eeb5ed4334",
+  "text": "Cash savings cover a year in",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "8c54f3de952a",
+  "text": "40 days",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "83ee58341521",
+  "text": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "e5811185f70e",
+  "text": "Subscription break-even",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "3d99f6a7457c",
+  "text": "How much paid time covers the subscription?",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "3264b8dd5a8e",
+  "text": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "ed9297358473",
+  "text": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "7b374fddf286",
+  "text": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "00c0afc06387",
+  "text": "Hourly cost",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "153b375a4610",
+  "text": "Weekly break-even",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "533e33bebdc2",
+  "text": "$15/hr",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "b1f7f0bf66f0",
+  "text": "2 hrs 45 min",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "9b1484380d3a",
+  "text": "$20/hr",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "18ac36fb787c",
+  "text": "2 hrs 4 min",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "8cc3cc4418f7",
+  "text": "$25/hr",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "05979cd10129",
+  "text": "$30/hr",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "345aef94c529",
+  "text": "1 hr 23 min",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "a4a4873fa4c2",
+  "text": "$40/hr",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "f94d0bfc668f",
+  "text": "1 hr 2 min",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "e57b82093115",
+  "text": "$50/hr",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "6542948fc996",
+  "text": "50 min",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "5eff9ef3af0c",
+  "text": "$60/hr",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "b31b28ad784f",
+  "text": "41 min",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "d8c2dd7a9a34",
+  "text": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "a0d9bbad5f93",
+  "text": "Pricing",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "45aa51f28063",
+  "text": "One plan. One price.",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "504d8c5092d8",
+  "text": "Start with a 14-day free trial. A card is required to start.",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "b1cba2db1f69",
+  "text": "MiseView",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "c2ad82ce777b",
+  "text": "<1><2>$179</2></1><3>per location per month</3>",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "6a1738fab59f",
+  "text": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "af376f0aedc8",
+  "text": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "bd2cb051773a",
+  "text": "Get Started",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "a035ae445629",
+  "text": "What the plan covers",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "679d14bbb044",
+  "text": "Recipe import and automatic portion costing",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "24e4cb7cd6b8",
+  "text": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "58a00cb93306",
+  "text": "Supplier price alerts and vendor comparisons",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "b6df897d2a7e",
+  "text": "Inventory counts and financial reporting",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "275d0d6e964a",
+  "text": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "abaec4522bf6",
+  "text": "Billing",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "8a0018bd1383",
+  "text": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "9bdf8fdc8c31",
+  "text": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "319aaae4dec4",
+  "text": "Cancellation",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "0d92e132a929",
+  "text": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "f9e2d8c21b7b",
+  "text": "Locations, limits & support",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "456e35d96c94",
+  "text": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "decdc5fa0ee5",
+  "text": "Pricing details and billing questions <1>→</1>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "5a2d8eadc273",
+  "text": "Our story",
+  "pages": [
+   "index",
+   "about"
+  ]
+ },
+ {
+  "id": "282b8870bb1d",
+  "text": "Built in the kitchen. Not just behind a computer.",
+  "pages": [
+   "index",
+   "about"
+  ]
+ },
+ {
+  "id": "d94817f2d6a2",
+  "text": "About MiseView <1>→</1>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "304370414189",
+  "text": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "pages": [
+   "index",
+   "about"
+  ]
+ },
+ {
+  "id": "8eda8ab615ca",
+  "text": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "pages": [
+   "index",
+   "about"
+  ]
+ },
+ {
+  "id": "fb207f8c67c1",
+  "text": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "pages": [
+   "index",
+   "about"
+  ]
+ },
+ {
+  "id": "bb801892ab33",
+  "text": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "pages": [
+   "index",
+   "about"
+  ]
+ },
+ {
+  "id": "51b5251d8610",
+  "text": "Made for the way your kitchen runs.",
+  "pages": [
+   "index",
+   "restaurants"
+  ]
+ },
+ {
+  "id": "e6c8c9d3b8dd",
+  "text": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "1add2969b5f6",
+  "text": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "6488e041fd87",
+  "text": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "cc280756a561",
+  "text": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "903a5127abe6",
+  "text": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "99961fed09f6",
+  "text": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "570ba64de11b",
+  "text": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "d0b26206f5ef",
+  "text": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "03688ba6aa34",
+  "text": "FAQ",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "b8652c0c661c",
+  "text": "Questions, answered.",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "c13706131487",
+  "text": "Straight answers about what MiseView does and how billing works.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "15e20a398478",
+  "text": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "236ad7c16ac8",
+  "text": "What is MiseView?",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "36fb85f6191b",
+  "text": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "e1a61c830c44",
+  "text": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "a8fa5071d11c",
+  "text": "How does invoice scanning work?",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "22ddfafebb1b",
+  "text": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "dd79a90224c9",
+  "text": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "35dc88f3b071",
+  "text": "Can I photograph handwritten recipes?",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "8fce5f72ea5f",
+  "text": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "6aa9d6d8c218",
+  "text": "How accurate is the AI?",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "bd542cb98d12",
+  "text": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "825debbca58e",
+  "text": "Does MiseView integrate with my POS system?",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "6ada9d428bcf",
+  "text": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "6b8fa1e6cdc6",
+  "text": "Is my financial information secure?",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "989fe311eab4",
+  "text": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "45c7d869a7e1",
+  "text": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "pages": [
+   "index",
+   "faq"
+  ]
+ },
+ {
+  "id": "db37d13c1094",
+  "text": "How does billing work?",
+  "pages": [
+   "index",
+   "pricing",
+   "faq"
+  ]
+ },
+ {
+  "id": "ff6a8ba79902",
+  "text": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "pages": [
+   "index",
+   "pricing",
+   "faq"
+  ]
+ },
+ {
+  "id": "69e9d117f29b",
+  "text": "Can I cancel my subscription?",
+  "pages": [
+   "index",
+   "pricing",
+   "faq"
+  ]
+ },
+ {
+  "id": "a90eecee7563",
+  "text": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "pages": [
+   "index",
+   "pricing",
+   "faq"
+  ]
+ },
+ {
+  "id": "8aab93e26963",
+  "text": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "d6e16a0f73d7",
+  "text": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "pages": [
+   "index",
+   "product",
+   "restaurants",
+   "faq",
+   "about"
+  ]
+ },
+ {
+  "id": "0d8bc9718feb",
+  "text": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "54f052989219",
+  "text": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "1affba8ab86b",
+  "text": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "8842e5b44771",
+  "text": "Leave this empty",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "67f10cb797ec",
+  "text": "Product updates",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "d6981f74767d",
+  "text": "Subscribe",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "dd3b86d1ef21",
+  "text": "Product",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "123a7f2fcc9a",
+  "text": "Platform",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "8cecc82d72d6",
+  "text": "How It Works",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "65c0f53ee780",
+  "text": "Live invoice scanner",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "ab772c4da09d",
+  "text": "Who it’s for",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "7a1994999d18",
+  "text": "Company",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "6b21fb791ac0",
+  "text": "About",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "b37456c4530b",
+  "text": "Contact",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "f32d5a3b17e6",
+  "text": "Support",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "6915658d3335",
+  "text": "Partners & groups",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "33a579ffc0dc",
+  "text": "Trust",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "f25ce1b8a399",
+  "text": "Security",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "9db108ba6b7f",
+  "text": "Privacy Policy",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "0c8a9a95e21a",
+  "text": "Terms of Service",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "5f039f03f58c",
+  "text": "© <1>2026</1> MiseView. All rights reserved.",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "bb7521504a06",
+  "text": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "3097f59df651",
+  "text": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "7acf35e1ee1b",
+  "text": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "1c9e3aca225a",
+  "text": "MiseView. Know your costs. Keep your profits.",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "73ab14585493",
+  "text": "MiseView home",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "a9a96ec01949",
+  "text": "Primary",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "8a6503260eae",
+  "text": "Language: English",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "197101e9db29",
+  "text": "Open menu",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ],
+  "script": true
+ },
+ {
+  "id": "b1d702459399",
+  "text": "Mobile",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "89b86ab0e66f",
+  "text": "Language",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "13850de74216",
+  "text": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "7e439c353ec8",
+  "text": "On this page",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "22ead348807c",
+  "text": "Sample invoice from Harbor Foodservice, total $236.60",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "8a9400005c3b",
+  "text": "The problem",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "cb0824855783",
+  "text": "Savings calculator inputs",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "cb42812d8e88",
+  "text": "Monthly revenue slider",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "103c1d1541da",
+  "text": "Number of locations slider",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "82111bf37120",
+  "text": "Weekly admin hours per location slider",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "d93934598203",
+  "text": "Share of that work automated slider",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "687b0b03a06f",
+  "text": "Fully loaded hourly employee cost slider",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "beedf51f4f3c",
+  "text": "Recovered hours that reduce payroll slider",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "f38d2db1c453",
+  "text": "Current food cost slider",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "31d8cb4413d4",
+  "text": "Potential food cost reduction slider",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "dbde0fcabc1b",
+  "text": "Breakdown of annual benefit",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "d00215ee8715",
+  "text": "Hourly employee cost in dollars",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "70668a18b608",
+  "text": "Hourly employee cost slider",
+  "pages": [
+   "index",
+   "pricing"
+  ]
+ },
+ {
+  "id": "5e9c78953f13",
+  "text": "You’re on the list. We’ll email you product updates.",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "8498c090dc33",
+  "text": "you@restaurant.com",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "14864a386ba4",
+  "text": "Enter your email address.",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "902c91d94e0f",
+  "text": "Legal",
+  "pages": [
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "95796acb2105",
+  "text": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "pages": [
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "92a9f0040167",
+  "text": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "pages": [
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "c4643d6e97a2",
+  "text": "The platform",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "f15828db1a64",
+  "text": "The numbers behind your menu, kept current.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "cd8315e3ffc1",
+  "text": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "31c353f1bac9",
+  "text": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "caf8c32e58e8",
+  "text": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "45d8d528d518",
+  "text": "Intelligent invoice processing",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "f6b116f20267",
+  "text": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "15eb30073205",
+  "text": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "8f068b34b56d",
+  "text": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "b0030d62daeb",
+  "text": "<1>Identify ingredient names</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "2a4fa8058de1",
+  "text": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "078f6aae0376",
+  "text": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "dca024b39f2b",
+  "text": "<1>Flag lines that need review</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "ac1efe9448e4",
+  "text": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "5513fedb7098",
+  "text": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "69301d489af6",
+  "text": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "8003f231d546",
+  "text": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "094651e44643",
+  "text": "Totals match",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "7ddfd264324f",
+  "text": "Ingredient",
+  "pages": [
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "152a5035bf6b",
+  "text": "Pack",
+  "pages": [
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "16a067af179c",
+  "text": "Your price",
+  "pages": [
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "92c658ab7c06",
+  "text": "<1></1>Chicken breast",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "72b4bd5f7137",
+  "text": "4/10 LB",
+  "pages": [
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "5d140157e31a",
+  "text": "<1>$2.35</1>/lb",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "07d5c07e6967",
+  "text": "<1></1>Brioche buns",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "414d8929ce21",
+  "text": "4/12 CT",
+  "pages": [
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "b50da20a5001",
+  "text": "<1>$0.60</1>/ea",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "86451e9f9015",
+  "text": "<1></1>Mayonnaise",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "5cb051b0fe17",
+  "text": "4/1 GAL",
+  "pages": [
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "aaba8cd9fc99",
+  "text": "<1>$12.30</1>/gal",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "0ac675aa7b03",
+  "text": "<1></1>All-purpose flour",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "e91930370a51",
+  "text": "50 LB",
+  "pages": [
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "b9945356ac05",
+  "text": "<1>$0.43</1>/lb",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "11d146b4db0e",
+  "text": "<1></1>Canola fry oil",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "9a9bca33e417",
+  "text": "35 LB",
+  "pages": [
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "38dc672a2108",
+  "text": "<1>$1.09</1>/lb",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "f0d02e24f0b4",
+  "text": "One line flagged for a quick review. Illustrative output.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "68f93a08fb53",
+  "text": "Illustrative interface with sample data.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "8a9c6cfaa0af",
+  "text": "Automatic recipe costing",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "ed36c46acef9",
+  "text": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "f7f6b5f4840a",
+  "text": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "1b141e48df3d",
+  "text": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "368ef30de8f9",
+  "text": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "52b458cbac17",
+  "text": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "61bb31a73e4c",
+  "text": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "9790491342e3",
+  "text": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "ac10738f35d0",
+  "text": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "34c0da424838",
+  "text": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "1e5ff9e500c2",
+  "text": "Qty",
+  "pages": [
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "64ae43e8fe76",
+  "text": "Cost",
+  "pages": [
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "9501a9425ce7",
+  "text": "Chicken breast",
+  "pages": [
+   "product"
+  ],
+  "script": true
+ },
+ {
+  "id": "96772d93705a",
+  "text": "8 oz",
+  "pages": [
+   "product"
+  ],
+  "script": true
+ },
+ {
+  "id": "073967aa3184",
+  "text": "Brioche bun",
+  "pages": [
+   "product"
+  ],
+  "script": true
+ },
+ {
+  "id": "b6acd13a6d98",
+  "text": "1 ea",
+  "pages": [
+   "product"
+  ],
+  "script": true
+ },
+ {
+  "id": "fd362cfc9ad7",
+  "text": "Breading <1>flour, buttermilk, fry oil</1>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "7f01fe787c49",
+  "text": "batch",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "243575238ffc",
+  "text": "Pickles",
+  "pages": [
+   "product"
+  ],
+  "script": true
+ },
+ {
+  "id": "34ae80bdb6a2",
+  "text": "2 oz",
+  "pages": [
+   "product"
+  ],
+  "script": true
+ },
+ {
+  "id": "499833d11fcf",
+  "text": "Seasoning",
+  "pages": [
+   "product"
+  ],
+  "script": true
+ },
+ {
+  "id": "a50d72d50b5e",
+  "text": "0.4 oz",
+  "pages": [
+   "product"
+  ],
+  "script": true
+ },
+ {
+  "id": "4b1427aeddd9",
+  "text": "Mayonnaise",
+  "pages": [
+   "product"
+  ],
+  "script": true
+ },
+ {
+  "id": "f594b72ee707",
+  "text": "1.5 fl oz",
+  "pages": [
+   "product"
+  ],
+  "script": true
+ },
+ {
+  "id": "e20bf16cd3e0",
+  "text": "Cost per portion",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "18257b32d782",
+  "text": "Food cost at $13.25",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "a100e17bfcdb",
+  "text": "Ingredient price intelligence",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "627476a3b986",
+  "text": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "311284216c4c",
+  "text": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "21e1cfecf503",
+  "text": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "506c5d5b2a2c",
+  "text": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "e12a1c722b9a",
+  "text": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "bd3cdcbf26b8",
+  "text": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "cbe7d815432d",
+  "text": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "48485e006a82",
+  "text": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "7712c26bede0",
+  "text": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "b6a9821dd21d",
+  "text": "Supplier · pack",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "9254c4bba00f",
+  "text": "Case",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "410e58263ccb",
+  "text": "Per lb",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "7c2e03121c1c",
+  "text": "Harbor Foodservice · 4/10 lb",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "5211d334754f",
+  "text": "Valley Provisions · 2/20 lb",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "a00eb9fdddd9",
+  "text": "<1>$2.18</1> <2>Lowest</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "d484946296b0",
+  "text": "Metro Wholesale · 10 lb",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "0b415be9788a",
+  "text": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "653180d228d3",
+  "text": "<1>Track menu prices</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "4ad8d276a64d",
+  "text": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "ada8234c1282",
+  "text": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "e2541b5d283b",
+  "text": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "4b69982116e9",
+  "text": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "04c9b5c1f6cc",
+  "text": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "f7e27de068d6",
+  "text": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "ce012eeb7c12",
+  "text": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "0a50ba15911a",
+  "text": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "921d5ddafbfa",
+  "text": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "3773d375b47b",
+  "text": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "801e95d66b84",
+  "text": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "24e760d23f16",
+  "text": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "ba284e93d176",
+  "text": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "c8f5825395db",
+  "text": "Financial reporting",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "53aad560fe8a",
+  "text": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "e2d1c35d0547",
+  "text": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "09578b01c425",
+  "text": "<1>View purchasing trends</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "d4cdf87c3744",
+  "text": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "aad69feba6e5",
+  "text": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "38fcdda12854",
+  "text": "<1>Export to Excel</1><2>Planned</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "981530c71ffe",
+  "text": "<1>Location-specific performance</1><2>Planned</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "1c698a42f0bb",
+  "text": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "aca5c12b3dd3",
+  "text": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "09fbed545347",
+  "text": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "124f64aa37db",
+  "text": "Data export (ZIP of CSVs)",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "7c62a1424469",
+  "text": "Available",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "c0c7df8a284b",
+  "text": "Excel export",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "9cbe42aaff60",
+  "text": "Planned",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "c48006873976",
+  "text": "Also in the app",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "4a6c9f644e96",
+  "text": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "64c0f50cd32a",
+  "text": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "e0c2a231e1b5",
+  "text": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "05b1c3b99506",
+  "text": "<1>Team members with roles</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "95932c8f6e66",
+  "text": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "3e4ba0851b3a",
+  "text": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "a7cb4515d101",
+  "text": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "69e68a105f54",
+  "text": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "742c530fef37",
+  "text": "How it fits together",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "ac4289cd3a9a",
+  "text": "One invoice. Five connected steps.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "7bd287c80f2a",
+  "text": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "fd928d2636d3",
+  "text": "01 · Capture",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "533100edca5a",
+  "text": "Photograph or upload a supplier invoice from your phone or computer.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "523e44cb7a5a",
+  "text": "02 · Extract",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "a9faae477cce",
+  "text": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "37520e10699e",
+  "text": "03 · Connect",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "d58fdc741e5b",
+  "text": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "5eb06bd31888",
+  "text": "04 · Understand",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "85eaf47533df",
+  "text": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "e7401dbb95c6",
+  "text": "05 · Act",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "3db7e6256750",
+  "text": "Price increases come with their effect on your menu and the options worth weighing.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "e23b2d169e0e",
+  "text": "Watch it step by step <1>→</1>",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "13de5cf901fa",
+  "text": "Every ingredient. Every hour. Every dollar.",
+  "pages": [
+   "product",
+   "restaurants",
+   "faq",
+   "about"
+  ]
+ },
+ {
+  "id": "827457c176d0",
+  "text": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "pages": [
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about"
+  ]
+ },
+ {
+  "id": "709f6e106299",
+  "text": "Restaurant Cost Management Software Platform | MiseView",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "3b66f2fa03e0",
+  "text": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "6c91c0441554",
+  "text": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "ff71834961fd",
+  "text": "Illustrative weekly purchasing: protein is the largest category every week",
+  "pages": [
+   "product"
+  ]
+ },
+ {
+  "id": "90e40d504340",
+  "text": "Get started",
+  "pages": [
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about"
+  ]
+ },
+ {
+  "id": "cb2111e2f343",
+  "text": "Billing questions",
+  "pages": [
+   "pricing"
+  ]
+ },
+ {
+  "id": "ce4a598c1caa",
+  "text": "The fine print, in plain words.",
+  "pages": [
+   "pricing"
+  ]
+ },
+ {
+  "id": "f8847cc18c65",
+  "text": "All questions <1>→</1>",
+  "pages": [
+   "pricing"
+  ]
+ },
+ {
+  "id": "e5f8e75cd516",
+  "text": "What happens to my data if I cancel?",
+  "pages": [
+   "pricing",
+   "faq"
+  ]
+ },
+ {
+  "id": "93f0ec41f391",
+  "text": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "pages": [
+   "pricing",
+   "faq"
+  ]
+ },
+ {
+  "id": "3d317f84d6b0",
+  "text": "How much administrative time could I save?",
+  "pages": [
+   "pricing",
+   "faq"
+  ]
+ },
+ {
+  "id": "f6a52ce3050c",
+  "text": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "pages": [
+   "pricing",
+   "faq"
+  ]
+ },
+ {
+  "id": "da41cf65f546",
+  "text": "Start with the numbers.",
+  "pages": [
+   "pricing"
+  ]
+ },
+ {
+  "id": "5ab5c33920aa",
+  "text": "Start your 14-day free trial. Cancel any time.",
+  "pages": [
+   "pricing"
+  ]
+ },
+ {
+  "id": "f3ba99580ba1",
+  "text": "Pricing | MiseView Restaurant Cost Management Software",
+  "pages": [
+   "pricing"
+  ]
+ },
+ {
+  "id": "589c4a86029e",
+  "text": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "pages": [
+   "pricing"
+  ]
+ },
+ {
+  "id": "8acb0f45808a",
+  "text": "MiseView subscription",
+  "pages": [
+   "pricing"
+  ]
+ },
+ {
+  "id": "b1aa9b0af4ba",
+  "text": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "08ec8efa8183",
+  "text": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "41ff94c46319",
+  "text": "Independent restaurants",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "ee36ccbc56f7",
+  "text": "Know your plate costs without a back-office team.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "3b5d73c88938",
+  "text": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "b162177abef3",
+  "text": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "601acf041a35",
+  "text": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "5bc742f4d286",
+  "text": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "5d7992d5cf0f",
+  "text": "Get Started <1>→</1>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "9a67ffbdec21",
+  "text": "Food trucks",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "314856c21524",
+  "text": "Small menus, tight margins, invoices from the cab.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "1dcdfa963c9e",
+  "text": "Small menus and tight margins mean every item has to earn its spot.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "77bdc259fc58",
+  "text": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "655528aaa563",
+  "text": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "614297b80899",
+  "text": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "fa3a0dff89c7",
+  "text": "Quick-service restaurants",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "4f03b57bb0c0",
+  "text": "High volume makes every cent per item count.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "a661af86dbcc",
+  "text": "Volume turns every cent per item into real money each month.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "d1f2080c295a",
+  "text": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "c4fb269822ce",
+  "text": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "69b98f3a8eeb",
+  "text": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "4ffb25173c94",
+  "text": "Full-service restaurants",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "fee0903d3631",
+  "text": "Broad menus and many suppliers, kept current.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "4c93e0cf4b8d",
+  "text": "Broad menus, many suppliers and constant change.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "7a2c2cfdfd2b",
+  "text": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "3b7bb10aa9bb",
+  "text": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "03de9296ceb3",
+  "text": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "0c7184e33f1d",
+  "text": "Cafés",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "dd9f86c48ffa",
+  "text": "Price drinks and pastries against real ingredient costs.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "9e2fd7ac3dbb",
+  "text": "Small tickets and thin margins leave little room for guesswork.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "b875e484a394",
+  "text": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "faac1ad7706d",
+  "text": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "36b117a97eb7",
+  "text": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "e49a423783b7",
+  "text": "Caterers",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "4d24b3c2d534",
+  "text": "Quote events from today’s prices, not last quarter’s.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "369b542768e0",
+  "text": "Every quote is a bet on what ingredients will cost.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "f8869ea572ff",
+  "text": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "0c20044e4580",
+  "text": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "058ebc1ff98e",
+  "text": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "5af74d0d826f",
+  "text": "Multi-location groups",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "30ceff5aacb1",
+  "text": "Compare purchasing and margins across sites.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "b57fadb8d95a",
+  "text": "Consistency across sites starts with the same numbers everywhere.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "5f0a397b4c82",
+  "text": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "b13bd5439710",
+  "text": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "bc7f1a62ee24",
+  "text": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "a3efa082f505",
+  "text": "Talk to us about your group <1>→</1>",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "f3f8f91c8482",
+  "text": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "a72d5c2599e9",
+  "text": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "d3da76aa328a",
+  "text": "Restaurant types",
+  "pages": [
+   "restaurants"
+  ]
+ },
+ {
+  "id": "667a2a11d5ba",
+  "text": "<1>Live</1> · Try it with a real invoice",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "05ae803557fa",
+  "text": "Photograph an invoice. Get your real prices.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "e8386ddd7382",
+  "text": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "72bda7590852",
+  "text": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "909f1386a2ce",
+  "text": "01 · Upload",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "52a70b1be7e1",
+  "text": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "c2a6c079078b",
+  "text": "Scan invoice",
+  "pages": [
+   "demo"
+  ],
+  "script": true
+ },
+ {
+  "id": "e43fe31e0446",
+  "text": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "84cf171fe5eb",
+  "text": "02 · Results",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "8407dd952665",
+  "text": "Every line, priced per unit.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "fa7096837573",
+  "text": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "8d8a6d77241f",
+  "text": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "02ab23067735",
+  "text": "This usually takes 10 to 40 seconds.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "e75fa4bf0311",
+  "text": "Extracted",
+  "pages": [
+   "demo"
+  ],
+  "script": true
+ },
+ {
+  "id": "7fd7c1ce27ce",
+  "text": "Line total",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "eaa216ad406c",
+  "text": "Download CSV",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "b3fe964286dd",
+  "text": "Scan another",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "e1571ff18b02",
+  "text": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "ac1f0cabd1bc",
+  "text": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "55edd462872a",
+  "text": "Supplier",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "d57abbaa0244",
+  "text": "Latest price",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "50f94286ba30",
+  "text": "Previous",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "64fbd995d3b6",
+  "text": "Change",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "841e7988e343",
+  "text": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "a8bde815700e",
+  "text": "Sample demonstration",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "de140434e69c",
+  "text": "See where it’s heading.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "148185655069",
+  "text": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "df5c6311c73c",
+  "text": "<1>1</1><2>Sample invoice</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "e78cd0da9a33",
+  "text": "<1>2</1><2>Extracted data</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "ee444497a904",
+  "text": "<1>3</1><2>Recipe cost</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "95fcd943f7f4",
+  "text": "<1>4</1><2>Menu impact</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "0d06b0ac3100",
+  "text": "Sample data · no AI processing",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "be901314a481",
+  "text": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "75d5f4cd9330",
+  "text": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "ecdda59aea5e",
+  "text": "Item",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "82b4b0e4204e",
+  "text": "Ext.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "98dfa1aa2f4b",
+  "text": "CHKN BRST BNLS SKLS",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "b4f336ed339f",
+  "text": "BUN BRIOCHE 4IN",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "58e272ffdfcb",
+  "text": "MAYO HVY DTY",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "2252da2b0092",
+  "text": "FLOUR AP BLEACHED",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "a81dc11a3443",
+  "text": "OIL CANOLA FRY",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "b1473a364316",
+  "text": "FUEL SURCHARGE",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "42cd897cc035",
+  "text": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "63c33a961ca7",
+  "text": "Run sample extraction",
+  "pages": [
+   "demo"
+  ],
+  "script": true
+ },
+ {
+  "id": "44c57abd888a",
+  "text": "Reset",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "dfd4fdbf14f8",
+  "text": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "8340fb8af926",
+  "text": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "b98ddd554f31",
+  "text": "Extracted from invoice #10482",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "ce0ae6cf9633",
+  "text": "Math checked",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "fa9efb286c81",
+  "text": "vs #10391",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "5cc2fbb8ec5b",
+  "text": "Update recipe costs",
+  "pages": [
+   "demo"
+  ],
+  "script": true
+ },
+ {
+  "id": "80e2160b218c",
+  "text": "3 price changes affect 4 menu items.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "5ebec63a5c1b",
+  "text": "Chicken sandwich · per portion",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "819ce1b1f2fd",
+  "text": "Recipe re-costed",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "74f39697ac32",
+  "text": "Before",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "e3b82040565b",
+  "text": "Now",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "cf1136492054",
+  "text": "<1>Ingredient cost</1><2>$3.21</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "c639f3529c33",
+  "text": "<1>Gross profit</1><2>$10.04</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "ffd9929d9d2f",
+  "text": "<1>Ingredient margin</1><2>75.8%</2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "8951800e397d",
+  "text": "What if chicken keeps climbing?",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "7f9f989de604",
+  "text": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "1f052df02370",
+  "text": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "b4578557f597",
+  "text": "/lb",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "e412d03e920c",
+  "text": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "ea085a242e62",
+  "text": "Sample menu profitability",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "f23d4cbe2896",
+  "text": "Menu item",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "3e8248e32edf",
+  "text": "Price",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "bae7d5be7082",
+  "text": "Status",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "8729bbd7a1d6",
+  "text": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "55da96efdded",
+  "text": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "a7f126e13ea3",
+  "text": "Menu margin calculator <1>Available now</1>",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "37a914dc0a3f",
+  "text": "Price with confidence.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "a2e81e801a97",
+  "text": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "26b572fb77fc",
+  "text": "Ingredient cost per plate ($)",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "e6af524b3b15",
+  "text": "Menu price ($)",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "8e001ace4705",
+  "text": "Target food cost (%)",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "ee156044ac0c",
+  "text": "Gross profit before other expenses",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "66438575c6dc",
+  "text": "Ingredient-level gross margin",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "c9500815cd77",
+  "text": "Price that hits your target",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "0263e63b1d2c",
+  "text": "Ready for the full picture?",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "16ec2e691416",
+  "text": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "32e36722a23e",
+  "text": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "cdc27bc32a72",
+  "text": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "b292bce4522e",
+  "text": "Selected invoice preview",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "304b14ba1a64",
+  "text": "Remove file",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "d626d497a8e0",
+  "text": "Demonstration steps",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "44a6805a8ec4",
+  "text": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "84ec117c2ac3",
+  "text": "Chicken breast price slider",
+  "pages": [
+   "demo"
+  ]
+ },
+ {
+  "id": "7200b37e6b14",
+  "text": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "0964cde361ef",
+  "text": "Still curious?",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "616751241ad0",
+  "text": "We read every message.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "3621bbf0158c",
+  "text": "If your question isn’t here, ask us directly.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "4832e45812a2",
+  "text": "Contact us",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "e86339c2aae8",
+  "text": "Can I upload invoices from different suppliers?",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "1dd6b9dbfaa4",
+  "text": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "2f6c7b233d4e",
+  "text": "Can I correct extracted information?",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "29501d8ff51d",
+  "text": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "8bca9469b021",
+  "text": "How are recipe costs calculated?",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "70136b08c678",
+  "text": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "59c8840d5d42",
+  "text": "Can I manage multiple restaurant locations?",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "388e5be3bec9",
+  "text": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "b362508f4178",
+  "text": "Is there an iPhone app?",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "dcc7ab213243",
+  "text": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "588fae83bfd9",
+  "text": "There isn’t an App Store app yet.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "8d6190d81baa",
+  "text": "Can I export my data?",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "64c0b81756cf",
+  "text": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "68ee6b44d25e",
+  "text": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "73b149167e97",
+  "text": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "pages": [
+   "faq"
+  ]
+ },
+ {
+  "id": "e7160fb8ff52",
+  "text": "About MiseView",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "bf9ccb298c15",
+  "text": "Financial visibility, without more work.",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "e8b8fc735028",
+  "text": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "eea07538476e",
+  "text": "What we believe",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "c41379798076",
+  "text": "Three principles.",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "bfc3a6e39960",
+  "text": "They shape every screen we build and every number we show.",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "74409d87b13f",
+  "text": "Kitchen first",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "ba2d796e01d6",
+  "text": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "a32d69e64b69",
+  "text": "Honest numbers",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "126c6549005d",
+  "text": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "c7aa4d499cd2",
+  "text": "Less typing",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "47c026ce5208",
+  "text": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "657f11109dd6",
+  "text": "Where we are today",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "6aaf40ee173b",
+  "text": "Live, and built in the open.",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "2b2a411197a3",
+  "text": "Company stage",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "65c821a596ce",
+  "text": "Live",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "b06734447f78",
+  "text": "Available to use now",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "ec8dcad3322d",
+  "text": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "63402aa8de91",
+  "text": "Free without an account",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "9069e98160e4",
+  "text": "Customer accounts",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "bc80ca69dde5",
+  "text": "Start a 14-day free trial",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "ed4768639a5c",
+  "text": "$179 per location per month, or $1,948 per year",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "24cd19df207f",
+  "text": "About MiseView | Built by a Restaurant Operator",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "d6b8aac4136e",
+  "text": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "id": "e73a133ec1a7",
+  "text": "Your numbers are your business.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "546d00a3c600",
+  "text": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "7f8f8647e325",
+  "text": "In place today",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "9f56b83174ef",
+  "text": "The live invoice scanner and this website.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "ad117c46e559",
+  "text": "Encrypted connections",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "efeba8c3a7fb",
+  "text": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "15c1148de617",
+  "text": "Invoices aren’t stored",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "32adefdaeb1c",
+  "text": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "78d5368d3477",
+  "text": "Upload checks on the server",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "ee243e7a4c64",
+  "text": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "e663f74edb9d",
+  "text": "Rate limiting",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "45ee77bf67de",
+  "text": "Repeated scans from the same connection are limited to prevent abuse.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "c42a4d527308",
+  "text": "No secrets in your browser",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "d7f555b7533c",
+  "text": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "a114b74b662f",
+  "text": "Analytics stay out of your data",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "01eb7c002d16",
+  "text": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "73fba01302b2",
+  "text": "Form protection",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "8bb81d4e5704",
+  "text": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "eb30912f5b54",
+  "text": "Your MiseView account.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "30d653fbfd7e",
+  "text": "Secure sign-in",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "dafd2e571d25",
+  "text": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "9157904988df",
+  "text": "Customer data isolation",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "c1447dd62949",
+  "text": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "b3e3bbc9103b",
+  "text": "Access control",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "38cbe375acff",
+  "text": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "44357ae55a21",
+  "text": "Payments",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "c537ab74bccf",
+  "text": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "e8cd27a50d8f",
+  "text": "Export and deletion",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "76231e333e8c",
+  "text": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "9f5b227d5c18",
+  "text": "What we don’t claim",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "f7aa2767154e",
+  "text": "No badges we haven’t earned.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "200a4ec6235c",
+  "text": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "76104ea56f04",
+  "text": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "7e0f0ed88b8e",
+  "text": "Security & Customer Data | MiseView",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "ff4c8cf66299",
+  "text": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "pages": [
+   "security"
+  ]
+ },
+ {
+  "id": "76b684eda9e4",
+  "text": "Talk to us.",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "4b4f7b1d0f5b",
+  "text": "Questions, a demo request or support.",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "f1ab30df0c90",
+  "text": "Helpful to include",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "a99fd5d30f46",
+  "text": "How many invoices you receive each week",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "187c18167638",
+  "text": "Roughly how many menu items you sell",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "739faf8eb5c8",
+  "text": "How you track food cost today",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "b01d3510968c",
+  "text": "The number you wish you knew",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "670651e5b706",
+  "text": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "dc2661eea803",
+  "text": "Send a message",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "017d20818cc3",
+  "text": "We reply by email, usually from the founder directly.",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "709a23220f2c",
+  "text": "Name",
+  "pages": [
+   "contact",
+   "enquiry"
+  ]
+ },
+ {
+  "id": "84add5b29527",
+  "text": "Email",
+  "pages": [
+   "contact",
+   "enquiry"
+  ]
+ },
+ {
+  "id": "1cce94c03d4a",
+  "text": "Phone <1>(optional)</1>",
+  "pages": [
+   "contact",
+   "enquiry"
+  ]
+ },
+ {
+  "id": "3585d7553d86",
+  "text": "Restaurant",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "49d97c7a8e8d",
+  "text": "What’s it about?",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "6e963a69f4b8",
+  "text": "A general question",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "e89c5a1fe5b1",
+  "text": "Request a demo",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "37f230a7177c",
+  "text": "Support with the MiseView app",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "fa40b3e43621",
+  "text": "Pricing or billing",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "48f88ac322a0",
+  "text": "Something else",
+  "pages": [
+   "contact",
+   "enquiry"
+  ]
+ },
+ {
+  "id": "68f4145fee7d",
+  "text": "Message",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "c70a890d1411",
+  "text": "Send message",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "d80e8ef62645",
+  "text": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "1643ddebe87a",
+  "text": "Message sent.",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "62f08a7341f1",
+  "text": "Thanks for reaching out. We’ll reply by email soon.",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "d477cfb0aed5",
+  "text": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "pages": [
+   "contact",
+   "enquiry"
+  ]
+ },
+ {
+  "id": "7cab1a5f8376",
+  "text": "Contact MiseView | Questions, Demos and Support",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "386842561c3f",
+  "text": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "dacddcd92293",
+  "text": "Enter your name.",
+  "pages": [
+   "contact",
+   "enquiry"
+  ]
+ },
+ {
+  "id": "b5cf031e0611",
+  "text": "Enter your restaurant or company name.",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "e20902bb7126",
+  "text": "Write a short message so we know how to help.",
+  "pages": [
+   "contact"
+  ]
+ },
+ {
+  "id": "8f1481e26ca1",
+  "text": "Enquiries",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "59b768cb4545",
+  "text": "Partners, groups and press.",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "3e9c37e0d24b",
+  "text": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "cc14b8c8d5b9",
+  "text": "Good for",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "60e540dccd76",
+  "text": "Groups costing menus across several sites",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "5e157b08f334",
+  "text": "Suppliers who want their invoices read cleanly",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "af800ec8bb4e",
+  "text": "POS, inventory and accounting integrations",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "d9cffa2d6589",
+  "text": "Press, podcasts and speaking requests",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "8d608d081b5d",
+  "text": "A quick product question? The <1>contact form</1> is faster.",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "ad01ea72e210",
+  "text": "Send an enquiry",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "0f8c81e4d952",
+  "text": "We’ll come back to you by email.",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "59f279e1f88e",
+  "text": "Enquiry type",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "4238dc412264",
+  "text": "Choose one",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "68922542d22b",
+  "text": "Restaurant group or multi-site",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "119e50431efc",
+  "text": "Supplier or distributor",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "ccc52a12c329",
+  "text": "Partnership or integration",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "9eca045e9749",
+  "text": "Pricing or a guided demo",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "b19f00c09877",
+  "text": "Press or media",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "0401729c31ea",
+  "text": "Investment",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "d8a05b05fb1e",
+  "text": "Company or restaurant",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "9e3d184d46a1",
+  "text": "Your role <1>(optional)</1>",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "67c4d0506a44",
+  "text": "Not applicable",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "5d118267976b",
+  "text": "Tell us more",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "4fba49b06fc9",
+  "text": "Send enquiry",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "3946ff101709",
+  "text": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "128c401b986e",
+  "text": "Enquiry received.",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "9b731b595c0c",
+  "text": "Thanks. We’ll get back to you shortly.",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "dbfdb45cfa76",
+  "text": "Partners, Groups & Press Enquiries | MiseView",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "177b98bb4b0e",
+  "text": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "2b964e98268d",
+  "text": "Enter your company or restaurant.",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "cfccf7795553",
+  "text": "e.g. Owner, Head chef",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "10ee1cada000",
+  "text": "Tell us a little about your enquiry.",
+  "pages": [
+   "enquiry"
+  ]
+ },
+ {
+  "id": "6b50e31a7e13",
+  "text": "Thank you",
+  "pages": [
+   "thanks"
+  ]
+ },
+ {
+  "id": "fa97725633bd",
+  "text": "Got it.",
+  "pages": [
+   "thanks"
+  ]
+ },
+ {
+  "id": "858f9c252895",
+  "text": "Your details arrived safely. We’ll be in touch soon.",
+  "pages": [
+   "thanks"
+  ]
+ },
+ {
+  "id": "786c530adb2e",
+  "text": "<1>Back to home</1><2>Scan an invoice</2>",
+  "pages": [
+   "thanks"
+  ]
+ },
+ {
+  "id": "e24f43ad4a98",
+  "text": "Thank you | MiseView",
+  "pages": [
+   "thanks"
+  ]
+ },
+ {
+  "id": "5a66c83a555b",
+  "text": "Your submission was received.",
+  "pages": [
+   "thanks"
+  ]
+ },
+ {
+  "id": "1807837e70f0",
+  "text": "This page isn’t on the menu.",
+  "pages": [
+   "404"
+  ]
+ },
+ {
+  "id": "aae5c0460d61",
+  "text": "The link may be old or mistyped. These are good places to start.",
+  "pages": [
+   "404"
+  ]
+ },
+ {
+  "id": "e110faa3e0cd",
+  "text": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "pages": [
+   "404"
+  ]
+ },
+ {
+  "id": "09e5187817d8",
+  "text": "Page not found | MiseView",
+  "pages": [
+   "404"
+  ]
+ },
+ {
+  "id": "af3f69e85511",
+  "text": "The page you were looking for could not be found.",
+  "pages": [
+   "404"
+  ]
+ },
+ {
+  "id": "222fb16a1201",
+  "text": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "45a7a7158639",
+  "text": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "0c65f192a173",
+  "text": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "b4feb5e6fd80",
+  "text": "The free scanner is temporarily unavailable. Please try again later.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "39c5c101c45a",
+  "text": "This scanner can only be used from miseview.com.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "38f42dd10d48",
+  "text": "The upload could not be read.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "6af936763549",
+  "text": "That file is too large. Please use a file under 7 MB.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "51be37af90d2",
+  "text": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "593dae07ecf5",
+  "text": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "1329e565b465",
+  "text": "Please complete the verification and try again.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "cba41814177b",
+  "text": "lb",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "526c6e03564b",
+  "text": "oz",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "212a18f0a2b1",
+  "text": "fl oz",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "03ec648cb18e",
+  "text": "gal",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "b6f9e6ea09c1",
+  "text": "qt",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "bc811258ae9f",
+  "text": "pt",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "2c80b2a2bbaf",
+  "text": "ea",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "b32f279e548b",
+  "text": "each",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "1389845b02c0",
+  "text": "kg",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "54fd1711209f",
+  "text": "g",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "07c342be6e56",
+  "text": "l",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "d160e0986aca",
+  "text": "L",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "b331fc67af2f",
+  "text": "ml",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "0df9eea0bad5",
+  "text": "unit",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "6406510c31e0",
+  "text": "case",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "04500e0d54e0",
+  "text": "dozen",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "6c9fc9908984",
+  "text": "Close menu",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "ab90d9d736f9",
+  "text": "This field is required.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "75d15267ea4e",
+  "text": "Enter a valid email address, like name@restaurant.com.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "962bc148a616",
+  "text": "Check the format of this field.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "91551fa5a2fd",
+  "text": "This looks too short.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "709d64b628d0",
+  "text": "This is too long.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "aec179948893",
+  "text": "Please check the highlighted fields.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "cf765512cc6d",
+  "text": "Sending…",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "9de5a331d990",
+  "text": "Thanks. We received your submission.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "b8a6a0919292",
+  "text": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "329d1c3bd1af",
+  "text": "Enter a whole number from {min} to {max}.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "710d2f4ee941",
+  "text": "Enter a number from {min} to {max}.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "08831924dbc1",
+  "text": "Under 1 min",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "a47d8efbcf4d",
+  "text": "{m} min",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "c650b3cefb97",
+  "text": "{h} hrs",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "406f5682c2d1",
+  "text": "{h} hr",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "698d7aaa30dd",
+  "text": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "5c681f9a12d5",
+  "text": "Not from cash savings",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "3516f559c3fb",
+  "text": "Under 1 day",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "a55aaec450c5",
+  "text": "More than a year",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "c752c6dea2f9",
+  "text": "{n} days",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "7ee59d6fabe1",
+  "text": "Per-location revenue × {n} locations = {total} a year.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "c6ad6c916d46",
+  "text": "Per-location revenue × 1 location = {total} a year.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "8ceb003afaf7",
+  "text": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "71bb4287b702",
+  "text": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "10e654799101",
+  "text": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "039dbf6c70ce",
+  "text": "At {price}/month and ${rate}/hour.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "e3cacdcf6ecf",
+  "text": "Chicken breast, boneless",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "2d6b29b467e0",
+  "text": "Brioche buns, 4\"",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "8dd067efd326",
+  "text": "Mayonnaise, heavy duty",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "1ae1d8d51021",
+  "text": "All-purpose flour",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "a68666bdf0e8",
+  "text": "Canola fry oil",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "20afaf977e12",
+  "text": "Breading",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "e9c35cbc519b",
+  "text": "flour, buttermilk, oil",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "a99a6854c87d",
+  "text": "Smash burger",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "95ec05297c8c",
+  "text": "No change",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "4753ca76c7f3",
+  "text": "Reading sample invoice…",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "b25928c69902",
+  "text": "Total",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "074ab1871c9c",
+  "text": "Recipe costs updated",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "d91ebf5887cf",
+  "text": "Watch",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "e29a79fe0c34",
+  "text": "Review",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "30aa2f6018b3",
+  "text": "No chicken",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "5558e64ba1db",
+  "text": "Reading the invoice…",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "3416f9b80b60",
+  "text": "Finding every line item…",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "5ad37b4f819f",
+  "text": "Reading pack sizes…",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "183dfde0b391",
+  "text": "Working out your price per unit…",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "ff2538b7cbed",
+  "text": "Checking the math…",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "03eb00f1916e",
+  "text": "Almost there…",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "de747d6222f2",
+  "text": "Please choose a photo or a PDF of your invoice.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "4f2a21b92f34",
+  "text": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "08e491317b1d",
+  "text": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "40751042e595",
+  "text": "We couldn’t scan that one.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "36c4a06fc249",
+  "text": "Scanning…",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "9a3ea0598e7f",
+  "text": "Something went wrong. Please try again.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "5c20ad9c30cb",
+  "text": "The scan was interrupted. Please try again.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "67124f44ff88",
+  "text": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "5807972952d4",
+  "text": "Pack size unclear",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "ba03aa8b94b1",
+  "text": "Supplier invoice",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "f71106fefb6b",
+  "text": "Invoice {n}",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "d0e61e115e0b",
+  "text": "Invoice details not printed",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "4a76e9ac398a",
+  "text": "1 item read",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "9aee2e9572ab",
+  "text": "{n} items read",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "e77e8b5fd3a3",
+  "text": "{n} priced per unit",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "ddf9d0a939fb",
+  "text": "Lines add up to the subtotal",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "2ce8b683121f",
+  "text": "Lines total {lines}, invoice says {subtotal}",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "1f4d16b001d4",
+  "text": "{n} to review",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "ddb3cacefb82",
+  "text": "Check flags",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "9591213329cb",
+  "text": "Math doesn’t add up",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "99d4ceaeba01",
+  "text": "Low confidence",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "97f7359ed801",
+  "text": "Subtotal",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "9be70f66f8dd",
+  "text": "Tax",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "50d6d206a126",
+  "text": "1 ingredient",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "175d2d030d82",
+  "text": "{n} ingredients",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "9573c1f80d8f",
+  "text": "Week {n}",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "543989167732",
+  "text": "Sales {v}",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "d10f62616cd2",
+  "text": "Food cost {v}",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "b6e64f78009a",
+  "text": "Kept {v}",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "e9b450d14bc2",
+  "text": "Done",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "ae18b70a520d",
+  "text": "Reading…",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "20c7c5522fc2",
+  "text": "Ready",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "536d1becc4f5",
+  "text": "▲ {pct} since last invoice",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "e4ec86e92355",
+  "text": "last invoice",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "ebed2e438929",
+  "text": "{price} per pound",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "cef0efe31b8c",
+  "text": "cost {cost} · food cost {fc}",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "584a3de23aee",
+  "text": "Review price",
+  "pages": [],
+  "script": true
+ }
+]

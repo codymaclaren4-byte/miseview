@@ -1,0 +1,3457 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "本文へスキップ"
+ },
+ "8791f32ca243": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "t": "<1>製品</1><2>仕組み</2><3>試してみる</3><4>料金</4><5>スキャナー</5><6>会社概要</6>"
+ },
+ "910ff19ecd93": {
+  "en": "<1>Log In</1> <2>Get Started</2>",
+  "t": "<1>ログイン</1> <2>今すぐ始める</2>"
+ },
+ "1e0fbc1468d6": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>製品</1><2>仕組み</2><3>試してみる</3><4>料金</4><5>会社概要</5><6>ライブ請求書スキャナー</6><7>ログイン</7>"
+ },
+ "c91d9bfea19a": {
+  "en": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "t": "<1>今すぐ始める</1> <2>削減効果を試算する</2>"
+ },
+ "d9d66b6cd092": {
+  "en": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "t": "<1>食材原価を引いた残り・人件費と家賃を引く前</1><2>$0</2>"
+ },
+ "f2c2afc23caa": {
+  "en": "<1>Food cost this week</1><2>—</2>",
+  "t": "<1>今週の原価率</1><2>—</2>"
+ },
+ "0d3c66af33fe": {
+  "en": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "t": "<1>第6週・鶏肉が10.8%値上がり</1><2>原価率が31.4%に上昇</2>"
+ },
+ "4d7be0a5fdd1": {
+  "en": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "t": "<1>第8週・検知して価格を改定</1><2>30%未満に戻り、さらに低下中</2>"
+ },
+ "cd97a4afd6ec": {
+  "en": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "t": "<1><2></2>残った額</1><3><4></4>食材原価</3><5><6></6>30%超</5><7>12週間</7>"
+ },
+ "7dd58eee3057": {
+  "en": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "t": "説明用の例：架空のレストランの12週間の売上を、食材原価と手元に残った額に分けたものです。実際の顧客の結果ではありません。"
+ },
+ "85425386629b": {
+  "en": "Photo: mediha ekici / Unsplash",
+  "t": "写真：mediha ekici / Unsplash"
+ },
+ "9663083f6ce8": {
+  "en": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "t": "<1><2>原価を知る。</2></1><3><4>利益を守る。</4></3>"
+ },
+ "2dbd252d3cf4": {
+  "en": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "t": "仕入先の請求書を撮影するだけ。MiseViewがすべての明細行を読み取り、ポンドあたりの実際の支払額を計算して、メニューの一皿一皿への影響を示します。"
+ },
+ "f0a07d25d159": {
+  "en": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "t": "無料で開始・その後は月額$179<1>／店舗</1> <2>→</2>"
+ },
+ "b04377e557d9": {
+  "en": "Per invoice",
+  "t": "請求書ごと"
+ },
+ "ce70caaad427": {
+  "en": "1 photo",
+  "t": "写真1枚"
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "チェック済み"
+ },
+ "5c472d3da335": {
+  "en": "Every line",
+  "t": "全明細行"
+ },
+ "22357ca6e782": {
+  "en": "Free trial",
+  "t": "無料トライアル"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14日間"
+ },
+ "3ac963a774b3": {
+  "en": "Breaks even at",
+  "t": "損益分岐点"
+ },
+ "389b217ed0b1": {
+  "en": "1 h 39 m/wk",
+  "t": "週1時間39分"
+ },
+ "d921a30f9297": {
+  "en": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "t": "<1>MiseView</1> <2>仕組み</2> <3>価格変動</3> <4>試してみる</4> <5>機能一覧</5> <6>削減効果</6> <7>料金</7> <8>今すぐ始める</8>"
+ },
+ "9a42b8205e18": {
+  "en": "01 · Capture & extract",
+  "t": "01・撮影と読み取り"
+ },
+ "05e605c81d63": {
+  "en": "One photo.<1/>Every line, understood.",
+  "t": "写真一枚で、<1/>すべての明細を把握。"
+ },
+ "5685bf24fd8a": {
+  "en": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "t": "MiseViewは仕入先、請求書番号、日付、すべての品目、規格、価格を読み取り、ポンド・ガロン・個あたりの実際の支払額を計算します。明細行の合計は請求書と照合されるため、ミスは広がる前に見つかります。"
+ },
+ "2aa49fe767a3": {
+  "en": "<1><2>0</2>/6</1><3>lines read</3>",
+  "t": "<1><2>0</2>/6</1><3>行を読み取り</3>"
+ },
+ "5e2a86ac3687": {
+  "en": "<1>Ready</1><2>no typing</2>",
+  "t": "<1>準備完了</1><2>入力不要</2>"
+ },
+ "43725bffeadc": {
+  "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "t": "<1>Harbor Foodservice</1><2>#10482・11月24日</2>"
+ },
+ "2443148b9c62": {
+  "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "t": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "same": true
+ },
+ "87687ec071a1": {
+  "en": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "t": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "same": true
+ },
+ "dcb6f5dd4489": {
+  "en": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "t": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "same": true
+ },
+ "cb658b4e69f7": {
+  "en": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "t": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "same": true
+ },
+ "e4a5dfdb9d3e": {
+  "en": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "t": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "same": true
+ },
+ "27b3d53c4d10": {
+  "en": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "t": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "same": true
+ },
+ "1347d74ba9bb": {
+  "en": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "t": "<1>鶏むね肉</1><2>$2.35/ポンド</2><3>40ポンド</3><4>+10.8%</4>"
+ },
+ "a8770d3c166e": {
+  "en": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "t": "<1>ブリオッシュバンズ</1><2>$0.60/個</2><3>48個</3><4>+7.1%</4>"
+ },
+ "bde940ff06a0": {
+  "en": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "t": "<1>マヨネーズ</1><2>$12.30/ガロン</2><3>4ガロン</3><4>+7.9%</4>"
+ },
+ "4b553dddd5b4": {
+  "en": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "t": "<1>中力粉</1><2>$0.43/ポンド</2><3>50ポンド</3><4></4>"
+ },
+ "e625bf0404fe": {
+  "en": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "t": "<1>キャノーラ揚げ油</1><2>$1.09/ポンド</2><3>35ポンド</3><4></4>"
+ },
+ "fa61162adfa0": {
+  "en": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "t": "<1>燃料サーチャージ</1><2>$4.95</2><3>手数料</3><4></4>"
+ },
+ "250d68eed0ad": {
+  "en": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "t": "<1>✓ 合計一致</1><2>$236.60</2><3>明細＋手数料＝請求書合計</3><4></4>"
+ },
+ "5c5fdc6dc996": {
+  "en": "Illustrative · sample invoice, fictional supplier",
+  "t": "説明用の例・サンプル請求書、架空の仕入先"
+ },
+ "9a4d50df353b": {
+  "en": "02 · Connect",
+  "t": "02・連携"
+ },
+ "36dbc86d8594": {
+  "en": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "t": "火曜日に鶏肉が値上がり。その火曜日のうちにメニューにも反映。"
+ },
+ "5d8a3fbb48f6": {
+  "en": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "t": "<1>鶏むね肉（ポンドあたり）</1> <2>$2.12</2> <3>前回の請求書</3>"
+ },
+ "6d0a8fd53ede": {
+  "en": "Chicken sandwich",
+  "t": "チキンサンド"
+ },
+ "ea562931f20e": {
+  "en": "Menu price",
+  "t": "メニュー価格"
+ },
+ "71ed9f155352": {
+  "en": "Plate cost",
+  "t": "一皿原価"
+ },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "粗利率"
+ },
+ "7fb64e3fd19d": {
+  "en": "Chicken tenders",
+  "t": "チキンテンダー"
+ },
+ "4cedcb229327": {
+  "en": "Grilled chicken salad",
+  "t": "グリルチキンサラダ"
+ },
+ "2fe8641ccfc8": {
+  "en": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "t": "その食材を使うすべてのレシピの原価が、価格が変わった請求書をもとに再計算されます。スプレッドシートを更新する必要はありません。"
+ },
+ "66ce8a0413da": {
+  "en": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "t": "<1>月間の粗利</1><2/><3>$0</3>"
+ },
+ "d4aaa2c7f858": {
+  "en": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "t": "説明用の例・月間販売数はサンドイッチ1,100食、テンダー800食、サラダ450食のサンプル"
+ },
+ "3fc56b707e5c": {
+  "en": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "t": "<1>75.8%</1><2>食材ベースの粗利率</2>"
+ },
+ "c5373349e7d8": {
+  "en": "03 · Understand",
+  "t": "03・把握"
+ },
+ "42f5127befdb": {
+  "en": "Know what every plate earns.",
+  "t": "一皿ごとの稼ぎを把握。"
+ },
+ "55fba946cedb": {
+  "en": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "t": "販売するすべての品目について、実際に支払った価格をもとに、メニュー価格・食材原価・粗利・粗利率を表示します。"
+ },
+ "680a48fbf037": {
+  "en": "<1>Menu price</1><2>$13.25</2>",
+  "t": "<1>メニュー価格</1><2>$13.25</2>"
+ },
+ "533f879610dc": {
+  "en": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "t": "<1>食材原価</1><2>$3.21・24.2%</2>"
+ },
+ "22656ff4330b": {
+  "en": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "t": "<1>その他の経費を引く前の粗利</1><2>$10.04</2>"
+ },
+ "c3469c63dfa7": {
+  "en": "Illustrative · chicken sandwich, fictional restaurant",
+  "t": "説明用の例・チキンサンド、架空のレストラン"
+ },
+ "440230808386": {
+  "en": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "t": "<1>ポンド</1><2>あたり</2><3>わずか</3><4>数セント。</4><5>請求書が</5><6>届く</6><7>たびに、</7><8>その</8><9>繰り返し。</9><10>メニュー</10><11>価格は</11><12>そのまま</12><13>なのに、</13><14>あなたの</14><15>粗利は</15><16>静かに</16><17>裏口</17><18>から</18><19>外へ</19><20>逃げて</20><21>いって</21><22>しまい</22><23>ます。</23>"
+ },
+ "754bbf8bee37": {
+  "en": "Where profit leaks",
+  "t": "利益が漏れる場所"
+ },
+ "7973525183f0": {
+  "en": "Small leaks.<1/>Every single week.",
+  "t": "小さな漏れ。<1/>それが毎週続く。"
+ },
+ "ee100c8a0d23": {
+  "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "t": "一皿あたり数セントの差が、年間では数千ドルになります。そのお金の行き先をご覧ください。"
+ },
+ "f8728db0112b": {
+  "en": "Prices rise without anyone noticing.",
+  "t": "誰も気づかないうちに価格が上がる。"
+ },
+ "9e55dd247f17": {
+  "en": "A few cents a pound, invoice after invoice.",
+  "t": "請求書が届くたびに、ポンドあたり数セントずつ。"
+ },
+ "e2d2ebb21e52": {
+  "en": "Menu prices stay put.",
+  "t": "メニュー価格は据え置き。"
+ },
+ "59b924e3f0a6": {
+  "en": "The menu was priced against last year’s costs.",
+  "t": "メニュー価格は昨年の原価で決めたまま。"
+ },
+ "5dab631b4de3": {
+  "en": "Managers type invoices.",
+  "t": "マネージャーが請求書を手入力。"
+ },
+ "48820754682d": {
+  "en": "Hours at a desk that belong on the floor.",
+  "t": "本来フロアで使うべき時間を、デスクで費やしています。"
+ },
+ "a7289b529cec": {
+  "en": "Recipe spreadsheets go stale.",
+  "t": "レシピのスプレッドシートが古くなる。"
+ },
+ "9871d7b02eb9": {
+  "en": "Costed once, then rarely touched again.",
+  "t": "一度原価計算したきり、ほとんど見直されません。"
+ },
+ "d02ed2843503": {
+  "en": "Plate costs are guesses.",
+  "t": "一皿原価は当て推量。"
+ },
+ "2fc38887e30f": {
+  "en": "Margins are estimated, not measured.",
+  "t": "粗利率は推定値であり、実測値ではありません。"
+ },
+ "80b3f2e96fd6": {
+  "en": "Orders go out blind.",
+  "t": "発注が手探り。"
+ },
+ "e7e1c7f1b7a9": {
+  "en": "No idea what you paid for it last month.",
+  "t": "先月いくらで買ったのか分からない。"
+ },
+ "0425814f9f93": {
+  "en": "Paperwork becomes overtime.",
+  "t": "事務作業が残業になる。"
+ },
+ "980d19ebc7e2": {
+  "en": "Finished after the shift, often at overtime rates.",
+  "t": "営業後に片付けることになり、残業代がかかることも少なくありません。"
+ },
+ "b691257bc499": {
+  "en": "THE FIX",
+  "t": "解決策"
+ },
+ "9d91f8689529": {
+  "en": "See it the day it happens.",
+  "t": "変化したその日に把握。"
+ },
+ "afa3d09bbadb": {
+  "en": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "t": "MiseViewは、すべての請求書を最新の原価、最新の粗利率、そして次に取るべき明確な行動に変えます。"
+ },
+ "58c76110f09c": {
+  "en": "By the numbers",
+  "t": "数字で見る"
+ },
+ "62b790d8fc5c": {
+  "en": "Built to give you time back.",
+  "t": "時間を取り戻すための設計。"
+ },
+ "c6f135b0c0f6": {
+  "en": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "t": "<1><2>1</2><3>枚の写真</3></1><4>で請求書を取り込み。スマートフォンでもパソコンでも。</4>"
+ },
+ "f855c2916a44": {
+  "en": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "t": "<1>すべての<2>明細行</2></1><3>を、原価に反映する前に請求書合計と照合。</3>"
+ },
+ "a4a9810ca870": {
+  "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "t": "<1>1<2>時間</2> <3>39</3><4>分</4></1><5>の給与が発生する作業時間を毎週削減できれば、時給$25でプラン料金をまかなえます。</5>"
+ },
+ "c5021abb8acd": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "t": "<1><2>14</2><3>日間</3></1><4>の無料トライアル。開始にはクレジットカードまたはデビットカードが必要です。いつでも解約できます。</4>"
+ },
+ "7ddd66b689c9": {
+  "en": "Try it",
+  "t": "試してみる"
+ },
+ "1f4e248dbe31": {
+  "en": "Drag the price of chicken.",
+  "t": "鶏肉の価格を動かしてみましょう。"
+ },
+ "0ef10294f7c7": {
+  "en": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "t": "三つの料理がどう変わるかご覧ください。これは、請求書が届くたびにMiseViewが答える問いです。"
+ },
+ "44beb251d265": {
+  "en": "<1>Chicken breast, per lb</1><2/>",
+  "t": "<1>鶏むね肉（ポンドあたり）</1><2/>"
+ },
+ "6a5101cb2906": {
+  "en": "last invoice $2.12 · target food cost 28%",
+  "t": "前回の請求書$2.12・目標原価率28%"
+ },
+ "4d7a8d454bc5": {
+  "en": "Chicken breast price per pound",
+  "t": "鶏むね肉のポンド単価"
+ },
+ "80ea156e1b83": {
+  "en": "Healthy",
+  "t": "良好"
+ },
+ "b0d0e3564a3a": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "t": "<1>月間粗利の変化（$2.12/ポンド比）</1> <2>−$276</2>"
+ },
+ "2036001c6db0": {
+  "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "t": "サンプルのメニューと販売数、架空の価格です。原価率28%以下は良好、32%までは注意、それを超えると要確認です。"
+ },
+ "3c4a18a19252": {
+  "en": "In the app today",
+  "t": "現在アプリで利用可能"
+ },
+ "cd46dc380b02": {
+  "en": "Everything between the invoice and the plate.",
+  "t": "請求書から一皿まで、そのすべてを。"
+ },
+ "bb374ac52a46": {
+  "en": "Available now",
+  "t": "提供中"
+ },
+ "a2617a26a352": {
+  "en": "Invoice scanning",
+  "t": "請求書スキャン"
+ },
+ "7088b16bd035": {
+  "en": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "t": "写真またはPDF。仕入先、日付、品目、規格、基本単位あたりの価格を読み取り、確認が必要な行にはフラグを付けます。"
+ },
+ "5a7e41715f86": {
+  "en": "Recipe import & costing",
+  "t": "レシピの取り込みと原価計算"
+ },
+ "115d9e9eb0ce": {
+  "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "t": "レシピを取り込めば、請求書の価格をもとに一人前の原価が常に最新に保たれます。"
+ },
+ "3203515b8e72": {
+  "en": "Menu profitability",
+  "t": "メニューの収益性"
+ },
+ "e26184327c0f": {
+  "en": "Plate cost, food cost % and margin for every item.",
+  "t": "すべての品目の一皿原価、原価率、粗利率。"
+ },
+ "08f3939fecc7": {
+  "en": "Supplier price alerts",
+  "t": "仕入先の価格アラート"
+ },
+ "cd5b855667c0": {
+  "en": "See every increase, and compare vendors for the same item.",
+  "t": "すべての値上がりを確認し、同じ品目で仕入先を比較できます。"
+ },
+ "78915ded8e80": {
+  "en": "Weekly recap",
+  "t": "週次サマリー"
+ },
+ "f797594b914b": {
+  "en": "Last week’s food cost and where the money went, every Monday.",
+  "t": "毎週月曜日に、先週の食材原価とお金の使い道をお届けします。"
+ },
+ "4f8ba77d2f2d": {
+  "en": "Inventory counts & reporting",
+  "t": "棚卸しとレポート"
+ },
+ "cb26d43b0cd9": {
+  "en": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "t": "仕入れと売上のデータから、支出、食材原価、週次損益（P&L）を表示します。"
+ },
+ "e8fabe8b9500": {
+  "en": "Square & Toast sales",
+  "t": "Square・Toastの売上"
+ },
+ "53af8aa92eea": {
+  "en": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "t": "POSレジを連携して毎日の売上を取り込むか、他のシステムからCSVをアップロードできます。"
+ },
+ "61009291d922": {
+  "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "t": "まだ開発していないため、対応をうたっていないもの：QuickBooksやXeroとの連携、人件費の算出、ネイティブのモバイルアプリ、仕入先への発注。<1>プラットフォームの全容を見る →</1>"
+ },
+ "88535df45625": {
+  "en": "Savings calculator",
+  "t": "削減効果シミュレーター"
+ },
+ "88f8fd8f3837": {
+  "en": "Calculate your savings.",
+  "t": "削減効果を計算しましょう。"
+ },
+ "7fc44e6d6a96": {
+  "en": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "t": "前提条件をお店に合わせて調整してください。結果はすべてその場で更新されます。"
+ },
+ "18c7434890a6": {
+  "en": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "t": "<1>年間の正味経済効果</1><2>$22,652</2><3>詳細 ↓</3>"
+ },
+ "852907e53833": {
+  "en": "Your restaurant",
+  "t": "あなたのお店"
+ },
+ "93e061c64db2": {
+  "en": "Monthly revenue",
+  "t": "月間売上"
+ },
+ "de9347378458": {
+  "en": "Revenue entered as",
+  "t": "売上の入力方法"
+ },
+ "5df81561e7b9": {
+  "en": "Per location",
+  "t": "店舗ごと"
+ },
+ "797a4917230e": {
+  "en": "All locations",
+  "t": "全店舗合計"
+ },
+ "b1d1fa9c4b34": {
+  "en": "Revenue for one location × 1 location.",
+  "t": "一店舗の売上 × 1店舗。"
+ },
+ "a8312fd0f65e": {
+  "en": "Number of locations",
+  "t": "店舗数"
+ },
+ "aad4cf8b6627": {
+  "en": "Administrative time",
+  "t": "事務作業時間"
+ },
+ "daa8c4ba36f3": {
+  "en": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "t": "店舗ごとの週あたり事務作業時間<1>請求書、価格の更新、レシピの原価計算、レポート</1>"
+ },
+ "a23c4292a16b": {
+  "en": "hrs",
+  "t": "時間"
+ },
+ "8041df1a90d6": {
+  "en": "Share of that work automated",
+  "t": "自動化される作業の割合"
+ },
+ "100235887057": {
+  "en": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "t": "従業員の時間あたり総人件費<1>賃金に税金と福利厚生を加えた額</1>"
+ },
+ "0c880eae6b69": {
+  "en": "/hr",
+  "t": "/時"
+ },
+ "dbde19c6fae5": {
+  "en": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "t": "給与削減につながる回収時間<1>給与が発生する時間や残業の削減。残りは他の業務に再配分される時間です。</1>"
+ },
+ "e6e1b5861255": {
+  "en": "Food cost",
+  "t": "原価率"
+ },
+ "1d76301c0334": {
+  "en": "Current food cost",
+  "t": "現在の原価率"
+ },
+ "d1fb16255c21": {
+  "en": "Potential food cost reduction<1>Percentage points</1>",
+  "t": "原価率の削減見込み<1>パーセントポイント</1>"
+ },
+ "4abdfc6d463e": {
+  "en": "pts",
+  "t": "ポイント"
+ },
+ "f015f559f169": {
+  "en": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "t": "試算は、店舗ごとにMiseViewのサブスクリプション一件、<1>月額$179</1>で計算しています。"
+ },
+ "7c30f1c4974b": {
+  "en": "Reset to the example scenario",
+  "t": "例のシナリオに戻す"
+ },
+ "ca1739e77cb1": {
+  "en": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "t": "<1>年間の正味経済効果の合計</1> <2>$22,652</2>"
+ },
+ "a239b651a2e7": {
+  "en": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "t": "現金での削減額に、他の業務に再配分された時間の価値を加え、サブスクリプション費用を差し引いた額です。"
+ },
+ "7cc73ad2d7f0": {
+  "en": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "t": "<1>推定の正味現金削減額</1><2>$17,452</2><3>給与削減額＋食材原価削減額−サブスクリプション</3>"
+ },
+ "c1d809bc6799": {
+  "en": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "t": "<1>現金リターン</1><2>812%</2><3>正味現金削減額÷年間サブスクリプション</3>"
+ },
+ "1bd506bb2cae": {
+  "en": "Where the value comes from",
+  "t": "効果の内訳"
+ },
+ "19697c4cd329": {
+  "en": "Food cost savings",
+  "t": "食材原価の削減"
+ },
+ "470f1f730236": {
+  "en": "Payroll savings",
+  "t": "給与の削減"
+ },
+ "7bace2dbc416": {
+  "en": "Reallocated time",
+  "t": "再配分された時間"
+ },
+ "8fde48f31aff": {
+  "en": "Subscription",
+  "t": "サブスクリプション"
+ },
+ "fba62ba11730": {
+  "en": "Net benefit",
+  "t": "正味効果"
+ },
+ "569e00cf33dc": {
+  "en": "Weekly hours recovered",
+  "t": "週あたりの回収時間"
+ },
+ "b31e9840036f": {
+  "en": "Monthly hours recovered",
+  "t": "月あたりの回収時間"
+ },
+ "3991b9f00229": {
+  "en": "Annual hours recovered",
+  "t": "年間の回収時間"
+ },
+ "068eaa8a5a17": {
+  "en": "Annual labor value",
+  "t": "年間の労働価値"
+ },
+ "6776a5048329": {
+  "en": "Estimated payroll savings",
+  "t": "推定給与削減額"
+ },
+ "c0c9e074feb6": {
+  "en": "Reallocated time value",
+  "t": "再配分時間の価値"
+ },
+ "acc1c1879b51": {
+  "en": "Annual food cost savings",
+  "t": "年間の食材原価削減額"
+ },
+ "fdb44d92dc2e": {
+  "en": "Total potential annual benefit",
+  "t": "年間の潜在効果の合計"
+ },
+ "0baa81aff20d": {
+  "en": "Subscription for a year (monthly plan)",
+  "t": "年間のサブスクリプション費用（月払いプラン）"
+ },
+ "c984411cf2ed": {
+  "en": "New food cost",
+  "t": "新しい原価率"
+ },
+ "9915cffa6482": {
+  "en": "Break-even, weekly paid time",
+  "t": "損益分岐点に必要な、週あたりの有償の作業時間の削減"
+ },
+ "02b10d843770": {
+  "en": "1 hr 39 min",
+  "t": "1時間39分"
+ },
+ "58eeb5ed4334": {
+  "en": "Cash savings cover a year in",
+  "t": "現金削減で年間費用を回収するまで"
+ },
+ "8c54f3de952a": {
+  "en": "40 days",
+  "t": "40日"
+ },
+ "83ee58341521": {
+  "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "t": "結果はすべて、入力した前提条件にもとづく推定値です。保証されたものではなく、財務・会計上の助言でもありません。給与の削減は、給与が発生する時間や残業が実際に減った場合にのみ発生します。"
+ },
+ "e5811185f70e": {
+  "en": "Subscription break-even",
+  "t": "サブスクリプションの損益分岐点"
+ },
+ "3d99f6a7457c": {
+  "en": "How much paid time covers the subscription?",
+  "t": "有償の作業時間がどれだけ減れば、サブスクリプション費用をまかなえますか？"
+ },
+ "3264b8dd5a8e": {
+  "en": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "t": "<1>損益分岐点に必要な、週あたりの有償の作業時間の削減</1> <2>1時間39分</2> <3>月額$179、時給$25の場合。</3>"
+ },
+ "ed9297358473": {
+  "en": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "t": "従業員の時給コスト<1>総額：賃金、税金、福利厚生</1>"
+ },
+ "7b374fddf286": {
+  "en": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "t": "月額$179プランで損益分岐点に必要な、週あたりの有償の作業時間の削減（従業員の時給コスト別）"
+ },
+ "00c0afc06387": {
+  "en": "Hourly cost",
+  "t": "時給コスト"
+ },
+ "153b375a4610": {
+  "en": "Weekly break-even",
+  "t": "週あたりの損益分岐点"
+ },
+ "533e33bebdc2": {
+  "en": "$15/hr",
+  "t": "$15/時"
+ },
+ "b1f7f0bf66f0": {
+  "en": "2 hrs 45 min",
+  "t": "2時間45分"
+ },
+ "9b1484380d3a": {
+  "en": "$20/hr",
+  "t": "$20/時"
+ },
+ "18ac36fb787c": {
+  "en": "2 hrs 4 min",
+  "t": "2時間4分"
+ },
+ "8cc3cc4418f7": {
+  "en": "$25/hr",
+  "t": "$25/時"
+ },
+ "05979cd10129": {
+  "en": "$30/hr",
+  "t": "$30/時"
+ },
+ "345aef94c529": {
+  "en": "1 hr 23 min",
+  "t": "1時間23分"
+ },
+ "a4a4873fa4c2": {
+  "en": "$40/hr",
+  "t": "$40/時"
+ },
+ "f94d0bfc668f": {
+  "en": "1 hr 2 min",
+  "t": "1時間2分"
+ },
+ "e57b82093115": {
+  "en": "$50/hr",
+  "t": "$50/時"
+ },
+ "6542948fc996": {
+  "en": "50 min",
+  "t": "50分"
+ },
+ "5eff9ef3af0c": {
+  "en": "$60/hr",
+  "t": "$60/時"
+ },
+ "b31b28ad784f": {
+  "en": "41 min",
+  "t": "41分"
+ },
+ "d8c2dd7a9a34": {
+  "en": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "t": "週あたりの損益分岐時間＝月額サブスクリプション×12÷52÷従業員の時給コスト。回収した時間によって、給与が発生する時間や残業が実際に減ることを前提としています。"
+ },
+ "a0d9bbad5f93": {
+  "en": "Pricing",
+  "t": "料金"
+ },
+ "45aa51f28063": {
+  "en": "One plan. One price.",
+  "t": "プランはひとつ。料金もひとつ。"
+ },
+ "504d8c5092d8": {
+  "en": "Start with a 14-day free trial. A card is required to start.",
+  "t": "14日間の無料トライアルから始められます。開始にはクレジットカードまたはデビットカードが必要です。"
+ },
+ "b1cba2db1f69": {
+  "en": "MiseView",
+  "t": "MiseView",
+  "same": true
+ },
+ "c2ad82ce777b": {
+  "en": "<1><2>$179</2></1><3>per location per month</3>",
+  "t": "<1><2>$179</2></1><3>店舗ごと・月額</3>"
+ },
+ "6a1738fab59f": {
+  "en": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "t": "または店舗ごとに年額<1>$1,948</1>で、$200お得です。"
+ },
+ "af376f0aedc8": {
+  "en": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "t": "時給$25の場合、給与が発生する事務作業の時間を週に約<1>1時間39分</1>削減できれば、損益分岐点に達します。"
+ },
+ "bd2cb051773a": {
+  "en": "Get Started",
+  "t": "今すぐ始める"
+ },
+ "a035ae445629": {
+  "en": "What the plan covers",
+  "t": "プランに含まれるもの"
+ },
+ "679d14bbb044": {
+  "en": "Recipe import and automatic portion costing",
+  "t": "レシピの取り込みと一人前原価の自動計算"
+ },
+ "24e4cb7cd6b8": {
+  "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "t": "メニュー品目の原価計算、原価率、週次サマリーでの価格変更の提案"
+ },
+ "58a00cb93306": {
+  "en": "Supplier price alerts and vendor comparisons",
+  "t": "仕入先の価格アラートと仕入先の比較"
+ },
+ "b6df897d2a7e": {
+  "en": "Inventory counts and financial reporting",
+  "t": "棚卸しと財務レポート"
+ },
+ "275d0d6e964a": {
+  "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "t": "上記はすべて、現在アプリで利用できます。このウェブサイトの<1>ライブ請求書スキャナー</1>は、アカウントなしで無料でお試しいただけます。"
+ },
+ "abaec4522bf6": {
+  "en": "Billing",
+  "t": "お支払い"
+ },
+ "8a0018bd1383": {
+  "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "t": "価格は米ドル、店舗ごとです。月払い（$179）または年払い（$1,948、$200お得）をお選びいただけます。売上税（該当する場合）は決済時に加算されます。"
+ },
+ "9bdf8fdc8c31": {
+  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "すべてのレストランに14日間の無料トライアルがあります。開始にはクレジットカードまたはデビットカードが必要です。<1>ライブ請求書スキャナー</1>は、引き続きアカウントなしで無料でご利用いただけます。"
+ },
+ "319aaae4dec4": {
+  "en": "Cancellation",
+  "t": "解約"
+ },
+ "0d92e132a929": {
+  "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "t": "アプリの「お支払い（Billing）」からいつでも解約できます。プランはお支払い済みの期間の終わりまで有効で、支払い済みの期間分は返金されません。"
+ },
+ "f9e2d8c21b7b": {
+  "en": "Locations, limits & support",
+  "t": "店舗、上限、サポート"
+ },
+ "456e35d96c94": {
+  "en": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "t": "店舗ごとに個別のサブスクリプションとなります。サポートは<1>お問い合わせフォーム</1>で承ります。"
+ },
+ "decdc5fa0ee5": {
+  "en": "Pricing details and billing questions <1>→</1>",
+  "t": "料金の詳細とお支払いに関するご質問 <1>→</1>"
+ },
+ "5a2d8eadc273": {
+  "en": "Our story",
+  "t": "私たちのストーリー"
+ },
+ "282b8870bb1d": {
+  "en": "Built in the kitchen. Not just behind a computer.",
+  "t": "厨房から生まれました。パソコンの前だけで作ったものではありません。"
+ },
+ "d94817f2d6a2": {
+  "en": "About MiseView <1>→</1>",
+  "t": "MiseViewについて <1>→</1>"
+ },
+ "304370414189": {
+  "en": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "t": "レストランのオーナーが、利益が出ているかどうかを知るためだけに、何時間もかけて請求書を入力し、スプレッドシートを更新し、レシピを計算し直す必要はないはずです。"
+ },
+ "8eda8ab615ca": {
+  "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "t": "MiseViewは、業務用厨房が日々直面する財務上の課題、事務作業の負担、運営上のプレッシャーを理解しているレストラン経営者によって作られました。"
+ },
+ "fb207f8c67c1": {
+  "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "t": "私たちの使命は、ただでさえ多忙なレストランオーナーの作業を増やすことなく、必要な財務の見える化を提供することです。"
+ },
+ "bb801892ab33": {
+  "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "t": "<1>MiseView創業者</1><2>レストラン経営者</2>"
+ },
+ "51b5251d8610": {
+  "en": "Made for the way your kitchen runs.",
+  "t": "あなたの厨房のやり方に合わせて。"
+ },
+ "e6c8c9d3b8dd": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "t": "業態は違っても、問いは同じです：各品目の本当の原価はいくらで、いくら稼いでいるのか？"
+ },
+ "1add2969b5f6": {
+  "en": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "t": "<1>個人経営のレストラン</1><2>バックオフィスのチームがなくても一皿原価を把握。</2>"
+ },
+ "6488e041fd87": {
+  "en": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "t": "<1>フードトラック</1><2>小さなメニュー、薄い利幅、運転席で受け取る請求書。</2>"
+ },
+ "cc280756a561": {
+  "en": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "t": "<1>クイックサービス店</1><2>販売量が多いから、品目ごとの一セントが効いてくる。</2>"
+ },
+ "903a5127abe6": {
+  "en": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "t": "<1>フルサービスのレストラン</1><2>幅広いメニューと多くの仕入先を、常に最新に。</2>"
+ },
+ "99961fed09f6": {
+  "en": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "t": "<1>カフェ</1><2>実際の食材原価をもとに、ドリンクとペストリーの価格を設定。</2>"
+ },
+ "570ba64de11b": {
+  "en": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "t": "<1>ケータリング</1><2>前四半期ではなく、今日の価格でイベントの見積もりを。</2>"
+ },
+ "d0b26206f5ef": {
+  "en": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "t": "<1>多店舗グループ</1><2>店舗間で仕入れと粗利率を比較。</2>"
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "t": "よくある質問"
+ },
+ "b8652c0c661c": {
+  "en": "Questions, answered.",
+  "t": "よくある質問にお答えします。"
+ },
+ "c13706131487": {
+  "en": "Straight answers about what MiseView does and how billing works.",
+  "t": "MiseViewでできること、お支払いの仕組みについて、率直にお答えします。"
+ },
+ "15e20a398478": {
+  "en": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "t": "<1>すべての質問を見る <2>→</2></1><3>直接問い合わせる <4>→</4></3>"
+ },
+ "236ad7c16ac8": {
+  "en": "What is MiseView?",
+  "t": "MiseViewとは？"
+ },
+ "36fb85f6191b": {
+  "en": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "t": "MiseViewは、レストラン向けの財務分析ソフトウェアです。仕入先の請求書、レシピ、食材価格を、分かりやすい数字に変えます。各料理の原価はいくらか、いくら稼いでいるか、どの価格変動が粗利率に影響しているかが分かります。"
+ },
+ "e1a61c830c44": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "t": "請求書の読み取り、レシピの原価計算、価格の追跡、メニューの収益性分析、週次損益（P&L）は、すべて現在アプリで利用できます。14日間の無料トライアルから始めるか、このウェブサイトの無料請求書スキャナーをアカウントなしでお試しください。"
+ },
+ "a8fa5071d11c": {
+  "en": "How does invoice scanning work?",
+  "t": "請求書スキャンの仕組みは？"
+ },
+ "22ddfafebb1b": {
+  "en": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "t": "仕入先の請求書を撮影するか、7 MBまでのJPEG、PNG、WebP、PDFファイルとしてアップロードします。MiseViewは各行（食材、規格、数量、単価、行の合計）を読み取り、ポンド・ガロン・個あたりの価格を計算し、明細行の合計が請求書の合計と一致するかを確認します。"
+ },
+ "dd79a90224c9": {
+  "en": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "t": "<1>ライブスキャナー</1>は、ファイルや結果を保存しません。ブラウザのタブを閉じるか、CSVとしてダウンロードするまで、タブの中にだけ残ります。"
+ },
+ "35dc88f3b071": {
+  "en": "Can I photograph handwritten recipes?",
+  "t": "手書きのレシピを撮影できますか？"
+ },
+ "8fce5f72ea5f": {
+  "en": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "t": "はい。手書きでも印刷でも、レシピの写真やPDFをアップロードすると、MiseViewが取り込み、保存前にご自身で確認できます。"
+ },
+ "6aa9d6d8c218": {
+  "en": "How accurate is the AI?",
+  "t": "AIの精度はどのくらいですか？"
+ },
+ "bd542cb98d12": {
+  "en": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "t": "精度は写真の品質と請求書のレイアウトによって異なり、精度の数値はまだ公表していません。スキャンのたびに、数量×価格が各行の合計と一致するか、明細行の合計が小計と一致するかを確認し、信頼度の低い行にはフラグを付けます。読み取った値は必ず元の請求書と照らし合わせてください。"
+ },
+ "825debbca58e": {
+  "en": "Does MiseView integrate with my POS system?",
+  "t": "MiseViewは手持ちのPOSシステムと連携できますか？"
+ },
+ "6ada9d428bcf": {
+  "en": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "t": "はい。SquareとToastは直接連携でき、売上とメニュー品目を同期します。その他のPOSレジは、売上のCSVをアップロードすれば利用できます。ほかのシステムとの直接連携をご希望の場合は、<1>お使いのシステムをお知らせください</1>。"
+ },
+ "6b8fa1e6cdc6": {
+  "en": "Is my financial information secure?",
+  "t": "財務情報は安全ですか？"
+ },
+ "989fe311eab4": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "t": "現時点で事実としてお伝えできるのは次のとおりです：サイトとアプリはHTTPSでのみ配信されています。各レストランのデータは行レベルセキュリティによってデータベース内で分離され、すべてのリクエストはサーバー側で認可されます。オーナーはチームの役割によって誰が何を見られるかを決められます。お支払いはStripeが処理するため、MiseViewがカード番号を目にすることはありません。このウェブサイトの無料スキャナーは、請求書やその結果を保存しません。"
+ },
+ "45c7d869a7e1": {
+  "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "t": "取得していない認証をうたうことはしません。詳しくは<1>セキュリティのページ</1>をご覧ください。"
+ },
+ "db37d13c1094": {
+  "en": "How does billing work?",
+  "t": "お支払いの仕組みは？"
+ },
+ "ff6a8ba79902": {
+  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "14日間の無料トライアルから始められます（開始にはクレジットカードまたはデビットカードが必要です）。その後、MiseViewは店舗ごとに月額$179、または店舗ごとに年額$1,948（$200お得）です。価格は米ドルで、売上税（該当する場合）は決済時に加算されます。"
+ },
+ "69e9d117f29b": {
+  "en": "Can I cancel my subscription?",
+  "t": "サブスクリプションは解約できますか？"
+ },
+ "a90eecee7563": {
+  "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "t": "はい。アプリの「お支払い（Billing）」からいつでも解約できます。プランはお支払い済みの期間の終わりまで有効で、支払い済みの期間分は返金されません。<1>利用規約</1>をご覧ください。"
+ },
+ "8aab93e26963": {
+  "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "t": "<1>すべての食材。</1><2>すべての時間。</2><3>一ドル残らず。</3>"
+ },
+ "d6e16a0f73d7": {
+  "en": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "t": "お金の行き先を見て、メニューの稼ぎを理解し、数字の管理にかける時間を減らしましょう。"
+ },
+ "0d8bc9718feb": {
+  "en": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "t": "<1>MiseViewを始める <2>→</2></1> <3>削減効果を試算する</3>"
+ },
+ "54f052989219": {
+  "en": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "t": "<1>請求書</1><2>レシピ</2><3>食材価格</3><4>メニューの粗利率</4>"
+ },
+ "1affba8ab86b": {
+  "en": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "t": "レストランのための財務分析。請求書、レシピ、食材価格を、メニューの原価と稼ぎが分かる明確な数字に変えます。"
+ },
+ "8842e5b44771": {
+  "en": "Leave this empty",
+  "t": "この欄は空のままにしてください"
+ },
+ "67f10cb797ec": {
+  "en": "Product updates",
+  "t": "製品の最新情報"
+ },
+ "d6981f74767d": {
+  "en": "Subscribe",
+  "t": "登録する"
+ },
+ "dd3b86d1ef21": {
+  "en": "Product",
+  "t": "製品"
+ },
+ "123a7f2fcc9a": {
+  "en": "Platform",
+  "t": "プラットフォーム"
+ },
+ "8cecc82d72d6": {
+  "en": "How It Works",
+  "t": "仕組み"
+ },
+ "65c0f53ee780": {
+  "en": "Live invoice scanner",
+  "t": "ライブ請求書スキャナー"
+ },
+ "ab772c4da09d": {
+  "en": "Who it’s for",
+  "t": "対象となるお店"
+ },
+ "7a1994999d18": {
+  "en": "Company",
+  "t": "会社"
+ },
+ "6b21fb791ac0": {
+  "en": "About",
+  "t": "会社概要"
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "お問い合わせ"
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "t": "サポート"
+ },
+ "6915658d3335": {
+  "en": "Partners & groups",
+  "t": "パートナー・グループ"
+ },
+ "33a579ffc0dc": {
+  "en": "Trust",
+  "t": "信頼性"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "セキュリティ"
+ },
+ "9db108ba6b7f": {
+  "en": "Privacy Policy",
+  "t": "プライバシーポリシー"
+ },
+ "0c8a9a95e21a": {
+  "en": "Terms of Service",
+  "t": "利用規約"
+ },
+ "5f039f03f58c": {
+  "en": "© <1>2026</1> MiseView. All rights reserved.",
+  "t": "© <1>2026</1> MiseView. All rights reserved.",
+  "same": true
+ },
+ "bb7521504a06": {
+  "en": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "t": "<1>プライバシー</1><2>利用規約</2><3>セキュリティ</3>"
+ },
+ "3097f59df651": {
+  "en": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "t": "MiseView | レストランの食材原価管理・請求書スキャンソフトウェア"
+ },
+ "7acf35e1ee1b": {
+  "en": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "t": "MiseViewは、仕入先の請求書、レシピ、食材価格をレストランの財務分析に変えます。事務作業の時間を減らし、食材原価を管理し、粗利率を守りましょう。"
+ },
+ "1c9e3aca225a": {
+  "en": "MiseView. Know your costs. Keep your profits.",
+  "t": "MiseView。原価を知る。利益を守る。"
+ },
+ "73ab14585493": {
+  "en": "MiseView home",
+  "t": "MiseViewホーム"
+ },
+ "a9a96ec01949": {
+  "en": "Primary",
+  "t": "メインメニュー"
+ },
+ "8a6503260eae": {
+  "en": "Language: English",
+  "t": "言語：日本語"
+ },
+ "197101e9db29": {
+  "en": "Open menu",
+  "t": "メニューを開く"
+ },
+ "b1d702459399": {
+  "en": "Mobile",
+  "t": "モバイルメニュー"
+ },
+ "89b86ab0e66f": {
+  "en": "Language",
+  "t": "言語"
+ },
+ "13850de74216": {
+  "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "t": "レストランの厨房で、伝票レールに吊るされた注文伝票"
+ },
+ "7e439c353ec8": {
+  "en": "On this page",
+  "t": "このページの内容"
+ },
+ "22ead348807c": {
+  "en": "Sample invoice from Harbor Foodservice, total $236.60",
+  "t": "Harbor Foodserviceのサンプル請求書、合計$236.60"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "問題点"
+ },
+ "cb0824855783": {
+  "en": "Savings calculator inputs",
+  "t": "削減効果シミュレーターの入力項目"
+ },
+ "cb42812d8e88": {
+  "en": "Monthly revenue slider",
+  "t": "月間売上のスライダー"
+ },
+ "103c1d1541da": {
+  "en": "Number of locations slider",
+  "t": "店舗数のスライダー"
+ },
+ "82111bf37120": {
+  "en": "Weekly admin hours per location slider",
+  "t": "店舗ごとの週あたり事務作業時間のスライダー"
+ },
+ "d93934598203": {
+  "en": "Share of that work automated slider",
+  "t": "自動化される作業の割合のスライダー"
+ },
+ "687b0b03a06f": {
+  "en": "Fully loaded hourly employee cost slider",
+  "t": "従業員の時間あたり総人件費のスライダー"
+ },
+ "beedf51f4f3c": {
+  "en": "Recovered hours that reduce payroll slider",
+  "t": "給与削減につながる回収時間のスライダー"
+ },
+ "f38d2db1c453": {
+  "en": "Current food cost slider",
+  "t": "現在の原価率のスライダー"
+ },
+ "31d8cb4413d4": {
+  "en": "Potential food cost reduction slider",
+  "t": "原価率の削減見込みのスライダー"
+ },
+ "dbde0fcabc1b": {
+  "en": "Breakdown of annual benefit",
+  "t": "年間効果の内訳"
+ },
+ "d00215ee8715": {
+  "en": "Hourly employee cost in dollars",
+  "t": "従業員の時給コスト（ドル）"
+ },
+ "70668a18b608": {
+  "en": "Hourly employee cost slider",
+  "t": "従業員の時給コストのスライダー"
+ },
+ "5e9c78953f13": {
+  "en": "You’re on the list. We’ll email you product updates.",
+  "t": "登録が完了しました。製品の最新情報をメールでお届けします。"
+ },
+ "8498c090dc33": {
+  "en": "you@restaurant.com",
+  "t": "you@restaurant.com",
+  "same": true
+ },
+ "14864a386ba4": {
+  "en": "Enter your email address.",
+  "t": "メールアドレスを入力してください。"
+ },
+ "902c91d94e0f": {
+  "en": "Legal",
+  "t": "法的情報"
+ },
+ "95796acb2105": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "t": "<1>製品</1><2>仕組み</2><3>削減効果</3><4>料金</4><5>会社概要</5>"
+ },
+ "92a9f0040167": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>製品</1><2>仕組み</2><3>削減効果</3><4>料金</4><5>会社概要</5><6>ライブ請求書スキャナー</6><7>ログイン</7>"
+ },
+ "c4643d6e97a2": {
+  "en": "The platform",
+  "t": "プラットフォーム"
+ },
+ "f15828db1a64": {
+  "en": "The numbers behind your menu, kept current.",
+  "t": "メニューを支える数字を、常に最新に。"
+ },
+ "cd8315e3ffc1": {
+  "en": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "t": "MiseViewは、すでに受け取っている請求書と、すでに作っているレシピを、利益を左右する数字につなげます。一皿原価、粗利率、そしてそれらを動かす価格変動です。"
+ },
+ "31c353f1bac9": {
+  "en": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "t": "<1>今すぐ始める</1><2>ライブ請求書スキャナーを試す</2>"
+ },
+ "caf8c32e58e8": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "t": "<1>MiseViewの現状。</1>請求書の読み取り、レシピの原価計算、食材価格の履歴、メニューの収益性分析、レポートは、すべて現在アプリで利用できます。まだ計画段階のものは、以下にその旨を記載しています。このウェブサイトの無料請求書スキャナーは、アカウントなしで使えます。"
+ },
+ "45d8d528d518": {
+  "en": "Intelligent invoice processing",
+  "t": "インテリジェントな請求書処理"
+ },
+ "f6b116f20267": {
+  "en": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "仕入先の請求書を撮影またはアップロードします。MiseViewがすべての明細行を読み取り、ポンド・ガロン・個あたりの実際の支払額を計算し、請求書の合計と計算を照合します。"
+ },
+ "15eb30073205": {
+  "en": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "t": "<1>請求書を撮影またはアップロード（写真またはPDF）</1><2>提供中</2>"
+ },
+ "8f068b34b56d": {
+  "en": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "t": "<1>仕入先、請求書番号、日付を抽出</1><2>提供中</2>"
+ },
+ "b0030d62daeb": {
+  "en": "<1>Identify ingredient names</1><2>Available now</2>",
+  "t": "<1>食材名を識別</1><2>提供中</2>"
+ },
+ "2a4fa8058de1": {
+  "en": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "t": "<1>数量、規格、単位を抽出</1><2>提供中</2>"
+ },
+ "078f6aae0376": {
+  "en": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "t": "<1>価格と基本単位あたりの価格を抽出</1><2>提供中</2>"
+ },
+ "dca024b39f2b": {
+  "en": "<1>Flag lines that need review</1><2>Available now</2>",
+  "t": "<1>確認が必要な行にフラグを付ける</1><2>提供中</2>"
+ },
+ "ac1efe9448e4": {
+  "en": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "t": "<1>抽出した値をその場で修正</1><2>提供中</2>"
+ },
+ "5513fedb7098": {
+  "en": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "t": "<1>仕入れ履歴をアカウントに保存</1><2>提供中</2>"
+ },
+ "69301d489af6": {
+  "en": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "t": "<1>経営上のメリット</1><2>給与が発生するデータ入力時間を削減。</2>"
+ },
+ "8003f231d546": {
+  "en": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "t": "<1>Harbor Foodservice</1><2/><3>請求書 #10482・6行</3>"
+ },
+ "094651e44643": {
+  "en": "Totals match",
+  "t": "合計一致"
+ },
+ "7ddfd264324f": {
+  "en": "Ingredient",
+  "t": "食材"
+ },
+ "152a5035bf6b": {
+  "en": "Pack",
+  "t": "規格"
+ },
+ "16a067af179c": {
+  "en": "Your price",
+  "t": "あなたの価格"
+ },
+ "92c658ab7c06": {
+  "en": "<1></1>Chicken breast",
+  "t": "<1></1>鶏むね肉"
+ },
+ "72b4bd5f7137": {
+  "en": "4/10 LB",
+  "t": "4/10 LB",
+  "same": true
+ },
+ "5d140157e31a": {
+  "en": "<1>$2.35</1>/lb",
+  "t": "<1>$2.35</1>/ポンド"
+ },
+ "07d5c07e6967": {
+  "en": "<1></1>Brioche buns",
+  "t": "<1></1>ブリオッシュバンズ"
+ },
+ "414d8929ce21": {
+  "en": "4/12 CT",
+  "t": "4/12 CT",
+  "same": true
+ },
+ "b50da20a5001": {
+  "en": "<1>$0.60</1>/ea",
+  "t": "<1>$0.60</1>/個"
+ },
+ "86451e9f9015": {
+  "en": "<1></1>Mayonnaise",
+  "t": "<1></1>マヨネーズ"
+ },
+ "5cb051b0fe17": {
+  "en": "4/1 GAL",
+  "t": "4/1 GAL",
+  "same": true
+ },
+ "aaba8cd9fc99": {
+  "en": "<1>$12.30</1>/gal",
+  "t": "<1>$12.30</1>/ガロン"
+ },
+ "0ac675aa7b03": {
+  "en": "<1></1>All-purpose flour",
+  "t": "<1></1>中力粉"
+ },
+ "e91930370a51": {
+  "en": "50 LB",
+  "t": "50 LB",
+  "same": true
+ },
+ "b9945356ac05": {
+  "en": "<1>$0.43</1>/lb",
+  "t": "<1>$0.43</1>/ポンド"
+ },
+ "11d146b4db0e": {
+  "en": "<1></1>Canola fry oil",
+  "t": "<1></1>キャノーラ揚げ油"
+ },
+ "9a9bca33e417": {
+  "en": "35 LB",
+  "t": "35 LB",
+  "same": true
+ },
+ "38dc672a2108": {
+  "en": "<1>$1.09</1>/lb",
+  "t": "<1>$1.09</1>/ポンド"
+ },
+ "f0d02e24f0b4": {
+  "en": "One line flagged for a quick review. Illustrative output.",
+  "t": "一行に簡単な確認のフラグが付いています。説明用の出力例です。"
+ },
+ "68f93a08fb53": {
+  "en": "Illustrative interface with sample data.",
+  "t": "サンプルデータを使った説明用の画面です。"
+ },
+ "8a9c6cfaa0af": {
+  "en": "Automatic recipe costing",
+  "t": "レシピ原価の自動計算"
+ },
+ "ed36c46acef9": {
+  "en": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "t": "お手持ちのレシピ帳をそのまま活用できます。手書きや印刷のページを撮影するか、食材を直接入力すれば、すべてのレシピが最新の請求書価格で原価計算されます。"
+ },
+ "f7f6b5f4840a": {
+  "en": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "t": "<1>既存のレシピ帳を撮影</1><2>提供中</2>"
+ },
+ "1b141e48df3d": {
+  "en": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "t": "<1>手書きや印刷のレシピをデジタル化</1><2>提供中</2>"
+ },
+ "368ef30de8f9": {
+  "en": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "t": "<1>食材と分量を入力</1><2>提供中</2>"
+ },
+ "52b458cbac17": {
+  "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "t": "<1>レシピ原価とバッチ原価を計算</1><2>提供中</2>"
+ },
+ "61bb31a73e4c": {
+  "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "t": "<1>価格が変わると原価を自動更新</1><2>提供中</2>"
+ },
+ "9790491342e3": {
+  "en": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "t": "<1>一人前あたりの原価を計算</1><2>提供中</2>"
+ },
+ "ac10738f35d0": {
+  "en": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "t": "<1>経営上のメリット</1><2>繰り返しの管理作業を減らし、本当の一皿原価を把握。</2>"
+ },
+ "34c0da424838": {
+  "en": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "t": "<1>チキンサンド</1><2/><3>レシピ帳14ページより・1人前</3>"
+ },
+ "1e5ff9e500c2": {
+  "en": "Qty",
+  "t": "分量"
+ },
+ "64ae43e8fe76": {
+  "en": "Cost",
+  "t": "原価"
+ },
+ "9501a9425ce7": {
+  "en": "Chicken breast",
+  "t": "鶏むね肉"
+ },
+ "96772d93705a": {
+  "en": "8 oz",
+  "t": "8オンス"
+ },
+ "073967aa3184": {
+  "en": "Brioche bun",
+  "t": "ブリオッシュバンズ"
+ },
+ "b6acd13a6d98": {
+  "en": "1 ea",
+  "t": "1個"
+ },
+ "fd362cfc9ad7": {
+  "en": "Breading <1>flour, buttermilk, fry oil</1>",
+  "t": "衣 <1>小麦粉、バターミルク、揚げ油</1>"
+ },
+ "7f01fe787c49": {
+  "en": "batch",
+  "t": "バッチ"
+ },
+ "243575238ffc": {
+  "en": "Pickles",
+  "t": "ピクルス"
+ },
+ "34ae80bdb6a2": {
+  "en": "2 oz",
+  "t": "2オンス"
+ },
+ "499833d11fcf": {
+  "en": "Seasoning",
+  "t": "シーズニング"
+ },
+ "a50d72d50b5e": {
+  "en": "0.4 oz",
+  "t": "0.4オンス"
+ },
+ "4b1427aeddd9": {
+  "en": "Mayonnaise",
+  "t": "マヨネーズ"
+ },
+ "f594b72ee707": {
+  "en": "1.5 fl oz",
+  "t": "1.5液量オンス"
+ },
+ "e20bf16cd3e0": {
+  "en": "Cost per portion",
+  "t": "一人前あたりの原価"
+ },
+ "18257b32d782": {
+  "en": "Food cost at $13.25",
+  "t": "$13.25での原価率"
+ },
+ "a100e17bfcdb": {
+  "en": "Ingredient price intelligence",
+  "t": "食材価格インテリジェンス"
+ },
+ "627476a3b986": {
+  "en": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "t": "すべての請求書が価格の記録になります。各食材の原価の推移を確認し、同じ条件で仕入先を比較し、重要な変化があればすぐに分かります。"
+ },
+ "311284216c4c": {
+  "en": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "t": "<1>同じセッションでスキャンした請求書間で価格を比較</1><2>提供中</2>"
+ },
+ "21e1cfecf503": {
+  "en": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "t": "<1>規格をポンド・ガロン・個あたりの価格に換算</1><2>提供中</2>"
+ },
+ "506c5d5b2a2c": {
+  "en": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "t": "<1>食材価格の履歴を追跡</1><2>提供中</2>"
+ },
+ "e12a1c722b9a": {
+  "en": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "t": "<1>値上がりを自動で検出</1><2>提供中</2>"
+ },
+ "bd3cdcbf26b8": {
+  "en": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "t": "<1>換算後の仕入先価格を比較</1><2>提供中</2>"
+ },
+ "cbe7d815432d": {
+  "en": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "t": "<1>重要な食材の原価が変わるとアラート</1><2>提供中</2>"
+ },
+ "48485e006a82": {
+  "en": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "t": "<1>経営上のメリット</1><2>仕入れコストを削減できる機会を発見。</2>"
+ },
+ "7712c26bede0": {
+  "en": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "t": "<1>鶏むね肉（骨なし）</1><2/><3>ポンド単価・過去12週間</3>"
+ },
+ "b6a9821dd21d": {
+  "en": "Supplier · pack",
+  "t": "仕入先・規格"
+ },
+ "9254c4bba00f": {
+  "en": "Case",
+  "t": "ケース"
+ },
+ "410e58263ccb": {
+  "en": "Per lb",
+  "t": "ポンドあたり"
+ },
+ "7c2e03121c1c": {
+  "en": "Harbor Foodservice · 4/10 lb",
+  "t": "Harbor Foodservice・4/10 lb"
+ },
+ "5211d334754f": {
+  "en": "Valley Provisions · 2/20 lb",
+  "t": "Valley Provisions・2/20 lb"
+ },
+ "a00eb9fdddd9": {
+  "en": "<1>$2.18</1> <2>Lowest</2>",
+  "t": "<1>$2.18</1> <2>最安</2>"
+ },
+ "d484946296b0": {
+  "en": "Metro Wholesale · 10 lb",
+  "t": "Metro Wholesale・10 lb"
+ },
+ "0b415be9788a": {
+  "en": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "t": "レシピ原価をメニュー価格につなげて、すべての品目の食材ベースの粗利と原価率、そして仕入先の価格変動がそれぞれに与える影響を確認できます。"
+ },
+ "653180d228d3": {
+  "en": "<1>Track menu prices</1><2>Available now</2>",
+  "t": "<1>メニュー価格を追跡</1><2>提供中</2>"
+ },
+ "4ad8d276a64d": {
+  "en": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "t": "<1>食材ベースの粗利を計算</1><2>提供中</2>"
+ },
+ "ada8234c1282": {
+  "en": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "t": "<1>原価率を計算</1><2>提供中</2>"
+ },
+ "e2541b5d283b": {
+  "en": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "t": "<1>粗利率の高い品目と低い品目を特定</1><2>提供中</2>"
+ },
+ "4b69982116e9": {
+  "en": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "t": "<1>仕入先の価格変動の影響を確認</1><2>提供中</2>"
+ },
+ "04c9b5c1f6cc": {
+  "en": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "t": "<1>メニュー価格の調整を検討</1><2>提供中</2>"
+ },
+ "f7e27de068d6": {
+  "en": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "t": "<1>経営上のメリット</1><2>数字を目の前にして、メニューを判断。</2>"
+ },
+ "ce012eeb7c12": {
+  "en": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "t": "<1>メニューの収益性</1><2/><3>食材ベースの粗利率・サンプルメニュー</3>"
+ },
+ "0a50ba15911a": {
+  "en": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "t": "<1>グリルチキンサラダ<2>・$14.50</2></1><3>79.4%</3>"
+ },
+ "921d5ddafbfa": {
+  "en": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "t": "<1>チキンテンダー<2>・$12.00</2></1><3>78.3%</3>"
+ },
+ "3773d375b47b": {
+  "en": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "t": "<1>チキンサンド<2>・$13.25</2></1><3>75.8%</3>"
+ },
+ "801e95d66b84": {
+  "en": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "t": "<1>スマッシュバーガー<2>・$14.00</2></1><3>71.8%</3>"
+ },
+ "24e760d23f16": {
+  "en": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "t": "<1>ローデッドフライ<2>・$13.00</2></1><3>68.0%</3>"
+ },
+ "ba284e93d176": {
+  "en": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "t": "ローデッドフライは粗利率70%のラインを下回っています：価格または盛り付け量を見直してください。"
+ },
+ "c8f5825395db": {
+  "en": "Financial reporting",
+  "t": "財務レポート"
+ },
+ "53aad560fe8a": {
+  "en": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "t": "月末にスプレッドシートをまとめなくても、仕入れの傾向、食材の支出、粗利率のレポートが手に入ります。"
+ },
+ "e2d1c35d0547": {
+  "en": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "t": "<1>スキャンした請求書データをCSVでエクスポート</1><2>提供中</2>"
+ },
+ "09578b01c425": {
+  "en": "<1>View purchasing trends</1><2>Available now</2>",
+  "t": "<1>仕入れの傾向を表示</1><2>提供中</2>"
+ },
+ "d4cdf87c3744": {
+  "en": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "t": "<1>食材の支出を追跡</1><2>提供中</2>"
+ },
+ "aad69feba6e5": {
+  "en": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "t": "<1>すべてのデータをエクスポート（CSVのZIP）</1><2>提供中</2>"
+ },
+ "38fcdda12854": {
+  "en": "<1>Export to Excel</1><2>Planned</2>",
+  "t": "<1>Excelへのエクスポート</1><2>計画中</2>"
+ },
+ "981530c71ffe": {
+  "en": "<1>Location-specific performance</1><2>Planned</2>",
+  "t": "<1>店舗別の実績</1><2>計画中</2>"
+ },
+ "1c698a42f0bb": {
+  "en": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "t": "<1>経営上のメリット</1><2>スプレッドシートやレポートの作成にかける時間を削減。</2>"
+ },
+ "aca5c12b3dd3": {
+  "en": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "t": "<1>カテゴリ別の仕入れ</1><2/><3>過去4週間・サンプルデータ</3>"
+ },
+ "09fbed545347": {
+  "en": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "t": "<1><2></2>タンパク質</1><3><4></4>ベーカリー・乾物</3><5><6></6>乳製品</5><7><8></8>青果</7>"
+ },
+ "124f64aa37db": {
+  "en": "Data export (ZIP of CSVs)",
+  "t": "データのエクスポート（CSVのZIP）"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "提供中"
+ },
+ "c0c7df8a284b": {
+  "en": "Excel export",
+  "t": "Excelへのエクスポート"
+ },
+ "9cbe42aaff60": {
+  "en": "Planned",
+  "t": "計画中"
+ },
+ "c48006873976": {
+  "en": "Also in the app",
+  "t": "アプリのその他の機能"
+ },
+ "4a6c9f644e96": {
+  "en": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "t": "<1>週次損益（P&L）：実際の食材原価と理論上の食材原価</1><2>提供中</2>"
+ },
+ "64c0f50cd32a": {
+  "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "t": "<1>月別の支出と、週・月・年の累計</1><2>提供中</2>"
+ },
+ "e0c2a231e1b5": {
+  "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "t": "<1>SquareとToastの売上・メニュー同期（その他のPOSはCSVアップロードで対応）</1><2>提供中</2>"
+ },
+ "05b1c3b99506": {
+  "en": "<1>Team members with roles</1><2>Available now</2>",
+  "t": "<1>役割を設定できるチームメンバー</1><2>提供中</2>"
+ },
+ "95932c8f6e66": {
+  "en": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "t": "<1>毎週月曜日に週次サマリーをメールで配信</1><2>提供中</2>"
+ },
+ "3e4ba0851b3a": {
+  "en": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "t": "<1>販売・移動した在庫を食材原価から除外</1><2>提供中</2>"
+ },
+ "a7cb4515d101": {
+  "en": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "t": "<1>揚げ物一品あたりのフライ油コスト</1><2>提供中</2>"
+ },
+ "69e68a105f54": {
+  "en": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "t": "<1>自店の数字に関する質問に答えるAIアドバイザー</1><2>提供中</2>"
+ },
+ "742c530fef37": {
+  "en": "How it fits together",
+  "t": "全体のつながり"
+ },
+ "ac4289cd3a9a": {
+  "en": "One invoice. Five connected steps.",
+  "t": "一枚の請求書。つながる五つのステップ。"
+ },
+ "7bd287c80f2a": {
+  "en": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "t": "撮影、抽出、連携、把握、行動。各ステップが次へとつながるため、火曜日の納品で価格が変わっても、その日のうちにメニューの判断に反映されます。"
+ },
+ "fd928d2636d3": {
+  "en": "01 · Capture",
+  "t": "01・撮影"
+ },
+ "533100edca5a": {
+  "en": "Photograph or upload a supplier invoice from your phone or computer.",
+  "t": "スマートフォンやパソコンから、仕入先の請求書を撮影またはアップロードします。"
+ },
+ "523e44cb7a5a": {
+  "en": "02 · Extract",
+  "t": "02・抽出"
+ },
+ "a9faae477cce": {
+  "en": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "t": "仕入先、請求書の詳細、食材、規格、数量、価格を読み取り、請求書の合計と照合します。"
+ },
+ "37520e10699e": {
+  "en": "03 · Connect",
+  "t": "03・連携"
+ },
+ "d58fdc741e5b": {
+  "en": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "t": "新しい価格がレシピ内の食材と照合され、影響を受けるレシピの原価が更新されます。"
+ },
+ "5eb06bd31888": {
+  "en": "04 · Understand",
+  "t": "04・把握"
+ },
+ "85eaf47533df": {
+  "en": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "t": "すべてのメニュー品目に、比較できる食材原価、粗利、粗利率が付きます。"
+ },
+ "e7401dbb95c6": {
+  "en": "05 · Act",
+  "t": "05・行動"
+ },
+ "3db7e6256750": {
+  "en": "Price increases come with their effect on your menu and the options worth weighing.",
+  "t": "値上がりがあると、メニューへの影響と検討すべき選択肢をあわせて表示します。"
+ },
+ "e23b2d169e0e": {
+  "en": "Watch it step by step <1>→</1>",
+  "t": "ステップごとに見る <1>→</1>"
+ },
+ "13de5cf901fa": {
+  "en": "Every ingredient. Every hour. Every dollar.",
+  "t": "すべての食材。すべての時間。一ドル残らず。"
+ },
+ "827457c176d0": {
+  "en": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "t": "<1>MiseViewを始める <2>→</2></1><3>削減効果を試算する</3>"
+ },
+ "709f6e106299": {
+  "en": "Restaurant Cost Management Software Platform | MiseView",
+  "t": "レストラン原価管理ソフトウェア・プラットフォーム | MiseView"
+ },
+ "3b66f2fa03e0": {
+  "en": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "t": "レストラン向けの請求書スキャン、レシピ原価の自動計算、食材価格の追跡、メニューの収益性分析、レポート。現在利用できる機能をご覧ください。"
+ },
+ "6c91c0441554": {
+  "en": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "t": "鶏むね肉の価格が12週間でポンドあたり$2.12から$2.35に上昇する説明用の例"
+ },
+ "ff71834961fd": {
+  "en": "Illustrative weekly purchasing: protein is the largest category every week",
+  "t": "週ごとの仕入れの説明用の例：毎週、タンパク質が最大のカテゴリ"
+ },
+ "90e40d504340": {
+  "en": "Get started",
+  "t": "今すぐ始める"
+ },
+ "cb2111e2f343": {
+  "en": "Billing questions",
+  "t": "お支払いに関するご質問"
+ },
+ "ce4a598c1caa": {
+  "en": "The fine print, in plain words.",
+  "t": "細かい条件も、分かりやすく。"
+ },
+ "f8847cc18c65": {
+  "en": "All questions <1>→</1>",
+  "t": "すべての質問 <1>→</1>"
+ },
+ "e5f8e75cd516": {
+  "en": "What happens to my data if I cancel?",
+  "t": "解約するとデータはどうなりますか？"
+ },
+ "93f0ec41f391": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "t": "データはお客様のものです。いつでもすべてのデータをCSVファイルのZIPとしてダウンロードでき、オーナーはアプリの「アカウント（Account & data）」からレストランとそのデータを完全に削除できます。このウェブサイトの無料スキャナーは、請求書を保存しません。"
+ },
+ "3d317f84d6b0": {
+  "en": "How much administrative time could I save?",
+  "t": "事務作業の時間をどれくらい削減できますか？"
+ },
+ "f6a52ce3050c": {
+  "en": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "t": "受け取る請求書の数、原価計算するレシピの数、現在の作業の進め方によって異なります。説明用の例では、週ごとの原価管理作業が10.5時間から1.25時間に減っています。ご自身の数字で<1>削減効果シミュレーター</1>をお試しください。これらは推定値であり、保証ではありません。"
+ },
+ "da41cf65f546": {
+  "en": "Start with the numbers.",
+  "t": "まずは数字から。"
+ },
+ "5ab5c33920aa": {
+  "en": "Start your 14-day free trial. Cancel any time.",
+  "t": "14日間の無料トライアルを始めましょう。いつでも解約できます。"
+ },
+ "f3ba99580ba1": {
+  "en": "Pricing | MiseView Restaurant Cost Management Software",
+  "t": "料金 | MiseView レストラン原価管理ソフトウェア"
+ },
+ "589c4a86029e": {
+  "en": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "t": "MiseViewは店舗ごとに月額$179、または店舗ごとに年額$1,948（$200お得）です。14日間の無料トライアルから始められます。"
+ },
+ "8acb0f45808a": {
+  "en": "MiseView subscription",
+  "t": "MiseViewサブスクリプション"
+ },
+ "b1aa9b0af4ba": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "t": "業態は違っても、問いは同じです：各品目の本当の原価はいくらで、いくら稼いでいるのか？MiseViewがあなたのお店にどう役立つかをご紹介します。"
+ },
+ "08ec8efa8183": {
+  "en": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "t": "<1>個人経営のレストラン</1><2>フードトラック</2><3>クイックサービス店</3><4>フルサービスのレストラン</4><5>カフェ</5><6>ケータリング</6><7>多店舗グループ</7>"
+ },
+ "41ff94c46319": {
+  "en": "Independent restaurants",
+  "t": "個人経営のレストラン"
+ },
+ "ee36ccbc56f7": {
+  "en": "Know your plate costs without a back-office team.",
+  "t": "バックオフィスのチームがなくても一皿原価を把握。"
+ },
+ "3b5d73c88938": {
+  "en": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "t": "オーナーであり、仕入れ担当であり、経理担当であることも多いあなたへ。MiseViewがデータ入力の手間を引き受けます。"
+ },
+ "b162177abef3": {
+  "en": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "t": "<1>事務所に請求書がたまる</1><2>納品時に撮影すれば、価格は自動で読み取られます。</2>"
+ },
+ "601acf041a35": {
+  "en": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "t": "<1>一皿原価は経験にもとづく推測</1><2>実際に支払った価格でレシピの原価を計算。</2>"
+ },
+ "5bc742f4d286": {
+  "en": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "t": "<1>スプレッドシートに割く時間がない</1><2>価格、レシピ、粗利率を、五つのファイルではなく一か所で。</2>"
+ },
+ "5d7992d5cf0f": {
+  "en": "Get Started <1>→</1>",
+  "t": "今すぐ始める <1>→</1>"
+ },
+ "9a67ffbdec21": {
+  "en": "Food trucks",
+  "t": "フードトラック"
+ },
+ "314856c21524": {
+  "en": "Small menus, tight margins, invoices from the cab.",
+  "t": "小さなメニュー、薄い利幅、運転席で受け取る請求書。"
+ },
+ "1dcdfa963c9e": {
+  "en": "Small menus and tight margins mean every item has to earn its spot.",
+  "t": "メニューが少なく利幅も薄いから、どの品目もしっかり稼ぐ必要があります。"
+ },
+ "77bdc259fc58": {
+  "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "t": "<1>卸売業者や会員制量販店で仕入れ</1><2>どの仕入先の請求書やレシートもスキャンできます。</2>"
+ },
+ "655528aaa563": {
+  "en": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "t": "<1>品数が少なく、弱い品目を置く余裕がない</1><2>品目ごとの食材ベースの粗利率を把握。</2>"
+ },
+ "614297b80899": {
+  "en": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "t": "<1>補充のたびに価格が変わる</1><2>次の仕入れの前に、どの食材の価格が動いたかを確認。</2>"
+ },
+ "fa3a0dff89c7": {
+  "en": "Quick-service restaurants",
+  "t": "クイックサービス店"
+ },
+ "4f03b57bb0c0": {
+  "en": "High volume makes every cent per item count.",
+  "t": "販売量が多いから、品目ごとの一セントが効いてくる。"
+ },
+ "a661af86dbcc": {
+  "en": "Volume turns every cent per item into real money each month.",
+  "t": "販売量が多いと、品目ごとの一セントが毎月まとまった金額になります。"
+ },
+ "d1f2080c295a": {
+  "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "t": "<1>数千件の注文に及ぶ$0.10の値上がり</1><2>品目ごとに、価格変動による毎月の影響を確認できます。</2>"
+ },
+ "c4fb269822ce": {
+  "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "t": "<1>標準化されたレシピ</1><2>一人前ずつ、各レシピの原価を正確に計算。</2>"
+ },
+ "69b98f3a8eeb": {
+  "en": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "t": "<1>メニューとキャンペーンの価格設定</1><2>メニューボードに載せる前に、価格変更を検討。</2>"
+ },
+ "4ffb25173c94": {
+  "en": "Full-service restaurants",
+  "t": "フルサービスのレストラン"
+ },
+ "fee0903d3631": {
+  "en": "Broad menus and many suppliers, kept current.",
+  "t": "幅広いメニューと多くの仕入先を、常に最新に。"
+ },
+ "4c93e0cf4b8d": {
+  "en": "Broad menus, many suppliers and constant change.",
+  "t": "幅広いメニュー、多くの仕入先、そして絶え間ない変化。"
+ },
+ "7a2c2cfdfd2b": {
+  "en": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "t": "<1>数十のレシピとサブレシピ</1><2>ソースや仕込み品は一度原価計算すれば、すべての料理に反映。</2>"
+ },
+ "3b7bb10aa9bb": {
+  "en": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "t": "<1>似た品目に複数の卸売業者</1><2>ポンド・ガロン・個あたりに換算した価格で仕入先を比較。</2>"
+ },
+ "03de9296ceb3": {
+  "en": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "t": "<1>シェフとマネージャーの時間</1><2>事務作業を減らし、厨房とフロアにもっと時間を。</2>"
+ },
+ "0c7184e33f1d": {
+  "en": "Cafés",
+  "t": "カフェ"
+ },
+ "dd9f86c48ffa": {
+  "en": "Price drinks and pastries against real ingredient costs.",
+  "t": "実際の食材原価をもとに、ドリンクとペストリーの価格を設定。"
+ },
+ "9e2fd7ac3dbb": {
+  "en": "Small tickets and thin margins leave little room for guesswork.",
+  "t": "客単価が低く利幅も薄いので、当て推量の余地はほとんどありません。"
+ },
+ "b875e484a394": {
+  "en": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "t": "<1>ドリンクの価格が慣習で決まっている</1><2>実際の食材価格から、ドリンクとペストリーの原価を一品ずつ計算。</2>"
+ },
+ "faac1ad7706d": {
+  "en": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "t": "<1>乳製品やコーヒーの価格が大きく変動</1><2>値動きの大きい食材から目を離さずに。</2>"
+ },
+ "36b117a97eb7": {
+  "en": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "t": "<1>オーナー自身が運営</1><2>事務作業は何時間ではなく、数分で。</2>"
+ },
+ "e49a423783b7": {
+  "en": "Caterers",
+  "t": "ケータリング"
+ },
+ "4d24b3c2d534": {
+  "en": "Quote events from today’s prices, not last quarter’s.",
+  "t": "前四半期ではなく、今日の価格でイベントの見積もりを。"
+ },
+ "369b542768e0": {
+  "en": "Every quote is a bet on what ingredients will cost.",
+  "t": "見積もりはすべて、食材の原価がいくらになるかという賭けです。"
+ },
+ "f8869ea572ff": {
+  "en": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "t": "<1>古い価格にもとづく見積もり</1><2>最新の請求書の原価でメニューの価格を設定。</2>"
+ },
+ "0c20044e4580": {
+  "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "t": "<1>イベントに合わせたレシピの拡大</1><2>バッチ原価と一人前あたりの原価。</2>"
+ },
+ "058ebc1ff98e": {
+  "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "t": "<1>イベントごとに異なる仕入れ</1><2>各イベントの食材に実際いくらかかったかを確認。</2>"
+ },
+ "5af74d0d826f": {
+  "en": "Multi-location groups",
+  "t": "多店舗グループ"
+ },
+ "30ceff5aacb1": {
+  "en": "Compare purchasing and margins across sites.",
+  "t": "店舗間で仕入れと粗利率を比較。"
+ },
+ "b57fadb8d95a": {
+  "en": "Consistency across sites starts with the same numbers everywhere.",
+  "t": "店舗間の一貫性は、どこでも同じ数字を使うことから始まります。"
+ },
+ "5f0a397b4c82": {
+  "en": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "t": "<1>店舗ごとに仕入れ方が少しずつ違う</1><2>店舗間で仕入れを比較。計画中。</2>"
+ },
+ "b13bd5439710": {
+  "en": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "t": "<1>セントラルキッチンの共通レシピ</1><2>店舗ごとの原価を反映した共通レシピ。計画中。</2>"
+ },
+ "bc7f1a62ee24": {
+  "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "t": "<1>経営陣向けのレポート</1><2>全店舗を統合したレポート。計画中。</2>"
+ },
+ "a3efa082f505": {
+  "en": "Talk to us about your group <1>→</1>",
+  "t": "グループでのご利用はご相談ください <1>→</1>"
+ },
+ "f3f8f91c8482": {
+  "en": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "t": "あらゆる業態のためのレストラン食材原価ソフトウェア | MiseView"
+ },
+ "a72d5c2599e9": {
+  "en": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "t": "MiseViewが、個人経営のレストラン、フードトラック、クイックサービス店、フルサービスのレストラン、カフェ、ケータリング、多店舗グループの食材原価と事務作業時間の管理をどう支援するかをご紹介します。"
+ },
+ "d3da76aa328a": {
+  "en": "Restaurant types",
+  "t": "レストランの業態"
+ },
+ "667a2a11d5ba": {
+  "en": "<1>Live</1> · Try it with a real invoice",
+  "t": "<1>稼働中</1>・実際の請求書で試す"
+ },
+ "05ae803557fa": {
+  "en": "Photograph an invoice. Get your real prices.",
+  "t": "請求書を撮影。本当の価格が分かる。"
+ },
+ "e8386ddd7382": {
+  "en": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "仕入先の請求書をアップロードすると、MiseViewがすべての明細行を読み取り、ポンド・ガロン・個あたりの実際の支払額を計算し、請求書の合計と計算を照合します。"
+ },
+ "72bda7590852": {
+  "en": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "t": "<1>請求書をスキャン</1><2>またはサンプルのデモを見る <3>→</3></2>"
+ },
+ "909f1386a2ce": {
+  "en": "01 · Upload",
+  "t": "01・アップロード"
+ },
+ "52a70b1be7e1": {
+  "en": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "t": "<1>写真を撮るか、ファイルを選択</1><2>JPEG、PNG、WebP、PDF・7 MBまで・ここにドラッグも可</2>"
+ },
+ "c2a6c079078b": {
+  "en": "Scan invoice",
+  "t": "請求書をスキャン"
+ },
+ "e43fe31e0446": {
+  "en": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "t": "請求書を平らに置き、画面いっぱいに写して、影が入らないようにしてください。ファイルは価格を読み取るため、安全な方法でAIモデルに送信されます。MiseViewはファイルを保存しません。個人情報や支払いカード情報が記載された書類は避けてください。"
+ },
+ "84cf171fe5eb": {
+  "en": "02 · Results",
+  "t": "02・結果"
+ },
+ "8407dd952665": {
+  "en": "Every line, priced per unit.",
+  "t": "すべての明細行を単価で。"
+ },
+ "fa7096837573": {
+  "en": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "t": "請求書をアップロードすると、各品目、その規格、ポンド・ガロン・個あたりの本当の原価が表示され、請求書の合計との計算チェックも行われます。"
+ },
+ "8d8a6d77241f": {
+  "en": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "t": "<1>請求書を読み取り中…</1><2>スキャン中</2>"
+ },
+ "02ab23067735": {
+  "en": "This usually takes 10 to 40 seconds.",
+  "t": "通常10〜40秒かかります。"
+ },
+ "e75fa4bf0311": {
+  "en": "Extracted",
+  "t": "抽出済み"
+ },
+ "7fd7c1ce27ce": {
+  "en": "Line total",
+  "t": "行の合計"
+ },
+ "eaa216ad406c": {
+  "en": "Download CSV",
+  "t": "CSVをダウンロード"
+ },
+ "b3fe964286dd": {
+  "en": "Scan another",
+  "t": "別の請求書をスキャン"
+ },
+ "e1571ff18b02": {
+  "en": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "t": "抽出した値は必ず元の請求書と照らし合わせてください。確認が必要とマークされた行は、信頼度が低かったか、計算が合いませんでした。"
+ },
+ "ac1f0cabd1bc": {
+  "en": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "t": "<1>あなたの価格リスト</1><2>今回の訪問でスキャンした請求書から作成しています。もう一枚請求書をスキャンすると、価格の変化を確認できます。</2>"
+ },
+ "55edd462872a": {
+  "en": "Supplier",
+  "t": "仕入先"
+ },
+ "d57abbaa0244": {
+  "en": "Latest price",
+  "t": "最新価格"
+ },
+ "50f94286ba30": {
+  "en": "Previous",
+  "t": "前回"
+ },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "変化"
+ },
+ "841e7988e343": {
+  "en": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "t": "このブラウザのタブにのみ保持されます。価格履歴の保存は<1>MiseViewアカウント</1>の機能です：14日間の無料トライアルから始められます。"
+ },
+ "a8bde815700e": {
+  "en": "Sample demonstration",
+  "t": "サンプルのデモ"
+ },
+ "de140434e69c": {
+  "en": "See where it’s heading.",
+  "t": "この先の流れを見る。"
+ },
+ "148185655069": {
+  "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "t": "請求書とレシピがつながると、一つの価格変動がこのようにメニューへ届きます。あらかじめ用意したサンプルデータで、その旨を明記しています。"
+ },
+ "df5c6311c73c": {
+  "en": "<1>1</1><2>Sample invoice</2>",
+  "t": "<1>1</1><2>サンプル請求書</2>"
+ },
+ "e78cd0da9a33": {
+  "en": "<1>2</1><2>Extracted data</2>",
+  "t": "<1>2</1><2>抽出データ</2>"
+ },
+ "ee444497a904": {
+  "en": "<1>3</1><2>Recipe cost</2>",
+  "t": "<1>3</1><2>レシピ原価</2>"
+ },
+ "95fcd943f7f4": {
+  "en": "<1>4</1><2>Menu impact</2>",
+  "t": "<1>4</1><2>メニューへの影響</2>"
+ },
+ "0d06b0ac3100": {
+  "en": "Sample data · no AI processing",
+  "t": "サンプルデータ・AI処理なし"
+ },
+ "be901314a481": {
+  "en": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "t": "<1>Harbor Foodservice</1><2>総合食品卸・ルート14</2>"
+ },
+ "75d5f4cd9330": {
+  "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "t": "<1>請求書</1><2>#10482</2><3/><4>2026年11月24日</4>"
+ },
+ "ecdda59aea5e": {
+  "en": "Item",
+  "t": "品目"
+ },
+ "82b4b0e4204e": {
+  "en": "Ext.",
+  "t": "金額"
+ },
+ "98dfa1aa2f4b": {
+  "en": "CHKN BRST BNLS SKLS",
+  "t": "CHKN BRST BNLS SKLS",
+  "same": true
+ },
+ "b4f336ed339f": {
+  "en": "BUN BRIOCHE 4IN",
+  "t": "BUN BRIOCHE 4IN",
+  "same": true
+ },
+ "58e272ffdfcb": {
+  "en": "MAYO HVY DTY",
+  "t": "MAYO HVY DTY",
+  "same": true
+ },
+ "2252da2b0092": {
+  "en": "FLOUR AP BLEACHED",
+  "t": "FLOUR AP BLEACHED",
+  "same": true
+ },
+ "a81dc11a3443": {
+  "en": "OIL CANOLA FRY",
+  "t": "OIL CANOLA FRY",
+  "same": true
+ },
+ "b1473a364316": {
+  "en": "FUEL SURCHARGE",
+  "t": "FUEL SURCHARGE",
+  "same": true
+ },
+ "42cd897cc035": {
+  "en": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "t": "<1>小計 231.65</1><2><3>合計 $236.60</3></2>"
+ },
+ "63c33a961ca7": {
+  "en": "Run sample extraction",
+  "t": "サンプル抽出を実行"
+ },
+ "44c57abd888a": {
+  "en": "Reset",
+  "t": "リセット"
+ },
+ "dfd4fdbf14f8": {
+  "en": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "t": "このデモは、架空の請求書についてあらかじめ用意した結果を再生しています。アップロードや分析は一切行われません。"
+ },
+ "8340fb8af926": {
+  "en": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "t": "<1>まずはサンプル請求書から。</1>抽出を実行すると、印刷された各行が、価格付きの構造化された食材データに変わる様子を確認できます。"
+ },
+ "b98ddd554f31": {
+  "en": "Extracted from invoice #10482",
+  "t": "請求書 #10482 から抽出"
+ },
+ "ce0ae6cf9633": {
+  "en": "Math checked",
+  "t": "計算チェック済み"
+ },
+ "fa9efb286c81": {
+  "en": "vs #10391",
+  "t": "#10391 との比較"
+ },
+ "5cc2fbb8ec5b": {
+  "en": "Update recipe costs",
+  "t": "レシピ原価を更新"
+ },
+ "80e2160b218c": {
+  "en": "3 price changes affect 4 menu items.",
+  "t": "3件の価格変動が4つのメニュー品目に影響します。"
+ },
+ "5ebec63a5c1b": {
+  "en": "Chicken sandwich · per portion",
+  "t": "チキンサンド・一人前あたり"
+ },
+ "819ce1b1f2fd": {
+  "en": "Recipe re-costed",
+  "t": "レシピ原価を再計算済み"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "変更前"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "現在"
+ },
+ "cf1136492054": {
+  "en": "<1>Ingredient cost</1><2>$3.21</2>",
+  "t": "<1>食材原価</1><2>$3.21</2>"
+ },
+ "c639f3529c33": {
+  "en": "<1>Gross profit</1><2>$10.04</2>",
+  "t": "<1>粗利</1><2>$10.04</2>"
+ },
+ "ffd9929d9d2f": {
+  "en": "<1>Ingredient margin</1><2>75.8%</2>",
+  "t": "<1>食材ベースの粗利率</1><2>75.8%</2>"
+ },
+ "8951800e397d": {
+  "en": "What if chicken keeps climbing?",
+  "t": "鶏肉の値上がりが続いたら？"
+ },
+ "7f9f989de604": {
+  "en": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "t": "価格を動かして、一つの食材がそれを使うすべての料理の粗利率をどう変えるかをご覧ください。"
+ },
+ "1f052df02370": {
+  "en": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "t": "鶏むね肉の価格<1>ポンドあたり・前回の請求書 $2.12</1>"
+ },
+ "b4578557f597": {
+  "en": "/lb",
+  "t": "/ポンド"
+ },
+ "e412d03e920c": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "t": "<1>月間粗利の変化（$2.12/ポンド比）</1><2>−$276</2><3>サンプルの月間販売数を想定：サンドイッチ1,100食、テンダー800食、サラダ450食。</3>"
+ },
+ "ea085a242e62": {
+  "en": "Sample menu profitability",
+  "t": "サンプルメニューの収益性"
+ },
+ "f23d4cbe2896": {
+  "en": "Menu item",
+  "t": "メニュー品目"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "価格"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "ステータス"
+ },
+ "8729bbd7a1d6": {
+  "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "t": "ステータスは原価率を目標の28%と比較したものです：28%以下は良好、32%までは注意、32%を超えると要確認。サンプルメニュー、架空の価格です。"
+ },
+ "55da96efdded": {
+  "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "t": "<1>実際の請求書をお持ちですか？ライブスキャナーがあなたのファイルを読み取ります。</1> <2>自分の請求書をスキャン <3>→</3></2>"
+ },
+ "a7f126e13ea3": {
+  "en": "Menu margin calculator <1>Available now</1>",
+  "t": "メニュー粗利計算ツール <1>提供中</1>"
+ },
+ "37a914dc0a3f": {
+  "en": "Price with confidence.",
+  "t": "自信を持って価格設定を。"
+ },
+ "a2e81e801a97": {
+  "en": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "t": "一皿原価とメニュー価格を入力すると、原価率、粗利、目標を達成する価格が表示されます。"
+ },
+ "26b572fb77fc": {
+  "en": "Ingredient cost per plate ($)",
+  "t": "一皿あたりの食材原価（$）"
+ },
+ "e6af524b3b15": {
+  "en": "Menu price ($)",
+  "t": "メニュー価格（$）"
+ },
+ "8e001ace4705": {
+  "en": "Target food cost (%)",
+  "t": "目標原価率（%）"
+ },
+ "ee156044ac0c": {
+  "en": "Gross profit before other expenses",
+  "t": "その他の経費を引く前の粗利"
+ },
+ "66438575c6dc": {
+  "en": "Ingredient-level gross margin",
+  "t": "食材ベースの粗利率"
+ },
+ "c9500815cd77": {
+  "en": "Price that hits your target",
+  "t": "目標を達成する価格"
+ },
+ "0263e63b1d2c": {
+  "en": "Ready for the full picture?",
+  "t": "全体像を見てみませんか？"
+ },
+ "16ec2e691416": {
+  "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "t": "レシピの原価計算、価格履歴、メニューの収益性分析はアプリでご利用いただけます。14日間の無料トライアルから始めましょう。"
+ },
+ "32e36722a23e": {
+  "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "t": "レストラン請求書スキャン：無料で試す | MiseView"
+ },
+ "cdc27bc32a72": {
+  "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "t": "実際の仕入先の請求書を撮影すると、MiseViewがすべての明細行を読み取り、ポンド・ガロン・個あたりの価格を計算して、計算をチェックします。無料でお試しいただけます。"
+ },
+ "b292bce4522e": {
+  "en": "Selected invoice preview",
+  "t": "選択した請求書のプレビュー"
+ },
+ "304b14ba1a64": {
+  "en": "Remove file",
+  "t": "ファイルを削除"
+ },
+ "d626d497a8e0": {
+  "en": "Demonstration steps",
+  "t": "デモの手順"
+ },
+ "44a6805a8ec4": {
+  "en": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "t": "Harbor Foodserviceのサンプル請求書、番号10482、商品明細五行、合計$236.60"
+ },
+ "84ec117c2ac3": {
+  "en": "Chicken breast price slider",
+  "t": "鶏むね肉の価格のスライダー"
+ },
+ "7200b37e6b14": {
+  "en": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "t": "MiseViewでできること、費用、お支払いの仕組みについて、率直にお答えします。"
+ },
+ "0964cde361ef": {
+  "en": "Still curious?",
+  "t": "まだ気になることがありますか？"
+ },
+ "616751241ad0": {
+  "en": "We read every message.",
+  "t": "メッセージはすべて読んでいます。"
+ },
+ "3621bbf0158c": {
+  "en": "If your question isn’t here, ask us directly.",
+  "t": "ここに質問が見つからない場合は、直接お問い合わせください。"
+ },
+ "4832e45812a2": {
+  "en": "Contact us",
+  "t": "お問い合わせ"
+ },
+ "e86339c2aae8": {
+  "en": "Can I upload invoices from different suppliers?",
+  "t": "異なる仕入先の請求書をアップロードできますか？"
+ },
+ "1dd6b9dbfaa4": {
+  "en": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "はい。スキャナーは特定の卸売業者の書式に縛られません。総合食品卸のほか、青果、精肉、乳製品、ベーカリー、飲料、紙製品の仕入先の請求書も読み取れます。珍しいレイアウトや読みにくい写真は、より多くの確認が必要になる場合があります。"
+ },
+ "2f6c7b233d4e": {
+  "en": "Can I correct extracted information?",
+  "t": "抽出した情報は修正できますか？"
+ },
+ "29501d8ff51d": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "t": "はい。アプリでは、MiseViewが読み取ったすべての請求書があなたの確認を待ち、価格や原価に反映される前にどの値でも修正できます。このウェブサイトの無料スキャナーは確認が必要な行を強調表示し、結果をCSVとしてダウンロードできます。"
+ },
+ "8bca9469b021": {
+  "en": "How are recipe costs calculated?",
+  "t": "レシピ原価はどのように計算されますか？"
+ },
+ "70136b08c678": {
+  "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "t": "レシピ内の各食材は、仕入先の請求書にある最新の価格と照合され、レシピの単位に換算されます。バッチ原価を出来上がり量で割って、一人前あたりの原価を算出します。ソースなどのサブレシピは先に原価計算され、それを使うすべての料理に反映されます。新しい請求書が届くと、影響を受けるレシピの原価が再計算されます。"
+ },
+ "59c8840d5d42": {
+  "en": "Can I manage multiple restaurant locations?",
+  "t": "複数のレストラン店舗を管理できますか？"
+ },
+ "388e5be3bec9": {
+  "en": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "t": "はい。各店舗はそれぞれ個別のサブスクリプションとして請求され、損益（P&L）は店舗ごとに確認できます。大規模なグループの場合は、<1>専用のお問い合わせフォーム</1>からご連絡いただければ、運用体制についてご相談に応じます。"
+ },
+ "b362508f4178": {
+  "en": "Is there an iPhone app?",
+  "t": "iPhoneアプリはありますか？"
+ },
+ "dcc7ab213243": {
+  "en": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "t": "MiseViewはスマートフォンのブラウザで動作するため、ダウンロードは不要です。iPhoneでは、Safariで<1>app.miseview.com</1>を開き、共有をタップしてから「ホーム画面に追加」を選びます。専用のアイコンが作成され、アプリのように全画面で開き、カメラから直接請求書を撮影できます。"
+ },
+ "588fae83bfd9": {
+  "en": "There isn’t an App Store app yet.",
+  "t": "App Storeのアプリはまだありません。"
+ },
+ "8d6190d81baa": {
+  "en": "Can I export my data?",
+  "t": "データをエクスポートできますか？"
+ },
+ "64c0b81756cf": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "t": "はい。いつでもすべてのデータをCSVファイルのZIPとしてダウンロードできるので、情報が囲い込まれることはありません。このウェブサイトの無料スキャナーでのスキャン結果は、CSVとしてダウンロードできます。"
+ },
+ "68ee6b44d25e": {
+  "en": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "t": "よくある質問 | MiseView レストラン請求書スキャン・レシピ原価計算"
+ },
+ "73b149167e97": {
+  "en": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "t": "MiseViewの請求書スキャン、レシピ原価計算、精度、POS連携、セキュリティ、お支払い、解約、データのエクスポートに関する回答。"
+ },
+ "e7160fb8ff52": {
+  "en": "About MiseView",
+  "t": "MiseViewについて"
+ },
+ "bf9ccb298c15": {
+  "en": "Financial visibility, without more work.",
+  "t": "作業を増やさずに、財務を見える化。"
+ },
+ "e8b8fc735028": {
+  "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "t": "名前の由来は<1>ミザンプラス（mise en place）</1>：営業前にすべてをあるべき場所に整えること。MiseViewはその規律を数字に当てはめ、すべての原価を見える状態にします。"
+ },
+ "eea07538476e": {
+  "en": "What we believe",
+  "t": "私たちの信念"
+ },
+ "c41379798076": {
+  "en": "Three principles.",
+  "t": "三つの原則。"
+ },
+ "bfc3a6e39960": {
+  "en": "They shape every screen we build and every number we show.",
+  "t": "私たちが作るすべての画面、示すすべての数字の土台です。"
+ },
+ "74409d87b13f": {
+  "en": "Kitchen first",
+  "t": "厨房が第一"
+ },
+ "ba2d796e01d6": {
+  "en": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "t": "会計士のためではなく、厨房の現場で働く人や事務所を回す人のために作っています。忙しい一日に手間を増やすものは、リリースしません。"
+ },
+ "a32d69e64b69": {
+  "en": "Honest numbers",
+  "t": "正直な数字"
+ },
+ "126c6549005d": {
+  "en": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "t": "すべての数字は、あなたが確認した請求書とレシピまでさかのぼれます。デモはデモとして、推定値は推定値として明記しています。"
+ },
+ "c7aa4d499cd2": {
+  "en": "Less typing",
+  "t": "入力を減らす"
+ },
+ "47c026ce5208": {
+  "en": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "t": "お手持ちの請求書やレシピ帳は、二度入力する代わりに撮影するだけです。"
+ },
+ "657f11109dd6": {
+  "en": "Where we are today",
+  "t": "現在の状況"
+ },
+ "6aaf40ee173b": {
+  "en": "Live, and built in the open.",
+  "t": "稼働中。オープンに開発しています。"
+ },
+ "2b2a411197a3": {
+  "en": "Company stage",
+  "t": "会社のステージ"
+ },
+ "65c821a596ce": {
+  "en": "Live",
+  "t": "稼働中"
+ },
+ "b06734447f78": {
+  "en": "Available to use now",
+  "t": "現在利用可能"
+ },
+ "ec8dcad3322d": {
+  "en": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "t": "請求書の読み取り、レシピの原価計算、価格履歴、メニューの収益性分析、週次損益（P&L）"
+ },
+ "63402aa8de91": {
+  "en": "Free without an account",
+  "t": "アカウントなしで無料"
+ },
+ "9069e98160e4": {
+  "en": "Customer accounts",
+  "t": "顧客アカウント"
+ },
+ "bc80ca69dde5": {
+  "en": "Start a 14-day free trial",
+  "t": "14日間の無料トライアルを開始"
+ },
+ "ed4768639a5c": {
+  "en": "$179 per location per month, or $1,948 per year",
+  "t": "店舗ごとに月額$179、または年額$1,948"
+ },
+ "24cd19df207f": {
+  "en": "About MiseView | Built by a Restaurant Operator",
+  "t": "MiseViewについて | レストラン経営者が開発"
+ },
+ "d6b8aac4136e": {
+  "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "t": "MiseViewは、事務作業を増やすことなくオーナーが財務を見える化できるよう、レストラン経営者によって作られました。"
+ },
+ "e73a133ec1a7": {
+  "en": "Your numbers are your business.",
+  "t": "あなたの数字は、あなたのもの。"
+ },
+ "546d00a3c600": {
+  "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "t": "レストランの財務データは慎重に扱われるべきです。現在実施している対策と、うたっていないことを、ありのままにお伝えします。"
+ },
+ "7f8f8647e325": {
+  "en": "In place today",
+  "t": "現在の対策"
+ },
+ "9f56b83174ef": {
+  "en": "The live invoice scanner and this website.",
+  "t": "ライブ請求書スキャナーとこのウェブサイト。"
+ },
+ "ad117c46e559": {
+  "en": "Encrypted connections",
+  "t": "暗号化された接続"
+ },
+ "efeba8c3a7fb": {
+  "en": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "t": "サイトはHTTPSでのみ配信されています。通常のHTTPによるリクエストはリダイレクトされます。"
+ },
+ "15c1148de617": {
+  "en": "Invoices aren’t stored",
+  "t": "請求書は保存されません"
+ },
+ "32adefdaeb1c": {
+  "en": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "t": "スキャンしたファイルは、明細行と価格を読み取るためだけに、ホスティング事業者を経由してAIモデルの提供事業者に送信されます。MiseViewはファイルも結果も保存しません。ブラウザのタブを閉じるかダウンロードするまで、タブの中にだけ残ります。"
+ },
+ "78d5368d3477": {
+  "en": "Upload checks on the server",
+  "t": "サーバー側でのアップロード検査"
+ },
+ "ee243e7a4c64": {
+  "en": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "t": "スキャナーは7 MBまでのJPEG、PNG、WebP、GIF、PDFファイルを受け付けます。処理を行う前に、ファイルの種類、サイズ、内容のシグネチャをサーバー側で検査します。"
+ },
+ "e663f74edb9d": {
+  "en": "Rate limiting",
+  "t": "レート制限"
+ },
+ "45ee77bf67de": {
+  "en": "Repeated scans from the same connection are limited to prevent abuse.",
+  "t": "不正利用を防ぐため、同じ接続からの繰り返しのスキャンは制限されています。"
+ },
+ "c42a4d527308": {
+  "en": "No secrets in your browser",
+  "t": "ブラウザに機密情報を置かない"
+ },
+ "d7f555b7533c": {
+  "en": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "t": "AIサービスのキーはサーバー上にのみ保管されています。ウェブサイトのコードに機密情報は一切含まれていません。"
+ },
+ "a114b74b662f": {
+  "en": "Analytics stay out of your data",
+  "t": "アナリティクスはあなたのデータに触れません"
+ },
+ "01eb7c002d16": {
+  "en": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "t": "アナリティクスを有効にしている場合、受け取るのはページの訪問と匿名の操作イベントのみです。請求書の内容、レシピ、計算ツールの値、フォームの入力内容が、アナリティクスや広告サービスに送信されることはありません。"
+ },
+ "73fba01302b2": {
+  "en": "Form protection",
+  "t": "フォームの保護"
+ },
+ "8bb81d4e5704": {
+  "en": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "t": "お問い合わせフォームと利用申請フォームにはスパムフィルターを使用しており、返信できるよう内容はホスティング事業者に保存されます。"
+ },
+ "eb30912f5b54": {
+  "en": "Your MiseView account.",
+  "t": "あなたのMiseViewアカウント。"
+ },
+ "30d653fbfd7e": {
+  "en": "Secure sign-in",
+  "t": "安全なサインイン"
+ },
+ "dafd2e571d25": {
+  "en": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "t": "メールアドレスとパスワード（メール認証とパスワード再設定に対応）、またはGoogleでサインインできます。"
+ },
+ "9157904988df": {
+  "en": "Customer data isolation",
+  "t": "顧客データの分離"
+ },
+ "c1447dd62949": {
+  "en": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "t": "各レストランのデータは行レベルセキュリティによってデータベース内で分離され、すべてのリクエストはサーバー側で認可されます。そのため、あるレストランが別のレストランの請求書、レシピ、価格を見ることは決してありません。"
+ },
+ "b3e3bbc9103b": {
+  "en": "Access control",
+  "t": "アクセス管理"
+ },
+ "38cbe375acff": {
+  "en": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "t": "チームメンバーには役割（オーナー、マネージャー、シェフ、従業員）があり、財務データを誰が見られるかはオーナーが決められます。"
+ },
+ "44357ae55a21": {
+  "en": "Payments",
+  "t": "お支払い"
+ },
+ "c537ab74bccf": {
+  "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "t": "サブスクリプションはStripeが処理します。MiseViewがカード番号を目にしたり保存したりすることはありません。"
+ },
+ "e8cd27a50d8f": {
+  "en": "Export and deletion",
+  "t": "エクスポートと削除"
+ },
+ "76231e333e8c": {
+  "en": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "t": "いつでもすべてのデータをCSVファイルのZIPとしてダウンロードでき、オーナーはアプリからレストランとそのデータを完全に削除できます。"
+ },
+ "9f5b227d5c18": {
+  "en": "What we don’t claim",
+  "t": "うたっていないこと"
+ },
+ "f7aa2767154e": {
+  "en": "No badges we haven’t earned.",
+  "t": "取得していない認証マークは掲げません。"
+ },
+ "200a4ec6235c": {
+  "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "t": "MiseViewは現在、SOC 2やその他のセキュリティ認証を取得しておらず、このページに記載されている以上の暗号化規格やコンプライアンスプログラムについてうたうこともしていません。状況が変わった際は、このページでお知らせします。"
+ },
+ "76104ea56f04": {
+  "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "t": "セキュリティ上の懸念を見つけましたか？<1>お問い合わせ</1>いただければ、速やかに対応いたします。"
+ },
+ "7e0f0ed88b8e": {
+  "en": "Security & Customer Data | MiseView",
+  "t": "セキュリティと顧客データ | MiseView"
+ },
+ "ff4c8cf66299": {
+  "en": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "t": "MiseViewが請求書、レシピ、レストランの財務データをどのように保護しているか：サインイン、データの分離、役割、お支払い、エクスポートと削除。"
+ },
+ "76b684eda9e4": {
+  "en": "Talk to us.",
+  "t": "お気軽にご相談ください。"
+ },
+ "4b4f7b1d0f5b": {
+  "en": "Questions, a demo request or support.",
+  "t": "ご質問、デモのご依頼、サポートなど。"
+ },
+ "f1ab30df0c90": {
+  "en": "Helpful to include",
+  "t": "書いていただけると助かること"
+ },
+ "a99fd5d30f46": {
+  "en": "How many invoices you receive each week",
+  "t": "毎週受け取る請求書の数"
+ },
+ "187c18167638": {
+  "en": "Roughly how many menu items you sell",
+  "t": "販売しているメニュー品目のおおよその数"
+ },
+ "739faf8eb5c8": {
+  "en": "How you track food cost today",
+  "t": "現在の食材原価の管理方法"
+ },
+ "b01d3510968c": {
+  "en": "The number you wish you knew",
+  "t": "知りたいと思っている数字"
+ },
+ "670651e5b706": {
+  "en": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "t": "レストラングループ、仕入先、パートナー、報道関係の方は、<1>専用のお問い合わせフォーム</1>をご利用ください。"
+ },
+ "dc2661eea803": {
+  "en": "Send a message",
+  "t": "メッセージを送る"
+ },
+ "017d20818cc3": {
+  "en": "We reply by email, usually from the founder directly.",
+  "t": "返信はメールで、通常は創業者が直接お送りします。"
+ },
+ "709a23220f2c": {
+  "en": "Name",
+  "t": "お名前"
+ },
+ "84add5b29527": {
+  "en": "Email",
+  "t": "メールアドレス"
+ },
+ "1cce94c03d4a": {
+  "en": "Phone <1>(optional)</1>",
+  "t": "電話番号 <1>（任意）</1>"
+ },
+ "3585d7553d86": {
+  "en": "Restaurant",
+  "t": "レストラン名"
+ },
+ "49d97c7a8e8d": {
+  "en": "What’s it about?",
+  "t": "ご用件"
+ },
+ "6e963a69f4b8": {
+  "en": "A general question",
+  "t": "一般的なご質問"
+ },
+ "e89c5a1fe5b1": {
+  "en": "Request a demo",
+  "t": "デモのご依頼"
+ },
+ "37f230a7177c": {
+  "en": "Support with the MiseView app",
+  "t": "MiseViewアプリのサポート"
+ },
+ "fa40b3e43621": {
+  "en": "Pricing or billing",
+  "t": "料金またはお支払い"
+ },
+ "48f88ac322a0": {
+  "en": "Something else",
+  "t": "その他"
+ },
+ "68f4145fee7d": {
+  "en": "Message",
+  "t": "メッセージ"
+ },
+ "c70a890d1411": {
+  "en": "Send message",
+  "t": "メッセージを送信"
+ },
+ "d80e8ef62645": {
+  "en": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "t": "ご入力いただいた情報は返信のためにのみ使用します。<1>プライバシーポリシー</1>をご覧ください。"
+ },
+ "1643ddebe87a": {
+  "en": "Message sent.",
+  "t": "メッセージを送信しました。"
+ },
+ "62f08a7341f1": {
+  "en": "Thanks for reaching out. We’ll reply by email soon.",
+  "t": "お問い合わせありがとうございます。近日中にメールでご返信します。"
+ },
+ "d477cfb0aed5": {
+  "en": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "t": "<1>ライブスキャナーを試す</1><2>ホームに戻る <3>→</3></2>"
+ },
+ "7cab1a5f8376": {
+  "en": "Contact MiseView | Questions, Demos and Support",
+  "t": "MiseViewへのお問い合わせ | ご質問、デモ、サポート"
+ },
+ "386842561c3f": {
+  "en": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "t": "ご質問、デモのご依頼、サポートについては、MiseViewにお問い合わせください。メッセージはすべて読んでいます。"
+ },
+ "dacddcd92293": {
+  "en": "Enter your name.",
+  "t": "お名前を入力してください。"
+ },
+ "b5cf031e0611": {
+  "en": "Enter your restaurant or company name.",
+  "t": "レストラン名または会社名を入力してください。"
+ },
+ "e20902bb7126": {
+  "en": "Write a short message so we know how to help.",
+  "t": "ご用件が分かるよう、短いメッセージをご記入ください。"
+ },
+ "8f1481e26ca1": {
+  "en": "Enquiries",
+  "t": "お問い合わせ"
+ },
+ "59b768cb4545": {
+  "en": "Partners, groups and press.",
+  "t": "パートナー、グループ、報道関係の方へ。"
+ },
+ "3e9c37e0d24b": {
+  "en": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "t": "レストラングループ、仕入先、連携パートナー、メディアの方へ。お考えの内容をお聞かせください。"
+ },
+ "cc14b8c8d5b9": {
+  "en": "Good for",
+  "t": "こんな方に"
+ },
+ "60e540dccd76": {
+  "en": "Groups costing menus across several sites",
+  "t": "複数店舗でメニューの原価計算をするグループ"
+ },
+ "5e157b08f334": {
+  "en": "Suppliers who want their invoices read cleanly",
+  "t": "請求書を正確に読み取ってほしい仕入先"
+ },
+ "af800ec8bb4e": {
+  "en": "POS, inventory and accounting integrations",
+  "t": "POS、在庫管理、会計ソフトとの連携"
+ },
+ "d9cffa2d6589": {
+  "en": "Press, podcasts and speaking requests",
+  "t": "報道、ポッドキャスト、講演のご依頼"
+ },
+ "8d608d081b5d": {
+  "en": "A quick product question? The <1>contact form</1> is faster.",
+  "t": "製品についてのちょっとしたご質問ですか？<1>お問い合わせフォーム</1>のほうが早くご返信できます。"
+ },
+ "ad01ea72e210": {
+  "en": "Send an enquiry",
+  "t": "お問い合わせを送る"
+ },
+ "0f8c81e4d952": {
+  "en": "We’ll come back to you by email.",
+  "t": "メールでご連絡いたします。"
+ },
+ "59f279e1f88e": {
+  "en": "Enquiry type",
+  "t": "お問い合わせの種類"
+ },
+ "4238dc412264": {
+  "en": "Choose one",
+  "t": "一つ選択してください"
+ },
+ "68922542d22b": {
+  "en": "Restaurant group or multi-site",
+  "t": "レストラングループ・多店舗"
+ },
+ "119e50431efc": {
+  "en": "Supplier or distributor",
+  "t": "仕入先・卸売業者"
+ },
+ "ccc52a12c329": {
+  "en": "Partnership or integration",
+  "t": "提携・連携"
+ },
+ "9eca045e9749": {
+  "en": "Pricing or a guided demo",
+  "t": "料金またはガイド付きデモ"
+ },
+ "b19f00c09877": {
+  "en": "Press or media",
+  "t": "報道・メディア"
+ },
+ "0401729c31ea": {
+  "en": "Investment",
+  "t": "投資"
+ },
+ "d8a05b05fb1e": {
+  "en": "Company or restaurant",
+  "t": "会社名またはレストラン名"
+ },
+ "9e3d184d46a1": {
+  "en": "Your role <1>(optional)</1>",
+  "t": "役職 <1>（任意）</1>"
+ },
+ "67c4d0506a44": {
+  "en": "Not applicable",
+  "t": "該当なし"
+ },
+ "5d118267976b": {
+  "en": "Tell us more",
+  "t": "詳細をお聞かせください"
+ },
+ "4fba49b06fc9": {
+  "en": "Send enquiry",
+  "t": "お問い合わせを送信"
+ },
+ "3946ff101709": {
+  "en": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "t": "ご入力いただいた情報は回答のためにのみ使用します。<1>プライバシーポリシー</1>をご覧ください。"
+ },
+ "128c401b986e": {
+  "en": "Enquiry received.",
+  "t": "お問い合わせを受け付けました。"
+ },
+ "9b731b595c0c": {
+  "en": "Thanks. We’ll get back to you shortly.",
+  "t": "ありがとうございます。追ってご連絡いたします。"
+ },
+ "dbfdb45cfa76": {
+  "en": "Partners, Groups & Press Enquiries | MiseView",
+  "t": "パートナー・グループ・報道関係のお問い合わせ | MiseView"
+ },
+ "177b98bb4b0e": {
+  "en": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "t": "レストラングループ、仕入先、連携パートナー、報道関係の方は、MiseViewにお問い合わせください。"
+ },
+ "2b964e98268d": {
+  "en": "Enter your company or restaurant.",
+  "t": "会社名またはレストラン名を入力してください。"
+ },
+ "cfccf7795553": {
+  "en": "e.g. Owner, Head chef",
+  "t": "例：オーナー、料理長"
+ },
+ "10ee1cada000": {
+  "en": "Tell us a little about your enquiry.",
+  "t": "お問い合わせ内容について簡単にお聞かせください。"
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "ありがとうございます"
+ },
+ "fa97725633bd": {
+  "en": "Got it.",
+  "t": "受け付けました。"
+ },
+ "858f9c252895": {
+  "en": "Your details arrived safely. We’ll be in touch soon.",
+  "t": "情報は無事に届きました。追ってご連絡いたします。"
+ },
+ "786c530adb2e": {
+  "en": "<1>Back to home</1><2>Scan an invoice</2>",
+  "t": "<1>ホームに戻る</1><2>請求書をスキャン</2>"
+ },
+ "e24f43ad4a98": {
+  "en": "Thank you | MiseView",
+  "t": "ありがとうございます | MiseView"
+ },
+ "5a66c83a555b": {
+  "en": "Your submission was received.",
+  "t": "送信内容を受け付けました。"
+ },
+ "1807837e70f0": {
+  "en": "This page isn’t on the menu.",
+  "t": "このページはメニューにありません。"
+ },
+ "aae5c0460d61": {
+  "en": "The link may be old or mistyped. These are good places to start.",
+  "t": "リンクが古いか、入力が間違っている可能性があります。こちらからどうぞ。"
+ },
+ "e110faa3e0cd": {
+  "en": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "t": "<1>ホーム</1><2>製品</2><3>料金 <4>→</4></3>"
+ },
+ "09e5187817d8": {
+  "en": "Page not found | MiseView",
+  "t": "ページが見つかりません | MiseView"
+ },
+ "af3f69e85511": {
+  "en": "The page you were looking for could not be found.",
+  "t": "お探しのページは見つかりませんでした。"
+ },
+ "222fb16a1201": {
+  "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "t": "短時間に多くの請求書をスキャンしています。しばらく待ってから、もう一度お試しください。"
+ },
+ "45a7a7158639": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "t": "本日の無料スキャナーの上限に達しました。さらにスキャンするには、https://app.miseview.com/signup でMiseViewの無料トライアルを始めてください。"
+ },
+ "0c65f192a173": {
+  "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "t": "無料スキャナーは本日の上限に達しました。明日もう一度お試しください。"
+ },
+ "b4feb5e6fd80": {
+  "en": "The free scanner is temporarily unavailable. Please try again later.",
+  "t": "無料スキャナーは一時的にご利用いただけません。しばらくしてからもう一度お試しください。"
+ },
+ "39c5c101c45a": {
+  "en": "This scanner can only be used from miseview.com.",
+  "t": "このスキャナーはmiseview.comからのみご利用いただけます。"
+ },
+ "38f42dd10d48": {
+  "en": "The upload could not be read.",
+  "t": "アップロードしたファイルを読み取れませんでした。"
+ },
+ "6af936763549": {
+  "en": "That file is too large. Please use a file under 7 MB.",
+  "t": "ファイルが大きすぎます。7 MB未満のファイルをご利用ください。"
+ },
+ "51be37af90d2": {
+  "en": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "t": "写真（JPEG、PNG、WebP）またはPDFをアップロードしてください。"
+ },
+ "593dae07ecf5": {
+  "en": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "t": "有効な写真またはPDFではないようです。別のファイルをお試しください。"
+ },
+ "1329e565b465": {
+  "en": "Please complete the verification and try again.",
+  "t": "認証を完了してから、もう一度お試しください。"
+ },
+ "cba41814177b": {
+  "en": "lb",
+  "t": "ポンド"
+ },
+ "526c6e03564b": {
+  "en": "oz",
+  "t": "オンス"
+ },
+ "212a18f0a2b1": {
+  "en": "fl oz",
+  "t": "液量オンス"
+ },
+ "03ec648cb18e": {
+  "en": "gal",
+  "t": "ガロン"
+ },
+ "b6f9e6ea09c1": {
+  "en": "qt",
+  "t": "クォート"
+ },
+ "bc811258ae9f": {
+  "en": "pt",
+  "t": "パイント"
+ },
+ "2c80b2a2bbaf": {
+  "en": "ea",
+  "t": "個"
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "個"
+ },
+ "1389845b02c0": {
+  "en": "kg",
+  "t": "kg",
+  "same": true
+ },
+ "54fd1711209f": {
+  "en": "g",
+  "t": "g",
+  "same": true
+ },
+ "07c342be6e56": {
+  "en": "l",
+  "t": "L"
+ },
+ "d160e0986aca": {
+  "en": "L",
+  "t": "L",
+  "same": true
+ },
+ "b331fc67af2f": {
+  "en": "ml",
+  "t": "mL"
+ },
+ "0df9eea0bad5": {
+  "en": "unit",
+  "t": "単位"
+ },
+ "6406510c31e0": {
+  "en": "case",
+  "t": "ケース"
+ },
+ "04500e0d54e0": {
+  "en": "dozen",
+  "t": "ダース"
+ },
+ "6c9fc9908984": {
+  "en": "Close menu",
+  "t": "メニューを閉じる"
+ },
+ "ab90d9d736f9": {
+  "en": "This field is required.",
+  "t": "この項目は必須です。"
+ },
+ "75d15267ea4e": {
+  "en": "Enter a valid email address, like name@restaurant.com.",
+  "t": "有効なメールアドレスを入力してください（例：name@restaurant.com）。"
+ },
+ "962bc148a616": {
+  "en": "Check the format of this field.",
+  "t": "この項目の形式を確認してください。"
+ },
+ "91551fa5a2fd": {
+  "en": "This looks too short.",
+  "t": "短すぎるようです。"
+ },
+ "709d64b628d0": {
+  "en": "This is too long.",
+  "t": "長すぎます。"
+ },
+ "aec179948893": {
+  "en": "Please check the highlighted fields.",
+  "t": "強調表示された項目を確認してください。"
+ },
+ "cf765512cc6d": {
+  "en": "Sending…",
+  "t": "送信中…"
+ },
+ "9de5a331d990": {
+  "en": "Thanks. We received your submission.",
+  "t": "ありがとうございます。送信内容を受け付けました。"
+ },
+ "b8a6a0919292": {
+  "en": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "t": "送信できませんでした。接続を確認して、もう一度お試しください。それでも失敗する場合は、お問い合わせページからメールでご連絡ください。"
+ },
+ "329d1c3bd1af": {
+  "en": "Enter a whole number from {min} to {max}.",
+  "t": "{min}から{max}までの整数を入力してください。"
+ },
+ "710d2f4ee941": {
+  "en": "Enter a number from {min} to {max}.",
+  "t": "{min}から{max}までの数値を入力してください。"
+ },
+ "08831924dbc1": {
+  "en": "Under 1 min",
+  "t": "1分未満"
+ },
+ "a47d8efbcf4d": {
+  "en": "{m} min",
+  "t": "{m}分"
+ },
+ "c650b3cefb97": {
+  "en": "{h} hrs",
+  "t": "{h}時間"
+ },
+ "406f5682c2d1": {
+  "en": "{h} hr",
+  "t": "{h}時間"
+ },
+ "698d7aaa30dd": {
+  "en": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "t": "現在の原価率（{fc}%）を超えることはできません。{fc}ポイントを使用します。"
+ },
+ "5c681f9a12d5": {
+  "en": "Not from cash savings",
+  "t": "現金削減からではありません"
+ },
+ "3516f559c3fb": {
+  "en": "Under 1 day",
+  "t": "1日未満"
+ },
+ "a55aaec450c5": {
+  "en": "More than a year",
+  "t": "一年超"
+ },
+ "c752c6dea2f9": {
+  "en": "{n} days",
+  "t": "{n}日"
+ },
+ "7ee59d6fabe1": {
+  "en": "Per-location revenue × {n} locations = {total} a year.",
+  "t": "店舗あたりの売上 × {n}店舗 = 年間{total}。"
+ },
+ "c6ad6c916d46": {
+  "en": "Per-location revenue × 1 location = {total} a year.",
+  "t": "店舗あたりの売上 × 1店舗 = 年間{total}。"
+ },
+ "8ceb003afaf7": {
+  "en": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "t": "全{n}店舗の合計売上 = 年間{total}（重ねて掛け算はしません）。"
+ },
+ "71bb4287b702": {
+  "en": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "t": "あなたの店舗の合計売上 = 年間{total}（重ねて掛け算はしません）。"
+ },
+ "10e654799101": {
+  "en": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "t": "年間の内訳：食材原価の削減{food}、給与の削減{payroll}、再配分された時間{realloc}、サブスクリプション費用（差し引き）{sub}、正味経済効果{net}。"
+ },
+ "039dbf6c70ce": {
+  "en": "At {price}/month and ${rate}/hour.",
+  "t": "月額{price}、時給${rate}の場合。"
+ },
+ "e3cacdcf6ecf": {
+  "en": "Chicken breast, boneless",
+  "t": "鶏むね肉（骨なし）"
+ },
+ "2d6b29b467e0": {
+  "en": "Brioche buns, 4\"",
+  "t": "ブリオッシュバンズ（4インチ）"
+ },
+ "8dd067efd326": {
+  "en": "Mayonnaise, heavy duty",
+  "t": "マヨネーズ（業務用）"
+ },
+ "1ae1d8d51021": {
+  "en": "All-purpose flour",
+  "t": "中力粉"
+ },
+ "a68666bdf0e8": {
+  "en": "Canola fry oil",
+  "t": "キャノーラ揚げ油"
+ },
+ "20afaf977e12": {
+  "en": "Breading",
+  "t": "衣"
+ },
+ "e9c35cbc519b": {
+  "en": "flour, buttermilk, oil",
+  "t": "小麦粉、バターミルク、油"
+ },
+ "a99a6854c87d": {
+  "en": "Smash burger",
+  "t": "スマッシュバーガー"
+ },
+ "95ec05297c8c": {
+  "en": "No change",
+  "t": "変化なし"
+ },
+ "4753ca76c7f3": {
+  "en": "Reading sample invoice…",
+  "t": "サンプル請求書を読み取り中…"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "合計"
+ },
+ "074ab1871c9c": {
+  "en": "Recipe costs updated",
+  "t": "レシピ原価を更新しました"
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "注意"
+ },
+ "e29a79fe0c34": {
+  "en": "Review",
+  "t": "要確認"
+ },
+ "30aa2f6018b3": {
+  "en": "No chicken",
+  "t": "鶏肉なし"
+ },
+ "5558e64ba1db": {
+  "en": "Reading the invoice…",
+  "t": "請求書を読み取り中…"
+ },
+ "3416f9b80b60": {
+  "en": "Finding every line item…",
+  "t": "すべての明細行を検出中…"
+ },
+ "5ad37b4f819f": {
+  "en": "Reading pack sizes…",
+  "t": "規格を読み取り中…"
+ },
+ "183dfde0b391": {
+  "en": "Working out your price per unit…",
+  "t": "単価を計算中…"
+ },
+ "ff2538b7cbed": {
+  "en": "Checking the math…",
+  "t": "計算をチェック中…"
+ },
+ "03eb00f1916e": {
+  "en": "Almost there…",
+  "t": "もう少しです…"
+ },
+ "de747d6222f2": {
+  "en": "Please choose a photo or a PDF of your invoice.",
+  "t": "請求書の写真またはPDFを選択してください。"
+ },
+ "4f2a21b92f34": {
+  "en": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "t": "このPDFは7 MBを超えています。小さいサイズで書き出すか、ページを撮影してください。"
+ },
+ "08e491317b1d": {
+  "en": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "t": "この写真形式はお使いのブラウザで開けません。JPEGまたはPNGを使用するか、カメラの設定を「互換性優先」にしてください。"
+ },
+ "40751042e595": {
+  "en": "We couldn’t scan that one.",
+  "t": "この請求書はスキャンできませんでした。"
+ },
+ "36c4a06fc249": {
+  "en": "Scanning…",
+  "t": "スキャン中…"
+ },
+ "9a3ea0598e7f": {
+  "en": "Something went wrong. Please try again.",
+  "t": "問題が発生しました。もう一度お試しください。"
+ },
+ "5c20ad9c30cb": {
+  "en": "The scan was interrupted. Please try again.",
+  "t": "スキャンが中断されました。もう一度お試しください。"
+ },
+ "67124f44ff88": {
+  "en": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "t": "仕入先の請求書ではないようです。請求書のページ全体を撮影してみてください。"
+ },
+ "5807972952d4": {
+  "en": "Pack size unclear",
+  "t": "規格が不明確"
+ },
+ "ba03aa8b94b1": {
+  "en": "Supplier invoice",
+  "t": "仕入先の請求書"
+ },
+ "f71106fefb6b": {
+  "en": "Invoice {n}",
+  "t": "請求書 {n}"
+ },
+ "d0e61e115e0b": {
+  "en": "Invoice details not printed",
+  "t": "請求書の詳細の記載なし"
+ },
+ "4a76e9ac398a": {
+  "en": "1 item read",
+  "t": "1品目を読み取り"
+ },
+ "9aee2e9572ab": {
+  "en": "{n} items read",
+  "t": "{n}品目を読み取り"
+ },
+ "e77e8b5fd3a3": {
+  "en": "{n} priced per unit",
+  "t": "{n}品目を単価に換算"
+ },
+ "ddf9d0a939fb": {
+  "en": "Lines add up to the subtotal",
+  "t": "明細行の合計が小計と一致"
+ },
+ "2ce8b683121f": {
+  "en": "Lines total {lines}, invoice says {subtotal}",
+  "t": "明細行の合計は{lines}、請求書の記載は{subtotal}"
+ },
+ "1f4d16b001d4": {
+  "en": "{n} to review",
+  "t": "要確認{n}件"
+ },
+ "ddb3cacefb82": {
+  "en": "Check flags",
+  "t": "フラグを確認"
+ },
+ "9591213329cb": {
+  "en": "Math doesn’t add up",
+  "t": "計算が合いません"
+ },
+ "99d4ceaeba01": {
+  "en": "Low confidence",
+  "t": "信頼度が低い"
+ },
+ "97f7359ed801": {
+  "en": "Subtotal",
+  "t": "小計"
+ },
+ "9be70f66f8dd": {
+  "en": "Tax",
+  "t": "税"
+ },
+ "50d6d206a126": {
+  "en": "1 ingredient",
+  "t": "1食材"
+ },
+ "175d2d030d82": {
+  "en": "{n} ingredients",
+  "t": "{n}食材"
+ },
+ "9573c1f80d8f": {
+  "en": "Week {n}",
+  "t": "第{n}週"
+ },
+ "543989167732": {
+  "en": "Sales {v}",
+  "t": "売上 {v}"
+ },
+ "d10f62616cd2": {
+  "en": "Food cost {v}",
+  "t": "原価率 {v}"
+ },
+ "b6e64f78009a": {
+  "en": "Kept {v}",
+  "t": "残った額 {v}"
+ },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "完了"
+ },
+ "ae18b70a520d": {
+  "en": "Reading…",
+  "t": "読み取り中…"
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "準備完了"
+ },
+ "536d1becc4f5": {
+  "en": "▲ {pct} since last invoice",
+  "t": "▲ 前回の請求書から{pct}"
+ },
+ "e4ec86e92355": {
+  "en": "last invoice",
+  "t": "前回の請求書"
+ },
+ "ebed2e438929": {
+  "en": "{price} per pound",
+  "t": "ポンドあたり{price}"
+ },
+ "cef0efe31b8c": {
+  "en": "cost {cost} · food cost {fc}",
+  "t": "原価 {cost}・原価率 {fc}"
+ },
+ "584a3de23aee": {
+  "en": "Review price",
+  "t": "価格を見直す"
+ }
+}

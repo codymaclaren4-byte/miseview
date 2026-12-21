@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("fx")</script>
+<title>安全与客户数据 | MiseView</title>
+<meta name="description" content="MiseView如何保护发票、配方和餐厅财务数据：登录、数据隔离、角色、付款、导出和删除。">
+<link rel="canonical" href="https://miseview.com/zh/security">
+<link rel="alternate" hreflang="en" href="https://miseview.com/security">
+<link rel="alternate" hreflang="es" href="https://miseview.com/es/security">
+<link rel="alternate" hreflang="fr" href="https://miseview.com/fr/security">
+<link rel="alternate" hreflang="de" href="https://miseview.com/de/security">
+<link rel="alternate" hreflang="it" href="https://miseview.com/it/security">
+<link rel="alternate" hreflang="pt-BR" href="https://miseview.com/pt/security">
+<link rel="alternate" hreflang="ru" href="https://miseview.com/ru/security">
+<link rel="alternate" hreflang="hi" href="https://miseview.com/hi/security">
+<link rel="alternate" hreflang="vi" href="https://miseview.com/vi/security">
+<link rel="alternate" hreflang="th" href="https://miseview.com/th/security">
+<link rel="alternate" hreflang="ja" href="https://miseview.com/ja/security">
+<link rel="alternate" hreflang="zh-Hans" href="https://miseview.com/zh/security">
+<link rel="alternate" hreflang="sw" href="https://miseview.com/sw/security">
+<link rel="alternate" hreflang="ar" href="https://miseview.com/ar/security">
+<link rel="alternate" hreflang="el" href="https://miseview.com/el/security">
+<link rel="alternate" hreflang="am" href="https://miseview.com/am/security">
+<link rel="alternate" hreflang="he" href="https://miseview.com/he/security">
+<link rel="alternate" hreflang="x-default" href="https://miseview.com/security">
+<meta name="theme-color" content="#081426">
+<link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MiseView">
+<meta property="og:title" content="安全与客户数据 | MiseView">
+<meta property="og:description" content="MiseView如何保护发票、配方和餐厅财务数据：登录、数据隔离、角色、付款、导出和删除。">
+<meta property="og:url" content="https://miseview.com/zh/security">
+<meta property="og:image" content="https://miseview.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MiseView。看清成本，守住利润。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="安全与客户数据 | MiseView">
+<meta name="twitter:description" content="MiseView如何保护发票、配方和餐厅财务数据：登录、数据隔离、角色、付款、导出和删除。">
+<meta name="twitter:image" content="https://miseview.com/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MiseView","url":"https://miseview.com/","logo":"https://miseview.com/apple-touch-icon.png","description":"Restaurant financial intelligence software for invoice processing, recipe costing, ingredient price tracking and menu profitability."}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header" data-theme="light">
+  <div class="container nav">
+    <a class="brand" href="/zh/" aria-label="MiseView首页"><img class="brand-logo" src="/logo-wordmark.png" width="1079" height="169" alt=""></a>
+    <nav class="nav-links" aria-label="主导航"><a href="/zh/product">产品</a><a href="/zh/#how-it-works">工作原理</a><a href="/zh/#savings">节省测算</a><a href="/zh/pricing">价格</a><a href="/zh/about">关于我们</a></nav>
+    <div class="nav-actions">
+      <details class="lang-menu"><summary aria-label="语言：中文"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span data-lang-current translate="no">中文</span></summary><ul><li><a href="/security" hreflang="en" lang="en" translate="no" data-lang-link="en">English</a></li><li><a href="/es/security" hreflang="es" lang="es" translate="no" data-lang-link="es">Español</a></li><li><a href="/fr/security" hreflang="fr" lang="fr" translate="no" data-lang-link="fr">Français</a></li><li><a href="/de/security" hreflang="de" lang="de" translate="no" data-lang-link="de">Deutsch</a></li><li><a href="/it/security" hreflang="it" lang="it" translate="no" data-lang-link="it">Italiano</a></li><li><a href="/pt/security" hreflang="pt-BR" lang="pt-BR" translate="no" data-lang-link="pt">Português</a></li><li><a href="/ru/security" hreflang="ru" lang="ru" translate="no" data-lang-link="ru">Русский</a></li><li><a href="/hi/security" hreflang="hi" lang="hi" translate="no" data-lang-link="hi">हिन्दी</a></li><li><a href="/vi/security" hreflang="vi" lang="vi" translate="no" data-lang-link="vi">Tiếng Việt</a></li><li><a href="/th/security" hreflang="th" lang="th" translate="no" data-lang-link="th">ไทย</a></li><li><a href="/ja/security" hreflang="ja" lang="ja" translate="no" data-lang-link="ja">日本語</a></li><li><a href="/zh/security" hreflang="zh-Hans" lang="zh-Hans" translate="no" data-lang-link="zh" aria-current="true">中文</a></li><li><a href="/sw/security" hreflang="sw" lang="sw" translate="no" data-lang-link="sw">Kiswahili</a></li><li><a href="/ar/security" hreflang="ar" lang="ar" translate="no" data-lang-link="ar">العربية</a></li><li><a href="/el/security" hreflang="el" lang="el" translate="no" data-lang-link="el">Ελληνικά</a></li><li><a href="/am/security" hreflang="am" lang="am" translate="no" data-lang-link="am">አማርኛ</a></li><li><a href="/he/security" hreflang="he" lang="he" translate="no" data-lang-link="he">עברית</a></li></ul></details>
+      <a class="nav-login" href="https://app.miseview.com/login">登录</a> <a class="btn btn-sm" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="header">立即开始</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="打开菜单"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" id="mobile-nav">
+  <nav aria-label="移动端导航"><a href="/zh/product">产品</a><a href="/zh/#how-it-works">工作原理</a><a href="/zh/#savings">节省测算</a><a href="/zh/pricing">价格</a><a href="/zh/about">关于我们</a><a href="/zh/demo">在线发票扫描工具</a><a href="https://app.miseview.com/login">登录</a></nav>
+<nav class="mobile-lang" aria-label="语言"><a href="/security" hreflang="en" lang="en" translate="no" data-lang-link="en">English</a><a href="/es/security" hreflang="es" lang="es" translate="no" data-lang-link="es">Español</a><a href="/fr/security" hreflang="fr" lang="fr" translate="no" data-lang-link="fr">Français</a><a href="/de/security" hreflang="de" lang="de" translate="no" data-lang-link="de">Deutsch</a><a href="/it/security" hreflang="it" lang="it" translate="no" data-lang-link="it">Italiano</a><a href="/pt/security" hreflang="pt-BR" lang="pt-BR" translate="no" data-lang-link="pt">Português</a><a href="/ru/security" hreflang="ru" lang="ru" translate="no" data-lang-link="ru">Русский</a><a href="/hi/security" hreflang="hi" lang="hi" translate="no" data-lang-link="hi">हिन्दी</a><a href="/vi/security" hreflang="vi" lang="vi" translate="no" data-lang-link="vi">Tiếng Việt</a><a href="/th/security" hreflang="th" lang="th" translate="no" data-lang-link="th">ไทย</a><a href="/ja/security" hreflang="ja" lang="ja" translate="no" data-lang-link="ja">日本語</a><a href="/zh/security" hreflang="zh-Hans" lang="zh-Hans" translate="no" data-lang-link="zh" aria-current="true">中文</a><a href="/sw/security" hreflang="sw" lang="sw" translate="no" data-lang-link="sw">Kiswahili</a><a href="/ar/security" hreflang="ar" lang="ar" translate="no" data-lang-link="ar">العربية</a><a href="/el/security" hreflang="el" lang="el" translate="no" data-lang-link="el">Ελληνικά</a><a href="/am/security" hreflang="am" lang="am" translate="no" data-lang-link="am">አማርኛ</a><a href="/he/security" hreflang="he" lang="he" translate="no" data-lang-link="he">עברית</a></nav>
+  <div class="mobile-actions">
+    <a class="btn" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="mobile-nav">立即开始</a> <a class="btn btn-ghost" href="/zh/#calculator">计算您能省多少</a>
+  </div>
+</div>
+<main id="main">
+<section class="page-hero ">
+  <div class="container">
+    <p class="eyebrow">安全</p>
+    <h1>您的数字，只属于您。</h1>
+    <p class="lede">餐厅财务数据值得认真对待。以下如实列出我们目前已落实的措施，以及我们不作宣称的内容。</p>
+    
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="section-head split-head"><p class="eyebrow">目前已落实</p><h2 class="h2">在线发票扫描工具和本网站。</h2></div>
+    <div class="rows">
+      <div><h3>加密连接</h3><p>本网站仅通过HTTPS提供服务。通过普通HTTP发出的请求会被重定向。</p></div>
+      <div><h3>不存储发票</h3><p>您扫描的文件会经由我们的托管服务商发送给AI模型服务商，仅用于读取其中的明细项和价格。MiseView不会保存文件或结果；它们只保留在您的浏览器标签页中，直到您关闭标签页或将其下载。</p></div>
+      <div><h3>服务器端上传检查</h3><p>扫描工具接受不超过7 MB的JPEG、PNG、WebP、GIF和PDF文件。在进行任何处理之前，服务器会检查文件类型、大小和内容签名。</p></div>
+      <div><h3>频率限制</h3><p>同一连接的重复扫描会受到限制，以防滥用。</p></div>
+      <div><h3>浏览器中没有密钥</h3><p>AI服务的密钥只保存在服务器上。网站代码中不包含任何敏感信息。</p></div>
+      <div><h3>分析工具不接触您的数据</h3><p>如果启用了分析工具，它们只会收到页面访问和匿名交互事件。发票内容、配方、计算器数值和表单填写内容，绝不会发送给分析或广告服务。</p></div>
+      <div><h3>表单保护</h3><p>联系表单和访问申请表单采用垃圾信息过滤，并由我们的托管服务商存储，以便我们回复。</p></div>
+    </div>
+  </div>
+</section>
+<section class="section bg-mist">
+  <div class="container">
+    <div class="section-head split-head"><p class="eyebrow">目前已落实</p><h2 class="h2">您的MiseView账户。</h2></div>
+    <div class="rows">
+      <div><h3>安全登录</h3><p>使用电子邮件和密码登录（支持邮箱验证和密码找回），或使用Google登录。</p></div>
+      <div><h3>客户数据隔离</h3><p>每家餐厅的数据在数据库中通过行级安全机制相互隔离，每个请求都在服务器端进行授权，因此任何一家餐厅都无法看到另一家餐厅的发票、配方或价格。</p></div>
+      <div><h3>访问控制</h3><p>团队成员有各自的角色（老板、经理、厨师或员工），由老板决定谁可以查看财务数据。</p></div>
+      <div><h3>付款</h3><p>订阅由Stripe处理。MiseView永远不会看到或存储卡号。</p></div>
+      <div><h3>导出与删除</h3><p>您可以随时将全部数据下载为CSV文件的ZIP压缩包，老板也可以在应用中永久删除餐厅及其数据。</p></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="two-col">
+      <div><p class="eyebrow">我们不作宣称的内容</p><h2 class="h3">不展示我们未获得的认证。</h2></div>
+      <div class="prose"><p>MiseView目前未持有SOC 2或任何其他安全认证，除本页所述内容外，我们不对加密标准或合规计划作任何宣称。一旦情况有变，我们会在此说明。</p><p>发现安全问题？请<a href="/zh/contact?topic=support">联系我们</a>，我们会尽快回复。</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="brand" href="/zh/" aria-label="MiseView首页"><img class="brand-logo" src="/logo-wordmark.png" width="1079" height="169" alt=""></a>
+        <p>餐厅财务智能。把发票、配方和食材价格转化为清晰的数字，告诉您菜单的成本和收益。</p>
+        <form class="updates" name="waitlist" method="POST" action="/zh/thanks" data-netlify="true" netlify-honeypot="bot-field" data-ajax novalidate data-event="newsletter_signup" data-success="您已成功订阅。我们会通过电子邮件向您发送产品动态。">
+          <input type="hidden" name="form-name" value="waitlist"><input type="hidden" name="subject" value="MiseView · New product updates signup (%{submissionId})"><p class="hp" aria-hidden="true"><label>此项请留空<input name="bot-field" tabindex="-1" autocomplete="off"></label></p><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="gclid"><input type="hidden" name="landing_page"><input type="hidden" name="page">
+          <div class="f">
+            <label for="updates-email">产品动态</label>
+            <div class="updates-row"><input id="updates-email" name="email" type="email" required autocomplete="email" placeholder="you@restaurant.com" data-required="请输入您的电子邮件地址。"><button class="btn btn-sm" type="submit">订阅</button></div>
+            <span class="err-msg" aria-live="polite"></span>
+          </div>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="foot-col">
+        <h2>产品</h2>
+        <ul>
+          <li><a href="/zh/product">平台</a></li>
+          <li><a href="/zh/#how-it-works">工作原理</a></li>
+          <li><a href="/zh/demo">在线发票扫描工具</a></li>
+          <li><a href="/zh/#savings">节省计算器</a></li>
+          <li><a href="/zh/pricing">价格</a></li>
+          <li><a href="/zh/restaurants">适用对象</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h2>公司</h2>
+        <ul>
+          <li><a href="/zh/about">关于我们</a></li>
+          <li><a href="/zh/contact">联系我们</a></li>
+          <li><a href="/zh/contact?topic=support">支持</a></li>
+          <li><a href="/zh/enquiry">合作伙伴与餐饮集团</a></li>
+          <li><a href="/zh/faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h2>信任</h2>
+        <ul>
+          <li><a href="/zh/security">安全</a></li>
+          <li><a href="/privacy">隐私政策 <small class="in-english">（英文）</small></a></li>
+          <li><a href="/terms">服务条款 <small class="in-english">（英文）</small></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> MiseView。保留所有权利。</span>
+      <nav aria-label="法律信息"><a href="/privacy">隐私 <small class="in-english">（英文）</small></a><a href="/terms">条款 <small class="in-english">（英文）</small></a><a href="/zh/security">安全</a></nav>
+    </div>
+  </div>
+</footer>
+<script src="/zh/strings.js" defer></script>
+<script src="/site.js" defer></script>
+
+</body>
+</html>

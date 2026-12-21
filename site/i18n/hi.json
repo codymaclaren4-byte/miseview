@@ -1,0 +1,3453 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "मुख्य कंटेंट पर जाएँ"
+ },
+ "8791f32ca243": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "t": "<1>प्रोडक्ट</1><2>कैसे काम करता है</2><3>आज़माएँ</3><4>कीमतें</4><5>स्कैनर</5><6>हमारे बारे में</6>"
+ },
+ "910ff19ecd93": {
+  "en": "<1>Log In</1> <2>Get Started</2>",
+  "t": "<1>लॉग इन करें</1> <2>शुरू करें</2>"
+ },
+ "1e0fbc1468d6": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>प्रोडक्ट</1><2>कैसे काम करता है</2><3>आज़माएँ</3><4>कीमतें</4><5>हमारे बारे में</5><6>लाइव इनवॉइस स्कैनर</6><7>लॉग इन करें</7>"
+ },
+ "c91d9bfea19a": {
+  "en": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "t": "<1>शुरू करें</1> <2>अपनी बचत का हिसाब लगाएँ</2>"
+ },
+ "d9d66b6cd092": {
+  "en": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "t": "<1>फ़ूड कॉस्ट के बाद बचा · लेबर और किराए से पहले</1><2>$0</2>"
+ },
+ "f2c2afc23caa": {
+  "en": "<1>Food cost this week</1><2>—</2>",
+  "t": "<1>इस हफ़्ते की फ़ूड कॉस्ट</1><2>—</2>"
+ },
+ "0d3c66af33fe": {
+  "en": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "t": "<1>हफ़्ता 6 · चिकन 10.8% महँगा</1><2>फ़ूड कॉस्ट 31.4% पर पहुँची</2>"
+ },
+ "4d7be0a5fdd1": {
+  "en": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "t": "<1>हफ़्ता 8 · चिह्नित, कीमत दोबारा तय</1><2>फिर 30% से नीचे और घटती हुई</2>"
+ },
+ "cd97a4afd6ec": {
+  "en": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "t": "<1><2></2>बचा</1><3><4></4>फ़ूड कॉस्ट</3><5><6></6>30% से ज़्यादा</5><7>12 हफ़्ते</7>"
+ },
+ "7dd58eee3057": {
+  "en": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "t": "उदाहरण के लिए: एक काल्पनिक रेस्टोरेंट की 12 हफ़्तों की बिक्री, फ़ूड कॉस्ट और बची रकम में बँटी हुई। ये ग्राहकों के नतीजे नहीं हैं।"
+ },
+ "85425386629b": {
+  "en": "Photo: mediha ekici / Unsplash",
+  "t": "फ़ोटो: mediha ekici / Unsplash"
+ },
+ "9663083f6ce8": {
+  "en": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "t": "<1><2>अपनी लागत जानें।</2></1><3><4>अपना मुनाफ़ा बचाएँ।</4></3>"
+ },
+ "2dbd252d3cf4": {
+  "en": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "t": "सप्लायर इनवॉइस की फ़ोटो लें। MiseView हर लाइन पढ़ता है, हिसाब लगाता है कि आप असल में प्रति पाउंड कितना चुका रहे हैं, और दिखाता है कि इसका आपके मेन्यू की हर प्लेट पर क्या असर पड़ता है।"
+ },
+ "f0a07d25d159": {
+  "en": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "t": "मुफ़्त शुरू करें · फिर $179/माह<1> प्रति लोकेशन</1> <2>→</2>"
+ },
+ "b04377e557d9": {
+  "en": "Per invoice",
+  "t": "प्रति इनवॉइस"
+ },
+ "ce70caaad427": {
+  "en": "1 photo",
+  "t": "1 फ़ोटो"
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "जाँच"
+ },
+ "5c472d3da335": {
+  "en": "Every line",
+  "t": "हर लाइन"
+ },
+ "22357ca6e782": {
+  "en": "Free trial",
+  "t": "फ़्री ट्रायल"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 दिन"
+ },
+ "3ac963a774b3": {
+  "en": "Breaks even at",
+  "t": "ब्रेक-ईवन के लिए"
+ },
+ "389b217ed0b1": {
+  "en": "1 h 39 m/wk",
+  "t": "1 घंटा 39 मिनट/हफ़्ता"
+ },
+ "d921a30f9297": {
+  "en": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "t": "<1>MiseView</1> <2>कैसे काम करता है</2> <3>कीमतों में बदलाव</3> <4>आज़माएँ</4> <5>क्या-क्या शामिल है</5> <6>बचत</6> <7>कीमतें</7> <8>शुरू करें</8>"
+ },
+ "9a42b8205e18": {
+  "en": "01 · Capture & extract",
+  "t": "01 · फ़ोटो लें और डेटा निकालें"
+ },
+ "05e605c81d63": {
+  "en": "One photo.<1/>Every line, understood.",
+  "t": "एक फ़ोटो।<1/>हर लाइन, समझी गई।"
+ },
+ "5685bf24fd8a": {
+  "en": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "t": "MiseView सप्लायर, इनवॉइस नंबर और तारीख, हर आइटम, पैक साइज़ और कीमत पहचानता है, फिर हिसाब लगाता है कि आप असल में प्रति पाउंड, गैलन या पीस कितना चुकाते हैं। लाइन टोटल को इनवॉइस से मिलाया जाता है, ताकि गलतियाँ फैलने से पहले ही सामने आ जाएँ।"
+ },
+ "2aa49fe767a3": {
+  "en": "<1><2>0</2>/6</1><3>lines read</3>",
+  "t": "<1><2>0</2>/6</1><3>लाइनें पढ़ी गईं</3>"
+ },
+ "5e2a86ac3687": {
+  "en": "<1>Ready</1><2>no typing</2>",
+  "t": "<1>तैयार</1><2>कोई टाइपिंग नहीं</2>"
+ },
+ "43725bffeadc": {
+  "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "t": "<1>Harbor Foodservice</1><2>#10482 · 24 नवंबर</2>"
+ },
+ "2443148b9c62": {
+  "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "t": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "same": true
+ },
+ "87687ec071a1": {
+  "en": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "t": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "same": true
+ },
+ "dcb6f5dd4489": {
+  "en": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "t": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "same": true
+ },
+ "cb658b4e69f7": {
+  "en": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "t": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "same": true
+ },
+ "e4a5dfdb9d3e": {
+  "en": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "t": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "same": true
+ },
+ "27b3d53c4d10": {
+  "en": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "t": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "same": true
+ },
+ "1347d74ba9bb": {
+  "en": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "t": "<1>चिकन ब्रेस्ट</1><2>$2.35/पाउंड</2><3>40 पाउंड</3><4>+10.8%</4>"
+ },
+ "a8770d3c166e": {
+  "en": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "t": "<1>ब्रियोश बन</1><2>$0.60/पीस</2><3>48 पीस</3><4>+7.1%</4>"
+ },
+ "bde940ff06a0": {
+  "en": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "t": "<1>मेयोनेज़</1><2>$12.30/गैलन</2><3>4 गैलन</3><4>+7.9%</4>"
+ },
+ "4b553dddd5b4": {
+  "en": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "t": "<1>मैदा (ऑल-पर्पस)</1><2>$0.43/पाउंड</2><3>50 पाउंड</3><4></4>"
+ },
+ "e625bf0404fe": {
+  "en": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "t": "<1>कनोला फ़्राई ऑयल</1><2>$1.09/पाउंड</2><3>35 पाउंड</3><4></4>"
+ },
+ "fa61162adfa0": {
+  "en": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "t": "<1>फ़्यूल सरचार्ज</1><2>$4.95</2><3>शुल्क</3><4></4>"
+ },
+ "250d68eed0ad": {
+  "en": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "t": "<1>✓ टोटल मेल खाते हैं</1><2>$236.60</2><3>लाइनें + शुल्क = इनवॉइस टोटल</3><4></4>"
+ },
+ "5c5fdc6dc996": {
+  "en": "Illustrative · sample invoice, fictional supplier",
+  "t": "उदाहरण के लिए · सैंपल इनवॉइस, काल्पनिक सप्लायर"
+ },
+ "9a4d50df353b": {
+  "en": "02 · Connect",
+  "t": "02 · जोड़ें"
+ },
+ "36dbc86d8594": {
+  "en": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "t": "चिकन मंगलवार को महँगा होता है। आपके मेन्यू को मंगलवार को ही पता चल जाता है।"
+ },
+ "5d8a3fbb48f6": {
+  "en": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "t": "<1>चिकन ब्रेस्ट, प्रति पाउंड</1> <2>$2.12</2> <3>पिछला इनवॉइस</3>"
+ },
+ "6d0a8fd53ede": {
+  "en": "Chicken sandwich",
+  "t": "चिकन सैंडविच"
+ },
+ "ea562931f20e": {
+  "en": "Menu price",
+  "t": "मेन्यू कीमत"
+ },
+ "71ed9f155352": {
+  "en": "Plate cost",
+  "t": "प्रति प्लेट लागत"
+ },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "मार्जिन"
+ },
+ "7fb64e3fd19d": {
+  "en": "Chicken tenders",
+  "t": "चिकन टेंडर्स"
+ },
+ "4cedcb229327": {
+  "en": "Grilled chicken salad",
+  "t": "ग्रिल्ड चिकन सलाद"
+ },
+ "2fe8641ccfc8": {
+  "en": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "t": "जिस इनवॉइस से किसी सामग्री की कीमत बदली, उसी से उस सामग्री वाली हर रेसिपी की लागत फिर से निकाली जाती है। कोई स्प्रेडशीट अपडेट नहीं करनी पड़ती।"
+ },
+ "66ce8a0413da": {
+  "en": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "t": "<1>ग्रॉस प्रॉफ़िट, प्रति माह</1><2/><3>$0</3>"
+ },
+ "d4aaa2c7f858": {
+  "en": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "t": "उदाहरण के लिए · हर महीने 1,100 सैंडविच, 800 टेंडर्स और 450 सलाद की सैंपल बिक्री"
+ },
+ "3fc56b707e5c": {
+  "en": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "t": "<1>75.8%</1><2>सामग्री-स्तर का मार्जिन</2>"
+ },
+ "c5373349e7d8": {
+  "en": "03 · Understand",
+  "t": "03 · समझें"
+ },
+ "42f5127befdb": {
+  "en": "Know what every plate earns.",
+  "t": "जानें कि हर प्लेट कितना कमाती है।"
+ },
+ "55fba946cedb": {
+  "en": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "t": "आप जो भी आइटम बेचते हैं, उसकी मेन्यू कीमत, सामग्री लागत, ग्रॉस प्रॉफ़िट और मार्जिन, आपकी असल में चुकाई गई कीमतों के आधार पर।"
+ },
+ "680a48fbf037": {
+  "en": "<1>Menu price</1><2>$13.25</2>",
+  "t": "<1>मेन्यू कीमत</1><2>$13.25</2>"
+ },
+ "533f879610dc": {
+  "en": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "t": "<1>सामग्री लागत</1><2>$3.21 · 24.2%</2>"
+ },
+ "22656ff4330b": {
+  "en": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "t": "<1>बाकी खर्चों से पहले ग्रॉस प्रॉफ़िट</1><2>$10.04</2>"
+ },
+ "c3469c63dfa7": {
+  "en": "Illustrative · chicken sandwich, fictional restaurant",
+  "t": "उदाहरण के लिए · चिकन सैंडविच, काल्पनिक रेस्टोरेंट"
+ },
+ "440230808386": {
+  "en": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "t": "<1>हर</1> <2>पाउंड</2> <3>पर</3> <4>कुछ</4> <5>सेंट।</5> <6>इनवॉइस</6> <7>दर</7> <8>इनवॉइस।</8> <9>मेन्यू</9> <10>की</10> <11>कीमत</11> <12>वही</12> <13>रहती</13> <14>है,</14> <15>और</15> <16>आपका</16> <17>मार्जिन</17> <18>चुपचाप</18> <19>पीछे</19> <20>के</20> <21>दरवाज़े</21> <22>से</22> <23>निकल जाता है।</23>"
+ },
+ "754bbf8bee37": {
+  "en": "Where profit leaks",
+  "t": "मुनाफ़ा कहाँ रिसता है"
+ },
+ "7973525183f0": {
+  "en": "Small leaks.<1/>Every single week.",
+  "t": "छोटे-छोटे रिसाव।<1/>हर एक हफ़्ते।"
+ },
+ "ee100c8a0d23": {
+  "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "t": "प्रति प्लेट कुछ सेंट साल भर में हज़ारों डॉलर बन जाते हैं। देखिए, ये कहाँ जाते हैं।"
+ },
+ "f8728db0112b": {
+  "en": "Prices rise without anyone noticing.",
+  "t": "कीमतें बढ़ती हैं और किसी को पता नहीं चलता।"
+ },
+ "9e55dd247f17": {
+  "en": "A few cents a pound, invoice after invoice.",
+  "t": "हर पाउंड पर कुछ सेंट, इनवॉइस दर इनवॉइस।"
+ },
+ "e2d2ebb21e52": {
+  "en": "Menu prices stay put.",
+  "t": "मेन्यू की कीमतें वहीं की वहीं रहती हैं।"
+ },
+ "59b924e3f0a6": {
+  "en": "The menu was priced against last year’s costs.",
+  "t": "मेन्यू की कीमतें पिछले साल की लागत के हिसाब से तय हुई थीं।"
+ },
+ "5dab631b4de3": {
+  "en": "Managers type invoices.",
+  "t": "मैनेजर इनवॉइस टाइप करते हैं।"
+ },
+ "48820754682d": {
+  "en": "Hours at a desk that belong on the floor.",
+  "t": "डेस्क पर बीते घंटे, जो फ़्लोर पर होने चाहिए थे।"
+ },
+ "a7289b529cec": {
+  "en": "Recipe spreadsheets go stale.",
+  "t": "रेसिपी की स्प्रेडशीट पुरानी पड़ जाती हैं।"
+ },
+ "9871d7b02eb9": {
+  "en": "Costed once, then rarely touched again.",
+  "t": "एक बार लागत निकाली, फिर शायद ही कभी छुआ।"
+ },
+ "d02ed2843503": {
+  "en": "Plate costs are guesses.",
+  "t": "प्रति प्लेट लागत बस अंदाज़ा होती है।"
+ },
+ "2fc38887e30f": {
+  "en": "Margins are estimated, not measured.",
+  "t": "मार्जिन अनुमानित होते हैं, मापे नहीं जाते।"
+ },
+ "80b3f2e96fd6": {
+  "en": "Orders go out blind.",
+  "t": "ऑर्डर बिना जानकारी के दिए जाते हैं।"
+ },
+ "e7e1c7f1b7a9": {
+  "en": "No idea what you paid for it last month.",
+  "t": "पता ही नहीं कि पिछले महीने इसके लिए कितना चुकाया था।"
+ },
+ "0425814f9f93": {
+  "en": "Paperwork becomes overtime.",
+  "t": "कागज़ी काम ओवरटाइम बन जाता है।"
+ },
+ "980d19ebc7e2": {
+  "en": "Finished after the shift, often at overtime rates.",
+  "t": "शिफ़्ट के बाद पूरा होता है, अक्सर ओवरटाइम रेट पर।"
+ },
+ "b691257bc499": {
+  "en": "THE FIX",
+  "t": "समाधान"
+ },
+ "9d91f8689529": {
+  "en": "See it the day it happens.",
+  "t": "जिस दिन हो, उसी दिन देखें।"
+ },
+ "afa3d09bbadb": {
+  "en": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "t": "MiseView हर इनवॉइस को मौजूदा लागत, मौजूदा मार्जिन और साफ़ अगले कदम में बदल देता है।"
+ },
+ "58c76110f09c": {
+  "en": "By the numbers",
+  "t": "आँकड़ों में"
+ },
+ "62b790d8fc5c": {
+  "en": "Built to give you time back.",
+  "t": "आपका समय बचाने के लिए बना।"
+ },
+ "c6f135b0c0f6": {
+  "en": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "t": "<1><2>1</2><3>फ़ोटो</3></1><4>इनवॉइस दर्ज करने के लिए, अपने फ़ोन या कंप्यूटर से।</4>"
+ },
+ "f855c2916a44": {
+  "en": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "t": "<1>हर<2>लाइन</2></1><3>आपकी लागत में जुड़ने से पहले इनवॉइस टोटल से जाँची जाती है।</3>"
+ },
+ "a4a9810ca870": {
+  "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "t": "<1>1<2>घंटा</2> <3>39</3><4>मिनट</4></1><5>का बचाया गया पेड टाइम हर हफ़्ते, $25 प्रति घंटे के हिसाब से, प्लान का खर्च निकाल देता है।</5>"
+ },
+ "c5021abb8acd": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "t": "<1><2>14</2><3>दिन</3></1><4>का फ़्री ट्रायल। शुरू करने के लिए क्रेडिट या डेबिट कार्ड ज़रूरी है; कभी भी रद्द कर सकते हैं।</4>"
+ },
+ "7ddd66b689c9": {
+  "en": "Try it",
+  "t": "आज़माएँ"
+ },
+ "1f4e248dbe31": {
+  "en": "Drag the price of chicken.",
+  "t": "चिकन की कीमत खिसकाएँ।"
+ },
+ "0ef10294f7c7": {
+  "en": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "t": "देखिए तीन डिश पर क्या असर होता है। हर बार इनवॉइस आने पर MiseView इसी सवाल का जवाब देता है।"
+ },
+ "44beb251d265": {
+  "en": "<1>Chicken breast, per lb</1><2/>",
+  "t": "<1>चिकन ब्रेस्ट, प्रति पाउंड</1><2/>"
+ },
+ "6a5101cb2906": {
+  "en": "last invoice $2.12 · target food cost 28%",
+  "t": "पिछला इनवॉइस $2.12 · फ़ूड कॉस्ट लक्ष्य 28%"
+ },
+ "4d7a8d454bc5": {
+  "en": "Chicken breast price per pound",
+  "t": "चिकन ब्रेस्ट की प्रति पाउंड कीमत"
+ },
+ "80ea156e1b83": {
+  "en": "Healthy",
+  "t": "ठीक"
+ },
+ "b0d0e3564a3a": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "t": "<1>$2.12/पाउंड की तुलना में मासिक ग्रॉस प्रॉफ़िट में बदलाव</1> <2>−$276</2>"
+ },
+ "2036001c6db0": {
+  "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "t": "सैंपल मेन्यू और बिक्री, काल्पनिक कीमतें। 28% या उससे कम फ़ूड कॉस्ट पर ठीक, 32% तक ध्यान दें, उससे ऊपर जाँचें।"
+ },
+ "3c4a18a19252": {
+  "en": "In the app today",
+  "t": "आज ऐप में"
+ },
+ "cd46dc380b02": {
+  "en": "Everything between the invoice and the plate.",
+  "t": "इनवॉइस से प्लेट तक, सब कुछ।"
+ },
+ "bb374ac52a46": {
+  "en": "Available now",
+  "t": "अभी उपलब्ध"
+ },
+ "a2617a26a352": {
+  "en": "Invoice scanning",
+  "t": "इनवॉइस स्कैनिंग"
+ },
+ "7088b16bd035": {
+  "en": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "t": "फ़ोटो या PDF। सप्लायर, तारीख, आइटम, पैक साइज़ और प्रति बेस यूनिट कीमत, और जिन लाइनों को देखना ज़रूरी है वे जाँच के लिए चिह्नित।"
+ },
+ "5a7e41715f86": {
+  "en": "Recipe import & costing",
+  "t": "रेसिपी इम्पोर्ट और लागत"
+ },
+ "115d9e9eb0ce": {
+  "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "t": "अपनी रेसिपी लाएँ, और आपके इनवॉइस की कीमतों से पोर्शन की लागत अपडेट रहती है।"
+ },
+ "3203515b8e72": {
+  "en": "Menu profitability",
+  "t": "मेन्यू मुनाफ़ा"
+ },
+ "e26184327c0f": {
+  "en": "Plate cost, food cost % and margin for every item.",
+  "t": "हर आइटम की प्रति प्लेट लागत, फ़ूड कॉस्ट % और मार्जिन।"
+ },
+ "08f3939fecc7": {
+  "en": "Supplier price alerts",
+  "t": "सप्लायर कीमत अलर्ट"
+ },
+ "cd5b855667c0": {
+  "en": "See every increase, and compare vendors for the same item.",
+  "t": "हर बढ़ोतरी देखें, और एक ही आइटम के लिए सप्लायरों की तुलना करें।"
+ },
+ "78915ded8e80": {
+  "en": "Weekly recap",
+  "t": "साप्ताहिक सारांश"
+ },
+ "f797594b914b": {
+  "en": "Last week’s food cost and where the money went, every Monday.",
+  "t": "पिछले हफ़्ते की फ़ूड कॉस्ट और पैसा कहाँ गया, हर सोमवार।"
+ },
+ "4f8ba77d2f2d": {
+  "en": "Inventory counts & reporting",
+  "t": "इन्वेंटरी गिनती और रिपोर्टिंग"
+ },
+ "cb26d43b0cd9": {
+  "en": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "t": "खर्च, फ़ूड कॉस्ट और साप्ताहिक P&L, आपकी खरीद और बिक्री के आधार पर।"
+ },
+ "e8fabe8b9500": {
+  "en": "Square & Toast sales",
+  "t": "Square और Toast बिक्री"
+ },
+ "53af8aa92eea": {
+  "en": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "t": "रोज़ की बिक्री के लिए अपना POS सिस्टम जोड़ें, या किसी भी दूसरे सिस्टम से CSV अपलोड करें।"
+ },
+ "61009291d922": {
+  "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "t": "अभी बना नहीं है, इसलिए हम इसका दावा नहीं करते: QuickBooks या Xero, लेबर कॉस्टिंग, नेटिव मोबाइल ऐप, या सप्लायरों से ऑर्डर करना। <1>पूरा प्लेटफ़ॉर्म देखें →</1>"
+ },
+ "88535df45625": {
+  "en": "Savings calculator",
+  "t": "बचत कैलकुलेटर"
+ },
+ "88f8fd8f3837": {
+  "en": "Calculate your savings.",
+  "t": "अपनी बचत का हिसाब लगाएँ।"
+ },
+ "7fc44e6d6a96": {
+  "en": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "t": "मान्यताओं को अपने रेस्टोरेंट के हिसाब से बदलें। हर नतीजा साथ-साथ अपडेट होता है।"
+ },
+ "18c7434890a6": {
+  "en": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "t": "<1>शुद्ध आर्थिक लाभ / वर्ष</1><2>$22,652</2><3>विवरण ↓</3>"
+ },
+ "852907e53833": {
+  "en": "Your restaurant",
+  "t": "आपका रेस्टोरेंट"
+ },
+ "93e061c64db2": {
+  "en": "Monthly revenue",
+  "t": "मासिक आमदनी"
+ },
+ "de9347378458": {
+  "en": "Revenue entered as",
+  "t": "आमदनी किस रूप में दर्ज है"
+ },
+ "5df81561e7b9": {
+  "en": "Per location",
+  "t": "प्रति लोकेशन"
+ },
+ "797a4917230e": {
+  "en": "All locations",
+  "t": "सभी लोकेशन"
+ },
+ "b1d1fa9c4b34": {
+  "en": "Revenue for one location × 1 location.",
+  "t": "एक लोकेशन की आमदनी × 1 लोकेशन।"
+ },
+ "a8312fd0f65e": {
+  "en": "Number of locations",
+  "t": "लोकेशन की संख्या"
+ },
+ "aad4cf8b6627": {
+  "en": "Administrative time",
+  "t": "एडमिन समय"
+ },
+ "daa8c4ba36f3": {
+  "en": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "t": "प्रति लोकेशन साप्ताहिक एडमिन घंटे<1>इनवॉइस, कीमत अपडेट, रेसिपी लागत, रिपोर्ट</1>"
+ },
+ "a23c4292a16b": {
+  "en": "hrs",
+  "t": "घंटे"
+ },
+ "8041df1a90d6": {
+  "en": "Share of that work automated",
+  "t": "उस काम का कितना हिस्सा ऑटोमेट हुआ"
+ },
+ "100235887057": {
+  "en": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "t": "कर्मचारी की कुल प्रति घंटा लागत<1>वेतन के साथ टैक्स और बेनिफ़िट</1>"
+ },
+ "0c880eae6b69": {
+  "en": "/hr",
+  "t": "/घंटा"
+ },
+ "dbde19c6fae5": {
+  "en": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "t": "बचे घंटे जो पेरोल घटाते हैं<1>कम पेड घंटे या कम ओवरटाइम। बाकी समय दूसरे कामों में लगता है।</1>"
+ },
+ "e6e1b5861255": {
+  "en": "Food cost",
+  "t": "फ़ूड कॉस्ट"
+ },
+ "1d76301c0334": {
+  "en": "Current food cost",
+  "t": "मौजूदा फ़ूड कॉस्ट"
+ },
+ "d1fb16255c21": {
+  "en": "Potential food cost reduction<1>Percentage points</1>",
+  "t": "फ़ूड कॉस्ट में संभावित कमी<1>प्रतिशत अंक</1>"
+ },
+ "4abdfc6d463e": {
+  "en": "pts",
+  "t": "अंक"
+ },
+ "f015f559f169": {
+  "en": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "t": "अनुमान प्रति लोकेशन एक MiseView सब्सक्रिप्शन, <1>$179 प्रति माह</1> पर आधारित हैं।"
+ },
+ "7c30f1c4974b": {
+  "en": "Reset to the example scenario",
+  "t": "उदाहरण वाली स्थिति पर वापस जाएँ"
+ },
+ "ca1739e77cb1": {
+  "en": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "t": "<1>कुल शुद्ध आर्थिक लाभ · प्रति वर्ष</1> <2>$22,652</2>"
+ },
+ "a239b651a2e7": {
+  "en": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "t": "नकद बचत और दूसरे कामों में लगे समय का मूल्य, सब्सक्रिप्शन खर्च घटाने के बाद।"
+ },
+ "7cc73ad2d7f0": {
+  "en": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "t": "<1>अनुमानित शुद्ध नकद बचत</1><2>$17,452</2><3>पेरोल बचत + फ़ूड कॉस्ट बचत − सब्सक्रिप्शन</3>"
+ },
+ "c1d809bc6799": {
+  "en": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "t": "<1>नकद रिटर्न</1><2>812%</2><3>शुद्ध नकद बचत ÷ सालाना सब्सक्रिप्शन</3>"
+ },
+ "1bd506bb2cae": {
+  "en": "Where the value comes from",
+  "t": "फ़ायदा कहाँ से आता है"
+ },
+ "19697c4cd329": {
+  "en": "Food cost savings",
+  "t": "फ़ूड कॉस्ट बचत"
+ },
+ "470f1f730236": {
+  "en": "Payroll savings",
+  "t": "पेरोल बचत"
+ },
+ "7bace2dbc416": {
+  "en": "Reallocated time",
+  "t": "दूसरे कामों में लगा समय"
+ },
+ "8fde48f31aff": {
+  "en": "Subscription",
+  "t": "सब्सक्रिप्शन"
+ },
+ "fba62ba11730": {
+  "en": "Net benefit",
+  "t": "शुद्ध लाभ"
+ },
+ "569e00cf33dc": {
+  "en": "Weekly hours recovered",
+  "t": "हर हफ़्ते बचे घंटे"
+ },
+ "b31e9840036f": {
+  "en": "Monthly hours recovered",
+  "t": "हर महीने बचे घंटे"
+ },
+ "3991b9f00229": {
+  "en": "Annual hours recovered",
+  "t": "सालाना बचे घंटे"
+ },
+ "068eaa8a5a17": {
+  "en": "Annual labor value",
+  "t": "सालाना लेबर मूल्य"
+ },
+ "6776a5048329": {
+  "en": "Estimated payroll savings",
+  "t": "अनुमानित पेरोल बचत"
+ },
+ "c0c9e074feb6": {
+  "en": "Reallocated time value",
+  "t": "दूसरे कामों में लगे समय का मूल्य"
+ },
+ "acc1c1879b51": {
+  "en": "Annual food cost savings",
+  "t": "सालाना फ़ूड कॉस्ट बचत"
+ },
+ "fdb44d92dc2e": {
+  "en": "Total potential annual benefit",
+  "t": "कुल संभावित सालाना लाभ"
+ },
+ "0baa81aff20d": {
+  "en": "Subscription for a year (monthly plan)",
+  "t": "एक साल का सब्सक्रिप्शन (मासिक प्लान)"
+ },
+ "c984411cf2ed": {
+  "en": "New food cost",
+  "t": "नई फ़ूड कॉस्ट"
+ },
+ "9915cffa6482": {
+  "en": "Break-even, weekly paid time",
+  "t": "ब्रेक-ईवन, हर हफ़्ते बचने वाला पेड टाइम"
+ },
+ "02b10d843770": {
+  "en": "1 hr 39 min",
+  "t": "1 घंटा 39 मिनट"
+ },
+ "58eeb5ed4334": {
+  "en": "Cash savings cover a year in",
+  "t": "नकद बचत से एक साल के सब्सक्रिप्शन का खर्च निकलने में"
+ },
+ "8c54f3de952a": {
+  "en": "40 days",
+  "t": "40 दिन"
+ },
+ "83ee58341521": {
+  "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "t": "सभी नतीजे आपकी दर्ज की गई मान्यताओं पर आधारित अनुमान हैं। इनकी कोई गारंटी नहीं है और ये वित्तीय या अकाउंटिंग सलाह नहीं हैं। पेरोल बचत तभी होती है जब पेड घंटे या ओवरटाइम वास्तव में कम हों।"
+ },
+ "e5811185f70e": {
+  "en": "Subscription break-even",
+  "t": "सब्सक्रिप्शन ब्रेक-ईवन"
+ },
+ "3d99f6a7457c": {
+  "en": "How much paid time covers the subscription?",
+  "t": "कितना पेड टाइम सब्सक्रिप्शन का खर्च निकालता है?"
+ },
+ "3264b8dd5a8e": {
+  "en": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "t": "<1>ब्रेक-ईवन के लिए हर हफ़्ते बचने वाला पेड टाइम</1> <2>1 घंटा 39 मिनट</2> <3>$179/माह और $25/घंटा पर।</3>"
+ },
+ "ed9297358473": {
+  "en": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "t": "कर्मचारी की प्रति घंटा लागत<1>कुल: वेतन, टैक्स और बेनिफ़िट</1>"
+ },
+ "7b374fddf286": {
+  "en": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "t": "$179 वाले मासिक प्लान पर ब्रेक-ईवन के लिए हर हफ़्ते बचने वाला पेड टाइम, कर्मचारी की प्रति घंटा लागत के अनुसार"
+ },
+ "00c0afc06387": {
+  "en": "Hourly cost",
+  "t": "प्रति घंटा लागत"
+ },
+ "153b375a4610": {
+  "en": "Weekly break-even",
+  "t": "साप्ताहिक ब्रेक-ईवन"
+ },
+ "533e33bebdc2": {
+  "en": "$15/hr",
+  "t": "$15/घंटा"
+ },
+ "b1f7f0bf66f0": {
+  "en": "2 hrs 45 min",
+  "t": "2 घंटे 45 मिनट"
+ },
+ "9b1484380d3a": {
+  "en": "$20/hr",
+  "t": "$20/घंटा"
+ },
+ "18ac36fb787c": {
+  "en": "2 hrs 4 min",
+  "t": "2 घंटे 4 मिनट"
+ },
+ "8cc3cc4418f7": {
+  "en": "$25/hr",
+  "t": "$25/घंटा"
+ },
+ "05979cd10129": {
+  "en": "$30/hr",
+  "t": "$30/घंटा"
+ },
+ "345aef94c529": {
+  "en": "1 hr 23 min",
+  "t": "1 घंटा 23 मिनट"
+ },
+ "a4a4873fa4c2": {
+  "en": "$40/hr",
+  "t": "$40/घंटा"
+ },
+ "f94d0bfc668f": {
+  "en": "1 hr 2 min",
+  "t": "1 घंटा 2 मिनट"
+ },
+ "e57b82093115": {
+  "en": "$50/hr",
+  "t": "$50/घंटा"
+ },
+ "6542948fc996": {
+  "en": "50 min",
+  "t": "50 मिनट"
+ },
+ "5eff9ef3af0c": {
+  "en": "$60/hr",
+  "t": "$60/घंटा"
+ },
+ "b31b28ad784f": {
+  "en": "41 min",
+  "t": "41 मिनट"
+ },
+ "d8c2dd7a9a34": {
+  "en": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "t": "साप्ताहिक ब्रेक-ईवन घंटे = मासिक सब्सक्रिप्शन × 12 ÷ 52 ÷ कर्मचारी की प्रति घंटा लागत। इसमें माना गया है कि बचा समय वास्तव में पेड घंटे या ओवरटाइम घटाता है।"
+ },
+ "a0d9bbad5f93": {
+  "en": "Pricing",
+  "t": "कीमतें"
+ },
+ "45aa51f28063": {
+  "en": "One plan. One price.",
+  "t": "एक प्लान। एक कीमत।"
+ },
+ "504d8c5092d8": {
+  "en": "Start with a 14-day free trial. A card is required to start.",
+  "t": "14 दिन के फ़्री ट्रायल से शुरू करें। शुरू करने के लिए क्रेडिट या डेबिट कार्ड ज़रूरी है।"
+ },
+ "b1cba2db1f69": {
+  "en": "MiseView",
+  "t": "MiseView",
+  "same": true
+ },
+ "c2ad82ce777b": {
+  "en": "<1><2>$179</2></1><3>per location per month</3>",
+  "t": "<1><2>$179</2></1><3>प्रति लोकेशन प्रति माह</3>"
+ },
+ "6a1738fab59f": {
+  "en": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "t": "या प्रति लोकेशन प्रति वर्ष <1>$1,948</1>, जिससे $200 बचते हैं।"
+ },
+ "af376f0aedc8": {
+  "en": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "t": "अगर यह $25/घंटा पर हर हफ़्ते लगभग <1>1 घंटा 39 मिनट</1> का पेड एडमिन समय बचाता है, तो ब्रेक-ईवन हो जाता है।"
+ },
+ "bd2cb051773a": {
+  "en": "Get Started",
+  "t": "शुरू करें"
+ },
+ "a035ae445629": {
+  "en": "What the plan covers",
+  "t": "प्लान में क्या शामिल है"
+ },
+ "679d14bbb044": {
+  "en": "Recipe import and automatic portion costing",
+  "t": "रेसिपी इम्पोर्ट और पोर्शन की लागत अपने-आप"
+ },
+ "24e4cb7cd6b8": {
+  "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "t": "मेन्यू आइटम की लागत, फ़ूड कॉस्ट % और आपके साप्ताहिक सारांश में कीमत बदलने के सुझाव"
+ },
+ "58a00cb93306": {
+  "en": "Supplier price alerts and vendor comparisons",
+  "t": "सप्लायर कीमत अलर्ट और सप्लायरों की तुलना"
+ },
+ "b6df897d2a7e": {
+  "en": "Inventory counts and financial reporting",
+  "t": "इन्वेंटरी गिनती और वित्तीय रिपोर्टिंग"
+ },
+ "275d0d6e964a": {
+  "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "t": "ऊपर दी गई हर चीज़ आज ऐप में उपलब्ध है। इस वेबसाइट पर <1>लाइव इनवॉइस स्कैनर</1> बिना अकाउंट के मुफ़्त आज़माया जा सकता है।"
+ },
+ "abaec4522bf6": {
+  "en": "Billing",
+  "t": "बिलिंग"
+ },
+ "8a0018bd1383": {
+  "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "t": "कीमतें US डॉलर में, प्रति लोकेशन हैं। हर महीने ($179) या हर साल ($1,948, जिससे $200 बचते हैं) भुगतान करें। जहाँ लागू हो, सेल्स टैक्स चेकआउट पर जोड़ा जाता है।"
+ },
+ "9bdf8fdc8c31": {
+  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "हर रेस्टोरेंट को 14 दिन का फ़्री ट्रायल मिलता है। इसे शुरू करने के लिए क्रेडिट या डेबिट कार्ड ज़रूरी है। <1>लाइव इनवॉइस स्कैनर</1> बिना अकाउंट के मुफ़्त ही रहता है।"
+ },
+ "319aaae4dec4": {
+  "en": "Cancellation",
+  "t": "रद्द करना"
+ },
+ "0d92e132a929": {
+  "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "t": "ऐप में बिलिंग (Billing) से कभी भी रद्द कर सकते हैं। आपका प्लान उस अवधि के अंत तक चलता है जिसका आपने भुगतान किया है; भुगतान किए गए समय का पैसा वापस नहीं होता।"
+ },
+ "f9e2d8c21b7b": {
+  "en": "Locations, limits & support",
+  "t": "लोकेशन, सीमाएँ और सहायता"
+ },
+ "456e35d96c94": {
+  "en": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "t": "हर लोकेशन का अपना अलग सब्सक्रिप्शन होता है। सहायता <1>संपर्क फ़ॉर्म</1> के ज़रिए मिलती है।"
+ },
+ "decdc5fa0ee5": {
+  "en": "Pricing details and billing questions <1>→</1>",
+  "t": "कीमतों का विवरण और बिलिंग से जुड़े सवाल <1>→</1>"
+ },
+ "5a2d8eadc273": {
+  "en": "Our story",
+  "t": "हमारी कहानी"
+ },
+ "282b8870bb1d": {
+  "en": "Built in the kitchen. Not just behind a computer.",
+  "t": "किचन में बना। सिर्फ़ कंप्यूटर के पीछे नहीं।"
+ },
+ "d94817f2d6a2": {
+  "en": "About MiseView <1>→</1>",
+  "t": "MiseView के बारे में <1>→</1>"
+ },
+ "304370414189": {
+  "en": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "t": "रेस्टोरेंट मालिकों को सिर्फ़ यह समझने के लिए कि वे पैसा कमा रहे हैं या नहीं, घंटों इनवॉइस दर्ज करने, स्प्रेडशीट अपडेट करने और रेसिपी का हिसाब दोबारा लगाने की ज़रूरत नहीं होनी चाहिए।"
+ },
+ "8eda8ab615ca": {
+  "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "t": "MiseView को एक रेस्टोरेंट ऑपरेटर ने बनाया है, जो उन वित्तीय चुनौतियों, एडमिन कामकाज और रोज़मर्रा के दबावों को समझते हैं जिनका सामना कमर्शियल किचन हर दिन करते हैं।"
+ },
+ "fb207f8c67c1": {
+  "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "t": "हमारा मिशन है रेस्टोरेंट मालिकों को वह वित्तीय स्पष्टता देना जिसकी उन्हें ज़रूरत है, उनके पहले से व्यस्त शेड्यूल में और काम जोड़े बिना।"
+ },
+ "bb801892ab33": {
+  "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "t": "<1>संस्थापक, MiseView</1><2>रेस्टोरेंट ऑपरेटर</2>"
+ },
+ "51b5251d8610": {
+  "en": "Made for the way your kitchen runs.",
+  "t": "आपके किचन के काम करने के तरीके के लिए बना।"
+ },
+ "e6c8c9d3b8dd": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "t": "अलग-अलग कारोबार, एक ही सवाल: हर आइटम की असली लागत क्या है, और वह कितना कमा रहा है?"
+ },
+ "1add2969b5f6": {
+  "en": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "t": "<1>स्वतंत्र रेस्टोरेंट</1><2>बैक-ऑफ़िस टीम के बिना अपनी प्रति प्लेट लागत जानें।</2>"
+ },
+ "6488e041fd87": {
+  "en": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "t": "<1>फ़ूड ट्रक</1><2>छोटे मेन्यू, कम मार्जिन, इनवॉइस ट्रक के केबिन से।</2>"
+ },
+ "cc280756a561": {
+  "en": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "t": "<1>क्विक-सर्विस रेस्टोरेंट</1><2>ज़्यादा बिक्री में हर आइटम का हर सेंट मायने रखता है।</2>"
+ },
+ "903a5127abe6": {
+  "en": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "t": "<1>फ़ुल-सर्विस रेस्टोरेंट</1><2>बड़े मेन्यू और कई सप्लायर, सब अप-टू-डेट।</2>"
+ },
+ "99961fed09f6": {
+  "en": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "t": "<1>कैफ़े</1><2>ड्रिंक्स और पेस्ट्री की कीमत असली सामग्री लागत के हिसाब से तय करें।</2>"
+ },
+ "570ba64de11b": {
+  "en": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "t": "<1>कैटरर</1><2>इवेंट के कोटेशन आज की कीमतों से दें, पिछली तिमाही की नहीं।</2>"
+ },
+ "d0b26206f5ef": {
+  "en": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "t": "<1>कई लोकेशन वाले ग्रुप</1><2>सभी लोकेशन की खरीद और मार्जिन की तुलना करें।</2>"
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "t": "सवाल-जवाब"
+ },
+ "b8652c0c661c": {
+  "en": "Questions, answered.",
+  "t": "सवाल और उनके जवाब।"
+ },
+ "c13706131487": {
+  "en": "Straight answers about what MiseView does and how billing works.",
+  "t": "MiseView क्या करता है और बिलिंग कैसे काम करती है, इसके सीधे जवाब।"
+ },
+ "15e20a398478": {
+  "en": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "t": "<1>सभी सवाल देखें <2>→</2></1><3>सीधे हमसे पूछें <4>→</4></3>"
+ },
+ "236ad7c16ac8": {
+  "en": "What is MiseView?",
+  "t": "MiseView क्या है?"
+ },
+ "36fb85f6191b": {
+  "en": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "t": "MiseView रेस्टोरेंट के लिए फ़ाइनेंशियल इंटेलिजेंस सॉफ़्टवेयर है। यह सप्लायर इनवॉइस, रेसिपी और सामग्री की कीमतों को साफ़ आँकड़ों में बदलता है: हर डिश बनाने में कितना खर्च होता है, वह कितना कमाती है, और कीमतों के कौन-से बदलाव आपके मार्जिन पर असर डाल रहे हैं।"
+ },
+ "e1a61c830c44": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "t": "इनवॉइस पढ़ना, रेसिपी की लागत, कीमतों पर नज़र, मेन्यू मुनाफ़ा और साप्ताहिक P&L, सब आज ऐप में उपलब्ध हैं। 14 दिन के फ़्री ट्रायल से शुरू करें, या इस वेबसाइट पर बिना अकाउंट के मुफ़्त इनवॉइस स्कैनर आज़माएँ।"
+ },
+ "a8fa5071d11c": {
+  "en": "How does invoice scanning work?",
+  "t": "इनवॉइस स्कैनिंग कैसे काम करती है?"
+ },
+ "22ddfafebb1b": {
+  "en": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "t": "सप्लायर इनवॉइस की फ़ोटो लें या उसे 7 MB तक की JPEG, PNG, WebP या PDF फ़ाइल के रूप में अपलोड करें। MiseView हर लाइन पढ़ता है (सामग्री, पैक साइज़, मात्रा, यूनिट कीमत और लाइन टोटल), आपकी प्रति पाउंड, गैलन या पीस कीमत निकालता है, और जाँचता है कि लाइनों का जोड़ इनवॉइस टोटल से मेल खाता है।"
+ },
+ "dd79a90224c9": {
+  "en": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "t": "<1>लाइव स्कैनर</1> आपकी फ़ाइल या नतीजे सेव नहीं करता। वे आपके ब्राउज़र टैब में तब तक रहते हैं जब तक आप उसे बंद न करें या उन्हें CSV के रूप में डाउनलोड न कर लें।"
+ },
+ "35dc88f3b071": {
+  "en": "Can I photograph handwritten recipes?",
+  "t": "क्या हाथ से लिखी रेसिपी की फ़ोटो ली जा सकती है?"
+ },
+ "8fce5f72ea5f": {
+  "en": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "t": "हाँ। अपनी रेसिपी की फ़ोटो या PDF अपलोड करें, चाहे हाथ से लिखी हों या छपी हुई, और MiseView उन्हें इम्पोर्ट कर देता है ताकि सेव होने से पहले आप उन्हें जाँच सकें।"
+ },
+ "6aa9d6d8c218": {
+  "en": "How accurate is the AI?",
+  "t": "AI कितना सटीक है?"
+ },
+ "bd542cb98d12": {
+  "en": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "t": "सटीकता फ़ोटो की क्वालिटी और इनवॉइस के लेआउट पर निर्भर करती है, और हम अभी कोई सटीकता दर प्रकाशित नहीं करते। हर स्कैन जाँचता है कि मात्रा × कीमत हर लाइन टोटल से मेल खाती है और लाइनों का जोड़ सबटोटल के बराबर है, और कम भरोसे वाली लाइनों को चिह्नित करता है। निकाली गई वैल्यू को हमेशा मूल इनवॉइस से मिलाएँ।"
+ },
+ "825debbca58e": {
+  "en": "Does MiseView integrate with my POS system?",
+  "t": "क्या MiseView मेरे POS सिस्टम से जुड़ता है?"
+ },
+ "6ada9d428bcf": {
+  "en": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "t": "हाँ। Square और Toast सीधे जुड़ते हैं और आपकी बिक्री व मेन्यू आइटम सिंक करते हैं। कोई भी दूसरा POS सिस्टम बिक्री की CSV अपलोड करके काम करता है। अगर आप किसी दूसरे सिस्टम से सीधा कनेक्शन चाहते हैं, तो <1>हमें बताएँ कि आप कौन-सा इस्तेमाल करते हैं</1>।"
+ },
+ "6b8fa1e6cdc6": {
+  "en": "Is my financial information secure?",
+  "t": "क्या मेरी वित्तीय जानकारी सुरक्षित है?"
+ },
+ "989fe311eab4": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "t": "आज की स्थिति यह है: साइट और ऐप सिर्फ़ HTTPS पर चलते हैं; हर रेस्टोरेंट का डेटा डेटाबेस में रो-लेवल सिक्योरिटी के साथ अलग रखा जाता है, और हर अनुरोध की अनुमति सर्वर पर जाँची जाती है; टीम रोल के ज़रिए मालिक तय करते हैं कि कौन क्या देखे; और भुगतान Stripe संभालता है, इसलिए MiseView कभी कार्ड नंबर नहीं देखता। इस वेबसाइट का मुफ़्त स्कैनर आपका इनवॉइस या उसके नतीजे सेव नहीं करता।"
+ },
+ "45c7d869a7e1": {
+  "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "t": "जो सर्टिफ़िकेशन हमने हासिल नहीं किए, उनका हम दावा नहीं करते। विवरण के लिए हमारा <1>सुरक्षा पेज</1> देखें।"
+ },
+ "db37d13c1094": {
+  "en": "How does billing work?",
+  "t": "बिलिंग कैसे काम करती है?"
+ },
+ "ff6a8ba79902": {
+  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "14 दिन के फ़्री ट्रायल से शुरू करें; शुरू करने के लिए क्रेडिट या डेबिट कार्ड ज़रूरी है। उसके बाद MiseView की कीमत $179 प्रति लोकेशन प्रति माह है, या $1,948 प्रति लोकेशन प्रति वर्ष, जिससे $200 बचते हैं। कीमतें US डॉलर में हैं, और जहाँ लागू हो, सेल्स टैक्स चेकआउट पर जोड़ा जाता है।"
+ },
+ "69e9d117f29b": {
+  "en": "Can I cancel my subscription?",
+  "t": "क्या सब्सक्रिप्शन रद्द किया जा सकता है?"
+ },
+ "a90eecee7563": {
+  "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "t": "हाँ। ऐप में बिलिंग (Billing) से कभी भी रद्द कर सकते हैं। आपका प्लान उस अवधि के अंत तक चलता है जिसका आपने भुगतान किया है; भुगतान किए गए समय का पैसा वापस नहीं होता। हमारी <1>सेवा की शर्तें</1> देखें।"
+ },
+ "8aab93e26963": {
+  "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "t": "<1>हर सामग्री।</1><2>हर घंटा।</2><3>हर डॉलर।</3>"
+ },
+ "d6e16a0f73d7": {
+  "en": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "t": "देखें कि आपका पैसा कहाँ जाता है, समझें कि आपका मेन्यू कितना कमाता है, और आँकड़े संभालने में कम समय लगाएँ।"
+ },
+ "0d8bc9718feb": {
+  "en": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "t": "<1>MiseView के साथ शुरू करें <2>→</2></1> <3>अपनी बचत का हिसाब लगाएँ</3>"
+ },
+ "54f052989219": {
+  "en": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "t": "<1>इनवॉइस</1><2>रेसिपी</2><3>सामग्री की कीमतें</3><4>मेन्यू मार्जिन</4>"
+ },
+ "1affba8ab86b": {
+  "en": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "t": "रेस्टोरेंट के लिए फ़ाइनेंशियल इंटेलिजेंस। इनवॉइस, रेसिपी और सामग्री की कीमतें, साफ़ आँकड़ों में: आपके मेन्यू की लागत क्या है और वह कितना कमाता है।"
+ },
+ "8842e5b44771": {
+  "en": "Leave this empty",
+  "t": "इसे खाली छोड़ें"
+ },
+ "67f10cb797ec": {
+  "en": "Product updates",
+  "t": "प्रोडक्ट अपडेट"
+ },
+ "d6981f74767d": {
+  "en": "Subscribe",
+  "t": "सब्सक्राइब करें"
+ },
+ "dd3b86d1ef21": {
+  "en": "Product",
+  "t": "प्रोडक्ट"
+ },
+ "123a7f2fcc9a": {
+  "en": "Platform",
+  "t": "प्लेटफ़ॉर्म"
+ },
+ "8cecc82d72d6": {
+  "en": "How It Works",
+  "t": "कैसे काम करता है"
+ },
+ "65c0f53ee780": {
+  "en": "Live invoice scanner",
+  "t": "लाइव इनवॉइस स्कैनर"
+ },
+ "ab772c4da09d": {
+  "en": "Who it’s for",
+  "t": "किसके लिए है"
+ },
+ "7a1994999d18": {
+  "en": "Company",
+  "t": "कंपनी"
+ },
+ "6b21fb791ac0": {
+  "en": "About",
+  "t": "हमारे बारे में"
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "संपर्क"
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "t": "सहायता"
+ },
+ "6915658d3335": {
+  "en": "Partners & groups",
+  "t": "पार्टनर और ग्रुप"
+ },
+ "33a579ffc0dc": {
+  "en": "Trust",
+  "t": "भरोसा"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "सुरक्षा"
+ },
+ "9db108ba6b7f": {
+  "en": "Privacy Policy",
+  "t": "प्राइवेसी पॉलिसी"
+ },
+ "0c8a9a95e21a": {
+  "en": "Terms of Service",
+  "t": "सेवा की शर्तें"
+ },
+ "5f039f03f58c": {
+  "en": "© <1>2026</1> MiseView. All rights reserved.",
+  "t": "© <1>2026</1> MiseView। सर्वाधिकार सुरक्षित।"
+ },
+ "bb7521504a06": {
+  "en": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "t": "<1>प्राइवेसी</1><2>शर्तें</2><3>सुरक्षा</3>"
+ },
+ "3097f59df651": {
+  "en": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "t": "MiseView | रेस्टोरेंट फ़ूड कॉस्ट और इनवॉइस स्कैनिंग सॉफ़्टवेयर"
+ },
+ "7acf35e1ee1b": {
+  "en": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "t": "MiseView सप्लायर इनवॉइस, रेसिपी और सामग्री की कीमतों को रेस्टोरेंट की फ़ाइनेंशियल इंटेलिजेंस में बदलता है। एडमिन घंटे घटाएँ, फ़ूड कॉस्ट पर नियंत्रण रखें और अपने मार्जिन बचाएँ।"
+ },
+ "1c9e3aca225a": {
+  "en": "MiseView. Know your costs. Keep your profits.",
+  "t": "MiseView। अपनी लागत जानें। अपना मुनाफ़ा बचाएँ।"
+ },
+ "73ab14585493": {
+  "en": "MiseView home",
+  "t": "MiseView होम"
+ },
+ "a9a96ec01949": {
+  "en": "Primary",
+  "t": "मुख्य"
+ },
+ "8a6503260eae": {
+  "en": "Language: English",
+  "t": "भाषा: हिन्दी"
+ },
+ "197101e9db29": {
+  "en": "Open menu",
+  "t": "मेन्यू खोलें"
+ },
+ "b1d702459399": {
+  "en": "Mobile",
+  "t": "मोबाइल"
+ },
+ "89b86ab0e66f": {
+  "en": "Language",
+  "t": "भाषा"
+ },
+ "13850de74216": {
+  "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "t": "रेस्टोरेंट किचन में टिकट रेल पर टँगी ऑर्डर टिकटें"
+ },
+ "7e439c353ec8": {
+  "en": "On this page",
+  "t": "इस पेज पर"
+ },
+ "22ead348807c": {
+  "en": "Sample invoice from Harbor Foodservice, total $236.60",
+  "t": "Harbor Foodservice का सैंपल इनवॉइस, टोटल $236.60"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "समस्या"
+ },
+ "cb0824855783": {
+  "en": "Savings calculator inputs",
+  "t": "बचत कैलकुलेटर के इनपुट"
+ },
+ "cb42812d8e88": {
+  "en": "Monthly revenue slider",
+  "t": "मासिक आमदनी स्लाइडर"
+ },
+ "103c1d1541da": {
+  "en": "Number of locations slider",
+  "t": "लोकेशन की संख्या स्लाइडर"
+ },
+ "82111bf37120": {
+  "en": "Weekly admin hours per location slider",
+  "t": "प्रति लोकेशन साप्ताहिक एडमिन घंटे स्लाइडर"
+ },
+ "d93934598203": {
+  "en": "Share of that work automated slider",
+  "t": "ऑटोमेट हुए काम का हिस्सा स्लाइडर"
+ },
+ "687b0b03a06f": {
+  "en": "Fully loaded hourly employee cost slider",
+  "t": "कर्मचारी की कुल प्रति घंटा लागत स्लाइडर"
+ },
+ "beedf51f4f3c": {
+  "en": "Recovered hours that reduce payroll slider",
+  "t": "पेरोल घटाने वाले बचे घंटे स्लाइडर"
+ },
+ "f38d2db1c453": {
+  "en": "Current food cost slider",
+  "t": "मौजूदा फ़ूड कॉस्ट स्लाइडर"
+ },
+ "31d8cb4413d4": {
+  "en": "Potential food cost reduction slider",
+  "t": "फ़ूड कॉस्ट में संभावित कमी स्लाइडर"
+ },
+ "dbde0fcabc1b": {
+  "en": "Breakdown of annual benefit",
+  "t": "सालाना लाभ का ब्योरा"
+ },
+ "d00215ee8715": {
+  "en": "Hourly employee cost in dollars",
+  "t": "कर्मचारी की प्रति घंटा लागत, डॉलर में"
+ },
+ "70668a18b608": {
+  "en": "Hourly employee cost slider",
+  "t": "कर्मचारी की प्रति घंटा लागत स्लाइडर"
+ },
+ "5e9c78953f13": {
+  "en": "You’re on the list. We’ll email you product updates.",
+  "t": "आप लिस्ट में शामिल हो गए हैं। हम आपको प्रोडक्ट अपडेट ईमेल करेंगे।"
+ },
+ "8498c090dc33": {
+  "en": "you@restaurant.com",
+  "t": "you@restaurant.com",
+  "same": true
+ },
+ "14864a386ba4": {
+  "en": "Enter your email address.",
+  "t": "अपना ईमेल पता डालें।"
+ },
+ "902c91d94e0f": {
+  "en": "Legal",
+  "t": "कानूनी"
+ },
+ "95796acb2105": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "t": "<1>प्रोडक्ट</1><2>कैसे काम करता है</2><3>बचत</3><4>कीमतें</4><5>हमारे बारे में</5>"
+ },
+ "92a9f0040167": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>प्रोडक्ट</1><2>कैसे काम करता है</2><3>बचत</3><4>कीमतें</4><5>हमारे बारे में</5><6>लाइव इनवॉइस स्कैनर</6><7>लॉग इन करें</7>"
+ },
+ "c4643d6e97a2": {
+  "en": "The platform",
+  "t": "प्लेटफ़ॉर्म"
+ },
+ "f15828db1a64": {
+  "en": "The numbers behind your menu, kept current.",
+  "t": "आपके मेन्यू के पीछे के आँकड़े, हमेशा अप-टू-डेट।"
+ },
+ "cd8315e3ffc1": {
+  "en": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "t": "MiseView आपको पहले से मिलने वाले इनवॉइस और आपकी पहले से बनाई जाने वाली रेसिपी को उन आँकड़ों से जोड़ता है जो आपका मुनाफ़ा तय करते हैं: प्रति प्लेट लागत, मार्जिन और उन्हें बदलने वाले कीमतों के बदलाव।"
+ },
+ "31c353f1bac9": {
+  "en": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "t": "<1>शुरू करें</1><2>लाइव इनवॉइस स्कैनर आज़माएँ</2>"
+ },
+ "caf8c32e58e8": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "t": "<1>MiseView आज कहाँ है।</1> इनवॉइस पढ़ना, रेसिपी की लागत, सामग्री की कीमतों का इतिहास, मेन्यू मुनाफ़ा और रिपोर्टिंग, सब अभी ऐप में उपलब्ध हैं। जो अभी योजना में है, उस पर नीचे लेबल लगा है। इस वेबसाइट का मुफ़्त इनवॉइस स्कैनर बिना अकाउंट के काम करता है।"
+ },
+ "45d8d528d518": {
+  "en": "Intelligent invoice processing",
+  "t": "स्मार्ट इनवॉइस प्रोसेसिंग"
+ },
+ "f6b116f20267": {
+  "en": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "सप्लायर इनवॉइस की फ़ोटो लें या उसे अपलोड करें। MiseView हर लाइन पढ़ता है, हिसाब लगाता है कि आप असल में प्रति पाउंड, गैलन या पीस कितना चुका रहे हैं, और पूरे हिसाब को इनवॉइस टोटल से मिलाकर जाँचता है।"
+ },
+ "15eb30073205": {
+  "en": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "t": "<1>इनवॉइस की फ़ोटो लें या अपलोड करें (फ़ोटो या PDF)</1><2>अभी उपलब्ध</2>"
+ },
+ "8f068b34b56d": {
+  "en": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "t": "<1>सप्लायर, इनवॉइस नंबर और तारीख निकालें</1><2>अभी उपलब्ध</2>"
+ },
+ "b0030d62daeb": {
+  "en": "<1>Identify ingredient names</1><2>Available now</2>",
+  "t": "<1>सामग्री के नाम पहचानें</1><2>अभी उपलब्ध</2>"
+ },
+ "2a4fa8058de1": {
+  "en": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "t": "<1>मात्रा, पैक साइज़ और यूनिट निकालें</1><2>अभी उपलब्ध</2>"
+ },
+ "078f6aae0376": {
+  "en": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "t": "<1>कीमत और प्रति बेस यूनिट कीमत निकालें</1><2>अभी उपलब्ध</2>"
+ },
+ "dca024b39f2b": {
+  "en": "<1>Flag lines that need review</1><2>Available now</2>",
+  "t": "<1>जिन लाइनों की जाँच ज़रूरी है, उन्हें चिह्नित करें</1><2>अभी उपलब्ध</2>"
+ },
+ "ac1efe9448e4": {
+  "en": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "t": "<1>निकाली गई वैल्यू वहीं सुधारें</1><2>अभी उपलब्ध</2>"
+ },
+ "5513fedb7098": {
+  "en": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "t": "<1>खरीद का इतिहास अपने अकाउंट में सेव करें</1><2>अभी उपलब्ध</2>"
+ },
+ "69301d489af6": {
+  "en": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "t": "<1>वित्तीय लाभ</1><2>डेटा एंट्री के पेड घंटे घटाएँ।</2>"
+ },
+ "8003f231d546": {
+  "en": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "t": "<1>Harbor Foodservice</1><2/><3>इनवॉइस #10482 · 6 लाइनें</3>"
+ },
+ "094651e44643": {
+  "en": "Totals match",
+  "t": "टोटल मेल खाते हैं"
+ },
+ "7ddfd264324f": {
+  "en": "Ingredient",
+  "t": "सामग्री"
+ },
+ "152a5035bf6b": {
+  "en": "Pack",
+  "t": "पैक"
+ },
+ "16a067af179c": {
+  "en": "Your price",
+  "t": "आपकी कीमत"
+ },
+ "92c658ab7c06": {
+  "en": "<1></1>Chicken breast",
+  "t": "<1></1>चिकन ब्रेस्ट"
+ },
+ "72b4bd5f7137": {
+  "en": "4/10 LB",
+  "t": "4/10 LB",
+  "same": true
+ },
+ "5d140157e31a": {
+  "en": "<1>$2.35</1>/lb",
+  "t": "<1>$2.35</1>/पाउंड"
+ },
+ "07d5c07e6967": {
+  "en": "<1></1>Brioche buns",
+  "t": "<1></1>ब्रियोश बन"
+ },
+ "414d8929ce21": {
+  "en": "4/12 CT",
+  "t": "4/12 CT",
+  "same": true
+ },
+ "b50da20a5001": {
+  "en": "<1>$0.60</1>/ea",
+  "t": "<1>$0.60</1>/पीस"
+ },
+ "86451e9f9015": {
+  "en": "<1></1>Mayonnaise",
+  "t": "<1></1>मेयोनेज़"
+ },
+ "5cb051b0fe17": {
+  "en": "4/1 GAL",
+  "t": "4/1 GAL",
+  "same": true
+ },
+ "aaba8cd9fc99": {
+  "en": "<1>$12.30</1>/gal",
+  "t": "<1>$12.30</1>/गैलन"
+ },
+ "0ac675aa7b03": {
+  "en": "<1></1>All-purpose flour",
+  "t": "<1></1>मैदा (ऑल-पर्पस)"
+ },
+ "e91930370a51": {
+  "en": "50 LB",
+  "t": "50 LB",
+  "same": true
+ },
+ "b9945356ac05": {
+  "en": "<1>$0.43</1>/lb",
+  "t": "<1>$0.43</1>/पाउंड"
+ },
+ "11d146b4db0e": {
+  "en": "<1></1>Canola fry oil",
+  "t": "<1></1>कनोला फ़्राई ऑयल"
+ },
+ "9a9bca33e417": {
+  "en": "35 LB",
+  "t": "35 LB",
+  "same": true
+ },
+ "38dc672a2108": {
+  "en": "<1>$1.09</1>/lb",
+  "t": "<1>$1.09</1>/पाउंड"
+ },
+ "f0d02e24f0b4": {
+  "en": "One line flagged for a quick review. Illustrative output.",
+  "t": "एक लाइन जल्दी जाँच के लिए चिह्नित। उदाहरण के लिए दिखाया गया आउटपुट।"
+ },
+ "68f93a08fb53": {
+  "en": "Illustrative interface with sample data.",
+  "t": "सैंपल डेटा के साथ उदाहरण के लिए इंटरफ़ेस।"
+ },
+ "8a9c6cfaa0af": {
+  "en": "Automatic recipe costing",
+  "t": "रेसिपी की लागत, अपने-आप"
+ },
+ "ed36c46acef9": {
+  "en": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "t": "अपनी मौजूदा रेसिपी बुक लाएँ। हाथ से लिखे या छपे पन्नों की फ़ोटो लें, या सामग्री सीधे दर्ज करें, और हर रेसिपी की लागत आपके नए से नए इनवॉइस की कीमतों से निकाली जाती है।"
+ },
+ "f7f6b5f4840a": {
+  "en": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "t": "<1>मौजूदा रेसिपी बुक की फ़ोटो लें</1><2>अभी उपलब्ध</2>"
+ },
+ "1b141e48df3d": {
+  "en": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "t": "<1>हाथ से लिखी या छपी रेसिपी डिजिटल करें</1><2>अभी उपलब्ध</2>"
+ },
+ "368ef30de8f9": {
+  "en": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "t": "<1>सामग्री और मात्रा दर्ज करें</1><2>अभी उपलब्ध</2>"
+ },
+ "52b458cbac17": {
+  "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "t": "<1>रेसिपी और बैच की लागत निकालें</1><2>अभी उपलब्ध</2>"
+ },
+ "61bb31a73e4c": {
+  "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "t": "<1>कीमतें बदलने पर लागत अपने-आप अपडेट</1><2>अभी उपलब्ध</2>"
+ },
+ "9790491342e3": {
+  "en": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "t": "<1>प्रति पोर्शन लागत निकालें</1><2>अभी उपलब्ध</2>"
+ },
+ "ac10738f35d0": {
+  "en": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "t": "<1>वित्तीय लाभ</1><2>बार-बार के मैनेजमेंट काम घटाएँ और प्रति प्लेट असली लागत देखें।</2>"
+ },
+ "34c0da424838": {
+  "en": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "t": "<1>चिकन सैंडविच</1><2/><3>रेसिपी बुक से, पेज 14 · 1 पोर्शन</3>"
+ },
+ "1e5ff9e500c2": {
+  "en": "Qty",
+  "t": "मात्रा"
+ },
+ "64ae43e8fe76": {
+  "en": "Cost",
+  "t": "लागत"
+ },
+ "9501a9425ce7": {
+  "en": "Chicken breast",
+  "t": "चिकन ब्रेस्ट"
+ },
+ "96772d93705a": {
+  "en": "8 oz",
+  "t": "8 औंस"
+ },
+ "073967aa3184": {
+  "en": "Brioche bun",
+  "t": "ब्रियोश बन"
+ },
+ "b6acd13a6d98": {
+  "en": "1 ea",
+  "t": "1 पीस"
+ },
+ "fd362cfc9ad7": {
+  "en": "Breading <1>flour, buttermilk, fry oil</1>",
+  "t": "ब्रेडिंग <1>मैदा, बटरमिल्क, फ़्राई ऑयल</1>"
+ },
+ "7f01fe787c49": {
+  "en": "batch",
+  "t": "बैच"
+ },
+ "243575238ffc": {
+  "en": "Pickles",
+  "t": "पिकल्स"
+ },
+ "34ae80bdb6a2": {
+  "en": "2 oz",
+  "t": "2 औंस"
+ },
+ "499833d11fcf": {
+  "en": "Seasoning",
+  "t": "मसाला"
+ },
+ "a50d72d50b5e": {
+  "en": "0.4 oz",
+  "t": "0.4 औंस"
+ },
+ "4b1427aeddd9": {
+  "en": "Mayonnaise",
+  "t": "मेयोनेज़"
+ },
+ "f594b72ee707": {
+  "en": "1.5 fl oz",
+  "t": "1.5 फ़्लूइड औंस"
+ },
+ "e20bf16cd3e0": {
+  "en": "Cost per portion",
+  "t": "प्रति पोर्शन लागत"
+ },
+ "18257b32d782": {
+  "en": "Food cost at $13.25",
+  "t": "$13.25 पर फ़ूड कॉस्ट"
+ },
+ "a100e17bfcdb": {
+  "en": "Ingredient price intelligence",
+  "t": "सामग्री कीमत इंटेलिजेंस"
+ },
+ "627476a3b986": {
+  "en": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "t": "हर इनवॉइस एक कीमत रिकॉर्ड बन जाता है। देखें कि हर सामग्री की लागत कैसे बदली है, सप्लायरों की बराबरी के आधार पर तुलना करें, और जानें कि कब कोई ज़रूरी चीज़ बदलती है।"
+ },
+ "311284216c4c": {
+  "en": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "t": "<1>एक सेशन में स्कैन किए गए इनवॉइस की कीमतों की तुलना करें</1><2>अभी उपलब्ध</2>"
+ },
+ "21e1cfecf503": {
+  "en": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "t": "<1>पैक साइज़ को प्रति पाउंड, गैलन या पीस कीमत में बदलें</1><2>अभी उपलब्ध</2>"
+ },
+ "506c5d5b2a2c": {
+  "en": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "t": "<1>सामग्री की पुरानी कीमतों पर नज़र रखें</1><2>अभी उपलब्ध</2>"
+ },
+ "e12a1c722b9a": {
+  "en": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "t": "<1>कीमतों में बढ़ोतरी अपने-आप पहचानें</1><2>अभी उपलब्ध</2>"
+ },
+ "bd3cdcbf26b8": {
+  "en": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "t": "<1>सप्लायरों की एक जैसे पैमाने पर लाई गई कीमतों की तुलना करें</1><2>अभी उपलब्ध</2>"
+ },
+ "cbe7d815432d": {
+  "en": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "t": "<1>ज़रूरी सामग्री की लागत बदलने पर अलर्ट</1><2>अभी उपलब्ध</2>"
+ },
+ "48485e006a82": {
+  "en": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "t": "<1>वित्तीय लाभ</1><2>खरीद लागत घटाने के मौके खोजें।</2>"
+ },
+ "7712c26bede0": {
+  "en": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "t": "<1>चिकन ब्रेस्ट, बोनलेस</1><2/><3>प्रति पाउंड कीमत · पिछले 12 हफ़्ते</3>"
+ },
+ "b6a9821dd21d": {
+  "en": "Supplier · pack",
+  "t": "सप्लायर · पैक"
+ },
+ "9254c4bba00f": {
+  "en": "Case",
+  "t": "केस"
+ },
+ "410e58263ccb": {
+  "en": "Per lb",
+  "t": "प्रति पाउंड"
+ },
+ "7c2e03121c1c": {
+  "en": "Harbor Foodservice · 4/10 lb",
+  "t": "Harbor Foodservice · 4/10 पाउंड"
+ },
+ "5211d334754f": {
+  "en": "Valley Provisions · 2/20 lb",
+  "t": "Valley Provisions · 2/20 पाउंड"
+ },
+ "a00eb9fdddd9": {
+  "en": "<1>$2.18</1> <2>Lowest</2>",
+  "t": "<1>$2.18</1> <2>सबसे कम</2>"
+ },
+ "d484946296b0": {
+  "en": "Metro Wholesale · 10 lb",
+  "t": "Metro Wholesale · 10 पाउंड"
+ },
+ "0b415be9788a": {
+  "en": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "t": "रेसिपी की लागत को मेन्यू कीमतों से जोड़ें, ताकि हर आइटम का सामग्री-स्तर का ग्रॉस प्रॉफ़िट और फ़ूड कॉस्ट दिखे, और यह भी कि सप्लायर की कीमत बदलने का हर आइटम पर क्या असर होता है।"
+ },
+ "653180d228d3": {
+  "en": "<1>Track menu prices</1><2>Available now</2>",
+  "t": "<1>मेन्यू कीमतों पर नज़र रखें</1><2>अभी उपलब्ध</2>"
+ },
+ "4ad8d276a64d": {
+  "en": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "t": "<1>सामग्री-स्तर का ग्रॉस प्रॉफ़िट निकालें</1><2>अभी उपलब्ध</2>"
+ },
+ "ada8234c1282": {
+  "en": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "t": "<1>फ़ूड कॉस्ट प्रतिशत निकालें</1><2>अभी उपलब्ध</2>"
+ },
+ "e2541b5d283b": {
+  "en": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "t": "<1>ज़्यादा और कम मार्जिन वाले आइटम पहचानें</1><2>अभी उपलब्ध</2>"
+ },
+ "4b69982116e9": {
+  "en": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "t": "<1>सप्लायर की कीमत बदलने का असर देखें</1><2>अभी उपलब्ध</2>"
+ },
+ "04c9b5c1f6cc": {
+  "en": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "t": "<1>मेन्यू कीमतों में बदलाव का आकलन करें</1><2>अभी उपलब्ध</2>"
+ },
+ "f7e27de068d6": {
+  "en": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "t": "<1>वित्तीय लाभ</1><2>आँकड़े सामने रखकर मेन्यू के फ़ैसले लें।</2>"
+ },
+ "ce012eeb7c12": {
+  "en": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "t": "<1>मेन्यू मुनाफ़ा</1><2/><3>सामग्री-स्तर का मार्जिन · सैंपल मेन्यू</3>"
+ },
+ "0a50ba15911a": {
+  "en": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "t": "<1>ग्रिल्ड चिकन सलाद <2>· $14.50</2></1><3>79.4%</3>"
+ },
+ "921d5ddafbfa": {
+  "en": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "t": "<1>चिकन टेंडर्स <2>· $12.00</2></1><3>78.3%</3>"
+ },
+ "3773d375b47b": {
+  "en": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "t": "<1>चिकन सैंडविच <2>· $13.25</2></1><3>75.8%</3>"
+ },
+ "801e95d66b84": {
+  "en": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "t": "<1>स्मैश बर्गर <2>· $14.00</2></1><3>71.8%</3>"
+ },
+ "24e760d23f16": {
+  "en": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "t": "<1>लोडेड फ़्राइज़ <2>· $13.00</2></1><3>68.0%</3>"
+ },
+ "ba284e93d176": {
+  "en": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "t": "लोडेड फ़्राइज़ 70% मार्जिन की रेखा से नीचे है: कीमत या पोर्शन की जाँच करें।"
+ },
+ "c8f5825395db": {
+  "en": "Financial reporting",
+  "t": "वित्तीय रिपोर्टिंग"
+ },
+ "53aad560fe8a": {
+  "en": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "t": "खरीद के रुझान, सामग्री पर खर्च और मार्जिन रिपोर्ट, महीने के अंत में स्प्रेडशीट जोड़े बिना।"
+ },
+ "e2d1c35d0547": {
+  "en": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "t": "<1>स्कैन किए गए इनवॉइस का डेटा CSV में एक्सपोर्ट करें</1><2>अभी उपलब्ध</2>"
+ },
+ "09578b01c425": {
+  "en": "<1>View purchasing trends</1><2>Available now</2>",
+  "t": "<1>खरीद के रुझान देखें</1><2>अभी उपलब्ध</2>"
+ },
+ "d4cdf87c3744": {
+  "en": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "t": "<1>सामग्री के खर्च पर नज़र रखें</1><2>अभी उपलब्ध</2>"
+ },
+ "aad69feba6e5": {
+  "en": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "t": "<1>अपना पूरा डेटा एक्सपोर्ट करें (CSV फ़ाइलों का ZIP)</1><2>अभी उपलब्ध</2>"
+ },
+ "38fcdda12854": {
+  "en": "<1>Export to Excel</1><2>Planned</2>",
+  "t": "<1>Excel में एक्सपोर्ट</1><2>योजना में</2>"
+ },
+ "981530c71ffe": {
+  "en": "<1>Location-specific performance</1><2>Planned</2>",
+  "t": "<1>लोकेशन के हिसाब से प्रदर्शन</1><2>योजना में</2>"
+ },
+ "1c698a42f0bb": {
+  "en": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "t": "<1>वित्तीय लाभ</1><2>स्प्रेडशीट और रिपोर्ट तैयार करने में कम समय लगाएँ।</2>"
+ },
+ "aca5c12b3dd3": {
+  "en": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "t": "<1>कैटेगरी के हिसाब से खरीद</1><2/><3>पिछले 4 हफ़्ते · सैंपल डेटा</3>"
+ },
+ "09fbed545347": {
+  "en": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "t": "<1><2></2>प्रोटीन</1><3><4></4>बेकरी और सूखा सामान</3><5><6></6>डेयरी</5><7><8></8>फल-सब्ज़ी</7>"
+ },
+ "124f64aa37db": {
+  "en": "Data export (ZIP of CSVs)",
+  "t": "डेटा एक्सपोर्ट (CSV फ़ाइलों का ZIP)"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "उपलब्ध"
+ },
+ "c0c7df8a284b": {
+  "en": "Excel export",
+  "t": "Excel एक्सपोर्ट"
+ },
+ "9cbe42aaff60": {
+  "en": "Planned",
+  "t": "योजना में"
+ },
+ "c48006873976": {
+  "en": "Also in the app",
+  "t": "ऐप में यह भी है"
+ },
+ "4a6c9f644e96": {
+  "en": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "t": "<1>साप्ताहिक P&L: असली बनाम अनुमानित (थ्योरेटिकल) फ़ूड कॉस्ट</1><2>अभी उपलब्ध</2>"
+ },
+ "64c0f50cd32a": {
+  "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "t": "<1>महीने के हिसाब से खर्च, और इस हफ़्ते, महीने और साल में अब तक का खर्च</1><2>अभी उपलब्ध</2>"
+ },
+ "e0c2a231e1b5": {
+  "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "t": "<1>Square और Toast की बिक्री और मेन्यू सिंक (CSV अपलोड से कोई भी POS)</1><2>अभी उपलब्ध</2>"
+ },
+ "05b1c3b99506": {
+  "en": "<1>Team members with roles</1><2>Available now</2>",
+  "t": "<1>रोल के साथ टीम सदस्य</1><2>अभी उपलब्ध</2>"
+ },
+ "95932c8f6e66": {
+  "en": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "t": "<1>हर सोमवार साप्ताहिक सारांश ईमेल</1><2>अभी उपलब्ध</2>"
+ },
+ "3e4ba0851b3a": {
+  "en": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "t": "<1>बेचा गया या बाहर भेजा गया स्टॉक फ़ूड कॉस्ट से घटाया जाता है</1><2>अभी उपलब्ध</2>"
+ },
+ "a7cb4515d101": {
+  "en": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "t": "<1>हर फ़्राइड डिश पर फ़्रायर ऑयल की लागत</1><2>अभी उपलब्ध</2>"
+ },
+ "69e68a105f54": {
+  "en": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "t": "<1>AI सलाहकार जो आपके अपने आँकड़ों के बारे में सवालों के जवाब देता है</1><2>अभी उपलब्ध</2>"
+ },
+ "742c530fef37": {
+  "en": "How it fits together",
+  "t": "सब कैसे जुड़ता है"
+ },
+ "ac4289cd3a9a": {
+  "en": "One invoice. Five connected steps.",
+  "t": "एक इनवॉइस। पाँच जुड़े हुए कदम।"
+ },
+ "7bd287c80f2a": {
+  "en": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "t": "फ़ोटो लें, डेटा निकालें, जोड़ें, समझें, कदम उठाएँ। हर कदम से अगले कदम को जानकारी मिलती है, ताकि मंगलवार की डिलीवरी में कीमत का बदलाव उसी दिन आपके मेन्यू के फ़ैसलों तक पहुँच जाए।"
+ },
+ "fd928d2636d3": {
+  "en": "01 · Capture",
+  "t": "01 · फ़ोटो लें"
+ },
+ "533100edca5a": {
+  "en": "Photograph or upload a supplier invoice from your phone or computer.",
+  "t": "अपने फ़ोन या कंप्यूटर से सप्लायर इनवॉइस की फ़ोटो लें या उसे अपलोड करें।"
+ },
+ "523e44cb7a5a": {
+  "en": "02 · Extract",
+  "t": "02 · डेटा निकालें"
+ },
+ "a9faae477cce": {
+  "en": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "t": "सप्लायर, इनवॉइस का विवरण, सामग्री, पैक साइज़, मात्रा और कीमतें पढ़ी जाती हैं और इनवॉइस टोटल से मिलाई जाती हैं।"
+ },
+ "37520e10699e": {
+  "en": "03 · Connect",
+  "t": "03 · जोड़ें"
+ },
+ "d58fdc741e5b": {
+  "en": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "t": "नई कीमतें आपकी रेसिपी की सामग्री से मिलाई जाती हैं, और प्रभावित रेसिपी की लागत अपडेट हो जाती है।"
+ },
+ "5eb06bd31888": {
+  "en": "04 · Understand",
+  "t": "04 · समझें"
+ },
+ "85eaf47533df": {
+  "en": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "t": "हर मेन्यू आइटम को सामग्री लागत, ग्रॉस प्रॉफ़िट और मार्जिन मिलता है, जिनकी आप तुलना कर सकते हैं।"
+ },
+ "e7401dbb95c6": {
+  "en": "05 · Act",
+  "t": "05 · कदम उठाएँ"
+ },
+ "3db7e6256750": {
+  "en": "Price increases come with their effect on your menu and the options worth weighing.",
+  "t": "कीमत बढ़ने के साथ दिखता है कि आपके मेन्यू पर उसका क्या असर है और कौन-से विकल्प सोचने लायक हैं।"
+ },
+ "e23b2d169e0e": {
+  "en": "Watch it step by step <1>→</1>",
+  "t": "कदम-दर-कदम देखें <1>→</1>"
+ },
+ "13de5cf901fa": {
+  "en": "Every ingredient. Every hour. Every dollar.",
+  "t": "हर सामग्री। हर घंटा। हर डॉलर।"
+ },
+ "827457c176d0": {
+  "en": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "t": "<1>MiseView के साथ शुरू करें <2>→</2></1><3>अपनी बचत का हिसाब लगाएँ</3>"
+ },
+ "709f6e106299": {
+  "en": "Restaurant Cost Management Software Platform | MiseView",
+  "t": "रेस्टोरेंट कॉस्ट मैनेजमेंट सॉफ़्टवेयर प्लेटफ़ॉर्म | MiseView"
+ },
+ "3b66f2fa03e0": {
+  "en": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "t": "रेस्टोरेंट के लिए इनवॉइस स्कैनिंग, रेसिपी की लागत अपने-आप निकालना, सामग्री की कीमतों पर नज़र, मेन्यू मुनाफ़े का विश्लेषण और रिपोर्टिंग। देखें कि आज क्या उपलब्ध है।"
+ },
+ "6c91c0441554": {
+  "en": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "t": "उदाहरण के लिए: 12 हफ़्तों में चिकन ब्रेस्ट की कीमत $2.12 से बढ़कर $2.35 प्रति पाउंड"
+ },
+ "ff71834961fd": {
+  "en": "Illustrative weekly purchasing: protein is the largest category every week",
+  "t": "उदाहरण के लिए साप्ताहिक खरीद: हर हफ़्ते प्रोटीन सबसे बड़ी कैटेगरी है"
+ },
+ "90e40d504340": {
+  "en": "Get started",
+  "t": "शुरू करें"
+ },
+ "cb2111e2f343": {
+  "en": "Billing questions",
+  "t": "बिलिंग से जुड़े सवाल"
+ },
+ "ce4a598c1caa": {
+  "en": "The fine print, in plain words.",
+  "t": "बारीक शर्तें, आसान शब्दों में।"
+ },
+ "f8847cc18c65": {
+  "en": "All questions <1>→</1>",
+  "t": "सभी सवाल <1>→</1>"
+ },
+ "e5f8e75cd516": {
+  "en": "What happens to my data if I cancel?",
+  "t": "रद्द करने पर मेरे डेटा का क्या होगा?"
+ },
+ "93f0ec41f391": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "t": "आपका डेटा आपका है। कभी भी सब कुछ CSV फ़ाइलों के ZIP के रूप में डाउनलोड करें, और मालिक ऐप में अकाउंट (Account & data) से रेस्टोरेंट और उसका डेटा हमेशा के लिए मिटा सकते हैं। इस वेबसाइट का मुफ़्त स्कैनर आपके इनवॉइस नहीं रखता।"
+ },
+ "3d317f84d6b0": {
+  "en": "How much administrative time could I save?",
+  "t": "मेरा कितना एडमिन समय बच सकता है?"
+ },
+ "f6a52ce3050c": {
+  "en": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "t": "यह इस पर निर्भर करता है कि आपको कितने इनवॉइस मिलते हैं, आप कितनी रेसिपी की लागत निकालते हैं और आज आप कैसे काम करते हैं। हमारे उदाहरण में, हर हफ़्ते के कॉस्ट मैनेजमेंट काम 10.5 घंटे से घटकर 1.25 घंटे रह जाते हैं। अपने आँकड़ों के साथ <1>बचत कैलकुलेटर</1> इस्तेमाल करें। ये अनुमान हैं, गारंटी नहीं।"
+ },
+ "da41cf65f546": {
+  "en": "Start with the numbers.",
+  "t": "आँकड़ों से शुरुआत करें।"
+ },
+ "5ab5c33920aa": {
+  "en": "Start your 14-day free trial. Cancel any time.",
+  "t": "अपना 14 दिन का फ़्री ट्रायल शुरू करें। कभी भी रद्द कर सकते हैं।"
+ },
+ "f3ba99580ba1": {
+  "en": "Pricing | MiseView Restaurant Cost Management Software",
+  "t": "कीमतें | MiseView रेस्टोरेंट कॉस्ट मैनेजमेंट सॉफ़्टवेयर"
+ },
+ "589c4a86029e": {
+  "en": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "t": "MiseView की कीमत $179 प्रति लोकेशन प्रति माह है, या $1,948 प्रति लोकेशन प्रति वर्ष ($200 की बचत)। 14 दिन के फ़्री ट्रायल से शुरू करें।"
+ },
+ "8acb0f45808a": {
+  "en": "MiseView subscription",
+  "t": "MiseView सब्सक्रिप्शन"
+ },
+ "b1aa9b0af4ba": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "t": "अलग-अलग कारोबार, एक ही सवाल: हर आइटम की असली लागत क्या है, और वह कितना कमा रहा है? देखिए MiseView आपके कारोबार में कैसे फ़िट होता है।"
+ },
+ "08ec8efa8183": {
+  "en": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "t": "<1>स्वतंत्र रेस्टोरेंट</1><2>फ़ूड ट्रक</2><3>क्विक-सर्विस रेस्टोरेंट</3><4>फ़ुल-सर्विस रेस्टोरेंट</4><5>कैफ़े</5><6>कैटरर</6><7>कई लोकेशन वाले ग्रुप</7>"
+ },
+ "41ff94c46319": {
+  "en": "Independent restaurants",
+  "t": "स्वतंत्र रेस्टोरेंट"
+ },
+ "ee36ccbc56f7": {
+  "en": "Know your plate costs without a back-office team.",
+  "t": "बैक-ऑफ़िस टीम के बिना अपनी प्रति प्लेट लागत जानें।"
+ },
+ "3b5d73c88938": {
+  "en": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "t": "मालिक भी आप, खरीदार भी आप और अक्सर बहीखाता भी आप ही संभालते हैं। MiseView डेटा एंट्री का बोझ आपसे हटा देता है।"
+ },
+ "b162177abef3": {
+  "en": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "t": "<1>ऑफ़िस में इनवॉइस के ढेर लग जाते हैं</1><2>डिलीवरी के समय फ़ोटो लें, कीमतें आपके लिए पढ़ ली जाती हैं।</2>"
+ },
+ "601acf041a35": {
+  "en": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "t": "<1>प्रति प्लेट लागत सोच-समझकर लगाया गया अंदाज़ा होती है</1><2>रेसिपी की लागत आपकी असल में चुकाई गई कीमतों से।</2>"
+ },
+ "5bc742f4d286": {
+  "en": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "t": "<1>स्प्रेडशीट के लिए समय नहीं</1><2>पाँच फ़ाइलों की जगह कीमतें, रेसिपी और मार्जिन एक ही जगह।</2>"
+ },
+ "5d7992d5cf0f": {
+  "en": "Get Started <1>→</1>",
+  "t": "शुरू करें <1>→</1>"
+ },
+ "9a67ffbdec21": {
+  "en": "Food trucks",
+  "t": "फ़ूड ट्रक"
+ },
+ "314856c21524": {
+  "en": "Small menus, tight margins, invoices from the cab.",
+  "t": "छोटे मेन्यू, कम मार्जिन, इनवॉइस ट्रक के केबिन से।"
+ },
+ "1dcdfa963c9e": {
+  "en": "Small menus and tight margins mean every item has to earn its spot.",
+  "t": "छोटे मेन्यू और कम मार्जिन का मतलब है कि हर आइटम को अपनी जगह कमानी होती है।"
+ },
+ "77bdc259fc58": {
+  "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "t": "<1>डिस्ट्रीब्यूटर और होलसेल क्लब स्टोर से खरीद</1><2>किसी भी सप्लायर के इनवॉइस और रसीदें स्कैन करें।</2>"
+ },
+ "655528aaa563": {
+  "en": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "t": "<1>छोटा मेन्यू, जिसमें कमज़ोर आइटम की गुंजाइश नहीं</1><2>हर आइटम का सामग्री मार्जिन जानें।</2>"
+ },
+ "614297b80899": {
+  "en": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "t": "<1>दोबारा स्टॉक भरने के बीच कीमतें बदल जाती हैं</1><2>दोबारा खरीदने से पहले देखें कि किन सामग्रियों की कीमत बदली।</2>"
+ },
+ "fa3a0dff89c7": {
+  "en": "Quick-service restaurants",
+  "t": "क्विक-सर्विस रेस्टोरेंट"
+ },
+ "4f03b57bb0c0": {
+  "en": "High volume makes every cent per item count.",
+  "t": "ज़्यादा बिक्री में हर आइटम का हर सेंट मायने रखता है।"
+ },
+ "a661af86dbcc": {
+  "en": "Volume turns every cent per item into real money each month.",
+  "t": "ज़्यादा बिक्री हर आइटम के हर सेंट को हर महीने असली पैसे में बदल देती है।"
+ },
+ "d1f2080c295a": {
+  "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "t": "<1>हज़ारों ऑर्डर पर $0.10 की बढ़ोतरी</1><2>हर आइटम पर कीमत बदलने का मासिक असर देखें।</2>"
+ },
+ "c4fb269822ce": {
+  "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "t": "<1>तय तरीके से बनने वाले आइटम</1><2>हर रेसिपी की सटीक लागत निकालें, पोर्शन दर पोर्शन।</2>"
+ },
+ "69b98f3a8eeb": {
+  "en": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "t": "<1>मेन्यू और प्रोमो की कीमतें</1><2>कीमत बदलने का आकलन बोर्ड पर लगाने से पहले करें।</2>"
+ },
+ "4ffb25173c94": {
+  "en": "Full-service restaurants",
+  "t": "फ़ुल-सर्विस रेस्टोरेंट"
+ },
+ "fee0903d3631": {
+  "en": "Broad menus and many suppliers, kept current.",
+  "t": "बड़े मेन्यू और कई सप्लायर, सब अप-टू-डेट।"
+ },
+ "4c93e0cf4b8d": {
+  "en": "Broad menus, many suppliers and constant change.",
+  "t": "बड़े मेन्यू, कई सप्लायर और लगातार बदलाव।"
+ },
+ "7a2c2cfdfd2b": {
+  "en": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "t": "<1>दर्जनों रेसिपी और सब-रेसिपी</1><2>सॉस और प्रेप की लागत एक बार निकाली, और हर डिश में जुड़ गई।</2>"
+ },
+ "3b7bb10aa9bb": {
+  "en": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "t": "<1>मिलते-जुलते आइटम के लिए कई डिस्ट्रीब्यूटर</1><2>सप्लायरों की तुलना एक जैसे पैमाने पर, प्रति पाउंड, गैलन या पीस कीमत से करें।</2>"
+ },
+ "03de9296ceb3": {
+  "en": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "t": "<1>शेफ़ और मैनेजर का समय</1><2>एडमिन में कम समय, किचन और फ़्लोर पर ज़्यादा समय।</2>"
+ },
+ "0c7184e33f1d": {
+  "en": "Cafés",
+  "t": "कैफ़े"
+ },
+ "dd9f86c48ffa": {
+  "en": "Price drinks and pastries against real ingredient costs.",
+  "t": "ड्रिंक्स और पेस्ट्री की कीमत असली सामग्री लागत के हिसाब से तय करें।"
+ },
+ "9e2fd7ac3dbb": {
+  "en": "Small tickets and thin margins leave little room for guesswork.",
+  "t": "छोटे बिल और कम मार्जिन में अंदाज़े की गुंजाइश कम होती है।"
+ },
+ "b875e484a394": {
+  "en": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "t": "<1>ड्रिंक्स की कीमतें आदत से तय</1><2>हर ड्रिंक और पेस्ट्री की लागत असली सामग्री कीमतों से निकालें।</2>"
+ },
+ "faac1ad7706d": {
+  "en": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "t": "<1>डेयरी और कॉफ़ी की कीमतों में उतार-चढ़ाव</1><2>सबसे ज़्यादा बदलने वाली सामग्रियों पर नज़र रखें।</2>"
+ },
+ "36b117a97eb7": {
+  "en": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "t": "<1>मालिक खुद चलाते हैं</1><2>एडमिन में घंटों की जगह मिनट।</2>"
+ },
+ "e49a423783b7": {
+  "en": "Caterers",
+  "t": "कैटरर"
+ },
+ "4d24b3c2d534": {
+  "en": "Quote events from today’s prices, not last quarter’s.",
+  "t": "इवेंट के कोटेशन आज की कीमतों से दें, पिछली तिमाही की नहीं।"
+ },
+ "369b542768e0": {
+  "en": "Every quote is a bet on what ingredients will cost.",
+  "t": "हर कोटेशन इस बात पर दाँव है कि सामग्री कितने की पड़ेगी।"
+ },
+ "f8869ea572ff": {
+  "en": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "t": "<1>पुरानी कीमतों पर बने कोटेशन</1><2>मेन्यू की कीमत अपने सबसे नए इनवॉइस की लागत से तय करें।</2>"
+ },
+ "0c20044e4580": {
+  "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "t": "<1>इवेंट के लिए रेसिपी बढ़ाना</1><2>बैच और प्रति पोर्शन लागत।</2>"
+ },
+ "058ebc1ff98e": {
+  "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "t": "<1>हर इवेंट के साथ बदलती खरीद</1><2>देखें कि हर इवेंट की सामग्री असल में कितने की पड़ी।</2>"
+ },
+ "5af74d0d826f": {
+  "en": "Multi-location groups",
+  "t": "कई लोकेशन वाले ग्रुप"
+ },
+ "30ceff5aacb1": {
+  "en": "Compare purchasing and margins across sites.",
+  "t": "सभी लोकेशन की खरीद और मार्जिन की तुलना करें।"
+ },
+ "b57fadb8d95a": {
+  "en": "Consistency across sites starts with the same numbers everywhere.",
+  "t": "सभी लोकेशन में एकरूपता की शुरुआत हर जगह एक जैसे आँकड़ों से होती है।"
+ },
+ "5f0a397b4c82": {
+  "en": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "t": "<1>हर लोकेशन थोड़ा अलग तरीके से खरीदती है</1><2>सभी लोकेशन की खरीद की तुलना करें। योजना में।</2>"
+ },
+ "b13bd5439710": {
+  "en": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "t": "<1>सेंट्रल किचन से साझा रेसिपी</1><2>लोकेशन-स्तर की लागत के साथ साझा रेसिपी। योजना में।</2>"
+ },
+ "bc7f1a62ee24": {
+  "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "t": "<1>मालिकों के लिए रिपोर्टिंग</1><2>सभी लोकेशन की एक साथ रिपोर्टिंग। योजना में।</2>"
+ },
+ "a3efa082f505": {
+  "en": "Talk to us about your group <1>→</1>",
+  "t": "अपने ग्रुप के बारे में हमसे बात करें <1>→</1>"
+ },
+ "f3f8f91c8482": {
+  "en": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "t": "हर तरह के किचन के लिए रेस्टोरेंट फ़ूड कॉस्ट सॉफ़्टवेयर | MiseView"
+ },
+ "a72d5c2599e9": {
+  "en": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "t": "MiseView स्वतंत्र रेस्टोरेंट, फ़ूड ट्रक, क्विक-सर्विस, फ़ुल-सर्विस, कैफ़े, कैटरर और कई लोकेशन वाले ग्रुप को फ़ूड कॉस्ट और एडमिन समय पर नियंत्रण रखने में कैसे मदद करता है।"
+ },
+ "d3da76aa328a": {
+  "en": "Restaurant types",
+  "t": "रेस्टोरेंट के प्रकार"
+ },
+ "667a2a11d5ba": {
+  "en": "<1>Live</1> · Try it with a real invoice",
+  "t": "<1>लाइव</1> · असली इनवॉइस से आज़माएँ"
+ },
+ "05ae803557fa": {
+  "en": "Photograph an invoice. Get your real prices.",
+  "t": "इनवॉइस की फ़ोटो लें। अपनी असली कीमतें पाएँ।"
+ },
+ "e8386ddd7382": {
+  "en": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "सप्लायर इनवॉइस अपलोड करें और MiseView हर लाइन पढ़ता है, हिसाब लगाता है कि आप असल में प्रति पाउंड, गैलन या पीस कितना चुका रहे हैं, और पूरे हिसाब को इनवॉइस टोटल से मिलाकर जाँचता है।"
+ },
+ "72bda7590852": {
+  "en": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "t": "<1>इनवॉइस स्कैन करें</1><2>या सैंपल डेमो देखें <3>→</3></2>"
+ },
+ "909f1386a2ce": {
+  "en": "01 · Upload",
+  "t": "01 · अपलोड"
+ },
+ "52a70b1be7e1": {
+  "en": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "t": "<1>फ़ोटो लें या फ़ाइल चुनें</1><2>JPEG, PNG, WebP या PDF · 7 MB तक · या यहाँ खींचकर छोड़ें</2>"
+ },
+ "c2a6c079078b": {
+  "en": "Scan invoice",
+  "t": "इनवॉइस स्कैन करें"
+ },
+ "e43fe31e0446": {
+  "en": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "t": "इनवॉइस को सीधा बिछाएँ, पूरा फ़्रेम भरें और परछाई से बचें। कीमतें पढ़ने के लिए आपकी फ़ाइल सुरक्षित रूप से एक AI मॉडल को भेजी जाती है। MiseView इसे सेव नहीं करता। कृपया निजी जानकारी या पेमेंट कार्ड के विवरण वाले दस्तावेज़ न भेजें।"
+ },
+ "84cf171fe5eb": {
+  "en": "02 · Results",
+  "t": "02 · नतीजे"
+ },
+ "8407dd952665": {
+  "en": "Every line, priced per unit.",
+  "t": "हर लाइन, प्रति यूनिट कीमत के साथ।"
+ },
+ "fa7096837573": {
+  "en": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "t": "इनवॉइस अपलोड करें और हर आइटम, उसका पैक साइज़ और प्रति पाउंड, गैलन या पीस असली लागत देखें, साथ में इनवॉइस टोटल से हिसाब की जाँच।"
+ },
+ "8d8a6d77241f": {
+  "en": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "t": "<1>इनवॉइस पढ़ा जा रहा है…</1><2>स्कैन हो रहा है</2>"
+ },
+ "02ab23067735": {
+  "en": "This usually takes 10 to 40 seconds.",
+  "t": "इसमें आम तौर पर 10 से 40 सेकंड लगते हैं।"
+ },
+ "e75fa4bf0311": {
+  "en": "Extracted",
+  "t": "निकाला गया"
+ },
+ "7fd7c1ce27ce": {
+  "en": "Line total",
+  "t": "लाइन टोटल"
+ },
+ "eaa216ad406c": {
+  "en": "Download CSV",
+  "t": "CSV डाउनलोड करें"
+ },
+ "b3fe964286dd": {
+  "en": "Scan another",
+  "t": "एक और स्कैन करें"
+ },
+ "e1571ff18b02": {
+  "en": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "t": "निकाली गई वैल्यू को हमेशा मूल इनवॉइस से मिलाएँ। जाँच के लिए चिह्नित लाइनों में भरोसा कम था या उनका जोड़ मेल नहीं खाया।"
+ },
+ "ac1f0cabd1bc": {
+  "en": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "t": "<1>आपकी कीमत सूची</1><2>इस विज़िट में स्कैन किए गए इनवॉइस से बनी। कीमतों में बदलाव देखने के लिए दूसरा इनवॉइस स्कैन करें।</2>"
+ },
+ "55edd462872a": {
+  "en": "Supplier",
+  "t": "सप्लायर"
+ },
+ "d57abbaa0244": {
+  "en": "Latest price",
+  "t": "नई कीमत"
+ },
+ "50f94286ba30": {
+  "en": "Previous",
+  "t": "पिछली"
+ },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "बदलाव"
+ },
+ "841e7988e343": {
+  "en": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "t": "यह कीमत सूची सिर्फ़ इसी ब्राउज़र टैब में रखी जाती है। कीमतों का इतिहास सेव करना <1>MiseView अकाउंट</1> का हिस्सा है: 14 दिन के फ़्री ट्रायल से शुरू करें।"
+ },
+ "a8bde815700e": {
+  "en": "Sample demonstration",
+  "t": "सैंपल डेमो"
+ },
+ "de140434e69c": {
+  "en": "See where it’s heading.",
+  "t": "देखें यह किधर जा रहा है।"
+ },
+ "148185655069": {
+  "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "t": "जब इनवॉइस और रेसिपी जुड़ जाते हैं, तो कीमत का एक बदलाव इस तरह आपके मेन्यू तक पहुँचता है। पहले से तय सैंपल डेटा, साफ़ लेबल के साथ।"
+ },
+ "df5c6311c73c": {
+  "en": "<1>1</1><2>Sample invoice</2>",
+  "t": "<1>1</1><2>सैंपल इनवॉइस</2>"
+ },
+ "e78cd0da9a33": {
+  "en": "<1>2</1><2>Extracted data</2>",
+  "t": "<1>2</1><2>निकाला गया डेटा</2>"
+ },
+ "ee444497a904": {
+  "en": "<1>3</1><2>Recipe cost</2>",
+  "t": "<1>3</1><2>रेसिपी लागत</2>"
+ },
+ "95fcd943f7f4": {
+  "en": "<1>4</1><2>Menu impact</2>",
+  "t": "<1>4</1><2>मेन्यू पर असर</2>"
+ },
+ "0d06b0ac3100": {
+  "en": "Sample data · no AI processing",
+  "t": "सैंपल डेटा · कोई AI प्रोसेसिंग नहीं"
+ },
+ "be901314a481": {
+  "en": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "t": "<1>Harbor Foodservice</1><2>ब्रॉडलाइन डिस्ट्रीब्यूशन · रूट 14</2>"
+ },
+ "75d5f4cd9330": {
+  "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "t": "<1>इनवॉइस</1><2>#10482</2><3/><4>24 नवंबर 2026</4>"
+ },
+ "ecdda59aea5e": {
+  "en": "Item",
+  "t": "आइटम"
+ },
+ "82b4b0e4204e": {
+  "en": "Ext.",
+  "t": "कुल रकम"
+ },
+ "98dfa1aa2f4b": {
+  "en": "CHKN BRST BNLS SKLS",
+  "t": "CHKN BRST BNLS SKLS",
+  "same": true
+ },
+ "b4f336ed339f": {
+  "en": "BUN BRIOCHE 4IN",
+  "t": "BUN BRIOCHE 4IN",
+  "same": true
+ },
+ "58e272ffdfcb": {
+  "en": "MAYO HVY DTY",
+  "t": "MAYO HVY DTY",
+  "same": true
+ },
+ "2252da2b0092": {
+  "en": "FLOUR AP BLEACHED",
+  "t": "FLOUR AP BLEACHED",
+  "same": true
+ },
+ "a81dc11a3443": {
+  "en": "OIL CANOLA FRY",
+  "t": "OIL CANOLA FRY",
+  "same": true
+ },
+ "b1473a364316": {
+  "en": "FUEL SURCHARGE",
+  "t": "FUEL SURCHARGE",
+  "same": true
+ },
+ "42cd897cc035": {
+  "en": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "t": "<1>सबटोटल 231.65</1><2><3>टोटल $236.60</3></2>"
+ },
+ "63c33a961ca7": {
+  "en": "Run sample extraction",
+  "t": "सैंपल डेटा निकालें"
+ },
+ "44c57abd888a": {
+  "en": "Reset",
+  "t": "रीसेट"
+ },
+ "dfd4fdbf14f8": {
+  "en": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "t": "यह डेमो एक काल्पनिक इनवॉइस के पहले से तय नतीजे दोबारा दिखाता है। कुछ भी अपलोड या विश्लेषण नहीं होता।"
+ },
+ "8340fb8af926": {
+  "en": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "t": "<1>सैंपल इनवॉइस से शुरू करें।</1>डेटा निकालें और देखें कि हर छपी हुई लाइन कैसे व्यवस्थित, कीमत वाले सामग्री डेटा में बदलती है।"
+ },
+ "b98ddd554f31": {
+  "en": "Extracted from invoice #10482",
+  "t": "इनवॉइस #10482 से निकाला गया"
+ },
+ "ce0ae6cf9633": {
+  "en": "Math checked",
+  "t": "हिसाब जाँचा गया"
+ },
+ "fa9efb286c81": {
+  "en": "vs #10391",
+  "t": "बनाम #10391"
+ },
+ "5cc2fbb8ec5b": {
+  "en": "Update recipe costs",
+  "t": "रेसिपी लागत अपडेट करें"
+ },
+ "80e2160b218c": {
+  "en": "3 price changes affect 4 menu items.",
+  "t": "कीमत के 3 बदलाव 4 मेन्यू आइटम पर असर डालते हैं।"
+ },
+ "5ebec63a5c1b": {
+  "en": "Chicken sandwich · per portion",
+  "t": "चिकन सैंडविच · प्रति पोर्शन"
+ },
+ "819ce1b1f2fd": {
+  "en": "Recipe re-costed",
+  "t": "रेसिपी की लागत दोबारा निकाली गई"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "पहले"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "अब"
+ },
+ "cf1136492054": {
+  "en": "<1>Ingredient cost</1><2>$3.21</2>",
+  "t": "<1>सामग्री लागत</1><2>$3.21</2>"
+ },
+ "c639f3529c33": {
+  "en": "<1>Gross profit</1><2>$10.04</2>",
+  "t": "<1>ग्रॉस प्रॉफ़िट</1><2>$10.04</2>"
+ },
+ "ffd9929d9d2f": {
+  "en": "<1>Ingredient margin</1><2>75.8%</2>",
+  "t": "<1>सामग्री मार्जिन</1><2>75.8%</2>"
+ },
+ "8951800e397d": {
+  "en": "What if chicken keeps climbing?",
+  "t": "अगर चिकन और महँगा होता रहे तो?"
+ },
+ "7f9f989de604": {
+  "en": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "t": "कीमत खिसकाकर देखें कि एक सामग्री उसे इस्तेमाल करने वाली हर डिश के मार्जिन को कैसे बदलती है।"
+ },
+ "1f052df02370": {
+  "en": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "t": "चिकन ब्रेस्ट की कीमत<1>प्रति पाउंड · पिछला इनवॉइस $2.12</1>"
+ },
+ "b4578557f597": {
+  "en": "/lb",
+  "t": "/पाउंड"
+ },
+ "e412d03e920c": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "t": "<1>$2.12/पाउंड की तुलना में मासिक ग्रॉस प्रॉफ़िट में बदलाव</1><2>−$276</2><3>सैंपल मासिक बिक्री मानकर: 1,100 सैंडविच, 800 टेंडर्स, 450 सलाद।</3>"
+ },
+ "ea085a242e62": {
+  "en": "Sample menu profitability",
+  "t": "सैंपल मेन्यू मुनाफ़ा"
+ },
+ "f23d4cbe2896": {
+  "en": "Menu item",
+  "t": "मेन्यू आइटम"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "कीमत"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "स्थिति"
+ },
+ "8729bbd7a1d6": {
+  "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "t": "स्थिति फ़ूड कॉस्ट की तुलना 28% के लक्ष्य से करती है: 28% या उससे कम पर ठीक, 32% तक ध्यान दें, 32% से ऊपर जाँचें। सैंपल मेन्यू, काल्पनिक कीमतें।"
+ },
+ "55da96efdded": {
+  "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "t": "<1>आपके पास असली इनवॉइस है? लाइव स्कैनर आपकी अपनी फ़ाइल पढ़ता है।</1> <2>अपना इनवॉइस स्कैन करें <3>→</3></2>"
+ },
+ "a7f126e13ea3": {
+  "en": "Menu margin calculator <1>Available now</1>",
+  "t": "मेन्यू मार्जिन कैलकुलेटर <1>अभी उपलब्ध</1>"
+ },
+ "37a914dc0a3f": {
+  "en": "Price with confidence.",
+  "t": "भरोसे के साथ कीमत तय करें।"
+ },
+ "a2e81e801a97": {
+  "en": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "t": "प्रति प्लेट लागत और मेन्यू कीमत डालें और देखें फ़ूड कॉस्ट, ग्रॉस प्रॉफ़िट और वह कीमत जो आपका लक्ष्य पूरा करती है।"
+ },
+ "26b572fb77fc": {
+  "en": "Ingredient cost per plate ($)",
+  "t": "प्रति प्लेट सामग्री लागत ($)"
+ },
+ "e6af524b3b15": {
+  "en": "Menu price ($)",
+  "t": "मेन्यू कीमत ($)"
+ },
+ "8e001ace4705": {
+  "en": "Target food cost (%)",
+  "t": "फ़ूड कॉस्ट लक्ष्य (%)"
+ },
+ "ee156044ac0c": {
+  "en": "Gross profit before other expenses",
+  "t": "बाकी खर्चों से पहले ग्रॉस प्रॉफ़िट"
+ },
+ "66438575c6dc": {
+  "en": "Ingredient-level gross margin",
+  "t": "सामग्री-स्तर का ग्रॉस मार्जिन"
+ },
+ "c9500815cd77": {
+  "en": "Price that hits your target",
+  "t": "लक्ष्य पूरा करने वाली कीमत"
+ },
+ "0263e63b1d2c": {
+  "en": "Ready for the full picture?",
+  "t": "पूरी तस्वीर देखने के लिए तैयार हैं?"
+ },
+ "16ec2e691416": {
+  "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "t": "रेसिपी की लागत, कीमतों का इतिहास और मेन्यू मुनाफ़ा ऐप में तैयार हैं। 14 दिन के फ़्री ट्रायल से शुरू करें।"
+ },
+ "32e36722a23e": {
+  "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "t": "रेस्टोरेंट इनवॉइस स्कैनिंग: मुफ़्त आज़माएँ | MiseView"
+ },
+ "cdc27bc32a72": {
+  "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "t": "असली सप्लायर इनवॉइस की फ़ोटो लें और MiseView हर लाइन पढ़ता है, आपकी प्रति पाउंड, गैलन या पीस कीमत निकालता है, और हिसाब जाँचता है। आज़माना मुफ़्त है।"
+ },
+ "b292bce4522e": {
+  "en": "Selected invoice preview",
+  "t": "चुने गए इनवॉइस का प्रीव्यू"
+ },
+ "304b14ba1a64": {
+  "en": "Remove file",
+  "t": "फ़ाइल हटाएँ"
+ },
+ "d626d497a8e0": {
+  "en": "Demonstration steps",
+  "t": "डेमो के कदम"
+ },
+ "44a6805a8ec4": {
+  "en": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "t": "Harbor Foodservice का सैंपल सप्लायर इनवॉइस, नंबर 10482, पाँच प्रोडक्ट लाइनें, कुल $236.60"
+ },
+ "84ec117c2ac3": {
+  "en": "Chicken breast price slider",
+  "t": "चिकन ब्रेस्ट कीमत स्लाइडर"
+ },
+ "7200b37e6b14": {
+  "en": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "t": "MiseView क्या करता है, इसकी कीमत क्या है और बिलिंग कैसे काम करती है, इसके सीधे जवाब।"
+ },
+ "0964cde361ef": {
+  "en": "Still curious?",
+  "t": "अब भी कोई सवाल है?"
+ },
+ "616751241ad0": {
+  "en": "We read every message.",
+  "t": "हम हर मैसेज पढ़ते हैं।"
+ },
+ "3621bbf0158c": {
+  "en": "If your question isn’t here, ask us directly.",
+  "t": "अगर आपका सवाल यहाँ नहीं है, तो सीधे हमसे पूछें।"
+ },
+ "4832e45812a2": {
+  "en": "Contact us",
+  "t": "हमसे संपर्क करें"
+ },
+ "e86339c2aae8": {
+  "en": "Can I upload invoices from different suppliers?",
+  "t": "क्या अलग-अलग सप्लायरों के इनवॉइस अपलोड किए जा सकते हैं?"
+ },
+ "1dd6b9dbfaa4": {
+  "en": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "हाँ। स्कैनर किसी एक डिस्ट्रीब्यूटर के फ़ॉर्मेट से बँधा नहीं है। यह ब्रॉडलाइन डिस्ट्रीब्यूटर के साथ-साथ फल-सब्ज़ी, मीट, डेयरी, बेकरी, बेवरेज और पेपर सप्लायरों के इनवॉइस भी पढ़ता है। असामान्य लेआउट या मुश्किल से पढ़ी जाने वाली फ़ोटो को ज़्यादा जाँच की ज़रूरत पड़ सकती है।"
+ },
+ "2f6c7b233d4e": {
+  "en": "Can I correct extracted information?",
+  "t": "क्या निकाली गई जानकारी सुधारी जा सकती है?"
+ },
+ "29501d8ff51d": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "t": "हाँ। ऐप में, MiseView जो भी इनवॉइस पढ़ता है वह आपकी जाँच का इंतज़ार करता है, और आपकी कीमतों और लागत में गिने जाने से पहले आप कोई भी वैल्यू सुधार सकते हैं। इस वेबसाइट का मुफ़्त स्कैनर जाँच वाली लाइनों को हाइलाइट करता है, और आप उसके नतीजे CSV के रूप में डाउनलोड कर सकते हैं।"
+ },
+ "8bca9469b021": {
+  "en": "How are recipe costs calculated?",
+  "t": "रेसिपी की लागत कैसे निकाली जाती है?"
+ },
+ "70136b08c678": {
+  "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "t": "रेसिपी की हर सामग्री को आपके सप्लायर इनवॉइस में उसकी सबसे नई कीमत से मिलाया जाता है और रेसिपी की यूनिट में बदला जाता है। बैच की लागत को यील्ड से भाग देकर प्रति पोर्शन लागत निकलती है। सॉस जैसी सब-रेसिपी की लागत पहले निकाली जाती है और उन्हें इस्तेमाल करने वाली हर डिश में जोड़ी जाती है। नया इनवॉइस आने पर प्रभावित रेसिपी की लागत दोबारा निकाली जाती है।"
+ },
+ "59c8840d5d42": {
+  "en": "Can I manage multiple restaurant locations?",
+  "t": "क्या कई रेस्टोरेंट लोकेशन संभाली जा सकती हैं?"
+ },
+ "388e5be3bec9": {
+  "en": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "t": "हाँ। हर लोकेशन का बिल उसके अपने सब्सक्रिप्शन के रूप में बनता है, और P&L प्रति लोकेशन देखा जा सकता है। बड़े ग्रुप के लिए <1>पूछताछ फ़ॉर्म</1> इस्तेमाल करें, हम आपके सेटअप पर बात करेंगे।"
+ },
+ "b362508f4178": {
+  "en": "Is there an iPhone app?",
+  "t": "क्या iPhone ऐप है?"
+ },
+ "dcc7ab213243": {
+  "en": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "t": "MiseView आपके फ़ोन के ब्राउज़र में चलता है, इसलिए कुछ भी डाउनलोड नहीं करना पड़ता। iPhone पर Safari में <1>app.miseview.com</1> खोलें, Share पर टैप करें, फिर “Add to Home Screen” चुनें: इसे अपना आइकन मिल जाता है और यह ऐप की तरह फ़ुल स्क्रीन खुलता है, और आप सीधे कैमरे से इनवॉइस की फ़ोटो ले सकते हैं।"
+ },
+ "588fae83bfd9": {
+  "en": "There isn’t an App Store app yet.",
+  "t": "अभी App Store पर कोई ऐप नहीं है।"
+ },
+ "8d6190d81baa": {
+  "en": "Can I export my data?",
+  "t": "क्या अपना डेटा एक्सपोर्ट किया जा सकता है?"
+ },
+ "64c0b81756cf": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "t": "हाँ। कभी भी अपना पूरा डेटा CSV फ़ाइलों के ZIP के रूप में डाउनलोड करें, ताकि आपकी जानकारी कभी कहीं फँसी न रहे। इस वेबसाइट के मुफ़्त स्कैनर के स्कैन CSV के रूप में डाउनलोड होते हैं।"
+ },
+ "68ee6b44d25e": {
+  "en": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "t": "अक्सर पूछे जाने वाले सवाल | MiseView रेस्टोरेंट इनवॉइस स्कैनिंग और रेसिपी लागत"
+ },
+ "73b149167e97": {
+  "en": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "t": "MiseView की इनवॉइस स्कैनिंग, रेसिपी लागत, सटीकता, POS इंटीग्रेशन, सुरक्षा, बिलिंग, रद्द करने और डेटा एक्सपोर्ट के बारे में जवाब।"
+ },
+ "e7160fb8ff52": {
+  "en": "About MiseView",
+  "t": "MiseView के बारे में"
+ },
+ "bf9ccb298c15": {
+  "en": "Financial visibility, without more work.",
+  "t": "वित्तीय स्पष्टता, बिना ज़्यादा काम के।"
+ },
+ "e8b8fc735028": {
+  "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "t": "यह नाम <1>mise en place</1> से आया है: सर्विस से पहले हर चीज़ अपनी जगह पर। MiseView यही अनुशासन आँकड़ों पर लागू करता है, हर लागत नज़र के सामने।"
+ },
+ "eea07538476e": {
+  "en": "What we believe",
+  "t": "हम क्या मानते हैं"
+ },
+ "c41379798076": {
+  "en": "Three principles.",
+  "t": "तीन सिद्धांत।"
+ },
+ "bfc3a6e39960": {
+  "en": "They shape every screen we build and every number we show.",
+  "t": "हमारी बनाई हर स्क्रीन और दिखाया गया हर आँकड़ा इन्हीं से तय होता है।"
+ },
+ "74409d87b13f": {
+  "en": "Kitchen first",
+  "t": "किचन सबसे पहले"
+ },
+ "ba2d796e01d6": {
+  "en": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "t": "लाइन पर काम करने वालों और ऑफ़िस चलाने वालों के लिए बना, अकाउंटेंट के लिए नहीं। अगर कोई चीज़ व्यस्त दिन में और कदम जोड़ती है, तो हम उसे जारी नहीं करते।"
+ },
+ "a32d69e64b69": {
+  "en": "Honest numbers",
+  "t": "ईमानदार आँकड़े"
+ },
+ "126c6549005d": {
+  "en": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "t": "हर आँकड़ा उस इनवॉइस और रेसिपी तक खोजा जा सकता है जिसकी आपने पुष्टि की। डेमो पर डेमो का लेबल होता है, और अनुमानों पर अनुमान का।"
+ },
+ "c7aa4d499cd2": {
+  "en": "Less typing",
+  "t": "कम टाइपिंग"
+ },
+ "47c026ce5208": {
+  "en": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "t": "अपने मौजूदा इनवॉइस और रेसिपी बुक की फ़ोटो लें, उन्हें दो बार टाइप करने की बजाय।"
+ },
+ "657f11109dd6": {
+  "en": "Where we are today",
+  "t": "आज हम कहाँ हैं"
+ },
+ "6aaf40ee173b": {
+  "en": "Live, and built in the open.",
+  "t": "लाइव, और खुले तौर पर बन रहा है।"
+ },
+ "2b2a411197a3": {
+  "en": "Company stage",
+  "t": "कंपनी का चरण"
+ },
+ "65c821a596ce": {
+  "en": "Live",
+  "t": "लाइव"
+ },
+ "b06734447f78": {
+  "en": "Available to use now",
+  "t": "अभी इस्तेमाल के लिए उपलब्ध"
+ },
+ "ec8dcad3322d": {
+  "en": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "t": "इनवॉइस पढ़ना, रेसिपी की लागत, कीमतों का इतिहास, मेन्यू मुनाफ़ा, साप्ताहिक P&L"
+ },
+ "63402aa8de91": {
+  "en": "Free without an account",
+  "t": "बिना अकाउंट के मुफ़्त"
+ },
+ "9069e98160e4": {
+  "en": "Customer accounts",
+  "t": "ग्राहक अकाउंट"
+ },
+ "bc80ca69dde5": {
+  "en": "Start a 14-day free trial",
+  "t": "14 दिन का फ़्री ट्रायल शुरू करें"
+ },
+ "ed4768639a5c": {
+  "en": "$179 per location per month, or $1,948 per year",
+  "t": "$179 प्रति लोकेशन प्रति माह, या $1,948 प्रति वर्ष"
+ },
+ "24cd19df207f": {
+  "en": "About MiseView | Built by a Restaurant Operator",
+  "t": "MiseView के बारे में | एक रेस्टोरेंट ऑपरेटर द्वारा बनाया गया"
+ },
+ "d6b8aac4136e": {
+  "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "t": "MiseView को एक रेस्टोरेंट ऑपरेटर ने बनाया है, ताकि मालिकों को ज़्यादा एडमिन काम के बिना वित्तीय स्पष्टता मिले।"
+ },
+ "e73a133ec1a7": {
+  "en": "Your numbers are your business.",
+  "t": "आपके आँकड़े आपका कारोबार हैं।"
+ },
+ "546d00a3c600": {
+  "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "t": "रेस्टोरेंट के वित्तीय डेटा की देखभाल ज़रूरी है। यहाँ ठीक-ठीक बताया गया है कि आज क्या व्यवस्था है, और हम किस बात का दावा नहीं करते।"
+ },
+ "7f8f8647e325": {
+  "en": "In place today",
+  "t": "आज लागू"
+ },
+ "9f56b83174ef": {
+  "en": "The live invoice scanner and this website.",
+  "t": "लाइव इनवॉइस स्कैनर और यह वेबसाइट।"
+ },
+ "ad117c46e559": {
+  "en": "Encrypted connections",
+  "t": "एन्क्रिप्टेड कनेक्शन"
+ },
+ "efeba8c3a7fb": {
+  "en": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "t": "साइट सिर्फ़ HTTPS पर चलती है। सादे HTTP पर आए अनुरोध रीडायरेक्ट कर दिए जाते हैं।"
+ },
+ "15c1148de617": {
+  "en": "Invoices aren’t stored",
+  "t": "इनवॉइस सेव नहीं होते"
+ },
+ "32adefdaeb1c": {
+  "en": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "t": "आप जो फ़ाइलें स्कैन करते हैं, वे हमारे होस्टिंग प्रोवाइडर के ज़रिए एक AI मॉडल प्रोवाइडर को भेजी जाती हैं, सिर्फ़ उनके लाइन आइटम और कीमतें पढ़ने के लिए। MiseView फ़ाइल या नतीजे सेव नहीं करता; वे आपके ब्राउज़र टैब में तब तक रहते हैं जब तक आप उसे बंद न करें या उन्हें डाउनलोड न कर लें।"
+ },
+ "78d5368d3477": {
+  "en": "Upload checks on the server",
+  "t": "सर्वर पर अपलोड की जाँच"
+ },
+ "ee243e7a4c64": {
+  "en": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "t": "स्कैनर 7 MB तक की JPEG, PNG, WebP, GIF और PDF फ़ाइलें लेता है। कुछ भी प्रोसेस होने से पहले फ़ाइल का प्रकार, साइज़ और कंटेंट सिग्नेचर सर्वर पर जाँचा जाता है।"
+ },
+ "e663f74edb9d": {
+  "en": "Rate limiting",
+  "t": "रेट लिमिटिंग"
+ },
+ "45ee77bf67de": {
+  "en": "Repeated scans from the same connection are limited to prevent abuse.",
+  "t": "दुरुपयोग रोकने के लिए एक ही कनेक्शन से बार-बार होने वाले स्कैन सीमित हैं।"
+ },
+ "c42a4d527308": {
+  "en": "No secrets in your browser",
+  "t": "आपके ब्राउज़र में कोई सीक्रेट नहीं"
+ },
+ "d7f555b7533c": {
+  "en": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "t": "AI सेवा की कीज़ सिर्फ़ सर्वर पर रहती हैं। वेबसाइट के कोड में कुछ भी संवेदनशील नहीं भेजा जाता।"
+ },
+ "a114b74b662f": {
+  "en": "Analytics stay out of your data",
+  "t": "एनालिटिक्स आपके डेटा से दूर"
+ },
+ "01eb7c002d16": {
+  "en": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "t": "अगर एनालिटिक्स चालू हैं, तो उन्हें सिर्फ़ पेज विज़िट और गुमनाम इंटरैक्शन इवेंट मिलते हैं। इनवॉइस की सामग्री, रेसिपी, कैलकुलेटर की वैल्यू और फ़ॉर्म में भरी जानकारी कभी एनालिटिक्स या विज्ञापन सेवाओं को नहीं भेजी जाती।"
+ },
+ "73fba01302b2": {
+  "en": "Form protection",
+  "t": "फ़ॉर्म सुरक्षा"
+ },
+ "8bb81d4e5704": {
+  "en": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "t": "संपर्क और एक्सेस फ़ॉर्म में स्पैम फ़िल्टरिंग होती है और उन्हें हमारा होस्टिंग प्रोवाइडर सेव करता है ताकि हम जवाब दे सकें।"
+ },
+ "eb30912f5b54": {
+  "en": "Your MiseView account.",
+  "t": "आपका MiseView अकाउंट।"
+ },
+ "30d653fbfd7e": {
+  "en": "Secure sign-in",
+  "t": "सुरक्षित साइन-इन"
+ },
+ "dafd2e571d25": {
+  "en": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "t": "ईमेल और पासवर्ड से साइन इन करें, ईमेल वेरिफ़िकेशन और पासवर्ड रिकवरी के साथ, या Google से।"
+ },
+ "9157904988df": {
+  "en": "Customer data isolation",
+  "t": "ग्राहक डेटा का अलगाव"
+ },
+ "c1447dd62949": {
+  "en": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "t": "हर रेस्टोरेंट का डेटा डेटाबेस में रो-लेवल सिक्योरिटी के साथ अलग रखा जाता है, और हर अनुरोध की अनुमति सर्वर पर जाँची जाती है, इसलिए कोई रेस्टोरेंट कभी दूसरे रेस्टोरेंट के इनवॉइस, रेसिपी या कीमतें नहीं देख सकता।"
+ },
+ "b3e3bbc9103b": {
+  "en": "Access control",
+  "t": "एक्सेस कंट्रोल"
+ },
+ "38cbe375acff": {
+  "en": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "t": "टीम सदस्यों के रोल होते हैं (मालिक, मैनेजर, शेफ़ या कर्मचारी), ताकि मालिक तय करें कि वित्तीय डेटा कौन देख सकता है।"
+ },
+ "44357ae55a21": {
+  "en": "Payments",
+  "t": "भुगतान"
+ },
+ "c537ab74bccf": {
+  "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "t": "सब्सक्रिप्शन Stripe संभालता है। MiseView कभी कार्ड नंबर न देखता है, न सेव करता है।"
+ },
+ "e8cd27a50d8f": {
+  "en": "Export and deletion",
+  "t": "एक्सपोर्ट और डिलीट"
+ },
+ "76231e333e8c": {
+  "en": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "t": "कभी भी अपना पूरा डेटा CSV फ़ाइलों के ZIP के रूप में डाउनलोड करें, और मालिक ऐप से रेस्टोरेंट और उसका डेटा हमेशा के लिए मिटा सकते हैं।"
+ },
+ "9f5b227d5c18": {
+  "en": "What we don’t claim",
+  "t": "हम किस बात का दावा नहीं करते"
+ },
+ "f7aa2767154e": {
+  "en": "No badges we haven’t earned.",
+  "t": "बिना हासिल किए कोई बैज नहीं।"
+ },
+ "200a4ec6235c": {
+  "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "t": "MiseView के पास फ़िलहाल SOC 2 या कोई दूसरा सुरक्षा सर्टिफ़िकेशन नहीं है, और इस पेज पर बताई गई बातों के अलावा हम एन्क्रिप्शन मानकों या कम्प्लायंस प्रोग्राम के बारे में कोई दावा नहीं करते। जब यह बदलेगा, हम यहाँ बताएँगे।"
+ },
+ "76104ea56f04": {
+  "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "t": "सुरक्षा से जुड़ी कोई चिंता मिली? कृपया <1>हमसे संपर्क करें</1>, हम बिना देर किए जवाब देंगे।"
+ },
+ "7e0f0ed88b8e": {
+  "en": "Security & Customer Data | MiseView",
+  "t": "सुरक्षा और ग्राहक डेटा | MiseView"
+ },
+ "ff4c8cf66299": {
+  "en": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "t": "MiseView इनवॉइस, रेसिपी और रेस्टोरेंट के वित्तीय डेटा को कैसे सुरक्षित रखता है: साइन-इन, डेटा का अलगाव, रोल, भुगतान, एक्सपोर्ट और डिलीट।"
+ },
+ "76b684eda9e4": {
+  "en": "Talk to us.",
+  "t": "हमसे बात करें।"
+ },
+ "4b4f7b1d0f5b": {
+  "en": "Questions, a demo request or support.",
+  "t": "सवाल, डेमो का अनुरोध या सहायता।"
+ },
+ "f1ab30df0c90": {
+  "en": "Helpful to include",
+  "t": "ये बताना मददगार होगा"
+ },
+ "a99fd5d30f46": {
+  "en": "How many invoices you receive each week",
+  "t": "आपको हर हफ़्ते कितने इनवॉइस मिलते हैं"
+ },
+ "187c18167638": {
+  "en": "Roughly how many menu items you sell",
+  "t": "आप लगभग कितने मेन्यू आइटम बेचते हैं"
+ },
+ "739faf8eb5c8": {
+  "en": "How you track food cost today",
+  "t": "आज आप फ़ूड कॉस्ट का हिसाब कैसे रखते हैं"
+ },
+ "b01d3510968c": {
+  "en": "The number you wish you knew",
+  "t": "वह आँकड़ा जो आप जानना चाहते हैं"
+ },
+ "670651e5b706": {
+  "en": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "t": "रेस्टोरेंट ग्रुप, सप्लायर, पार्टनर और प्रेस: <1>पूछताछ फ़ॉर्म</1> इस्तेमाल करें।"
+ },
+ "dc2661eea803": {
+  "en": "Send a message",
+  "t": "मैसेज भेजें"
+ },
+ "017d20818cc3": {
+  "en": "We reply by email, usually from the founder directly.",
+  "t": "हम ईमेल से जवाब देते हैं, आम तौर पर सीधे संस्थापक की ओर से।"
+ },
+ "709a23220f2c": {
+  "en": "Name",
+  "t": "नाम"
+ },
+ "84add5b29527": {
+  "en": "Email",
+  "t": "ईमेल"
+ },
+ "1cce94c03d4a": {
+  "en": "Phone <1>(optional)</1>",
+  "t": "फ़ोन <1>(वैकल्पिक)</1>"
+ },
+ "3585d7553d86": {
+  "en": "Restaurant",
+  "t": "रेस्टोरेंट"
+ },
+ "49d97c7a8e8d": {
+  "en": "What’s it about?",
+  "t": "किस बारे में है?"
+ },
+ "6e963a69f4b8": {
+  "en": "A general question",
+  "t": "कोई सामान्य सवाल"
+ },
+ "e89c5a1fe5b1": {
+  "en": "Request a demo",
+  "t": "डेमो का अनुरोध करें"
+ },
+ "37f230a7177c": {
+  "en": "Support with the MiseView app",
+  "t": "MiseView ऐप में सहायता"
+ },
+ "fa40b3e43621": {
+  "en": "Pricing or billing",
+  "t": "कीमतें या बिलिंग"
+ },
+ "48f88ac322a0": {
+  "en": "Something else",
+  "t": "कुछ और"
+ },
+ "68f4145fee7d": {
+  "en": "Message",
+  "t": "मैसेज"
+ },
+ "c70a890d1411": {
+  "en": "Send message",
+  "t": "मैसेज भेजें"
+ },
+ "d80e8ef62645": {
+  "en": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "t": "हम आपकी जानकारी सिर्फ़ जवाब देने के लिए इस्तेमाल करते हैं। हमारी <1>प्राइवेसी पॉलिसी</1> देखें।"
+ },
+ "1643ddebe87a": {
+  "en": "Message sent.",
+  "t": "मैसेज भेज दिया गया।"
+ },
+ "62f08a7341f1": {
+  "en": "Thanks for reaching out. We’ll reply by email soon.",
+  "t": "संपर्क करने के लिए धन्यवाद। हम जल्द ही ईमेल से जवाब देंगे।"
+ },
+ "d477cfb0aed5": {
+  "en": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "t": "<1>लाइव स्कैनर आज़माएँ</1><2>होम पर वापस <3>→</3></2>"
+ },
+ "7cab1a5f8376": {
+  "en": "Contact MiseView | Questions, Demos and Support",
+  "t": "MiseView से संपर्क करें | सवाल, डेमो और सहायता"
+ },
+ "386842561c3f": {
+  "en": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "t": "सवाल, डेमो के अनुरोध या सहायता के लिए MiseView से संपर्क करें। हम हर मैसेज पढ़ते हैं।"
+ },
+ "dacddcd92293": {
+  "en": "Enter your name.",
+  "t": "अपना नाम डालें।"
+ },
+ "b5cf031e0611": {
+  "en": "Enter your restaurant or company name.",
+  "t": "अपने रेस्टोरेंट या कंपनी का नाम डालें।"
+ },
+ "e20902bb7126": {
+  "en": "Write a short message so we know how to help.",
+  "t": "एक छोटा मैसेज लिखें ताकि हम जान सकें कि कैसे मदद करें।"
+ },
+ "8f1481e26ca1": {
+  "en": "Enquiries",
+  "t": "पूछताछ"
+ },
+ "59b768cb4545": {
+  "en": "Partners, groups and press.",
+  "t": "पार्टनर, ग्रुप और प्रेस।"
+ },
+ "3e9c37e0d24b": {
+  "en": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "t": "रेस्टोरेंट ग्रुप, सप्लायर, इंटीग्रेशन पार्टनर और मीडिया। हमें बताएँ कि आपके मन में क्या है।"
+ },
+ "cc14b8c8d5b9": {
+  "en": "Good for",
+  "t": "इनके लिए सही"
+ },
+ "60e540dccd76": {
+  "en": "Groups costing menus across several sites",
+  "t": "कई लोकेशन पर मेन्यू की लागत निकालने वाले ग्रुप"
+ },
+ "5e157b08f334": {
+  "en": "Suppliers who want their invoices read cleanly",
+  "t": "सप्लायर जो चाहते हैं कि उनके इनवॉइस साफ़-साफ़ पढ़े जाएँ"
+ },
+ "af800ec8bb4e": {
+  "en": "POS, inventory and accounting integrations",
+  "t": "POS, इन्वेंटरी और अकाउंटिंग इंटीग्रेशन"
+ },
+ "d9cffa2d6589": {
+  "en": "Press, podcasts and speaking requests",
+  "t": "प्रेस, पॉडकास्ट और बोलने के निमंत्रण"
+ },
+ "8d608d081b5d": {
+  "en": "A quick product question? The <1>contact form</1> is faster.",
+  "t": "प्रोडक्ट के बारे में कोई छोटा सवाल? <1>संपर्क फ़ॉर्म</1> ज़्यादा तेज़ है।"
+ },
+ "ad01ea72e210": {
+  "en": "Send an enquiry",
+  "t": "पूछताछ भेजें"
+ },
+ "0f8c81e4d952": {
+  "en": "We’ll come back to you by email.",
+  "t": "हम आपको ईमेल से जवाब देंगे।"
+ },
+ "59f279e1f88e": {
+  "en": "Enquiry type",
+  "t": "पूछताछ का प्रकार"
+ },
+ "4238dc412264": {
+  "en": "Choose one",
+  "t": "एक चुनें"
+ },
+ "68922542d22b": {
+  "en": "Restaurant group or multi-site",
+  "t": "रेस्टोरेंट ग्रुप या कई लोकेशन"
+ },
+ "119e50431efc": {
+  "en": "Supplier or distributor",
+  "t": "सप्लायर या डिस्ट्रीब्यूटर"
+ },
+ "ccc52a12c329": {
+  "en": "Partnership or integration",
+  "t": "पार्टनरशिप या इंटीग्रेशन"
+ },
+ "9eca045e9749": {
+  "en": "Pricing or a guided demo",
+  "t": "कीमतें या गाइडेड डेमो"
+ },
+ "b19f00c09877": {
+  "en": "Press or media",
+  "t": "प्रेस या मीडिया"
+ },
+ "0401729c31ea": {
+  "en": "Investment",
+  "t": "निवेश"
+ },
+ "d8a05b05fb1e": {
+  "en": "Company or restaurant",
+  "t": "कंपनी या रेस्टोरेंट"
+ },
+ "9e3d184d46a1": {
+  "en": "Your role <1>(optional)</1>",
+  "t": "आपका पद <1>(वैकल्पिक)</1>"
+ },
+ "67c4d0506a44": {
+  "en": "Not applicable",
+  "t": "लागू नहीं"
+ },
+ "5d118267976b": {
+  "en": "Tell us more",
+  "t": "हमें और बताएँ"
+ },
+ "4fba49b06fc9": {
+  "en": "Send enquiry",
+  "t": "पूछताछ भेजें"
+ },
+ "3946ff101709": {
+  "en": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "t": "हम आपकी जानकारी सिर्फ़ जवाब देने के लिए इस्तेमाल करते हैं। हमारी <1>प्राइवेसी पॉलिसी</1> देखें।"
+ },
+ "128c401b986e": {
+  "en": "Enquiry received.",
+  "t": "पूछताछ मिल गई।"
+ },
+ "9b731b595c0c": {
+  "en": "Thanks. We’ll get back to you shortly.",
+  "t": "धन्यवाद। हम जल्द ही आपसे संपर्क करेंगे।"
+ },
+ "dbfdb45cfa76": {
+  "en": "Partners, Groups & Press Enquiries | MiseView",
+  "t": "पार्टनर, ग्रुप और प्रेस पूछताछ | MiseView"
+ },
+ "177b98bb4b0e": {
+  "en": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "t": "रेस्टोरेंट ग्रुप, सप्लायर, इंटीग्रेशन पार्टनर और प्रेस: MiseView को पूछताछ भेजें।"
+ },
+ "2b964e98268d": {
+  "en": "Enter your company or restaurant.",
+  "t": "अपनी कंपनी या रेस्टोरेंट का नाम डालें।"
+ },
+ "cfccf7795553": {
+  "en": "e.g. Owner, Head chef",
+  "t": "जैसे मालिक, हेड शेफ़"
+ },
+ "10ee1cada000": {
+  "en": "Tell us a little about your enquiry.",
+  "t": "अपनी पूछताछ के बारे में थोड़ा बताएँ।"
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "धन्यवाद"
+ },
+ "fa97725633bd": {
+  "en": "Got it.",
+  "t": "मिल गया।"
+ },
+ "858f9c252895": {
+  "en": "Your details arrived safely. We’ll be in touch soon.",
+  "t": "आपकी जानकारी सुरक्षित पहुँच गई है। हम जल्द ही संपर्क करेंगे।"
+ },
+ "786c530adb2e": {
+  "en": "<1>Back to home</1><2>Scan an invoice</2>",
+  "t": "<1>होम पर वापस</1><2>इनवॉइस स्कैन करें</2>"
+ },
+ "e24f43ad4a98": {
+  "en": "Thank you | MiseView",
+  "t": "धन्यवाद | MiseView"
+ },
+ "5a66c83a555b": {
+  "en": "Your submission was received.",
+  "t": "आपकी जानकारी मिल गई है।"
+ },
+ "1807837e70f0": {
+  "en": "This page isn’t on the menu.",
+  "t": "यह पेज मेन्यू में नहीं है।"
+ },
+ "aae5c0460d61": {
+  "en": "The link may be old or mistyped. These are good places to start.",
+  "t": "लिंक पुराना या गलत टाइप हुआ हो सकता है। शुरुआत के लिए ये अच्छी जगहें हैं।"
+ },
+ "e110faa3e0cd": {
+  "en": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "t": "<1>होम</1><2>प्रोडक्ट</2><3>कीमतें <4>→</4></3>"
+ },
+ "09e5187817d8": {
+  "en": "Page not found | MiseView",
+  "t": "पेज नहीं मिला | MiseView"
+ },
+ "af3f69e85511": {
+  "en": "The page you were looking for could not be found.",
+  "t": "आप जो पेज ढूँढ रहे थे, वह नहीं मिला।"
+ },
+ "222fb16a1201": {
+  "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "t": "आपने कम समय में बहुत सारे इनवॉइस स्कैन किए हैं। कृपया थोड़ी देर रुककर फिर कोशिश करें।"
+ },
+ "45a7a7158639": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "t": "आप मुफ़्त स्कैनर की आज की सीमा तक पहुँच गए हैं। ज़्यादा स्कैन करने के लिए https://app.miseview.com/signup पर MiseView का फ़्री ट्रायल शुरू करें।"
+ },
+ "0c65f192a173": {
+  "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "t": "मुफ़्त स्कैनर अपनी रोज़ की सीमा तक पहुँच गया है। कृपया कल फिर कोशिश करें।"
+ },
+ "b4feb5e6fd80": {
+  "en": "The free scanner is temporarily unavailable. Please try again later.",
+  "t": "मुफ़्त स्कैनर अभी कुछ समय के लिए उपलब्ध नहीं है। कृपया बाद में फिर कोशिश करें।"
+ },
+ "39c5c101c45a": {
+  "en": "This scanner can only be used from miseview.com.",
+  "t": "यह स्कैनर सिर्फ़ miseview.com से इस्तेमाल किया जा सकता है।"
+ },
+ "38f42dd10d48": {
+  "en": "The upload could not be read.",
+  "t": "अपलोड पढ़ा नहीं जा सका।"
+ },
+ "6af936763549": {
+  "en": "That file is too large. Please use a file under 7 MB.",
+  "t": "यह फ़ाइल बहुत बड़ी है। कृपया 7 MB से छोटी फ़ाइल इस्तेमाल करें।"
+ },
+ "51be37af90d2": {
+  "en": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "t": "कृपया एक फ़ोटो (JPEG, PNG, WebP) या PDF अपलोड करें।"
+ },
+ "593dae07ecf5": {
+  "en": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "t": "यह फ़ाइल सही फ़ोटो या PDF नहीं लगती। कृपया कोई दूसरी फ़ाइल आज़माएँ।"
+ },
+ "1329e565b465": {
+  "en": "Please complete the verification and try again.",
+  "t": "कृपया वेरिफ़िकेशन पूरा करें और फिर कोशिश करें।"
+ },
+ "cba41814177b": {
+  "en": "lb",
+  "t": "पाउंड"
+ },
+ "526c6e03564b": {
+  "en": "oz",
+  "t": "औंस"
+ },
+ "212a18f0a2b1": {
+  "en": "fl oz",
+  "t": "फ़्लूइड औंस"
+ },
+ "03ec648cb18e": {
+  "en": "gal",
+  "t": "गैलन"
+ },
+ "b6f9e6ea09c1": {
+  "en": "qt",
+  "t": "क्वार्ट"
+ },
+ "bc811258ae9f": {
+  "en": "pt",
+  "t": "पिंट"
+ },
+ "2c80b2a2bbaf": {
+  "en": "ea",
+  "t": "पीस"
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "प्रति पीस"
+ },
+ "1389845b02c0": {
+  "en": "kg",
+  "t": "किलो"
+ },
+ "54fd1711209f": {
+  "en": "g",
+  "t": "ग्राम"
+ },
+ "07c342be6e56": {
+  "en": "l",
+  "t": "लीटर"
+ },
+ "d160e0986aca": {
+  "en": "L",
+  "t": "लीटर"
+ },
+ "b331fc67af2f": {
+  "en": "ml",
+  "t": "मि.ली."
+ },
+ "0df9eea0bad5": {
+  "en": "unit",
+  "t": "यूनिट"
+ },
+ "6406510c31e0": {
+  "en": "case",
+  "t": "केस"
+ },
+ "04500e0d54e0": {
+  "en": "dozen",
+  "t": "दर्जन"
+ },
+ "6c9fc9908984": {
+  "en": "Close menu",
+  "t": "मेन्यू बंद करें"
+ },
+ "ab90d9d736f9": {
+  "en": "This field is required.",
+  "t": "यह फ़ील्ड भरना ज़रूरी है।"
+ },
+ "75d15267ea4e": {
+  "en": "Enter a valid email address, like name@restaurant.com.",
+  "t": "सही ईमेल पता डालें, जैसे name@restaurant.com।"
+ },
+ "962bc148a616": {
+  "en": "Check the format of this field.",
+  "t": "इस फ़ील्ड का फ़ॉर्मेट जाँचें।"
+ },
+ "91551fa5a2fd": {
+  "en": "This looks too short.",
+  "t": "यह बहुत छोटा लगता है।"
+ },
+ "709d64b628d0": {
+  "en": "This is too long.",
+  "t": "यह बहुत लंबा है।"
+ },
+ "aec179948893": {
+  "en": "Please check the highlighted fields.",
+  "t": "कृपया हाइलाइट किए गए फ़ील्ड जाँचें।"
+ },
+ "cf765512cc6d": {
+  "en": "Sending…",
+  "t": "भेजा जा रहा है…"
+ },
+ "9de5a331d990": {
+  "en": "Thanks. We received your submission.",
+  "t": "धन्यवाद। हमें आपकी जानकारी मिल गई है।"
+ },
+ "b8a6a0919292": {
+  "en": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "t": "यह नहीं भेजा जा सका। अपना कनेक्शन जाँचें और फिर कोशिश करें। अगर बार-बार ऐसा हो, तो संपर्क पेज से हमें ईमेल करें।"
+ },
+ "329d1c3bd1af": {
+  "en": "Enter a whole number from {min} to {max}.",
+  "t": "{min} से {max} तक की कोई पूर्ण संख्या डालें।"
+ },
+ "710d2f4ee941": {
+  "en": "Enter a number from {min} to {max}.",
+  "t": "{min} से {max} तक की कोई संख्या डालें।"
+ },
+ "08831924dbc1": {
+  "en": "Under 1 min",
+  "t": "1 मिनट से कम"
+ },
+ "a47d8efbcf4d": {
+  "en": "{m} min",
+  "t": "{m} मिनट"
+ },
+ "c650b3cefb97": {
+  "en": "{h} hrs",
+  "t": "{h} घंटे"
+ },
+ "406f5682c2d1": {
+  "en": "{h} hr",
+  "t": "{h} घंटा"
+ },
+ "698d7aaa30dd": {
+  "en": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "t": "आपकी मौजूदा फ़ूड कॉस्ट ({fc}%) से ज़्यादा नहीं हो सकती। {fc} अंक इस्तेमाल किए जा रहे हैं।"
+ },
+ "5c681f9a12d5": {
+  "en": "Not from cash savings",
+  "t": "नकद बचत से नहीं"
+ },
+ "3516f559c3fb": {
+  "en": "Under 1 day",
+  "t": "1 दिन से कम"
+ },
+ "a55aaec450c5": {
+  "en": "More than a year",
+  "t": "एक साल से ज़्यादा"
+ },
+ "c752c6dea2f9": {
+  "en": "{n} days",
+  "t": "{n} दिन"
+ },
+ "7ee59d6fabe1": {
+  "en": "Per-location revenue × {n} locations = {total} a year.",
+  "t": "प्रति लोकेशन आमदनी × {n} लोकेशन = {total} प्रति वर्ष।"
+ },
+ "c6ad6c916d46": {
+  "en": "Per-location revenue × 1 location = {total} a year.",
+  "t": "प्रति लोकेशन आमदनी × 1 लोकेशन = {total} प्रति वर्ष।"
+ },
+ "8ceb003afaf7": {
+  "en": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "t": "सभी {n} लोकेशन की कुल आमदनी = {total} प्रति वर्ष, दोबारा गुणा नहीं किया गया।"
+ },
+ "71bb4287b702": {
+  "en": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "t": "आपकी लोकेशन की कुल आमदनी = {total} प्रति वर्ष, दोबारा गुणा नहीं किया गया।"
+ },
+ "10e654799101": {
+  "en": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "t": "सालाना ब्योरा: फ़ूड कॉस्ट बचत {food}, पेरोल बचत {payroll}, दूसरे कामों में लगा समय {realloc}, घटाया गया सब्सक्रिप्शन {sub}, शुद्ध आर्थिक लाभ {net}।"
+ },
+ "039dbf6c70ce": {
+  "en": "At {price}/month and ${rate}/hour.",
+  "t": "{price}/माह और ${rate}/घंटा पर।"
+ },
+ "e3cacdcf6ecf": {
+  "en": "Chicken breast, boneless",
+  "t": "चिकन ब्रेस्ट, बोनलेस"
+ },
+ "2d6b29b467e0": {
+  "en": "Brioche buns, 4\"",
+  "t": "ब्रियोश बन, 4\""
+ },
+ "8dd067efd326": {
+  "en": "Mayonnaise, heavy duty",
+  "t": "मेयोनेज़, हेवी ड्यूटी"
+ },
+ "1ae1d8d51021": {
+  "en": "All-purpose flour",
+  "t": "मैदा (ऑल-पर्पस)"
+ },
+ "a68666bdf0e8": {
+  "en": "Canola fry oil",
+  "t": "कनोला फ़्राई ऑयल"
+ },
+ "20afaf977e12": {
+  "en": "Breading",
+  "t": "ब्रेडिंग"
+ },
+ "e9c35cbc519b": {
+  "en": "flour, buttermilk, oil",
+  "t": "मैदा, बटरमिल्क, ऑयल"
+ },
+ "a99a6854c87d": {
+  "en": "Smash burger",
+  "t": "स्मैश बर्गर"
+ },
+ "95ec05297c8c": {
+  "en": "No change",
+  "t": "कोई बदलाव नहीं"
+ },
+ "4753ca76c7f3": {
+  "en": "Reading sample invoice…",
+  "t": "सैंपल इनवॉइस पढ़ा जा रहा है…"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "टोटल"
+ },
+ "074ab1871c9c": {
+  "en": "Recipe costs updated",
+  "t": "रेसिपी लागत अपडेट हो गई"
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "ध्यान दें"
+ },
+ "e29a79fe0c34": {
+  "en": "Review",
+  "t": "जाँचें"
+ },
+ "30aa2f6018b3": {
+  "en": "No chicken",
+  "t": "चिकन नहीं"
+ },
+ "5558e64ba1db": {
+  "en": "Reading the invoice…",
+  "t": "इनवॉइस पढ़ा जा रहा है…"
+ },
+ "3416f9b80b60": {
+  "en": "Finding every line item…",
+  "t": "हर लाइन आइटम खोजा जा रहा है…"
+ },
+ "5ad37b4f819f": {
+  "en": "Reading pack sizes…",
+  "t": "पैक साइज़ पढ़े जा रहे हैं…"
+ },
+ "183dfde0b391": {
+  "en": "Working out your price per unit…",
+  "t": "आपकी प्रति यूनिट कीमत निकाली जा रही है…"
+ },
+ "ff2538b7cbed": {
+  "en": "Checking the math…",
+  "t": "हिसाब जाँचा जा रहा है…"
+ },
+ "03eb00f1916e": {
+  "en": "Almost there…",
+  "t": "बस थोड़ी देर और…"
+ },
+ "de747d6222f2": {
+  "en": "Please choose a photo or a PDF of your invoice.",
+  "t": "कृपया अपने इनवॉइस की फ़ोटो या PDF चुनें।"
+ },
+ "4f2a21b92f34": {
+  "en": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "t": "यह PDF 7 MB से बड़ी है। छोटी कॉपी एक्सपोर्ट करके या पेज की फ़ोटो लेकर आज़माएँ।"
+ },
+ "08e491317b1d": {
+  "en": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "t": "यह फ़ोटो फ़ॉर्मेट आपके ब्राउज़र में नहीं खुल सकता। कृपया JPEG या PNG इस्तेमाल करें, या अपने कैमरे को “Most compatible” पर सेट करें।"
+ },
+ "40751042e595": {
+  "en": "We couldn’t scan that one.",
+  "t": "हम इसे स्कैन नहीं कर सके।"
+ },
+ "36c4a06fc249": {
+  "en": "Scanning…",
+  "t": "स्कैन हो रहा है…"
+ },
+ "9a3ea0598e7f": {
+  "en": "Something went wrong. Please try again.",
+  "t": "कुछ गड़बड़ हो गई। कृपया फिर कोशिश करें।"
+ },
+ "5c20ad9c30cb": {
+  "en": "The scan was interrupted. Please try again.",
+  "t": "स्कैन बीच में रुक गया। कृपया फिर कोशिश करें।"
+ },
+ "67124f44ff88": {
+  "en": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "t": "यह सप्लायर इनवॉइस नहीं लगता। पूरे इनवॉइस पेज की फ़ोटो आज़माएँ।"
+ },
+ "5807972952d4": {
+  "en": "Pack size unclear",
+  "t": "पैक साइज़ साफ़ नहीं"
+ },
+ "ba03aa8b94b1": {
+  "en": "Supplier invoice",
+  "t": "सप्लायर इनवॉइस"
+ },
+ "f71106fefb6b": {
+  "en": "Invoice {n}",
+  "t": "इनवॉइस {n}"
+ },
+ "d0e61e115e0b": {
+  "en": "Invoice details not printed",
+  "t": "इनवॉइस का विवरण छपा नहीं है"
+ },
+ "4a76e9ac398a": {
+  "en": "1 item read",
+  "t": "1 आइटम पढ़ा गया"
+ },
+ "9aee2e9572ab": {
+  "en": "{n} items read",
+  "t": "{n} आइटम पढ़े गए"
+ },
+ "e77e8b5fd3a3": {
+  "en": "{n} priced per unit",
+  "t": "{n} की प्रति यूनिट कीमत निकली"
+ },
+ "ddf9d0a939fb": {
+  "en": "Lines add up to the subtotal",
+  "t": "लाइनों का जोड़ सबटोटल से मेल खाता है"
+ },
+ "2ce8b683121f": {
+  "en": "Lines total {lines}, invoice says {subtotal}",
+  "t": "लाइनों का टोटल {lines}, इनवॉइस में {subtotal}"
+ },
+ "1f4d16b001d4": {
+  "en": "{n} to review",
+  "t": "{n} की जाँच बाकी"
+ },
+ "ddb3cacefb82": {
+  "en": "Check flags",
+  "t": "चेतावनियाँ जाँचें"
+ },
+ "9591213329cb": {
+  "en": "Math doesn’t add up",
+  "t": "हिसाब मेल नहीं खाता"
+ },
+ "99d4ceaeba01": {
+  "en": "Low confidence",
+  "t": "कम भरोसा"
+ },
+ "97f7359ed801": {
+  "en": "Subtotal",
+  "t": "सबटोटल"
+ },
+ "9be70f66f8dd": {
+  "en": "Tax",
+  "t": "टैक्स"
+ },
+ "50d6d206a126": {
+  "en": "1 ingredient",
+  "t": "1 सामग्री"
+ },
+ "175d2d030d82": {
+  "en": "{n} ingredients",
+  "t": "{n} सामग्रियाँ"
+ },
+ "9573c1f80d8f": {
+  "en": "Week {n}",
+  "t": "हफ़्ता {n}"
+ },
+ "543989167732": {
+  "en": "Sales {v}",
+  "t": "बिक्री {v}"
+ },
+ "d10f62616cd2": {
+  "en": "Food cost {v}",
+  "t": "फ़ूड कॉस्ट {v}"
+ },
+ "b6e64f78009a": {
+  "en": "Kept {v}",
+  "t": "बचा {v}"
+ },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "हो गया"
+ },
+ "ae18b70a520d": {
+  "en": "Reading…",
+  "t": "पढ़ा जा रहा है…"
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "तैयार"
+ },
+ "536d1becc4f5": {
+  "en": "▲ {pct} since last invoice",
+  "t": "▲ पिछले इनवॉइस से {pct}"
+ },
+ "e4ec86e92355": {
+  "en": "last invoice",
+  "t": "पिछला इनवॉइस"
+ },
+ "ebed2e438929": {
+  "en": "{price} per pound",
+  "t": "{price} प्रति पाउंड"
+ },
+ "cef0efe31b8c": {
+  "en": "cost {cost} · food cost {fc}",
+  "t": "लागत {cost} · फ़ूड कॉस्ट {fc}"
+ },
+ "584a3de23aee": {
+  "en": "Review price",
+  "t": "कीमत जाँचें"
+ }
+}
