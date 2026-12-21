@@ -3,9 +3,10 @@
   const fileIn = $('inv-file');
   if (!fileIn) return;
 
+  const T = window.mvT || ((x, v) => (v ? x.replace(/\{(\w+)\}/g, (m, k) => (k in v ? String(v[k]) : m)) : x));
   const MAX_BYTES = 7 * 1024 * 1024;
   const MAX_SIDE = 2000;
-  const STAGES = ['Reading the invoice…', 'Finding every line item…', 'Reading pack sizes…', 'Working out your price per unit…', 'Checking the math…', 'Almost there…'];
+  const STAGES = [T('Reading the invoice…'), T('Finding every line item…'), T('Reading pack sizes…'), T('Working out your price per unit…'), T('Checking the math…'), T('Almost there…')];
   const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const money = (n, cur = 'USD') => (n == null ? '—' : n.toLocaleString('en-US', { style: 'currency', currency: /^[A-Z]{3}$/.test(cur) ? cur : 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 }));
   const unitMoney = (n, cur) => (n == null ? '—' : n.toLocaleString('en-US', { style: 'currency', currency: /^[A-Z]{3}$/.test(cur) ? cur : 'USD', minimumFractionDigits: n < 0.1 ? 3 : 2, maximumFractionDigits: n < 0.1 ? 3 : 2 }));
@@ -19,8 +20,8 @@
   /* ---------- choosing a file ---------- */
   function pick(f) {
     if (!f) return;
-    if (!(f.type.startsWith('image/') || f.type === 'application/pdf')) return fail('Please choose a photo or a PDF of your invoice.');
-    if (f.type === 'application/pdf' && f.size > MAX_BYTES) return fail('That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.');
+    if (!(f.type.startsWith('image/') || f.type === 'application/pdf')) return fail(T('Please choose a photo or a PDF of your invoice.'));
+    if (f.type === 'application/pdf' && f.size > MAX_BYTES) return fail(T('That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.'));
     file = f;
     if (previewUrl) URL.revokeObjectURL(previewUrl);
     previewUrl = null;
@@ -56,7 +57,7 @@
     if (f.type === 'application/pdf') return { mediaType: 'application/pdf', data: await toB64(f) };
     let bmp;
     try { bmp = await createImageBitmap(f); } catch {
-      throw new Error('This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.');
+      throw new Error(T('This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.'));
     }
     const k = Math.min(1, MAX_SIDE / Math.max(bmp.width, bmp.height));
     const c = document.createElement('canvas');
@@ -71,7 +72,7 @@
 
   /* ---------- scanning ---------- */
   function fail(msg) {
-    $('inv-err').innerHTML = `<b>We couldn’t scan that one.</b><p>${esc(msg)}</p>`;
+    $('inv-err').innerHTML = `<b>${esc(T('We couldn’t scan that one.'))}</b><p>${esc(T(msg))}</p>`;   // server messages are in the dictionary too
     show('inv-err');
   }
   async function scan() {
@@ -80,7 +81,7 @@
     const track = window.mvTrack || (() => {});
     track('scan_invoice_start', { method: file.type === 'application/pdf' ? 'pdf' : 'photo' });
     $('inv-go').disabled = true;
-    $('inv-go').textContent = 'Scanning…';
+    $('inv-go').textContent = T('Scanning…');
     $('inv-preview').classList.add('scanning');
     show('inv-working');
     let si = 0;
@@ -90,7 +91,7 @@
       const payload = await prepare(file);
       const res = await fetch('/api/scan-invoice', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
       if (!res.ok || !res.body) {
-        let msg = 'Something went wrong. Please try again.';
+        let msg = T('Something went wrong. Please try again.');
         try { msg = (await res.json()).error || msg; } catch {}
         throw new Error(msg);
       }
@@ -109,20 +110,20 @@
         }
         if (done) break;
       }
-      if (!out) throw new Error('The scan was interrupted. Please try again.');
-      if (!out.is_invoice || !out.items.length) throw new Error(out.reason || 'This doesn’t look like a supplier invoice. Try a photo of the full invoice page.');
+      if (!out) throw new Error(T('The scan was interrupted. Please try again.'));
+      if (!out.is_invoice || !out.items.length) throw new Error(out.reason || T('This doesn’t look like a supplier invoice. Try a photo of the full invoice page.'));
       last = out;
       render(out);
       addToBook(out);
       track('scan_invoice_complete', { result: 'success' });
     } catch (e) {
       track('scan_invoice_complete', { result: 'error' });
-      fail(e.message || 'Something went wrong. Please try again.');
+      fail(e.message || T('Something went wrong. Please try again.'));
     } finally {
       clearInterval(tick);
       busy = false;
       $('inv-go').disabled = !file;
-      $('inv-go').textContent = 'Scan invoice';
+      $('inv-go').textContent = T('Scan invoice');
       $('inv-preview').classList.remove('scanning');
     }
   }
@@ -131,33 +132,33 @@
   /* ---------- results ---------- */
   const priceCell = (it, cur) => {
     if (it.kind !== 'product') return `<td class="price muted">—</td>`;
-    if (it.cost_per_base_unit != null && it.base_unit) return `<td class="price"><b>${unitMoney(it.cost_per_base_unit, cur)}</b><span>/ ${esc(it.base_unit)}</span></td>`;
-    if (it.unit_price != null) return `<td class="price"><b>${unitMoney(it.unit_price, cur)}</b><span>/ ${esc(it.quantity_unit || 'unit')}</span><em>Pack size unclear</em></td>`;
+    if (it.cost_per_base_unit != null && it.base_unit) return `<td class="price"><b>${unitMoney(it.cost_per_base_unit, cur)}</b><span>/ ${esc(T(it.base_unit))}</span></td>`;
+    if (it.unit_price != null) return `<td class="price"><b>${unitMoney(it.unit_price, cur)}</b><span>/ ${esc(it.quantity_unit ? T(it.quantity_unit) : T('unit'))}</span><em>${esc(T('Pack size unclear'))}</em></td>`;
     return `<td class="price muted">—</td>`;
   };
   function render(r) {
     const cur = r.currency;
-    $('r-supplier').textContent = r.supplier || 'Supplier invoice';
-    $('r-meta').textContent = [r.invoice_number && `Invoice ${r.invoice_number}`, r.invoice_date].filter(Boolean).join(' · ') || 'Invoice details not printed';
+    $('r-supplier').textContent = r.supplier || T('Supplier invoice');
+    $('r-meta').textContent = [r.invoice_number && T('Invoice {n}', { n: r.invoice_number }), r.invoice_date].filter(Boolean).join(' · ') || T('Invoice details not printed');
     const products = r.items.filter((i) => i.kind === 'product');
     const flagged = r.items.filter((i) => i.math_ok === false || i.confidence === 'low');
-    const checks = [`<span class="chip ok">✓ ${products.length} item${products.length === 1 ? '' : 's'} read</span>`];
-    checks.push(`<span class="chip ok">✓ ${products.filter((i) => i.cost_per_base_unit != null).length} priced per unit</span>`);
-    if (r.subtotal_ok === true) checks.push(`<span class="chip ok">✓ Lines add up to the subtotal</span>`);
-    if (r.subtotal_ok === false) checks.push(`<span class="chip alert">Lines total ${money(r.line_sum, cur)}, invoice says ${money(r.subtotal, cur)}</span>`);
-    if (flagged.length) checks.push(`<span class="chip alert">${flagged.length} to review</span>`);
+    const checks = [`<span class="chip ok">✓ ${esc(T(products.length === 1 ? '1 item read' : '{n} items read', { n: products.length }))}</span>`];
+    checks.push(`<span class="chip ok">✓ ${esc(T('{n} priced per unit', { n: products.filter((i) => i.cost_per_base_unit != null).length }))}</span>`);
+    if (r.subtotal_ok === true) checks.push(`<span class="chip ok">✓ ${esc(T('Lines add up to the subtotal'))}</span>`);
+    if (r.subtotal_ok === false) checks.push(`<span class="chip alert">${esc(T('Lines total {lines}, invoice says {subtotal}', { lines: money(r.line_sum, cur), subtotal: money(r.subtotal, cur) }))}</span>`);
+    if (flagged.length) checks.push(`<span class="chip alert">${esc(T('{n} to review', { n: flagged.length }))}</span>`);
     $('r-checks').innerHTML = checks.join('');
-    $('r-chip').textContent = flagged.length || r.subtotal_ok === false ? 'Check flags' : 'Extracted';
+    $('r-chip').textContent = flagged.length || r.subtotal_ok === false ? T('Check flags') : T('Extracted');
     $('r-chip').className = 'chip ' + (flagged.length || r.subtotal_ok === false ? 'alert' : 'ok');
     const order = [...products, ...r.items.filter((i) => i.kind !== 'product')];
     $('r-rows').innerHTML = order.map((it, i) => {
-      const flag = it.math_ok === false ? '<i class="flag">Math doesn’t add up</i>' : it.confidence === 'low' ? '<i class="flag">Low confidence</i>' : '';
-      return `<tr class="${it.kind}${flag ? ' review' : ''}" style="--i:${Math.min(i, 14)}"><td><b>${esc(it.ingredient || it.description)}</b><small>${esc(it.description)}${it.item_code ? ' · #' + esc(it.item_code) : ''}</small>${flag}</td><td>${esc(it.pack || '—')}</td><td>${it.quantity != null ? esc(num(it.quantity)) + ' ' + esc(it.quantity_unit || '') : '—'}</td><td>${money(it.line_total, cur)}</td>${priceCell(it, cur)}</tr>`;
+      const flag = it.math_ok === false ? `<i class="flag">${esc(T('Math doesn’t add up'))}</i>` : it.confidence === 'low' ? `<i class="flag">${esc(T('Low confidence'))}</i>` : '';
+      return `<tr class="${it.kind}${flag ? ' review' : ''}" style="--i:${Math.min(i, 14)}"><td><b>${esc(it.ingredient || it.description)}</b><small>${esc(it.description)}${it.item_code ? ' · #' + esc(it.item_code) : ''}</small>${flag}</td><td>${esc(it.pack || '—')}</td><td>${it.quantity != null ? esc(num(it.quantity)) + ' ' + esc(it.quantity_unit ? T(it.quantity_unit) : '') : '—'}</td><td>${money(it.line_total, cur)}</td>${priceCell(it, cur)}</tr>`;
     }).join('');
     const tot = [];
-    if (r.subtotal != null) tot.push(`<span>Subtotal <b>${money(r.subtotal, cur)}</b></span>`);
-    if (r.tax != null) tot.push(`<span>Tax <b>${money(r.tax, cur)}</b></span>`);
-    if (r.total != null) tot.push(`<span>Total <b>${money(r.total, cur)}</b></span>`);
+    if (r.subtotal != null) tot.push(`<span>${esc(T('Subtotal'))} <b>${money(r.subtotal, cur)}</b></span>`);
+    if (r.tax != null) tot.push(`<span>${esc(T('Tax'))} <b>${money(r.tax, cur)}</b></span>`);
+    if (r.total != null) tot.push(`<span>${esc(T('Total'))} <b>${money(r.total, cur)}</b></span>`);
     $('r-totals').innerHTML = tot.join('');
     show('inv-result');
     $('inv-result').classList.remove('in'); void $('inv-result').offsetWidth; $('inv-result').classList.add('in');
@@ -172,14 +173,14 @@
       book.set(key, { name: it.ingredient || it.description, unit: it.base_unit, supplier: r.supplier || '—', cur: r.currency, price: it.cost_per_base_unit, prev: prev ? prev.price : null });
     });
     const rows = [...book.values()].sort((a, b) => (b.prev != null) - (a.prev != null) || a.name.localeCompare(b.name));
-    $('pb-count').textContent = `${rows.length} ingredient${rows.length === 1 ? '' : 's'}`;
+    $('pb-count').textContent = T(rows.length === 1 ? '1 ingredient' : '{n} ingredients', { n: rows.length });
     $('pb-rows').innerHTML = rows.map((v) => {
       let ch = '<span class="muted">—</span>';
       if (v.prev != null && v.prev > 0) {
         const pct = (v.price - v.prev) / v.prev * 100;
-        ch = Math.abs(pct) < 0.05 ? '<span class="chip">No change</span>' : `<span class="chip ${pct > 0 ? 'alert' : 'ok'}">${pct > 0 ? '▲ +' : '▼ '}${pct.toFixed(1)}%</span>`;
+        ch = Math.abs(pct) < 0.05 ? `<span class="chip">${esc(T('No change'))}</span>` : `<span class="chip ${pct > 0 ? 'alert' : 'ok'}">${pct > 0 ? '▲ +' : '▼ '}${pct.toFixed(1)}%</span>`;
       }
-      return `<tr><td><b>${esc(v.name)}</b></td><td>${esc(v.supplier)}</td><td><b>${unitMoney(v.price, v.cur)}</b> / ${esc(v.unit)}</td><td>${v.prev != null ? unitMoney(v.prev, v.cur) + ' / ' + esc(v.unit) : '<span class="muted">—</span>'}</td><td>${ch}</td></tr>`;
+      return `<tr><td><b>${esc(v.name)}</b></td><td>${esc(v.supplier)}</td><td><b>${unitMoney(v.price, v.cur)}</b> / ${esc(T(v.unit))}</td><td>${v.prev != null ? unitMoney(v.prev, v.cur) + ' / ' + esc(T(v.unit)) : '<span class="muted">—</span>'}</td><td>${ch}</td></tr>`;
     }).join('');
     $('pricebook').hidden = false;
   }

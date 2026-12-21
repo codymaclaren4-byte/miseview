@@ -6,15 +6,16 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const track = window.mvTrack || (() => {});
+  const T = window.mvT || ((s, v) => (v ? s.replace(/\{(\w+)\}/g, (m, k) => (k in v ? String(v[k]) : m)) : s));
   const monthlyPrice = Number($('[data-monthly-price]')?.value);
   const annualPrice = monthlyPrice * 12;
   const minutesToBreakEven = (hourlyCost) => Math.round((annualPrice / 52 / hourlyCost) * 60);
   const money = (n) => (n < -0.5 ? '−' : '') + '$' + Math.round(Math.abs(n)).toLocaleString('en-US');
   const fmtMinutes = (m) => {
-    if (m < 1) return 'Under 1 min';
-    if (m < 60) return `${m} min`;
+    if (m < 1) return T('Under 1 min');
+    if (m < 60) return T('{m} min', { m });
     const h = Math.floor(m / 60), r = m % 60;
-    return `${h} hr${h > 1 ? 's' : ''}${r ? ` ${r} min` : ''}`;
+    return T(h > 1 ? '{h} hrs' : '{h} hr', { h }) + (r ? ' ' + T('{m} min', { m: r }) : '');
   };
   const once = (() => { const seen = new Set(); return (k, fn) => { if (!seen.has(k)) { seen.add(k); fn(); } }; })();
 
@@ -147,7 +148,7 @@
     const render = () => {
       const r = calc();
       // Cross-field validation: the reduction can't exceed current food cost.
-      binds.red?.error(st.red > st.fc ? `Can’t be more than your current food cost (${st.fc}%). Using ${st.fc} points.` : '');
+      binds.red?.error(st.red > st.fc ? T('Can’t be more than your current food cost ({fc}%). Using {fc} points.', { fc: st.fc }) : '');
 
       show(out('netEcon')[0], r.netEcon, money);
       show(out('netEconM')[0], r.netEcon, money);
@@ -167,10 +168,10 @@
       put('yr', Math.round(r.annualHrs).toLocaleString('en-US'));
       put('newFc', (st.fc - r.red).toFixed(1) + '%');
       put('be', r.beMin == null ? '—' : fmtMinutes(r.beMin));
-      put('payback', r.payback == null ? 'Not from cash savings' : r.payback < 1 ? 'Under 1 day' : r.payback > 365 ? 'More than a year' : `${Math.round(r.payback)} days`);
+      put('payback', r.payback == null ? T('Not from cash savings') : r.payback < 1 ? T('Under 1 day') : r.payback > 365 ? T('More than a year') : T('{n} days', { n: Math.round(r.payback) }));
       put('basisNote', st.basis === 'per'
-        ? `Per-location revenue × ${r.locs} location${r.locs > 1 ? 's' : ''} = ${money(r.annualRev)} a year.`
-        : `Combined revenue for ${r.locs > 1 ? `all ${r.locs} locations` : 'your location'} = ${money(r.annualRev)} a year, not multiplied again.`);
+        ? T(r.locs > 1 ? 'Per-location revenue × {n} locations = {total} a year.' : 'Per-location revenue × 1 location = {total} a year.', { n: r.locs, total: money(r.annualRev) })
+        : T(r.locs > 1 ? 'Combined revenue for all {n} locations = {total} a year, not multiplied again.' : 'Combined revenue for your location = {total} a year, not multiplied again.', { n: r.locs, total: money(r.annualRev) }));
 
       // Waterfall
       const segs = { food: [0, r.food], payroll: [r.food, r.food + r.payroll], realloc: [r.food + r.payroll, r.gross], sub: [r.gross - r.subYr, r.gross], net: [Math.min(0, r.netEcon), Math.max(0, r.netEcon)] };
@@ -183,7 +184,7 @@
         el.style.setProperty('--a', (((Math.min(a, b) - lo) / span) * 100).toFixed(2));
         el.style.setProperty('--w', ((Math.abs(b - a) / span) * 100).toFixed(2));
       });
-      $('.waterfall', roiEl)?.setAttribute('aria-label', `Annual breakdown: food cost savings ${money(r.food)}, payroll savings ${money(r.payroll)}, reallocated time ${money(r.realloc)}, subscription minus ${money(r.subYr)}, net economic benefit ${money(r.netEcon)}.`);
+      $('.waterfall', roiEl)?.setAttribute('aria-label', T('Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.', { food: money(r.food), payroll: money(r.payroll), realloc: money(r.realloc), sub: money(r.subYr), net: money(r.netEcon) }));
     };
 
     const touched = () => once('roi', () => track('calculator_interaction', { calculator: 'roi' }));
@@ -211,7 +212,7 @@
     const rows = $$('#be-rows tr', be);
     const render = (rate) => {
       $('#be-out', be).textContent = fmtMinutes(minutesToBreakEven(rate));
-      $('#be-sub', be).textContent = `At ${money(monthlyPrice)}/month and $${rate}/hour.`;
+      $('#be-sub', be).textContent = T('At {price}/month and ${rate}/hour.', { price: money(monthlyPrice), rate });
       rows.forEach((row) => {
         const selected = Number(row.dataset.rate) === rate;
         row.classList.toggle('sel', selected);

@@ -10,6 +10,7 @@
   const fx = root.classList.contains('fx');
   const finePointer = matchMedia('(pointer: fine)').matches;
   const track = window.mvTrack || (() => {});
+  const T = window.mvT || ((x, v) => (v ? x.replace(/\{(\w+)\}/g, (m, k) => (k in v ? String(v[k]) : m)) : x));
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const lerp = (a, b, t) => a + (b - a) * t;
   const seg = (p, a, b) => clamp((p - a) / (b - a));              // 0→1 while p moves from a to b
@@ -67,7 +68,7 @@
         const b = chart._bars[i], w = b.w;
         chart._bars.forEach((x, j) => x.g.classList.toggle("hover", j === i));
         plot.classList.add("hovering");
-        tip.innerHTML = `<b>Week ${i + 1}</b><span>Sales ${money0(w[0])}</span><span>Food cost ${w[1].toFixed(1)}%</span><span>Kept ${money0(kept(w))}</span>`;
+        tip.innerHTML = `<b>${T('Week {n}', { n: i + 1 })}</b><span>${T('Sales {v}', { v: money0(w[0]) })}</span><span>${T('Food cost {v}', { v: w[1].toFixed(1) + '%' })}</span><span>${T('Kept {v}', { v: money0(kept(w)) })}</span>`;
         tip.style.setProperty("--x", ((b.x + b.bw / 2) / chart._W * 100).toFixed(2) + "%");
         tip.hidden = false;
       });
@@ -153,14 +154,14 @@
       lines.forEach((l, i) => l.classList.toggle('read', i < read));
       chips.forEach((c, i) => c.classList.toggle('on', i < read || (c.classList.contains('check') && p > 0.84)));
       const n = $('[data-lines]', el); if (n) n.textContent = String(Math.min(read, lines.length));
-      const t = $('[data-secs]', el); if (t) t.textContent = p > 0.84 ? 'Done' : read ? 'Reading…' : 'Ready';
+      const t = $('[data-secs]', el); if (t) t.textContent = p > 0.84 ? T('Done') : read ? T('Reading…') : T('Ready');
       if (p > 0.84) once('scan', () => track('story_progress', { step: 'scan' }));
     },
     ripple(el, p) {
       const t = ease(seg(p, 0.12, 0.7));
       const price = lerp(BASE, NEW, t);
       $('[data-price]', el).textContent = usd(price);
-      $('[data-price-delta]', el).textContent = t > 0.01 ? `▲ ${pct((price / BASE - 1) * 100)} since last invoice` : 'last invoice';
+      $('[data-price-delta]', el).textContent = t > 0.01 ? T('▲ {pct} since last invoice', { pct: pct((price / BASE - 1) * 100) }) : T('last invoice');
       $$('.plate', el).forEach((pl, i) => {
         const it = MENU[i];
         const m = margin(it, price);
@@ -291,15 +292,15 @@
       out.textContent = usd(p);
       const fill = ((p - Number(range.min)) / (Number(range.max) - Number(range.min))) * 100;
       range.style.setProperty('--fill', fill.toFixed(1) + '%');
-      range.setAttribute('aria-valuetext', `${usd(p)} per pound`);
+      range.setAttribute('aria-valuetext', T('{price} per pound', { price: usd(p) }));
       dishes.forEach((d, i) => {
         const it = MENU[i];
         const fc = (cost(it, p) / it.price) * 100;
         $('.m', d).textContent = pct(100 - fc);
-        $('.s', d).textContent = `cost ${usd(cost(it, p))} · food cost ${pct(fc)}`;
+        $('.s', d).textContent = T('cost {cost} · food cost {fc}', { cost: usd(cost(it, p)), fc: pct(fc) });
         const state = fc <= TARGET ? 'healthy' : fc <= TARGET + 4 ? 'watch' : 'review';
         d.dataset.state = state;
-        $('.st', d).textContent = state === 'healthy' ? 'Healthy' : state === 'watch' ? 'Watch' : 'Review price';
+        $('.st', d).textContent = state === 'healthy' ? T('Healthy') : state === 'watch' ? T('Watch') : T('Review price');
       });
       const m = monthly(p);
       total.textContent = (m < -0.5 ? '−' : m > 0.5 ? '+' : '') + usd(Math.abs(m), 0);

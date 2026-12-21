@@ -4,6 +4,16 @@
 (() => {
   'use strict';
 
+  /* Translations: translated pages (/es, /fr, /zh) load /<lang>/strings.js before this file. mvT returns the
+     English text unchanged on English pages, or when a string has no translation. {name} fills in values. */
+  const STRINGS = window.MV_STRINGS || {};
+  const T = (s, vars) => {
+    let out = Object.prototype.hasOwnProperty.call(STRINGS, s) ? STRINGS[s] : s;
+    if (vars) out = out.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
+    return out;
+  };
+  window.mvT = T;
+
   /* Footer copyright year: the HTML carries a static fallback year. */
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
 
@@ -78,7 +88,7 @@
   if (toggle && panel) {
     const setOpen = (open) => {
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      toggle.setAttribute('aria-label', open ? T('Close menu') : T('Open menu'));
       panel.classList.toggle('is-open', open);
       header.classList.toggle('is-open', open);
       document.documentElement.classList.toggle('nav-locked', open);
@@ -93,6 +103,12 @@
     });
     window.matchMedia('(min-width: 961px)').addEventListener('change', (m) => { if (m.matches) setOpen(false); });
   }
+
+  /* Language menu: a <details> (works without JavaScript); close it on Escape or a click elsewhere. */
+  document.querySelectorAll('.lang-menu').forEach((menu) => {
+    document.addEventListener('click', (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+    menu.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
+  });
 
   /* ---------------- Motion helpers ---------------- */
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -150,12 +166,12 @@
      Netlify Forms, submitted in place. Without JavaScript the forms still post
      normally and land on /thanks. */
   const MESSAGES = {
-    'valueMissing': 'This field is required.',
-    'typeMismatch:email': 'Enter a valid email address, like name@restaurant.com.',
-    'typeMismatch': 'Check the format of this field.',
-    'patternMismatch': 'Check the format of this field.',
-    'tooShort': 'This looks too short.',
-    'tooLong': 'This is too long.',
+    'valueMissing': T('This field is required.'),
+    'typeMismatch:email': T('Enter a valid email address, like name@restaurant.com.'),
+    'typeMismatch': T('Check the format of this field.'),
+    'patternMismatch': T('Check the format of this field.'),
+    'tooShort': T('This looks too short.'),
+    'tooLong': T('This is too long.'),
   };
   const errorFor = (input) => {
     const v = input.validity;
@@ -209,10 +225,10 @@
       const ok = fields.map(showError).every(Boolean);
       if (!ok) {
         fields.find((f) => f.getAttribute('aria-invalid') === 'true')?.focus();
-        if (status) { status.className = 'form-status err'; status.textContent = 'Please check the highlighted fields.'; }
+        if (status) { status.className = 'form-status err'; status.textContent = T('Please check the highlighted fields.'); }
         return;
       }
-      if (button) { button.disabled = true; button.textContent = 'Sending…'; }
+      if (button) { button.disabled = true; button.textContent = T('Sending…'); }
       if (status) { status.className = 'form-status'; status.textContent = ''; }
       try {
         const res = await fetch('/', {
@@ -231,11 +247,11 @@
           s.focus();
         } else if (status) {
           status.className = 'form-status ok';
-          status.textContent = form.dataset.success || 'Thanks. We received your submission.';
+          status.textContent = form.dataset.success || T('Thanks. We received your submission.');
         }
         form.reset();
       } catch {
-        if (status) { status.className = 'form-status err'; status.textContent = 'That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.'; }
+        if (status) { status.className = 'form-status err'; status.textContent = T('That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.'); }
       } finally {
         if (button) { button.disabled = false; button.textContent = label; }
       }
@@ -272,7 +288,7 @@
       const raw = num.value.trim();
       const v = raw === '' ? NaN : Number(raw);
       if (!Number.isFinite(v) || v < min || v > max || (int && !Number.isInteger(v))) {
-        setError(`Enter ${int ? 'a whole number' : 'a number'} from ${min.toLocaleString('en-US')} to ${max.toLocaleString('en-US')}.`);
+        setError(T(int ? 'Enter a whole number from {min} to {max}.' : 'Enter a number from {min} to {max}.', { min: min.toLocaleString('en-US'), max: max.toLocaleString('en-US') }));
         return;
       }
       accept(v, 'num');

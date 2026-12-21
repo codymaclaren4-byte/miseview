@@ -1,0 +1,3434 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "Saltar al contenido"
+ },
+ "8791f32ca243": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "t": "<1>Producto</1><2>Cómo funciona</2><3>Pruébelo</3><4>Precios</4><5>Escáner</5><6>Nosotros</6>"
+ },
+ "910ff19ecd93": {
+  "en": "<1>Log In</1> <2>Get Started</2>",
+  "t": "<1>Iniciar sesión</1> <2>Comenzar</2>"
+ },
+ "1e0fbc1468d6": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Producto</1><2>Cómo funciona</2><3>Pruébelo</3><4>Precios</4><5>Nosotros</5><6>Escáner de facturas en vivo</6><7>Iniciar sesión</7>"
+ },
+ "c91d9bfea19a": {
+  "en": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "t": "<1>Comenzar</1> <2>Calcule su ahorro</2>"
+ },
+ "d9d66b6cd092": {
+  "en": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "t": "<1>Lo que se queda después del costo de alimentos · antes de mano de obra y renta</1><2>$0</2>"
+ },
+ "f2c2afc23caa": {
+  "en": "<1>Food cost this week</1><2>—</2>",
+  "t": "<1>Costo de alimentos esta semana</1><2>—</2>"
+ },
+ "0d3c66af33fe": {
+  "en": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "t": "<1>Semana 6 · el pollo sube 10.8%</1><2>El costo de alimentos salta a 31.4%</2>"
+ },
+ "4d7be0a5fdd1": {
+  "en": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "t": "<1>Semana 8 · detectado, precio ajustado</1><2>De nuevo bajo el 30% y bajando</2>"
+ },
+ "cd97a4afd6ec": {
+  "en": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "t": "<1><2></2>Lo que se queda</1><3><4></4>Costo de alimentos</3><5><6></6>Más del 30%</5><7>12 semanas</7>"
+ },
+ "7dd58eee3057": {
+  "en": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "t": "Ilustrativo: 12 semanas de ventas de un restaurante ficticio, divididas entre costo de alimentos y lo que se quedó. No son resultados de clientes."
+ },
+ "85425386629b": {
+  "en": "Photo: mediha ekici / Unsplash",
+  "t": "Foto: mediha ekici / Unsplash"
+ },
+ "9663083f6ce8": {
+  "en": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "t": "<1><2>Conozca sus costos.</2></1><3><4>Cuide sus ganancias.</4></3>"
+ },
+ "2dbd252d3cf4": {
+  "en": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "t": "Tómele una foto a una factura de proveedor. MiseView lee cada línea, calcula lo que realmente paga por libra y le muestra cómo afecta a cada plato de su menú."
+ },
+ "f0a07d25d159": {
+  "en": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "t": "Empiece gratis · luego $179/mes<1> por local</1> <2>→</2>"
+ },
+ "b04377e557d9": {
+  "en": "Per invoice",
+  "t": "Por factura"
+ },
+ "ce70caaad427": {
+  "en": "1 photo",
+  "t": "1 foto"
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "Revisadas"
+ },
+ "5c472d3da335": {
+  "en": "Every line",
+  "t": "Cada línea"
+ },
+ "22357ca6e782": {
+  "en": "Free trial",
+  "t": "Prueba gratuita"
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 días"
+ },
+ "3ac963a774b3": {
+  "en": "Breaks even at",
+  "t": "Punto de equilibrio"
+ },
+ "389b217ed0b1": {
+  "en": "1 h 39 m/wk",
+  "t": "1 h 39 min/sem"
+ },
+ "d921a30f9297": {
+  "en": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "t": "<1>MiseView</1> <2>Cómo funciona</2> <3>Cambios de precio</3> <4>Pruébelo</4> <5>Qué incluye</5> <6>Ahorro</6> <7>Precios</7> <8>Comenzar</8>"
+ },
+ "9a42b8205e18": {
+  "en": "01 · Capture & extract",
+  "t": "01 · Captura y extracción"
+ },
+ "05e605c81d63": {
+  "en": "One photo.<1/>Every line, understood.",
+  "t": "Una foto.<1/>Cada línea, entendida."
+ },
+ "5685bf24fd8a": {
+  "en": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "t": "MiseView identifica el proveedor, el número y la fecha de la factura, cada artículo, su presentación y su precio, y luego calcula lo que realmente paga por libra, galón o unidad. Los totales de cada línea se comparan con la factura, para que los errores salgan a la luz antes de propagarse."
+ },
+ "2aa49fe767a3": {
+  "en": "<1><2>0</2>/6</1><3>lines read</3>",
+  "t": "<1><2>0</2>/6</1><3>líneas leídas</3>"
+ },
+ "5e2a86ac3687": {
+  "en": "<1>Ready</1><2>no typing</2>",
+  "t": "<1>Listo</1><2>sin teclear</2>"
+ },
+ "43725bffeadc": {
+  "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "t": "<1>Harbor Foodservice</1><2>#10482 · 24 nov</2>"
+ },
+ "2443148b9c62": {
+  "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "t": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>"
+ },
+ "87687ec071a1": {
+  "en": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "t": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>"
+ },
+ "dcb6f5dd4489": {
+  "en": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "t": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>"
+ },
+ "cb658b4e69f7": {
+  "en": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "t": "<1>FLOUR AP 50LB</1><2>21.50</2>"
+ },
+ "e4a5dfdb9d3e": {
+  "en": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "t": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>"
+ },
+ "27b3d53c4d10": {
+  "en": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "t": "<1>FUEL SURCHARGE</1><2>4.95</2>"
+ },
+ "1347d74ba9bb": {
+  "en": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "t": "<1>Pechuga de pollo</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>"
+ },
+ "a8770d3c166e": {
+  "en": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "t": "<1>Pan brioche</1><2>$0.60 c/u</2><3>48 u</3><4>+7.1%</4>"
+ },
+ "bde940ff06a0": {
+  "en": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "t": "<1>Mayonesa</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>"
+ },
+ "4b553dddd5b4": {
+  "en": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "t": "<1>Harina de uso general</1><2>$0.43/lb</2><3>50 lb</3><4></4>"
+ },
+ "e625bf0404fe": {
+  "en": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "t": "<1>Aceite de canola para freír</1><2>$1.09/lb</2><3>35 lb</3><4></4>"
+ },
+ "fa61162adfa0": {
+  "en": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "t": "<1>Recargo por combustible</1><2>$4.95</2><3>cargo</3><4></4>"
+ },
+ "250d68eed0ad": {
+  "en": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "t": "<1>✓ Los totales cuadran</1><2>$236.60</2><3>líneas + cargos = total de la factura</3><4></4>"
+ },
+ "5c5fdc6dc996": {
+  "en": "Illustrative · sample invoice, fictional supplier",
+  "t": "Ilustrativo · factura de ejemplo, proveedor ficticio"
+ },
+ "9a4d50df353b": {
+  "en": "02 · Connect",
+  "t": "02 · Conexión"
+ },
+ "36dbc86d8594": {
+  "en": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "t": "El pollo sube el martes. Su menú lo sabe el martes."
+ },
+ "5d8a3fbb48f6": {
+  "en": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "t": "<1>Pechuga de pollo, por lb</1> <2>$2.12</2> <3>última factura</3>"
+ },
+ "6d0a8fd53ede": {
+  "en": "Chicken sandwich",
+  "t": "Sándwich de pollo"
+ },
+ "ea562931f20e": {
+  "en": "Menu price",
+  "t": "Precio en el menú"
+ },
+ "71ed9f155352": {
+  "en": "Plate cost",
+  "t": "Costo por plato"
+ },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "Margen"
+ },
+ "7fb64e3fd19d": {
+  "en": "Chicken tenders",
+  "t": "Tiras de pollo"
+ },
+ "4cedcb229327": {
+  "en": "Grilled chicken salad",
+  "t": "Ensalada de pollo a la parrilla"
+ },
+ "2fe8641ccfc8": {
+  "en": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "t": "Cada receta que usa un ingrediente se vuelve a costear a partir de la factura que lo cambió. Sin hojas de cálculo que actualizar."
+ },
+ "66ce8a0413da": {
+  "en": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "t": "<1>Ganancia bruta, por mes</1><2/><3>$0</3>"
+ },
+ "d4aaa2c7f858": {
+  "en": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "t": "Ilustrativo · volúmenes de ejemplo de 1,100 sándwiches, 800 órdenes de tiras de pollo y 450 ensaladas al mes"
+ },
+ "3fc56b707e5c": {
+  "en": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "t": "<1>75.8%</1><2>margen a nivel de ingredientes</2>"
+ },
+ "c5373349e7d8": {
+  "en": "03 · Understand",
+  "t": "03 · Comprensión"
+ },
+ "42f5127befdb": {
+  "en": "Know what every plate earns.",
+  "t": "Sepa cuánto deja cada plato."
+ },
+ "55fba946cedb": {
+  "en": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "t": "Precio en el menú, costo de ingredientes, ganancia bruta y margen de cada plato que vende, según los precios que realmente pagó."
+ },
+ "680a48fbf037": {
+  "en": "<1>Menu price</1><2>$13.25</2>",
+  "t": "<1>Precio en el menú</1><2>$13.25</2>"
+ },
+ "533f879610dc": {
+  "en": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "t": "<1>Costo de ingredientes</1><2>$3.21 · 24.2%</2>"
+ },
+ "22656ff4330b": {
+  "en": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "t": "<1>Ganancia bruta antes de otros costos</1><2>$10.04</2>"
+ },
+ "c3469c63dfa7": {
+  "en": "Illustrative · chicken sandwich, fictional restaurant",
+  "t": "Ilustrativo · sándwich de pollo, restaurante ficticio"
+ },
+ "440230808386": {
+  "en": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "t": "<1>Unos</1> <2>centavos</2> <3>por</3> <4>libra.</4> <5>Factura</5> <6>tras</6> <7>factura.</7> <8>El</8> <9>precio</9> <10>del</10> <11>menú</11> <12>sigue</12> <13>igual,</13> <14>y</14> <15>su</15> <16>margen</16> <17>se</17> <18>escapa</18> <19>sin</19> <20>hacer</20> <21>ruido</21> <22>por la puerta</22> <23>de atrás.</23>"
+ },
+ "754bbf8bee37": {
+  "en": "Where profit leaks",
+  "t": "Por dónde se escapa la ganancia"
+ },
+ "7973525183f0": {
+  "en": "Small leaks.<1/>Every single week.",
+  "t": "Pequeñas fugas.<1/>Todas las semanas."
+ },
+ "ee100c8a0d23": {
+  "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "t": "Unos centavos por plato se convierten en miles de dólares al año. Aquí es adonde se van."
+ },
+ "f8728db0112b": {
+  "en": "Prices rise without anyone noticing.",
+  "t": "Los precios suben sin que nadie lo note."
+ },
+ "9e55dd247f17": {
+  "en": "A few cents a pound, invoice after invoice.",
+  "t": "Unos centavos por libra, factura tras factura."
+ },
+ "e2d2ebb21e52": {
+  "en": "Menu prices stay put.",
+  "t": "Los precios del menú no cambian."
+ },
+ "59b924e3f0a6": {
+  "en": "The menu was priced against last year’s costs.",
+  "t": "El menú se fijó con los costos del año pasado."
+ },
+ "5dab631b4de3": {
+  "en": "Managers type invoices.",
+  "t": "Los gerentes teclean las facturas."
+ },
+ "48820754682d": {
+  "en": "Hours at a desk that belong on the floor.",
+  "t": "Horas en un escritorio que deberían estar en el salón."
+ },
+ "a7289b529cec": {
+  "en": "Recipe spreadsheets go stale.",
+  "t": "Las hojas de cálculo de recetas se desactualizan."
+ },
+ "9871d7b02eb9": {
+  "en": "Costed once, then rarely touched again.",
+  "t": "Se costean una vez y casi nunca se vuelven a tocar."
+ },
+ "d02ed2843503": {
+  "en": "Plate costs are guesses.",
+  "t": "Los costos por plato son suposiciones."
+ },
+ "2fc38887e30f": {
+  "en": "Margins are estimated, not measured.",
+  "t": "Los márgenes se estiman, no se miden."
+ },
+ "80b3f2e96fd6": {
+  "en": "Orders go out blind.",
+  "t": "Se hacen pedidos a ciegas."
+ },
+ "e7e1c7f1b7a9": {
+  "en": "No idea what you paid for it last month.",
+  "t": "Sin idea de cuánto pagó por eso el mes pasado."
+ },
+ "0425814f9f93": {
+  "en": "Paperwork becomes overtime.",
+  "t": "El papeleo se vuelve horas extra."
+ },
+ "980d19ebc7e2": {
+  "en": "Finished after the shift, often at overtime rates.",
+  "t": "Se termina después del turno, a menudo pagado como horas extra."
+ },
+ "b691257bc499": {
+  "en": "THE FIX",
+  "t": "LA SOLUCIÓN"
+ },
+ "9d91f8689529": {
+  "en": "See it the day it happens.",
+  "t": "Véalo el mismo día en que pasa."
+ },
+ "afa3d09bbadb": {
+  "en": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "t": "MiseView convierte cada factura en costos actualizados, márgenes actualizados y un siguiente paso claro."
+ },
+ "58c76110f09c": {
+  "en": "By the numbers",
+  "t": "En cifras"
+ },
+ "62b790d8fc5c": {
+  "en": "Built to give you time back.",
+  "t": "Hecho para devolverle tiempo."
+ },
+ "c6f135b0c0f6": {
+  "en": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "t": "<1><2>1</2><3>foto</3></1><4>para capturar una factura, desde su celular o computadora.</4>"
+ },
+ "f855c2916a44": {
+  "en": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "t": "<1>Cada<2>línea</2></1><3>se compara con el total de la factura antes de llegar a sus costos.</3>"
+ },
+ "a4a9810ca870": {
+  "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "t": "<1>1<2>h</2> <3>39</3><4>min</4></1><5>de tiempo pagado ahorrado a la semana cubren el plan, a $25 la hora.</5>"
+ },
+ "c5021abb8acd": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "t": "<1><2>14</2><3>días</3></1><4>de prueba gratuita. Se requiere una tarjeta para empezar; cancele cuando quiera.</4>"
+ },
+ "7ddd66b689c9": {
+  "en": "Try it",
+  "t": "Pruébelo"
+ },
+ "1f4e248dbe31": {
+  "en": "Drag the price of chicken.",
+  "t": "Mueva el precio del pollo."
+ },
+ "0ef10294f7c7": {
+  "en": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "t": "Vea cómo reaccionan tres platos. Esta es la pregunta que MiseView responde cada vez que llega una factura."
+ },
+ "44beb251d265": {
+  "en": "<1>Chicken breast, per lb</1><2/>",
+  "t": "<1>Pechuga de pollo, por lb</1><2/>"
+ },
+ "6a5101cb2906": {
+  "en": "last invoice $2.12 · target food cost 28%",
+  "t": "última factura $2.12 · costo de alimentos objetivo 28%"
+ },
+ "4d7a8d454bc5": {
+  "en": "Chicken breast price per pound",
+  "t": "Precio de la pechuga de pollo por libra"
+ },
+ "80ea156e1b83": {
+  "en": "Healthy",
+  "t": "Saludable"
+ },
+ "b0d0e3564a3a": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "t": "<1>Cambio en la ganancia bruta mensual vs. $2.12/lb</1> <2>−$276</2>"
+ },
+ "2036001c6db0": {
+  "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "t": "Menú y volúmenes de ejemplo, precios ficticios. Saludable con un costo de alimentos de 28% o menos, vigilar hasta 32%, revisar por encima de eso."
+ },
+ "3c4a18a19252": {
+  "en": "In the app today",
+  "t": "Hoy en la aplicación"
+ },
+ "cd46dc380b02": {
+  "en": "Everything between the invoice and the plate.",
+  "t": "Todo lo que hay entre la factura y el plato."
+ },
+ "bb374ac52a46": {
+  "en": "Available now",
+  "t": "Disponible ahora"
+ },
+ "a2617a26a352": {
+  "en": "Invoice scanning",
+  "t": "Escaneo de facturas"
+ },
+ "7088b16bd035": {
+  "en": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "t": "Foto o PDF. Proveedor, fecha, artículos, presentaciones y precio por unidad base, con las líneas que requieren atención marcadas para revisión."
+ },
+ "5a7e41715f86": {
+  "en": "Recipe import & costing",
+  "t": "Importación y costeo de recetas"
+ },
+ "115d9e9eb0ce": {
+  "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "t": "Importe sus recetas y el costo de cada porción se mantiene al día con los precios de sus facturas."
+ },
+ "3203515b8e72": {
+  "en": "Menu profitability",
+  "t": "Rentabilidad del menú"
+ },
+ "e26184327c0f": {
+  "en": "Plate cost, food cost % and margin for every item.",
+  "t": "Costo por plato, % de costo de alimentos y margen de cada plato."
+ },
+ "08f3939fecc7": {
+  "en": "Supplier price alerts",
+  "t": "Alertas de precios de proveedores"
+ },
+ "cd5b855667c0": {
+  "en": "See every increase, and compare vendors for the same item.",
+  "t": "Vea cada aumento y compare proveedores para el mismo artículo."
+ },
+ "78915ded8e80": {
+  "en": "Weekly recap",
+  "t": "Resumen semanal"
+ },
+ "f797594b914b": {
+  "en": "Last week’s food cost and where the money went, every Monday.",
+  "t": "El costo de alimentos de la semana pasada y adónde se fue el dinero, cada lunes."
+ },
+ "4f8ba77d2f2d": {
+  "en": "Inventory counts & reporting",
+  "t": "Conteos de inventario e informes"
+ },
+ "cb26d43b0cd9": {
+  "en": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "t": "Gastos, costo de alimentos y un estado de resultados semanal (P&L), a partir de lo que compró y lo que vendió."
+ },
+ "e8fabe8b9500": {
+  "en": "Square & Toast sales",
+  "t": "Ventas de Square y Toast"
+ },
+ "53af8aa92eea": {
+  "en": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "t": "Conecte su sistema POS para obtener las ventas diarias, o suba un CSV de cualquier otro sistema."
+ },
+ "61009291d922": {
+  "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "t": "Todavía no está hecho, así que no lo afirmamos: QuickBooks o Xero, costeo de mano de obra, una app móvil nativa ni pedidos a proveedores. <1>Vea la plataforma completa →</1>"
+ },
+ "88535df45625": {
+  "en": "Savings calculator",
+  "t": "Calculadora de ahorro"
+ },
+ "88f8fd8f3837": {
+  "en": "Calculate your savings.",
+  "t": "Calcule su ahorro."
+ },
+ "7fc44e6d6a96": {
+  "en": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "t": "Ajuste los supuestos a su restaurante. Cada resultado se actualiza al instante."
+ },
+ "18c7434890a6": {
+  "en": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "t": "<1>Beneficio económico neto / año</1><2>$22,652</2><3>Detalles ↓</3>"
+ },
+ "852907e53833": {
+  "en": "Your restaurant",
+  "t": "Su restaurante"
+ },
+ "93e061c64db2": {
+  "en": "Monthly revenue",
+  "t": "Ingresos mensuales"
+ },
+ "de9347378458": {
+  "en": "Revenue entered as",
+  "t": "Ingresos indicados como"
+ },
+ "5df81561e7b9": {
+  "en": "Per location",
+  "t": "Por local"
+ },
+ "797a4917230e": {
+  "en": "All locations",
+  "t": "Todos los locales"
+ },
+ "b1d1fa9c4b34": {
+  "en": "Revenue for one location × 1 location.",
+  "t": "Ingresos de un local × 1 local."
+ },
+ "a8312fd0f65e": {
+  "en": "Number of locations",
+  "t": "Número de locales"
+ },
+ "aad4cf8b6627": {
+  "en": "Administrative time",
+  "t": "Tiempo administrativo"
+ },
+ "daa8c4ba36f3": {
+  "en": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "t": "Horas administrativas semanales por local<1>Facturas, actualización de precios, costeo de recetas, informes</1>"
+ },
+ "a23c4292a16b": {
+  "en": "hrs",
+  "t": "h"
+ },
+ "8041df1a90d6": {
+  "en": "Share of that work automated",
+  "t": "Parte de ese trabajo automatizada"
+ },
+ "100235887057": {
+  "en": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "t": "Costo total por hora de un empleado<1>Salario más impuestos y prestaciones</1>"
+ },
+ "0c880eae6b69": {
+  "en": "/hr",
+  "t": "/h"
+ },
+ "dbde19c6fae5": {
+  "en": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "t": "Horas recuperadas que reducen la nómina<1>Menos horas pagadas o menos horas extra. El resto es tiempo reasignado.</1>"
+ },
+ "e6e1b5861255": {
+  "en": "Food cost",
+  "t": "Costo de alimentos"
+ },
+ "1d76301c0334": {
+  "en": "Current food cost",
+  "t": "Costo de alimentos actual"
+ },
+ "d1fb16255c21": {
+  "en": "Potential food cost reduction<1>Percentage points</1>",
+  "t": "Reducción posible del costo de alimentos<1>Puntos porcentuales</1>"
+ },
+ "4abdfc6d463e": {
+  "en": "pts",
+  "t": "pts"
+ },
+ "f015f559f169": {
+  "en": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "t": "Las estimaciones usan una suscripción de MiseView por local a <1>$179 al mes</1>."
+ },
+ "7c30f1c4974b": {
+  "en": "Reset to the example scenario",
+  "t": "Volver al escenario de ejemplo"
+ },
+ "ca1739e77cb1": {
+  "en": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "t": "<1>Beneficio económico neto total · por año</1> <2>$22,652</2>"
+ },
+ "a239b651a2e7": {
+  "en": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "t": "Ahorro en efectivo más el valor del tiempo reasignado a otras tareas, después del costo de la suscripción."
+ },
+ "7cc73ad2d7f0": {
+  "en": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "t": "<1>Ahorro neto en efectivo estimado</1><2>$17,452</2><3>Ahorro en nómina + ahorro en costo de alimentos − suscripción</3>"
+ },
+ "c1d809bc6799": {
+  "en": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "t": "<1>Retorno en efectivo</1><2>812%</2><3>Ahorro neto en efectivo ÷ suscripción anual</3>"
+ },
+ "1bd506bb2cae": {
+  "en": "Where the value comes from",
+  "t": "De dónde viene el valor"
+ },
+ "19697c4cd329": {
+  "en": "Food cost savings",
+  "t": "Ahorro en costo de alimentos"
+ },
+ "470f1f730236": {
+  "en": "Payroll savings",
+  "t": "Ahorro en nómina"
+ },
+ "7bace2dbc416": {
+  "en": "Reallocated time",
+  "t": "Tiempo reasignado"
+ },
+ "8fde48f31aff": {
+  "en": "Subscription",
+  "t": "Suscripción"
+ },
+ "fba62ba11730": {
+  "en": "Net benefit",
+  "t": "Beneficio neto"
+ },
+ "569e00cf33dc": {
+  "en": "Weekly hours recovered",
+  "t": "Horas recuperadas por semana"
+ },
+ "b31e9840036f": {
+  "en": "Monthly hours recovered",
+  "t": "Horas recuperadas por mes"
+ },
+ "3991b9f00229": {
+  "en": "Annual hours recovered",
+  "t": "Horas recuperadas por año"
+ },
+ "068eaa8a5a17": {
+  "en": "Annual labor value",
+  "t": "Valor anual de la mano de obra"
+ },
+ "6776a5048329": {
+  "en": "Estimated payroll savings",
+  "t": "Ahorro estimado en nómina"
+ },
+ "c0c9e074feb6": {
+  "en": "Reallocated time value",
+  "t": "Valor del tiempo reasignado"
+ },
+ "acc1c1879b51": {
+  "en": "Annual food cost savings",
+  "t": "Ahorro anual en costo de alimentos"
+ },
+ "fdb44d92dc2e": {
+  "en": "Total potential annual benefit",
+  "t": "Beneficio anual potencial total"
+ },
+ "0baa81aff20d": {
+  "en": "Subscription for a year (monthly plan)",
+  "t": "Suscripción por un año (plan mensual)"
+ },
+ "c984411cf2ed": {
+  "en": "New food cost",
+  "t": "Nuevo costo de alimentos"
+ },
+ "9915cffa6482": {
+  "en": "Break-even, weekly paid time",
+  "t": "Punto de equilibrio, tiempo pagado semanal"
+ },
+ "02b10d843770": {
+  "en": "1 hr 39 min",
+  "t": "1 h 39 min"
+ },
+ "58eeb5ed4334": {
+  "en": "Cash savings cover a year in",
+  "t": "El ahorro en efectivo cubre un año en"
+ },
+ "8c54f3de952a": {
+  "en": "40 days",
+  "t": "40 días"
+ },
+ "83ee58341521": {
+  "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "t": "Todos los resultados son estimaciones basadas en los supuestos que usted ingresa. No están garantizados y no constituyen asesoría financiera ni contable. El ahorro en nómina solo ocurre cuando realmente se reducen las horas pagadas o las horas extra."
+ },
+ "e5811185f70e": {
+  "en": "Subscription break-even",
+  "t": "Punto de equilibrio de la suscripción"
+ },
+ "3d99f6a7457c": {
+  "en": "How much paid time covers the subscription?",
+  "t": "¿Cuánto tiempo pagado cubre la suscripción?"
+ },
+ "3264b8dd5a8e": {
+  "en": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "t": "<1>Tiempo pagado semanal que debe ahorrar para alcanzar el punto de equilibrio</1> <2>1 h 39 min</2> <3>A $179/mes y $25/hora.</3>"
+ },
+ "ed9297358473": {
+  "en": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "t": "Costo por hora de un empleado<1>Costo total: salario, impuestos y prestaciones</1>"
+ },
+ "7b374fddf286": {
+  "en": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "t": "Tiempo pagado semanal que debe ahorrar para alcanzar el punto de equilibrio con el plan mensual de $179, según el costo por hora de un empleado"
+ },
+ "00c0afc06387": {
+  "en": "Hourly cost",
+  "t": "Costo por hora"
+ },
+ "153b375a4610": {
+  "en": "Weekly break-even",
+  "t": "Equilibrio semanal"
+ },
+ "533e33bebdc2": {
+  "en": "$15/hr",
+  "t": "$15/h"
+ },
+ "b1f7f0bf66f0": {
+  "en": "2 hrs 45 min",
+  "t": "2 h 45 min"
+ },
+ "9b1484380d3a": {
+  "en": "$20/hr",
+  "t": "$20/h"
+ },
+ "18ac36fb787c": {
+  "en": "2 hrs 4 min",
+  "t": "2 h 4 min"
+ },
+ "8cc3cc4418f7": {
+  "en": "$25/hr",
+  "t": "$25/h"
+ },
+ "05979cd10129": {
+  "en": "$30/hr",
+  "t": "$30/h"
+ },
+ "345aef94c529": {
+  "en": "1 hr 23 min",
+  "t": "1 h 23 min"
+ },
+ "a4a4873fa4c2": {
+  "en": "$40/hr",
+  "t": "$40/h"
+ },
+ "f94d0bfc668f": {
+  "en": "1 hr 2 min",
+  "t": "1 h 2 min"
+ },
+ "e57b82093115": {
+  "en": "$50/hr",
+  "t": "$50/h"
+ },
+ "6542948fc996": {
+  "en": "50 min",
+  "t": "50 min"
+ },
+ "5eff9ef3af0c": {
+  "en": "$60/hr",
+  "t": "$60/h"
+ },
+ "b31b28ad784f": {
+  "en": "41 min",
+  "t": "41 min"
+ },
+ "d8c2dd7a9a34": {
+  "en": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "t": "Horas semanales para el punto de equilibrio = suscripción mensual × 12 ÷ 52 ÷ costo por hora de un empleado. Esto supone que el tiempo recuperado realmente reduce las horas pagadas o las horas extra."
+ },
+ "a0d9bbad5f93": {
+  "en": "Pricing",
+  "t": "Precios"
+ },
+ "45aa51f28063": {
+  "en": "One plan. One price.",
+  "t": "Un plan. Un precio."
+ },
+ "504d8c5092d8": {
+  "en": "Start with a 14-day free trial. A card is required to start.",
+  "t": "Empiece con una prueba gratuita de 14 días. Se requiere una tarjeta para empezar."
+ },
+ "b1cba2db1f69": {
+  "en": "MiseView",
+  "t": "MiseView"
+ },
+ "c2ad82ce777b": {
+  "en": "<1><2>$179</2></1><3>per location per month</3>",
+  "t": "<1><2>$179</2></1><3>por local al mes</3>"
+ },
+ "6a1738fab59f": {
+  "en": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "t": "O <1>$1,948</1> por local al año, con un ahorro de $200."
+ },
+ "af376f0aedc8": {
+  "en": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "t": "Alcanza el punto de equilibrio si le ahorra unas <1>1 h 39 min</1> de tiempo administrativo pagado a la semana, a $25/hora."
+ },
+ "bd2cb051773a": {
+  "en": "Get Started",
+  "t": "Comenzar"
+ },
+ "a035ae445629": {
+  "en": "What the plan covers",
+  "t": "Qué incluye el plan"
+ },
+ "679d14bbb044": {
+  "en": "Recipe import and automatic portion costing",
+  "t": "Importación de recetas y costeo automático de porciones"
+ },
+ "24e4cb7cd6b8": {
+  "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "t": "Costeo de platos, % de costo de alimentos y sugerencias de cambios de precio en su resumen semanal"
+ },
+ "58a00cb93306": {
+  "en": "Supplier price alerts and vendor comparisons",
+  "t": "Alertas de precios de proveedores y comparación entre proveedores"
+ },
+ "b6df897d2a7e": {
+  "en": "Inventory counts and financial reporting",
+  "t": "Conteos de inventario e informes financieros"
+ },
+ "275d0d6e964a": {
+  "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "t": "Todo lo anterior está disponible hoy en la aplicación. El <1>escáner de facturas en vivo</1> de este sitio web se puede probar gratis sin una cuenta."
+ },
+ "abaec4522bf6": {
+  "en": "Billing",
+  "t": "Facturación"
+ },
+ "8a0018bd1383": {
+  "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "t": "Los precios están en dólares estadounidenses, por local. Pague mensualmente ($179) o anualmente ($1,948, con un ahorro de $200). El impuesto sobre las ventas, donde corresponda, se agrega al pagar."
+ },
+ "9bdf8fdc8c31": {
+  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "Cada restaurante recibe una prueba gratuita de 14 días. Se requiere una tarjeta para iniciarla. El <1>escáner de facturas en vivo</1> sigue siendo gratuito y se usa sin una cuenta."
+ },
+ "319aaae4dec4": {
+  "en": "Cancellation",
+  "t": "Cancelación"
+ },
+ "0d92e132a929": {
+  "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "t": "Cancele cuando quiera desde Facturación en la aplicación. Su plan sigue activo hasta el final del período que ya pagó; el tiempo pagado no se reembolsa."
+ },
+ "f9e2d8c21b7b": {
+  "en": "Locations, limits & support",
+  "t": "Locales, límites y soporte"
+ },
+ "456e35d96c94": {
+  "en": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "t": "Cada local es una suscripción independiente. El soporte se brinda mediante el <1>formulario de contacto</1>."
+ },
+ "decdc5fa0ee5": {
+  "en": "Pricing details and billing questions <1>→</1>",
+  "t": "Detalles de precios y preguntas de facturación <1>→</1>"
+ },
+ "5a2d8eadc273": {
+  "en": "Our story",
+  "t": "Nuestra historia"
+ },
+ "282b8870bb1d": {
+  "en": "Built in the kitchen. Not just behind a computer.",
+  "t": "Hecho en la cocina. No solo detrás de una computadora."
+ },
+ "d94817f2d6a2": {
+  "en": "About MiseView <1>→</1>",
+  "t": "Acerca de MiseView <1>→</1>"
+ },
+ "304370414189": {
+  "en": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "t": "Los dueños de restaurantes no deberían tener que pasar horas ingresando facturas, actualizando hojas de cálculo y recalculando recetas solo para saber si están ganando dinero."
+ },
+ "8eda8ab615ca": {
+  "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "t": "MiseView fue creado por un operador de restaurantes que entiende los retos financieros, la carga administrativa y las presiones operativas que enfrentan las cocinas comerciales todos los días."
+ },
+ "fb207f8c67c1": {
+  "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "t": "Nuestra misión es dar a los dueños de restaurantes la visibilidad financiera que necesitan sin sumar más trabajo a sus agendas, que ya son exigentes."
+ },
+ "bb801892ab33": {
+  "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "t": "<1>Fundador, MiseView</1><2>Operador de restaurantes</2>"
+ },
+ "51b5251d8610": {
+  "en": "Made for the way your kitchen runs.",
+  "t": "Hecho para la forma en que trabaja su cocina."
+ },
+ "e6c8c9d3b8dd": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "t": "Distintos negocios, la misma pregunta: ¿cuánto cuesta realmente cada plato y cuánto deja?"
+ },
+ "1add2969b5f6": {
+  "en": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "t": "<1>Restaurantes independientes</1><2>Conozca sus costos por plato sin un equipo administrativo.</2>"
+ },
+ "6488e041fd87": {
+  "en": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "t": "<1>Camiones de comida</1><2>Menús pequeños, márgenes ajustados, facturas desde la cabina.</2>"
+ },
+ "cc280756a561": {
+  "en": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "t": "<1>Restaurantes de servicio rápido</1><2>Con mucho volumen, cada centavo por artículo cuenta.</2>"
+ },
+ "903a5127abe6": {
+  "en": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "t": "<1>Restaurantes de servicio completo</1><2>Menús amplios y muchos proveedores, siempre al día.</2>"
+ },
+ "99961fed09f6": {
+  "en": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "t": "<1>Cafeterías</1><2>Ponga precio a bebidas y panes según el costo real de los ingredientes.</2>"
+ },
+ "570ba64de11b": {
+  "en": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "t": "<1>Servicios de catering</1><2>Cotice eventos con los precios de hoy, no con los del trimestre pasado.</2>"
+ },
+ "d0b26206f5ef": {
+  "en": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "t": "<1>Grupos con varios locales</1><2>Compare compras y márgenes entre locales.</2>"
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "t": "Preguntas frecuentes"
+ },
+ "b8652c0c661c": {
+  "en": "Questions, answered.",
+  "t": "Preguntas, respondidas."
+ },
+ "c13706131487": {
+  "en": "Straight answers about what MiseView does and how billing works.",
+  "t": "Respuestas directas sobre lo que hace MiseView y cómo funciona la facturación."
+ },
+ "15e20a398478": {
+  "en": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "t": "<1>Ver todas las preguntas <2>→</2></1><3>Pregúntenos directamente <4>→</4></3>"
+ },
+ "236ad7c16ac8": {
+  "en": "What is MiseView?",
+  "t": "¿Qué es MiseView?"
+ },
+ "36fb85f6191b": {
+  "en": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "t": "MiseView es un software de inteligencia financiera para restaurantes. Convierte las facturas de proveedores, las recetas y los precios de los ingredientes en cifras claras: cuánto cuesta preparar cada plato, cuánto deja y qué cambios de precio están afectando sus márgenes."
+ },
+ "e1a61c830c44": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "t": "La lectura de facturas, el costeo de recetas, el seguimiento de precios, la rentabilidad del menú y un estado de resultados semanal (P&L) ya están disponibles hoy en la aplicación. Empiece con una prueba gratuita de 14 días, o pruebe el escáner de facturas gratuito de este sitio web sin una cuenta."
+ },
+ "a8fa5071d11c": {
+  "en": "How does invoice scanning work?",
+  "t": "¿Cómo funciona el escaneo de facturas?"
+ },
+ "22ddfafebb1b": {
+  "en": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "t": "Tome una foto o suba una factura de proveedor en JPEG, PNG, WebP o PDF de hasta 7 MB. MiseView lee cada línea (ingrediente, presentación, cantidad, precio unitario y total de la línea), calcula su precio por libra, galón o unidad, y verifica que las líneas sumen los totales de la factura."
+ },
+ "dd79a90224c9": {
+  "en": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "t": "El <1>escáner en vivo</1> no guarda su archivo ni los resultados. Permanecen en la pestaña de su navegador hasta que la cierre o los descargue como CSV."
+ },
+ "35dc88f3b071": {
+  "en": "Can I photograph handwritten recipes?",
+  "t": "¿Puedo fotografiar recetas escritas a mano?"
+ },
+ "8fce5f72ea5f": {
+  "en": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "t": "Sí. Suba fotos o archivos PDF de sus recetas, escritas a mano o impresas, y MiseView las importa para que usted las revise antes de guardarlas."
+ },
+ "6aa9d6d8c218": {
+  "en": "How accurate is the AI?",
+  "t": "¿Qué tan precisa es la IA?"
+ },
+ "bd542cb98d12": {
+  "en": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "t": "La precisión depende de la calidad de la foto y del formato de la factura, y todavía no publicamos una tasa de precisión. Cada escaneo verifica que cantidad × precio coincida con el total de cada línea y que las líneas sumen el subtotal, y marca las líneas con baja confianza. Compare siempre los valores extraídos con la factura original."
+ },
+ "825debbca58e": {
+  "en": "Does MiseView integrate with my POS system?",
+  "t": "¿MiseView se integra con mi sistema POS?"
+ },
+ "6ada9d428bcf": {
+  "en": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "t": "Sí. Square y Toast se conectan directamente y sincronizan sus ventas y los platos de su menú. Cualquier otro sistema POS funciona subiendo un CSV de ventas. Si quiere una conexión directa con otro sistema, <1>díganos cuál usa</1>."
+ },
+ "6b8fa1e6cdc6": {
+  "en": "Is my financial information secure?",
+  "t": "¿Mi información financiera está segura?"
+ },
+ "989fe311eab4": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "t": "Esto es lo que se cumple hoy: el sitio y la aplicación se sirven solo por HTTPS; los datos de cada restaurante se mantienen separados en la base de datos con seguridad a nivel de fila, y cada solicitud se autoriza en el servidor; los dueños deciden quién ve qué mediante roles de equipo; y los pagos los procesa Stripe, así que MiseView nunca ve los números de tarjeta. El escáner gratuito de este sitio web no guarda su factura ni sus resultados."
+ },
+ "45c7d869a7e1": {
+  "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "t": "No afirmamos tener certificaciones que no hemos obtenido. Consulte nuestra <1>página de seguridad</1> para más detalles."
+ },
+ "db37d13c1094": {
+  "en": "How does billing work?",
+  "t": "¿Cómo funciona la facturación?"
+ },
+ "ff6a8ba79902": {
+  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "Empiece con una prueba gratuita de 14 días; se requiere una tarjeta para empezar. Después, MiseView cuesta $179 por local al mes, o $1,948 por local al año, con un ahorro de $200. Los precios están en dólares estadounidenses, y el impuesto sobre las ventas, donde corresponda, se agrega al pagar."
+ },
+ "69e9d117f29b": {
+  "en": "Can I cancel my subscription?",
+  "t": "¿Puedo cancelar mi suscripción?"
+ },
+ "a90eecee7563": {
+  "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "t": "Sí. Cancele cuando quiera desde Facturación en la aplicación. Su plan sigue activo hasta el final del período que ya pagó; el tiempo pagado no se reembolsa. Consulte nuestros <1>Términos del servicio</1>."
+ },
+ "8aab93e26963": {
+  "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "t": "<1>Cada ingrediente.</1><2>Cada hora.</2><3>Cada dólar.</3>"
+ },
+ "d6e16a0f73d7": {
+  "en": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "t": "Vea adónde va su dinero, entienda cuánto deja su menú y dedique menos tiempo a administrar las cifras."
+ },
+ "0d8bc9718feb": {
+  "en": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "t": "<1>Comience con MiseView <2>→</2></1> <3>Calcule su ahorro</3>"
+ },
+ "54f052989219": {
+  "en": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "t": "<1>Facturas</1><2>Recetas</2><3>Precios de ingredientes</3><4>Márgenes del menú</4>"
+ },
+ "1affba8ab86b": {
+  "en": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "t": "Inteligencia financiera para restaurantes. Facturas, recetas y precios de ingredientes convertidos en cifras claras sobre cuánto cuesta y cuánto deja su menú."
+ },
+ "8842e5b44771": {
+  "en": "Leave this empty",
+  "t": "Deje este campo vacío"
+ },
+ "67f10cb797ec": {
+  "en": "Product updates",
+  "t": "Novedades del producto"
+ },
+ "d6981f74767d": {
+  "en": "Subscribe",
+  "t": "Suscribirse"
+ },
+ "dd3b86d1ef21": {
+  "en": "Product",
+  "t": "Producto"
+ },
+ "123a7f2fcc9a": {
+  "en": "Platform",
+  "t": "Plataforma"
+ },
+ "8cecc82d72d6": {
+  "en": "How It Works",
+  "t": "Cómo funciona"
+ },
+ "65c0f53ee780": {
+  "en": "Live invoice scanner",
+  "t": "Escáner de facturas en vivo"
+ },
+ "ab772c4da09d": {
+  "en": "Who it’s for",
+  "t": "Para quién es"
+ },
+ "7a1994999d18": {
+  "en": "Company",
+  "t": "Empresa"
+ },
+ "6b21fb791ac0": {
+  "en": "About",
+  "t": "Nosotros"
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "Contacto"
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "t": "Soporte"
+ },
+ "6915658d3335": {
+  "en": "Partners & groups",
+  "t": "Socios y grupos"
+ },
+ "33a579ffc0dc": {
+  "en": "Trust",
+  "t": "Confianza"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "Seguridad"
+ },
+ "9db108ba6b7f": {
+  "en": "Privacy Policy",
+  "t": "Política de privacidad"
+ },
+ "0c8a9a95e21a": {
+  "en": "Terms of Service",
+  "t": "Términos del servicio"
+ },
+ "5f039f03f58c": {
+  "en": "© <1>2026</1> MiseView. All rights reserved.",
+  "t": "© <1>2026</1> MiseView. Todos los derechos reservados."
+ },
+ "bb7521504a06": {
+  "en": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "t": "<1>Privacidad</1><2>Términos</2><3>Seguridad</3>"
+ },
+ "3097f59df651": {
+  "en": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "t": "MiseView | Software de costo de alimentos y escaneo de facturas para restaurantes"
+ },
+ "7acf35e1ee1b": {
+  "en": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "t": "MiseView convierte las facturas de proveedores, las recetas y los precios de los ingredientes en inteligencia financiera para restaurantes. Reduzca las horas administrativas, controle el costo de alimentos y proteja sus márgenes."
+ },
+ "1c9e3aca225a": {
+  "en": "MiseView. Know your costs. Keep your profits.",
+  "t": "MiseView. Conozca sus costos. Cuide sus ganancias."
+ },
+ "73ab14585493": {
+  "en": "MiseView home",
+  "t": "Inicio de MiseView"
+ },
+ "a9a96ec01949": {
+  "en": "Primary",
+  "t": "Principal"
+ },
+ "8a6503260eae": {
+  "en": "Language: English",
+  "t": "Idioma: español"
+ },
+ "197101e9db29": {
+  "en": "Open menu",
+  "t": "Abrir menú"
+ },
+ "b1d702459399": {
+  "en": "Mobile",
+  "t": "Móvil"
+ },
+ "89b86ab0e66f": {
+  "en": "Language",
+  "t": "Idioma"
+ },
+ "13850de74216": {
+  "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "t": "Comandas colgadas del riel de comandas en la cocina de un restaurante"
+ },
+ "7e439c353ec8": {
+  "en": "On this page",
+  "t": "En esta página"
+ },
+ "22ead348807c": {
+  "en": "Sample invoice from Harbor Foodservice, total $236.60",
+  "t": "Factura de ejemplo de Harbor Foodservice, total $236.60"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "El problema"
+ },
+ "cb0824855783": {
+  "en": "Savings calculator inputs",
+  "t": "Datos de la calculadora de ahorro"
+ },
+ "cb42812d8e88": {
+  "en": "Monthly revenue slider",
+  "t": "Control deslizante de ingresos mensuales"
+ },
+ "103c1d1541da": {
+  "en": "Number of locations slider",
+  "t": "Control deslizante del número de locales"
+ },
+ "82111bf37120": {
+  "en": "Weekly admin hours per location slider",
+  "t": "Control deslizante de horas administrativas semanales por local"
+ },
+ "d93934598203": {
+  "en": "Share of that work automated slider",
+  "t": "Control deslizante de la parte de ese trabajo automatizada"
+ },
+ "687b0b03a06f": {
+  "en": "Fully loaded hourly employee cost slider",
+  "t": "Control deslizante del costo total por hora de un empleado"
+ },
+ "beedf51f4f3c": {
+  "en": "Recovered hours that reduce payroll slider",
+  "t": "Control deslizante de horas recuperadas que reducen la nómina"
+ },
+ "f38d2db1c453": {
+  "en": "Current food cost slider",
+  "t": "Control deslizante del costo de alimentos actual"
+ },
+ "31d8cb4413d4": {
+  "en": "Potential food cost reduction slider",
+  "t": "Control deslizante de la reducción posible del costo de alimentos"
+ },
+ "dbde0fcabc1b": {
+  "en": "Breakdown of annual benefit",
+  "t": "Desglose del beneficio anual"
+ },
+ "d00215ee8715": {
+  "en": "Hourly employee cost in dollars",
+  "t": "Costo por hora de un empleado en dólares"
+ },
+ "70668a18b608": {
+  "en": "Hourly employee cost slider",
+  "t": "Control deslizante del costo por hora de un empleado"
+ },
+ "5e9c78953f13": {
+  "en": "You’re on the list. We’ll email you product updates.",
+  "t": "Ya está en la lista. Le enviaremos por correo electrónico las novedades del producto."
+ },
+ "8498c090dc33": {
+  "en": "you@restaurant.com",
+  "t": "usted@restaurante.com"
+ },
+ "14864a386ba4": {
+  "en": "Enter your email address.",
+  "t": "Ingrese su dirección de correo electrónico."
+ },
+ "902c91d94e0f": {
+  "en": "Legal",
+  "t": "Información legal"
+ },
+ "95796acb2105": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Producto</1><2>Cómo funciona</2><3>Ahorro</3><4>Precios</4><5>Nosotros</5>"
+ },
+ "92a9f0040167": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Producto</1><2>Cómo funciona</2><3>Ahorro</3><4>Precios</4><5>Nosotros</5><6>Escáner de facturas en vivo</6><7>Iniciar sesión</7>"
+ },
+ "c4643d6e97a2": {
+  "en": "The platform",
+  "t": "La plataforma"
+ },
+ "f15828db1a64": {
+  "en": "The numbers behind your menu, kept current.",
+  "t": "Las cifras detrás de su menú, siempre al día."
+ },
+ "cd8315e3ffc1": {
+  "en": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "t": "MiseView conecta las facturas que ya recibe y las recetas que ya prepara con las cifras que deciden su ganancia: el costo por plato, el margen y los cambios de precio que los mueven."
+ },
+ "31c353f1bac9": {
+  "en": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "t": "<1>Comenzar</1><2>Pruebe el escáner de facturas en vivo</2>"
+ },
+ "caf8c32e58e8": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "t": "<1>Dónde está MiseView hoy.</1> La lectura de facturas, el costeo de recetas, el historial de precios de ingredientes, la rentabilidad del menú y los informes ya están disponibles en la aplicación. Lo que todavía está planeado se indica más abajo. El escáner de facturas gratuito de este sitio web funciona sin una cuenta."
+ },
+ "45d8d528d518": {
+  "en": "Intelligent invoice processing",
+  "t": "Procesamiento inteligente de facturas"
+ },
+ "f6b116f20267": {
+  "en": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Tómele una foto o suba una factura de proveedor. MiseView lee cada línea, calcula lo que realmente paga por libra, galón o unidad, y verifica las cuentas con los totales de la factura."
+ },
+ "15eb30073205": {
+  "en": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "t": "<1>Fotografiar o subir facturas (foto o PDF)</1><2>Disponible ahora</2>"
+ },
+ "8f068b34b56d": {
+  "en": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "t": "<1>Extraer proveedor, número y fecha de la factura</1><2>Disponible ahora</2>"
+ },
+ "b0030d62daeb": {
+  "en": "<1>Identify ingredient names</1><2>Available now</2>",
+  "t": "<1>Identificar los nombres de los ingredientes</1><2>Disponible ahora</2>"
+ },
+ "2a4fa8058de1": {
+  "en": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "t": "<1>Extraer cantidades, presentaciones y unidades</1><2>Disponible ahora</2>"
+ },
+ "078f6aae0376": {
+  "en": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "t": "<1>Extraer precios y precio por unidad base</1><2>Disponible ahora</2>"
+ },
+ "dca024b39f2b": {
+  "en": "<1>Flag lines that need review</1><2>Available now</2>",
+  "t": "<1>Marcar las líneas que requieren revisión</1><2>Disponible ahora</2>"
+ },
+ "ac1efe9448e4": {
+  "en": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "t": "<1>Corregir los valores extraídos ahí mismo</1><2>Disponible ahora</2>"
+ },
+ "5513fedb7098": {
+  "en": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "t": "<1>Guardar el historial de compras en su cuenta</1><2>Disponible ahora</2>"
+ },
+ "69301d489af6": {
+  "en": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "t": "<1>Beneficio financiero</1><2>Reduzca las horas pagadas de captura de datos.</2>"
+ },
+ "8003f231d546": {
+  "en": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "t": "<1>Harbor Foodservice</1><2/><3>Factura #10482 · 6 líneas</3>"
+ },
+ "094651e44643": {
+  "en": "Totals match",
+  "t": "Los totales cuadran"
+ },
+ "7ddfd264324f": {
+  "en": "Ingredient",
+  "t": "Ingrediente"
+ },
+ "152a5035bf6b": {
+  "en": "Pack",
+  "t": "Presentación"
+ },
+ "16a067af179c": {
+  "en": "Your price",
+  "t": "Su precio"
+ },
+ "92c658ab7c06": {
+  "en": "<1></1>Chicken breast",
+  "t": "<1></1>Pechuga de pollo"
+ },
+ "72b4bd5f7137": {
+  "en": "4/10 LB",
+  "t": "4/10 LB"
+ },
+ "5d140157e31a": {
+  "en": "<1>$2.35</1>/lb",
+  "t": "<1>$2.35</1>/lb"
+ },
+ "07d5c07e6967": {
+  "en": "<1></1>Brioche buns",
+  "t": "<1></1>Pan brioche"
+ },
+ "414d8929ce21": {
+  "en": "4/12 CT",
+  "t": "4/12 CT"
+ },
+ "b50da20a5001": {
+  "en": "<1>$0.60</1>/ea",
+  "t": "<1>$0.60</1> c/u"
+ },
+ "86451e9f9015": {
+  "en": "<1></1>Mayonnaise",
+  "t": "<1></1>Mayonesa"
+ },
+ "5cb051b0fe17": {
+  "en": "4/1 GAL",
+  "t": "4/1 GAL"
+ },
+ "aaba8cd9fc99": {
+  "en": "<1>$12.30</1>/gal",
+  "t": "<1>$12.30</1>/gal"
+ },
+ "0ac675aa7b03": {
+  "en": "<1></1>All-purpose flour",
+  "t": "<1></1>Harina de uso general"
+ },
+ "e91930370a51": {
+  "en": "50 LB",
+  "t": "50 LB"
+ },
+ "b9945356ac05": {
+  "en": "<1>$0.43</1>/lb",
+  "t": "<1>$0.43</1>/lb"
+ },
+ "11d146b4db0e": {
+  "en": "<1></1>Canola fry oil",
+  "t": "<1></1>Aceite de canola para freír"
+ },
+ "9a9bca33e417": {
+  "en": "35 LB",
+  "t": "35 LB"
+ },
+ "38dc672a2108": {
+  "en": "<1>$1.09</1>/lb",
+  "t": "<1>$1.09</1>/lb"
+ },
+ "f0d02e24f0b4": {
+  "en": "One line flagged for a quick review. Illustrative output.",
+  "t": "Una línea marcada para una revisión rápida. Resultado ilustrativo."
+ },
+ "68f93a08fb53": {
+  "en": "Illustrative interface with sample data.",
+  "t": "Interfaz ilustrativa con datos de ejemplo."
+ },
+ "8a9c6cfaa0af": {
+  "en": "Automatic recipe costing",
+  "t": "Costeo automático de recetas"
+ },
+ "ed36c46acef9": {
+  "en": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "t": "Use el recetario que ya tiene. Tómeles fotos a páginas escritas a mano o impresas, o ingrese los ingredientes directamente, y cada receta se costea con los precios de sus facturas más recientes."
+ },
+ "f7f6b5f4840a": {
+  "en": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "t": "<1>Fotografiar sus recetarios actuales</1><2>Disponible ahora</2>"
+ },
+ "1b141e48df3d": {
+  "en": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "t": "<1>Digitalizar recetas escritas a mano o impresas</1><2>Disponible ahora</2>"
+ },
+ "368ef30de8f9": {
+  "en": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "t": "<1>Ingresar ingredientes y cantidades</1><2>Disponible ahora</2>"
+ },
+ "52b458cbac17": {
+  "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "t": "<1>Calcular el costo de recetas y lotes</1><2>Disponible ahora</2>"
+ },
+ "61bb31a73e4c": {
+  "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "t": "<1>Actualizar los costos automáticamente cuando cambian los precios</1><2>Disponible ahora</2>"
+ },
+ "9790491342e3": {
+  "en": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "t": "<1>Calcular el costo por porción</1><2>Disponible ahora</2>"
+ },
+ "ac10738f35d0": {
+  "en": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "t": "<1>Beneficio financiero</1><2>Reduzca el trabajo administrativo repetitivo y vea el costo real de cada plato.</2>"
+ },
+ "34c0da424838": {
+  "en": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "t": "<1>Sándwich de pollo</1><2/><3>Del recetario, página 14 · 1 porción</3>"
+ },
+ "1e5ff9e500c2": {
+  "en": "Qty",
+  "t": "Cant."
+ },
+ "64ae43e8fe76": {
+  "en": "Cost",
+  "t": "Costo"
+ },
+ "9501a9425ce7": {
+  "en": "Chicken breast",
+  "t": "Pechuga de pollo"
+ },
+ "96772d93705a": {
+  "en": "8 oz",
+  "t": "8 oz"
+ },
+ "073967aa3184": {
+  "en": "Brioche bun",
+  "t": "Pan brioche"
+ },
+ "b6acd13a6d98": {
+  "en": "1 ea",
+  "t": "1 unidad"
+ },
+ "fd362cfc9ad7": {
+  "en": "Breading <1>flour, buttermilk, fry oil</1>",
+  "t": "Empanizado <1>harina, suero de leche, aceite para freír</1>"
+ },
+ "7f01fe787c49": {
+  "en": "batch",
+  "t": "lote"
+ },
+ "243575238ffc": {
+  "en": "Pickles",
+  "t": "Pepinillos"
+ },
+ "34ae80bdb6a2": {
+  "en": "2 oz",
+  "t": "2 oz"
+ },
+ "499833d11fcf": {
+  "en": "Seasoning",
+  "t": "Sazonador"
+ },
+ "a50d72d50b5e": {
+  "en": "0.4 oz",
+  "t": "0.4 oz"
+ },
+ "4b1427aeddd9": {
+  "en": "Mayonnaise",
+  "t": "Mayonesa"
+ },
+ "f594b72ee707": {
+  "en": "1.5 fl oz",
+  "t": "1.5 fl oz"
+ },
+ "e20bf16cd3e0": {
+  "en": "Cost per portion",
+  "t": "Costo por porción"
+ },
+ "18257b32d782": {
+  "en": "Food cost at $13.25",
+  "t": "Costo de alimentos a $13.25"
+ },
+ "a100e17bfcdb": {
+  "en": "Ingredient price intelligence",
+  "t": "Inteligencia de precios de ingredientes"
+ },
+ "627476a3b986": {
+  "en": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "t": "Cada factura se convierte en un registro de precios. Vea cómo ha cambiado el costo de cada ingrediente, compare proveedores en igualdad de condiciones y entérese cuando algo importante cambie."
+ },
+ "311284216c4c": {
+  "en": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "t": "<1>Comparar precios entre facturas escaneadas en una misma sesión</1><2>Disponible ahora</2>"
+ },
+ "21e1cfecf503": {
+  "en": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "t": "<1>Normalizar presentaciones a precio por lb, gal o unidad</1><2>Disponible ahora</2>"
+ },
+ "506c5d5b2a2c": {
+  "en": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "t": "<1>Dar seguimiento al historial de precios de ingredientes</1><2>Disponible ahora</2>"
+ },
+ "e12a1c722b9a": {
+  "en": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "t": "<1>Detectar aumentos de precio automáticamente</1><2>Disponible ahora</2>"
+ },
+ "bd3cdcbf26b8": {
+  "en": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "t": "<1>Comparar precios normalizados de proveedores</1><2>Disponible ahora</2>"
+ },
+ "cbe7d815432d": {
+  "en": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "t": "<1>Alertas cuando cambian costos importantes de ingredientes</1><2>Disponible ahora</2>"
+ },
+ "48485e006a82": {
+  "en": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "t": "<1>Beneficio financiero</1><2>Encuentre oportunidades para reducir los costos de compra.</2>"
+ },
+ "7712c26bede0": {
+  "en": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "t": "<1>Pechuga de pollo, deshuesada</1><2/><3>Precio por lb · últimas 12 semanas</3>"
+ },
+ "b6a9821dd21d": {
+  "en": "Supplier · pack",
+  "t": "Proveedor · presentación"
+ },
+ "9254c4bba00f": {
+  "en": "Case",
+  "t": "Caja"
+ },
+ "410e58263ccb": {
+  "en": "Per lb",
+  "t": "Por lb"
+ },
+ "7c2e03121c1c": {
+  "en": "Harbor Foodservice · 4/10 lb",
+  "t": "Harbor Foodservice · 4/10 lb"
+ },
+ "5211d334754f": {
+  "en": "Valley Provisions · 2/20 lb",
+  "t": "Valley Provisions · 2/20 lb"
+ },
+ "a00eb9fdddd9": {
+  "en": "<1>$2.18</1> <2>Lowest</2>",
+  "t": "<1>$2.18</1> <2>Más bajo</2>"
+ },
+ "d484946296b0": {
+  "en": "Metro Wholesale · 10 lb",
+  "t": "Metro Wholesale · 10 lb"
+ },
+ "0b415be9788a": {
+  "en": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "t": "Conecte el costo de las recetas con los precios del menú para ver la ganancia bruta a nivel de ingredientes y el costo de alimentos de cada plato, y lo que un cambio de precio de un proveedor le hace a cada uno."
+ },
+ "653180d228d3": {
+  "en": "<1>Track menu prices</1><2>Available now</2>",
+  "t": "<1>Dar seguimiento a los precios del menú</1><2>Disponible ahora</2>"
+ },
+ "4ad8d276a64d": {
+  "en": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "t": "<1>Calcular la ganancia bruta a nivel de ingredientes</1><2>Disponible ahora</2>"
+ },
+ "ada8234c1282": {
+  "en": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "t": "<1>Calcular los porcentajes de costo de alimentos</1><2>Disponible ahora</2>"
+ },
+ "e2541b5d283b": {
+  "en": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "t": "<1>Identificar los platos de alto y bajo margen</1><2>Disponible ahora</2>"
+ },
+ "4b69982116e9": {
+  "en": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "t": "<1>Ver el efecto de los cambios de precio de los proveedores</1><2>Disponible ahora</2>"
+ },
+ "04c9b5c1f6cc": {
+  "en": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "t": "<1>Evaluar ajustes de precios del menú</1><2>Disponible ahora</2>"
+ },
+ "f7e27de068d6": {
+  "en": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "t": "<1>Beneficio financiero</1><2>Tome decisiones sobre su menú con las cifras a la vista.</2>"
+ },
+ "ce012eeb7c12": {
+  "en": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "t": "<1>Rentabilidad del menú</1><2/><3>Margen a nivel de ingredientes · menú de ejemplo</3>"
+ },
+ "0a50ba15911a": {
+  "en": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "t": "<1>Ensalada de pollo a la parrilla <2>· $14.50</2></1><3>79.4%</3>"
+ },
+ "921d5ddafbfa": {
+  "en": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "t": "<1>Tiras de pollo <2>· $12.00</2></1><3>78.3%</3>"
+ },
+ "3773d375b47b": {
+  "en": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "t": "<1>Sándwich de pollo <2>· $13.25</2></1><3>75.8%</3>"
+ },
+ "801e95d66b84": {
+  "en": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "t": "<1>Hamburguesa smash <2>· $14.00</2></1><3>71.8%</3>"
+ },
+ "24e760d23f16": {
+  "en": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "t": "<1>Papas cargadas <2>· $13.00</2></1><3>68.0%</3>"
+ },
+ "ba284e93d176": {
+  "en": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "t": "Las papas cargadas están por debajo de la línea de margen del 70%: revise el precio o la porción."
+ },
+ "c8f5825395db": {
+  "en": "Financial reporting",
+  "t": "Informes financieros"
+ },
+ "53aad560fe8a": {
+  "en": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "t": "Tendencias de compra, gasto en ingredientes e informes de margen sin armar una hoja de cálculo a fin de mes."
+ },
+ "e2d1c35d0547": {
+  "en": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "t": "<1>Exportar a CSV los datos de facturas escaneadas</1><2>Disponible ahora</2>"
+ },
+ "09578b01c425": {
+  "en": "<1>View purchasing trends</1><2>Available now</2>",
+  "t": "<1>Ver tendencias de compra</1><2>Disponible ahora</2>"
+ },
+ "d4cdf87c3744": {
+  "en": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "t": "<1>Dar seguimiento al gasto en ingredientes</1><2>Disponible ahora</2>"
+ },
+ "aad69feba6e5": {
+  "en": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "t": "<1>Exportar todos sus datos (ZIP de archivos CSV)</1><2>Disponible ahora</2>"
+ },
+ "38fcdda12854": {
+  "en": "<1>Export to Excel</1><2>Planned</2>",
+  "t": "<1>Exportar a Excel</1><2>Planeado</2>"
+ },
+ "981530c71ffe": {
+  "en": "<1>Location-specific performance</1><2>Planned</2>",
+  "t": "<1>Rendimiento por local</1><2>Planeado</2>"
+ },
+ "1c698a42f0bb": {
+  "en": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "t": "<1>Beneficio financiero</1><2>Dedique menos tiempo a armar hojas de cálculo e informes.</2>"
+ },
+ "aca5c12b3dd3": {
+  "en": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "t": "<1>Compras por categoría</1><2/><3>Últimas 4 semanas · datos de ejemplo</3>"
+ },
+ "09fbed545347": {
+  "en": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "t": "<1><2></2>Proteínas</1><3><4></4>Panadería y secos</3><5><6></6>Lácteos</5><7><8></8>Frutas y verduras</7>"
+ },
+ "124f64aa37db": {
+  "en": "Data export (ZIP of CSVs)",
+  "t": "Exportación de datos (ZIP de archivos CSV)"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "Disponible"
+ },
+ "c0c7df8a284b": {
+  "en": "Excel export",
+  "t": "Exportación a Excel"
+ },
+ "9cbe42aaff60": {
+  "en": "Planned",
+  "t": "Planeado"
+ },
+ "c48006873976": {
+  "en": "Also in the app",
+  "t": "También en la aplicación"
+ },
+ "4a6c9f644e96": {
+  "en": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "t": "<1>Estado de resultados semanal (P&L): costo de alimentos real vs. teórico</1><2>Disponible ahora</2>"
+ },
+ "64c0f50cd32a": {
+  "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "t": "<1>Gastos por mes, y acumulados de la semana, el mes y el año</1><2>Disponible ahora</2>"
+ },
+ "e0c2a231e1b5": {
+  "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "t": "<1>Sincronización de ventas y menú con Square y Toast (cualquier sistema POS mediante CSV)</1><2>Disponible ahora</2>"
+ },
+ "05b1c3b99506": {
+  "en": "<1>Team members with roles</1><2>Available now</2>",
+  "t": "<1>Miembros del equipo con roles</1><2>Disponible ahora</2>"
+ },
+ "95932c8f6e66": {
+  "en": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "t": "<1>Correo electrónico con el resumen semanal cada lunes</1><2>Disponible ahora</2>"
+ },
+ "3e4ba0851b3a": {
+  "en": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "t": "<1>Producto vendido o retirado descontado del costo de alimentos</1><2>Disponible ahora</2>"
+ },
+ "a7cb4515d101": {
+  "en": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "t": "<1>Costo del aceite de la freidora por plato frito</1><2>Disponible ahora</2>"
+ },
+ "69e68a105f54": {
+  "en": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "t": "<1>Asesor de IA que responde preguntas sobre sus propias cifras</1><2>Disponible ahora</2>"
+ },
+ "742c530fef37": {
+  "en": "How it fits together",
+  "t": "Cómo se conecta todo"
+ },
+ "ac4289cd3a9a": {
+  "en": "One invoice. Five connected steps.",
+  "t": "Una factura. Cinco pasos conectados."
+ },
+ "7bd287c80f2a": {
+  "en": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "t": "Capturar, extraer, conectar, entender, actuar. Cada paso alimenta al siguiente, así que un cambio de precio en una entrega del martes llega a sus decisiones de menú ese mismo día."
+ },
+ "fd928d2636d3": {
+  "en": "01 · Capture",
+  "t": "01 · Capturar"
+ },
+ "533100edca5a": {
+  "en": "Photograph or upload a supplier invoice from your phone or computer.",
+  "t": "Tómele una foto o suba una factura de proveedor desde su celular o computadora."
+ },
+ "523e44cb7a5a": {
+  "en": "02 · Extract",
+  "t": "02 · Extraer"
+ },
+ "a9faae477cce": {
+  "en": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "t": "Se leen el proveedor, los datos de la factura, los ingredientes, las presentaciones, las cantidades y los precios, y se comparan con los totales de la factura."
+ },
+ "37520e10699e": {
+  "en": "03 · Connect",
+  "t": "03 · Conectar"
+ },
+ "d58fdc741e5b": {
+  "en": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "t": "Los nuevos precios se asocian con los ingredientes de sus recetas, y los costos de las recetas afectadas se actualizan."
+ },
+ "5eb06bd31888": {
+  "en": "04 · Understand",
+  "t": "04 · Entender"
+ },
+ "85eaf47533df": {
+  "en": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "t": "Cada plato del menú recibe un costo de ingredientes, una ganancia bruta y un margen que usted puede comparar."
+ },
+ "e7401dbb95c6": {
+  "en": "05 · Act",
+  "t": "05 · Actuar"
+ },
+ "3db7e6256750": {
+  "en": "Price increases come with their effect on your menu and the options worth weighing.",
+  "t": "Los aumentos de precio vienen con su efecto en su menú y las opciones que vale la pena considerar."
+ },
+ "e23b2d169e0e": {
+  "en": "Watch it step by step <1>→</1>",
+  "t": "Véalo paso a paso <1>→</1>"
+ },
+ "13de5cf901fa": {
+  "en": "Every ingredient. Every hour. Every dollar.",
+  "t": "Cada ingrediente. Cada hora. Cada dólar."
+ },
+ "827457c176d0": {
+  "en": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "t": "<1>Comience con MiseView <2>→</2></1><3>Calcule su ahorro</3>"
+ },
+ "709f6e106299": {
+  "en": "Restaurant Cost Management Software Platform | MiseView",
+  "t": "Plataforma de software de gestión de costos para restaurantes | MiseView"
+ },
+ "3b66f2fa03e0": {
+  "en": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "t": "Escaneo de facturas, costeo automático de recetas, seguimiento de precios de ingredientes, análisis de rentabilidad del menú e informes para restaurantes. Vea lo que está disponible hoy."
+ },
+ "6c91c0441554": {
+  "en": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "t": "Ilustrativo: el precio de la pechuga de pollo sube de $2.12 a $2.35 por libra en 12 semanas"
+ },
+ "ff71834961fd": {
+  "en": "Illustrative weekly purchasing: protein is the largest category every week",
+  "t": "Compras semanales ilustrativas: las proteínas son la categoría más grande todas las semanas"
+ },
+ "90e40d504340": {
+  "en": "Get started",
+  "t": "Comenzar"
+ },
+ "cb2111e2f343": {
+  "en": "Billing questions",
+  "t": "Preguntas sobre facturación"
+ },
+ "ce4a598c1caa": {
+  "en": "The fine print, in plain words.",
+  "t": "La letra pequeña, en palabras sencillas."
+ },
+ "f8847cc18c65": {
+  "en": "All questions <1>→</1>",
+  "t": "Todas las preguntas <1>→</1>"
+ },
+ "e5f8e75cd516": {
+  "en": "What happens to my data if I cancel?",
+  "t": "¿Qué pasa con mis datos si cancelo?"
+ },
+ "93f0ec41f391": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "t": "Sus datos son suyos. Descargue todo como un ZIP de archivos CSV en cualquier momento, y un propietario puede eliminar de forma permanente el restaurante y sus datos desde Cuenta en la aplicación. El escáner gratuito de este sitio web no guarda sus facturas."
+ },
+ "3d317f84d6b0": {
+  "en": "How much administrative time could I save?",
+  "t": "¿Cuánto tiempo administrativo podría ahorrar?"
+ },
+ "f6a52ce3050c": {
+  "en": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "t": "Depende de cuántas facturas recibe, cuántas recetas costea y cómo trabaja hoy. En nuestro ejemplo ilustrativo, las tareas semanales de gestión de costos bajan de 10.5 horas a 1.25 horas. Use la <1>calculadora de ahorro</1> con sus propias cifras. Son estimaciones, no garantías."
+ },
+ "da41cf65f546": {
+  "en": "Start with the numbers.",
+  "t": "Empiece por las cifras."
+ },
+ "5ab5c33920aa": {
+  "en": "Start your 14-day free trial. Cancel any time.",
+  "t": "Comience su prueba gratuita de 14 días. Cancele cuando quiera."
+ },
+ "f3ba99580ba1": {
+  "en": "Pricing | MiseView Restaurant Cost Management Software",
+  "t": "Precios | MiseView, software de gestión de costos para restaurantes"
+ },
+ "589c4a86029e": {
+  "en": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "t": "MiseView cuesta $179 por local al mes, o $1,948 por local al año (ahorre $200). Empiece con una prueba gratuita de 14 días."
+ },
+ "8acb0f45808a": {
+  "en": "MiseView subscription",
+  "t": "Suscripción a MiseView"
+ },
+ "b1aa9b0af4ba": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "t": "Distintos negocios, la misma pregunta: ¿cuánto cuesta realmente cada plato y cuánto deja? Así es como MiseView se adapta al suyo."
+ },
+ "08ec8efa8183": {
+  "en": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "t": "<1>Restaurantes independientes</1><2>Camiones de comida</2><3>Restaurantes de servicio rápido</3><4>Restaurantes de servicio completo</4><5>Cafeterías</5><6>Servicios de catering</6><7>Grupos con varios locales</7>"
+ },
+ "41ff94c46319": {
+  "en": "Independent restaurants",
+  "t": "Restaurantes independientes"
+ },
+ "ee36ccbc56f7": {
+  "en": "Know your plate costs without a back-office team.",
+  "t": "Conozca sus costos por plato sin un equipo administrativo."
+ },
+ "3b5d73c88938": {
+  "en": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "t": "Usted es el dueño, el comprador y muchas veces el contador. MiseView le quita de encima la captura de datos."
+ },
+ "b162177abef3": {
+  "en": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "t": "<1>Las facturas se acumulan en la oficina</1><2>Tómeles una foto al recibir la entrega y los precios se leen por usted.</2>"
+ },
+ "601acf041a35": {
+  "en": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "t": "<1>Los costos por plato son cálculos aproximados</1><2>Recetas costeadas con lo que realmente pagó.</2>"
+ },
+ "5bc742f4d286": {
+  "en": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "t": "<1>No hay tiempo para hojas de cálculo</1><2>Precios, recetas y márgenes en un solo lugar en vez de cinco archivos.</2>"
+ },
+ "5d7992d5cf0f": {
+  "en": "Get Started <1>→</1>",
+  "t": "Comenzar <1>→</1>"
+ },
+ "9a67ffbdec21": {
+  "en": "Food trucks",
+  "t": "Camiones de comida"
+ },
+ "314856c21524": {
+  "en": "Small menus, tight margins, invoices from the cab.",
+  "t": "Menús pequeños, márgenes ajustados, facturas desde la cabina."
+ },
+ "1dcdfa963c9e": {
+  "en": "Small menus and tight margins mean every item has to earn its spot.",
+  "t": "Con menús pequeños y márgenes ajustados, cada plato tiene que ganarse su lugar."
+ },
+ "77bdc259fc58": {
+  "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "t": "<1>Compras a distribuidores y tiendas de membresía</1><2>Escanee facturas y recibos de cualquier proveedor.</2>"
+ },
+ "655528aaa563": {
+  "en": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "t": "<1>Un menú corto sin espacio para un plato débil</1><2>Conozca el margen de ingredientes de cada uno.</2>"
+ },
+ "614297b80899": {
+  "en": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "t": "<1>Los precios cambian entre una compra y otra</1><2>Vea qué ingredientes cambiaron antes de volver a comprar.</2>"
+ },
+ "fa3a0dff89c7": {
+  "en": "Quick-service restaurants",
+  "t": "Restaurantes de servicio rápido"
+ },
+ "4f03b57bb0c0": {
+  "en": "High volume makes every cent per item count.",
+  "t": "Con mucho volumen, cada centavo por artículo cuenta."
+ },
+ "a661af86dbcc": {
+  "en": "Volume turns every cent per item into real money each month.",
+  "t": "El volumen convierte cada centavo por artículo en dinero real cada mes."
+ },
+ "d1f2080c295a": {
+  "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "t": "<1>Un aumento de $0.10 en miles de pedidos</1><2>Vea el efecto mensual de un cambio de precio en cada artículo.</2>"
+ },
+ "c4fb269822ce": {
+  "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "t": "<1>Preparaciones estandarizadas</1><2>Costee cada receta con exactitud, porción por porción.</2>"
+ },
+ "69b98f3a8eeb": {
+  "en": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "t": "<1>Precios del menú y de promociones</1><2>Evalúe un cambio de precio antes de que llegue al menú.</2>"
+ },
+ "4ffb25173c94": {
+  "en": "Full-service restaurants",
+  "t": "Restaurantes de servicio completo"
+ },
+ "fee0903d3631": {
+  "en": "Broad menus and many suppliers, kept current.",
+  "t": "Menús amplios y muchos proveedores, siempre al día."
+ },
+ "4c93e0cf4b8d": {
+  "en": "Broad menus, many suppliers and constant change.",
+  "t": "Menús amplios, muchos proveedores y cambios constantes."
+ },
+ "7a2c2cfdfd2b": {
+  "en": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "t": "<1>Decenas de recetas y subrecetas</1><2>Salsas y preparaciones costeadas una vez y llevadas a cada plato.</2>"
+ },
+ "3b7bb10aa9bb": {
+  "en": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "t": "<1>Varios distribuidores para artículos similares</1><2>Compare proveedores con un precio normalizado por lb, gal o unidad.</2>"
+ },
+ "03de9296ceb3": {
+  "en": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "t": "<1>Tiempo del chef y del gerente</1><2>Menos tiempo en tareas administrativas, más tiempo en la cocina y en el salón.</2>"
+ },
+ "0c7184e33f1d": {
+  "en": "Cafés",
+  "t": "Cafeterías"
+ },
+ "dd9f86c48ffa": {
+  "en": "Price drinks and pastries against real ingredient costs.",
+  "t": "Ponga precio a bebidas y panes según el costo real de los ingredientes."
+ },
+ "9e2fd7ac3dbb": {
+  "en": "Small tickets and thin margins leave little room for guesswork.",
+  "t": "Con tickets pequeños y márgenes estrechos, queda poco espacio para adivinar."
+ },
+ "b875e484a394": {
+  "en": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "t": "<1>Bebidas con precios por costumbre</1><2>Costee cada bebida y cada pan con los precios reales de los ingredientes.</2>"
+ },
+ "faac1ad7706d": {
+  "en": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "t": "<1>Precios de lácteos y café que suben y bajan</1><2>Vigile los ingredientes que más cambian.</2>"
+ },
+ "36b117a97eb7": {
+  "en": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "t": "<1>Atendido por su dueño</1><2>Minutos de trabajo administrativo en vez de horas.</2>"
+ },
+ "e49a423783b7": {
+  "en": "Caterers",
+  "t": "Servicios de catering"
+ },
+ "4d24b3c2d534": {
+  "en": "Quote events from today’s prices, not last quarter’s.",
+  "t": "Cotice eventos con los precios de hoy, no con los del trimestre pasado."
+ },
+ "369b542768e0": {
+  "en": "Every quote is a bet on what ingredients will cost.",
+  "t": "Cada cotización es una apuesta sobre lo que costarán los ingredientes."
+ },
+ "f8869ea572ff": {
+  "en": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "t": "<1>Cotizaciones basadas en precios viejos</1><2>Ponga precio a sus menús con los costos de sus facturas más recientes.</2>"
+ },
+ "0c20044e4580": {
+  "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "t": "<1>Recetas a escala para eventos</1><2>Costos por lote y por porción.</2>"
+ },
+ "058ebc1ff98e": {
+  "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "t": "<1>Compras que varían según el evento</1><2>Vea cuánto costaron realmente los ingredientes de cada evento.</2>"
+ },
+ "5af74d0d826f": {
+  "en": "Multi-location groups",
+  "t": "Grupos con varios locales"
+ },
+ "30ceff5aacb1": {
+  "en": "Compare purchasing and margins across sites.",
+  "t": "Compare compras y márgenes entre locales."
+ },
+ "b57fadb8d95a": {
+  "en": "Consistency across sites starts with the same numbers everywhere.",
+  "t": "La consistencia entre locales empieza con las mismas cifras en todas partes."
+ },
+ "5f0a397b4c82": {
+  "en": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "t": "<1>Cada local compra un poco distinto</1><2>Compare las compras entre locales. Planeado.</2>"
+ },
+ "b13bd5439710": {
+  "en": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "t": "<1>Recetas compartidas desde una cocina central</1><2>Recetas compartidas con costos por local. Planeado.</2>"
+ },
+ "bc7f1a62ee24": {
+  "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "t": "<1>Informes para los propietarios</1><2>Informes consolidados de todos los locales. Planeado.</2>"
+ },
+ "a3efa082f505": {
+  "en": "Talk to us about your group <1>→</1>",
+  "t": "Hable con nosotros sobre su grupo <1>→</1>"
+ },
+ "f3f8f91c8482": {
+  "en": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "t": "Software de costo de alimentos para todo tipo de cocina | MiseView"
+ },
+ "a72d5c2599e9": {
+  "en": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "t": "Cómo MiseView ayuda a restaurantes independientes, camiones de comida, restaurantes de servicio rápido y de servicio completo, cafeterías, servicios de catering y grupos con varios locales a controlar el costo de alimentos y el tiempo administrativo."
+ },
+ "d3da76aa328a": {
+  "en": "Restaurant types",
+  "t": "Tipos de restaurante"
+ },
+ "667a2a11d5ba": {
+  "en": "<1>Live</1> · Try it with a real invoice",
+  "t": "<1>En vivo</1> · Pruébelo con una factura real"
+ },
+ "05ae803557fa": {
+  "en": "Photograph an invoice. Get your real prices.",
+  "t": "Fotografíe una factura. Obtenga sus precios reales."
+ },
+ "e8386ddd7382": {
+  "en": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Suba una factura de proveedor y MiseView lee cada línea, calcula lo que realmente paga por libra, galón o unidad, y verifica las cuentas con los totales de la factura."
+ },
+ "72bda7590852": {
+  "en": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "t": "<1>Escanear una factura</1><2>O explore la demostración de ejemplo <3>→</3></2>"
+ },
+ "909f1386a2ce": {
+  "en": "01 · Upload",
+  "t": "01 · Subir"
+ },
+ "52a70b1be7e1": {
+  "en": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "t": "<1>Tome una foto o elija un archivo</1><2>JPEG, PNG, WebP o PDF · hasta 7 MB · o arrástrelo aquí</2>"
+ },
+ "c2a6c079078b": {
+  "en": "Scan invoice",
+  "t": "Escanear factura"
+ },
+ "e43fe31e0446": {
+  "en": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "t": "Coloque la factura plana, que ocupe todo el encuadre, y evite las sombras. Su archivo se envía de forma segura a un modelo de IA para leer los precios. MiseView no lo guarda. Por favor, evite documentos con datos personales o de tarjetas de pago."
+ },
+ "84cf171fe5eb": {
+  "en": "02 · Results",
+  "t": "02 · Resultados"
+ },
+ "8407dd952665": {
+  "en": "Every line, priced per unit.",
+  "t": "Cada línea, con precio por unidad."
+ },
+ "fa7096837573": {
+  "en": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "t": "Suba una factura para ver cada artículo, su presentación y el costo real por libra, galón o unidad, con una verificación de las cuentas contra los totales de la factura."
+ },
+ "8d8a6d77241f": {
+  "en": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "t": "<1>Leyendo la factura…</1><2>Escaneando</2>"
+ },
+ "02ab23067735": {
+  "en": "This usually takes 10 to 40 seconds.",
+  "t": "Esto suele tardar de 10 a 40 segundos."
+ },
+ "e75fa4bf0311": {
+  "en": "Extracted",
+  "t": "Extraído"
+ },
+ "7fd7c1ce27ce": {
+  "en": "Line total",
+  "t": "Total de la línea"
+ },
+ "eaa216ad406c": {
+  "en": "Download CSV",
+  "t": "Descargar CSV"
+ },
+ "b3fe964286dd": {
+  "en": "Scan another",
+  "t": "Escanear otra"
+ },
+ "e1571ff18b02": {
+  "en": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "t": "Compare siempre los valores extraídos con la factura original. Las filas marcadas para revisión tuvieron baja confianza o no cuadraron."
+ },
+ "ac1f0cabd1bc": {
+  "en": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "t": "<1>Su lista de precios</1><2>Creada a partir de las facturas escaneadas en esta visita. Escanee una segunda factura para ver los cambios de precio.</2>"
+ },
+ "55edd462872a": {
+  "en": "Supplier",
+  "t": "Proveedor"
+ },
+ "d57abbaa0244": {
+  "en": "Latest price",
+  "t": "Último precio"
+ },
+ "50f94286ba30": {
+  "en": "Previous",
+  "t": "Anterior"
+ },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "Cambio"
+ },
+ "841e7988e343": {
+  "en": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "t": "Se guarda solo en esta pestaña del navegador. Guardar el historial de precios es parte de <1>una cuenta de MiseView</1>: empiece con una prueba gratuita de 14 días."
+ },
+ "a8bde815700e": {
+  "en": "Sample demonstration",
+  "t": "Demostración de ejemplo"
+ },
+ "de140434e69c": {
+  "en": "See where it’s heading.",
+  "t": "Vea hacia dónde va."
+ },
+ "148185655069": {
+  "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "t": "Una vez que las facturas y las recetas están conectadas, así es como un cambio de precio llega a su menú. Datos de ejemplo predefinidos, claramente identificados."
+ },
+ "df5c6311c73c": {
+  "en": "<1>1</1><2>Sample invoice</2>",
+  "t": "<1>1</1><2>Factura de ejemplo</2>"
+ },
+ "e78cd0da9a33": {
+  "en": "<1>2</1><2>Extracted data</2>",
+  "t": "<1>2</1><2>Datos extraídos</2>"
+ },
+ "ee444497a904": {
+  "en": "<1>3</1><2>Recipe cost</2>",
+  "t": "<1>3</1><2>Costo de la receta</2>"
+ },
+ "95fcd943f7f4": {
+  "en": "<1>4</1><2>Menu impact</2>",
+  "t": "<1>4</1><2>Impacto en el menú</2>"
+ },
+ "0d06b0ac3100": {
+  "en": "Sample data · no AI processing",
+  "t": "Datos de ejemplo · sin procesamiento con IA"
+ },
+ "be901314a481": {
+  "en": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "t": "<1>Harbor Foodservice</1><2>Distribución de línea amplia · Ruta 14</2>"
+ },
+ "75d5f4cd9330": {
+  "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "t": "<1>FACTURA</1><2>#10482</2><3/><4>24 nov 2026</4>"
+ },
+ "ecdda59aea5e": {
+  "en": "Item",
+  "t": "Artículo"
+ },
+ "82b4b0e4204e": {
+  "en": "Ext.",
+  "t": "Importe"
+ },
+ "98dfa1aa2f4b": {
+  "en": "CHKN BRST BNLS SKLS",
+  "t": "CHKN BRST BNLS SKLS"
+ },
+ "b4f336ed339f": {
+  "en": "BUN BRIOCHE 4IN",
+  "t": "BUN BRIOCHE 4IN"
+ },
+ "58e272ffdfcb": {
+  "en": "MAYO HVY DTY",
+  "t": "MAYO HVY DTY"
+ },
+ "2252da2b0092": {
+  "en": "FLOUR AP BLEACHED",
+  "t": "FLOUR AP BLEACHED"
+ },
+ "a81dc11a3443": {
+  "en": "OIL CANOLA FRY",
+  "t": "OIL CANOLA FRY"
+ },
+ "b1473a364316": {
+  "en": "FUEL SURCHARGE",
+  "t": "FUEL SURCHARGE"
+ },
+ "42cd897cc035": {
+  "en": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "t": "<1>Subtotal: 231.65</1><2><3>Total: $236.60</3></2>"
+ },
+ "63c33a961ca7": {
+  "en": "Run sample extraction",
+  "t": "Ejecutar extracción de ejemplo"
+ },
+ "44c57abd888a": {
+  "en": "Reset",
+  "t": "Reiniciar"
+ },
+ "dfd4fdbf14f8": {
+  "en": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "t": "Esta demostración reproduce resultados predefinidos para una factura ficticia. No se sube ni se analiza nada."
+ },
+ "8340fb8af926": {
+  "en": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "t": "<1>Empiece con la factura de ejemplo.</1>Ejecute la extracción para ver cómo cada línea impresa se convierte en datos de ingredientes estructurados y con precio."
+ },
+ "b98ddd554f31": {
+  "en": "Extracted from invoice #10482",
+  "t": "Extraído de la factura #10482"
+ },
+ "ce0ae6cf9633": {
+  "en": "Math checked",
+  "t": "Cuentas verificadas"
+ },
+ "fa9efb286c81": {
+  "en": "vs #10391",
+  "t": "vs. #10391"
+ },
+ "5cc2fbb8ec5b": {
+  "en": "Update recipe costs",
+  "t": "Actualizar costos de recetas"
+ },
+ "80e2160b218c": {
+  "en": "3 price changes affect 4 menu items.",
+  "t": "3 cambios de precio afectan a 4 platos del menú."
+ },
+ "5ebec63a5c1b": {
+  "en": "Chicken sandwich · per portion",
+  "t": "Sándwich de pollo · por porción"
+ },
+ "819ce1b1f2fd": {
+  "en": "Recipe re-costed",
+  "t": "Receta recosteada"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "Antes"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "Ahora"
+ },
+ "cf1136492054": {
+  "en": "<1>Ingredient cost</1><2>$3.21</2>",
+  "t": "<1>Costo de ingredientes</1><2>$3.21</2>"
+ },
+ "c639f3529c33": {
+  "en": "<1>Gross profit</1><2>$10.04</2>",
+  "t": "<1>Ganancia bruta</1><2>$10.04</2>"
+ },
+ "ffd9929d9d2f": {
+  "en": "<1>Ingredient margin</1><2>75.8%</2>",
+  "t": "<1>Margen de ingredientes</1><2>75.8%</2>"
+ },
+ "8951800e397d": {
+  "en": "What if chicken keeps climbing?",
+  "t": "¿Y si el pollo sigue subiendo?"
+ },
+ "7f9f989de604": {
+  "en": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "t": "Mueva el precio para ver cómo un solo ingrediente cambia el margen de cada plato que lo usa."
+ },
+ "1f052df02370": {
+  "en": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "t": "Precio de la pechuga de pollo<1>Por lb · última factura $2.12</1>"
+ },
+ "b4578557f597": {
+  "en": "/lb",
+  "t": "/lb"
+ },
+ "e412d03e920c": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "t": "<1>Cambio en la ganancia bruta mensual vs. $2.12/lb</1><2>−$276</2><3>Supone volúmenes mensuales de ejemplo: 1,100 sándwiches, 800 órdenes de tiras de pollo, 450 ensaladas.</3>"
+ },
+ "ea085a242e62": {
+  "en": "Sample menu profitability",
+  "t": "Rentabilidad del menú de ejemplo"
+ },
+ "f23d4cbe2896": {
+  "en": "Menu item",
+  "t": "Plato"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "Precio"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "Estado"
+ },
+ "8729bbd7a1d6": {
+  "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "t": "El estado compara el costo de alimentos con un objetivo del 28%: saludable en 28% o menos, vigilar hasta 32%, revisar por encima de 32%. Menú de ejemplo, precios ficticios."
+ },
+ "55da96efdded": {
+  "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "t": "<1>¿Tiene una factura real? El escáner en vivo lee su propio archivo.</1> <2>Escanee su propia factura <3>→</3></2>"
+ },
+ "a7f126e13ea3": {
+  "en": "Menu margin calculator <1>Available now</1>",
+  "t": "Calculadora de margen del menú <1>Disponible ahora</1>"
+ },
+ "37a914dc0a3f": {
+  "en": "Price with confidence.",
+  "t": "Ponga precios con confianza."
+ },
+ "a2e81e801a97": {
+  "en": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "t": "Ingrese un costo por plato y un precio en el menú para ver el costo de alimentos, la ganancia bruta y el precio que alcanza su objetivo."
+ },
+ "26b572fb77fc": {
+  "en": "Ingredient cost per plate ($)",
+  "t": "Costo de ingredientes por plato ($)"
+ },
+ "e6af524b3b15": {
+  "en": "Menu price ($)",
+  "t": "Precio en el menú ($)"
+ },
+ "8e001ace4705": {
+  "en": "Target food cost (%)",
+  "t": "Costo de alimentos objetivo (%)"
+ },
+ "ee156044ac0c": {
+  "en": "Gross profit before other expenses",
+  "t": "Ganancia bruta antes de otros gastos"
+ },
+ "66438575c6dc": {
+  "en": "Ingredient-level gross margin",
+  "t": "Margen bruto a nivel de ingredientes"
+ },
+ "c9500815cd77": {
+  "en": "Price that hits your target",
+  "t": "Precio que alcanza su objetivo"
+ },
+ "0263e63b1d2c": {
+  "en": "Ready for the full picture?",
+  "t": "¿Listo para ver el panorama completo?"
+ },
+ "16ec2e691416": {
+  "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "t": "El costeo de recetas, el historial de precios y la rentabilidad del menú están listos en la aplicación. Empiece con una prueba gratuita de 14 días."
+ },
+ "32e36722a23e": {
+  "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "t": "Escaneo de facturas para restaurantes: pruébelo gratis | MiseView"
+ },
+ "cdc27bc32a72": {
+  "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "t": "Tómele una foto a una factura real de proveedor y MiseView lee cada línea, calcula su precio por libra, galón o unidad, y verifica las cuentas. Pruébelo gratis."
+ },
+ "b292bce4522e": {
+  "en": "Selected invoice preview",
+  "t": "Vista previa de la factura seleccionada"
+ },
+ "304b14ba1a64": {
+  "en": "Remove file",
+  "t": "Quitar archivo"
+ },
+ "d626d497a8e0": {
+  "en": "Demonstration steps",
+  "t": "Pasos de la demostración"
+ },
+ "44a6805a8ec4": {
+  "en": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "t": "Factura de ejemplo de Harbor Foodservice, número 10482, cinco líneas de productos por un total de $236.60"
+ },
+ "84ec117c2ac3": {
+  "en": "Chicken breast price slider",
+  "t": "Control deslizante del precio de la pechuga de pollo"
+ },
+ "7200b37e6b14": {
+  "en": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "t": "Respuestas directas sobre lo que hace MiseView, cuánto cuesta y cómo funciona la facturación."
+ },
+ "0964cde361ef": {
+  "en": "Still curious?",
+  "t": "¿Le queda alguna duda?"
+ },
+ "616751241ad0": {
+  "en": "We read every message.",
+  "t": "Leemos todos los mensajes."
+ },
+ "3621bbf0158c": {
+  "en": "If your question isn’t here, ask us directly.",
+  "t": "Si su pregunta no está aquí, pregúntenos directamente."
+ },
+ "4832e45812a2": {
+  "en": "Contact us",
+  "t": "Contáctenos"
+ },
+ "e86339c2aae8": {
+  "en": "Can I upload invoices from different suppliers?",
+  "t": "¿Puedo subir facturas de distintos proveedores?"
+ },
+ "1dd6b9dbfaa4": {
+  "en": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Sí. El escáner no está atado al formato de un solo distribuidor. Lee facturas de distribuidores de línea amplia y de proveedores de frutas y verduras, carnes, lácteos, panadería, bebidas y papel. Los formatos poco comunes o las fotos difíciles de leer pueden requerir más revisión."
+ },
+ "2f6c7b233d4e": {
+  "en": "Can I correct extracted information?",
+  "t": "¿Puedo corregir la información extraída?"
+ },
+ "29501d8ff51d": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "t": "Sí. En la aplicación, cada factura que lee MiseView espera su revisión, y usted puede corregir cualquier valor antes de que cuente para sus precios y costos. El escáner gratuito de este sitio web resalta las líneas que requieren revisión, y puede descargar sus resultados como CSV."
+ },
+ "8bca9469b021": {
+  "en": "How are recipe costs calculated?",
+  "t": "¿Cómo se calculan los costos de las recetas?"
+ },
+ "70136b08c678": {
+  "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "t": "Cada ingrediente de una receta se asocia con su precio más reciente según sus facturas de proveedores y se convierte a la unidad de la receta. El costo del lote se divide entre el rendimiento para obtener un costo por porción. Las subrecetas, como las salsas, se costean primero y se trasladan a cada plato que las usa. Cuando llega una factura nueva, las recetas afectadas se vuelven a costear."
+ },
+ "59c8840d5d42": {
+  "en": "Can I manage multiple restaurant locations?",
+  "t": "¿Puedo administrar varios locales de restaurante?"
+ },
+ "388e5be3bec9": {
+  "en": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "t": "Sí. Cada local se factura como una suscripción independiente, y el estado de resultados (P&L) se puede ver por local. Para grupos más grandes, use el <1>formulario de consulta</1> y hablaremos sobre su configuración."
+ },
+ "b362508f4178": {
+  "en": "Is there an iPhone app?",
+  "t": "¿Hay una app para iPhone?"
+ },
+ "dcc7ab213243": {
+  "en": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "t": "MiseView funciona en el navegador de su celular, así que no hay nada que descargar. En un iPhone, abra <1>app.miseview.com</1> en Safari, toque Compartir y luego “Agregar a inicio”: tendrá su propio ícono, se abrirá en pantalla completa como una app y podrá fotografiar facturas directamente con la cámara."
+ },
+ "588fae83bfd9": {
+  "en": "There isn’t an App Store app yet.",
+  "t": "Todavía no hay una app en la App Store."
+ },
+ "8d6190d81baa": {
+  "en": "Can I export my data?",
+  "t": "¿Puedo exportar mis datos?"
+ },
+ "64c0b81756cf": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "t": "Sí. Descargue todos sus datos como un ZIP de archivos CSV en cualquier momento, para que su información nunca quede atrapada. Los escaneos del escáner gratuito de este sitio web se descargan como CSV."
+ },
+ "68ee6b44d25e": {
+  "en": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "t": "Preguntas frecuentes | MiseView: escaneo de facturas y costeo de recetas para restaurantes"
+ },
+ "73b149167e97": {
+  "en": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "t": "Respuestas sobre el escaneo de facturas de MiseView, el costeo de recetas, la precisión, la integración con sistemas POS, la seguridad, la facturación, la cancelación y la exportación de datos."
+ },
+ "e7160fb8ff52": {
+  "en": "About MiseView",
+  "t": "Acerca de MiseView"
+ },
+ "bf9ccb298c15": {
+  "en": "Financial visibility, without more work.",
+  "t": "Visibilidad financiera, sin más trabajo."
+ },
+ "e8b8fc735028": {
+  "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "t": "El nombre viene de <1>mise en place</1>: todo en su lugar antes del servicio. MiseView aplica esa disciplina a las cifras, con cada costo a la vista."
+ },
+ "eea07538476e": {
+  "en": "What we believe",
+  "t": "En qué creemos"
+ },
+ "c41379798076": {
+  "en": "Three principles.",
+  "t": "Tres principios."
+ },
+ "bfc3a6e39960": {
+  "en": "They shape every screen we build and every number we show.",
+  "t": "Guían cada pantalla que creamos y cada cifra que mostramos."
+ },
+ "74409d87b13f": {
+  "en": "Kitchen first",
+  "t": "La cocina primero"
+ },
+ "ba2d796e01d6": {
+  "en": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "t": "Hecho para quienes trabajan en la línea y llevan la oficina, no para contadores. Si agrega pasos a un día ajetreado, no se lanza."
+ },
+ "a32d69e64b69": {
+  "en": "Honest numbers",
+  "t": "Cifras honestas"
+ },
+ "126c6549005d": {
+  "en": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "t": "Cada cifra se puede rastrear hasta una factura y una receta que usted confirmó. Las demostraciones se identifican como demostraciones, y las estimaciones como estimaciones."
+ },
+ "c7aa4d499cd2": {
+  "en": "Less typing",
+  "t": "Menos tecleo"
+ },
+ "47c026ce5208": {
+  "en": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "t": "Tómeles fotos a las facturas y los recetarios que ya tiene en lugar de teclearlos dos veces."
+ },
+ "657f11109dd6": {
+  "en": "Where we are today",
+  "t": "Dónde estamos hoy"
+ },
+ "6aaf40ee173b": {
+  "en": "Live, and built in the open.",
+  "t": "En funcionamiento, y construido a la vista."
+ },
+ "2b2a411197a3": {
+  "en": "Company stage",
+  "t": "Etapa de la empresa"
+ },
+ "65c821a596ce": {
+  "en": "Live",
+  "t": "En funcionamiento"
+ },
+ "b06734447f78": {
+  "en": "Available to use now",
+  "t": "Disponible para usar ahora"
+ },
+ "ec8dcad3322d": {
+  "en": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "t": "Lectura de facturas, costeo de recetas, historial de precios, rentabilidad del menú, estado de resultados semanal (P&L)"
+ },
+ "63402aa8de91": {
+  "en": "Free without an account",
+  "t": "Gratis sin una cuenta"
+ },
+ "9069e98160e4": {
+  "en": "Customer accounts",
+  "t": "Cuentas de clientes"
+ },
+ "bc80ca69dde5": {
+  "en": "Start a 14-day free trial",
+  "t": "Empiece una prueba gratuita de 14 días"
+ },
+ "ed4768639a5c": {
+  "en": "$179 per location per month, or $1,948 per year",
+  "t": "$179 por local al mes, o $1,948 al año"
+ },
+ "24cd19df207f": {
+  "en": "About MiseView | Built by a Restaurant Operator",
+  "t": "Acerca de MiseView | Creado por un operador de restaurantes"
+ },
+ "d6b8aac4136e": {
+  "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "t": "MiseView fue creado por un operador de restaurantes para dar a los dueños visibilidad financiera sin más trabajo administrativo."
+ },
+ "e73a133ec1a7": {
+  "en": "Your numbers are your business.",
+  "t": "Sus cifras son su negocio."
+ },
+ "546d00a3c600": {
+  "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "t": "Los datos financieros de un restaurante merecen cuidado. Esto es exactamente lo que está implementado hoy, y lo que no afirmamos."
+ },
+ "7f8f8647e325": {
+  "en": "In place today",
+  "t": "Implementado hoy"
+ },
+ "9f56b83174ef": {
+  "en": "The live invoice scanner and this website.",
+  "t": "El escáner de facturas en vivo y este sitio web."
+ },
+ "ad117c46e559": {
+  "en": "Encrypted connections",
+  "t": "Conexiones cifradas"
+ },
+ "efeba8c3a7fb": {
+  "en": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "t": "El sitio se sirve solo por HTTPS. Las solicitudes por HTTP simple se redirigen."
+ },
+ "15c1148de617": {
+  "en": "Invoices aren’t stored",
+  "t": "Las facturas no se guardan"
+ },
+ "32adefdaeb1c": {
+  "en": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "t": "Los archivos que escanea se envían a un proveedor de modelos de IA, a través de nuestro proveedor de hosting, solo para leer sus líneas y precios. MiseView no guarda el archivo ni los resultados; permanecen en la pestaña de su navegador hasta que la cierre o los descargue."
+ },
+ "78d5368d3477": {
+  "en": "Upload checks on the server",
+  "t": "Verificación de archivos en el servidor"
+ },
+ "ee243e7a4c64": {
+  "en": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "t": "El escáner acepta archivos JPEG, PNG, WebP, GIF y PDF de hasta 7 MB. El tipo, el tamaño y la firma del contenido del archivo se verifican en el servidor antes de procesar nada."
+ },
+ "e663f74edb9d": {
+  "en": "Rate limiting",
+  "t": "Límite de solicitudes"
+ },
+ "45ee77bf67de": {
+  "en": "Repeated scans from the same connection are limited to prevent abuse.",
+  "t": "Los escaneos repetidos desde la misma conexión se limitan para evitar abusos."
+ },
+ "c42a4d527308": {
+  "en": "No secrets in your browser",
+  "t": "Sin claves secretas en su navegador"
+ },
+ "d7f555b7533c": {
+  "en": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "t": "Las claves del servicio de IA están solo en el servidor. No se incluye nada sensible en el código del sitio web."
+ },
+ "a114b74b662f": {
+  "en": "Analytics stay out of your data",
+  "t": "La analítica no toca sus datos"
+ },
+ "01eb7c002d16": {
+  "en": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "t": "Si la analítica está activada, solo recibe visitas a páginas y eventos de interacción anónimos. El contenido de las facturas, las recetas, los valores de la calculadora y los datos de los formularios nunca se envían a servicios de analítica ni de publicidad."
+ },
+ "73fba01302b2": {
+  "en": "Form protection",
+  "t": "Protección de formularios"
+ },
+ "8bb81d4e5704": {
+  "en": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "t": "Los formularios de contacto y de acceso usan filtros contra spam y los guarda nuestro proveedor de hosting para que podamos responder."
+ },
+ "eb30912f5b54": {
+  "en": "Your MiseView account.",
+  "t": "Su cuenta de MiseView."
+ },
+ "30d653fbfd7e": {
+  "en": "Secure sign-in",
+  "t": "Inicio de sesión seguro"
+ },
+ "dafd2e571d25": {
+  "en": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "t": "Inicie sesión con correo electrónico y contraseña, con verificación del correo y recuperación de contraseña, o con Google."
+ },
+ "9157904988df": {
+  "en": "Customer data isolation",
+  "t": "Aislamiento de los datos de clientes"
+ },
+ "c1447dd62949": {
+  "en": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "t": "Los datos de cada restaurante se mantienen separados en la base de datos con seguridad a nivel de fila, y cada solicitud se autoriza en el servidor, así que un restaurante nunca puede ver las facturas, recetas ni precios de otro."
+ },
+ "b3e3bbc9103b": {
+  "en": "Access control",
+  "t": "Control de acceso"
+ },
+ "38cbe375acff": {
+  "en": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "t": "Los miembros del equipo tienen roles (propietario, gerente, chef o empleado), así que los dueños deciden quién puede ver los datos financieros."
+ },
+ "44357ae55a21": {
+  "en": "Payments",
+  "t": "Pagos"
+ },
+ "c537ab74bccf": {
+  "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "t": "Las suscripciones las gestiona Stripe. MiseView nunca ve ni guarda números de tarjeta."
+ },
+ "e8cd27a50d8f": {
+  "en": "Export and deletion",
+  "t": "Exportación y eliminación"
+ },
+ "76231e333e8c": {
+  "en": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "t": "Descargue todos sus datos como un ZIP de archivos CSV en cualquier momento, y un propietario puede eliminar de forma permanente el restaurante y sus datos desde la aplicación."
+ },
+ "9f5b227d5c18": {
+  "en": "What we don’t claim",
+  "t": "Lo que no afirmamos"
+ },
+ "f7aa2767154e": {
+  "en": "No badges we haven’t earned.",
+  "t": "Sin sellos que no hayamos obtenido."
+ },
+ "200a4ec6235c": {
+  "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "t": "Actualmente, MiseView no cuenta con SOC 2 ni con ninguna otra certificación de seguridad, y no hacemos afirmaciones sobre estándares de cifrado ni programas de cumplimiento más allá de lo que se describe en esta página. Cuando eso cambie, lo diremos aquí."
+ },
+ "76104ea56f04": {
+  "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "t": "¿Encontró un problema de seguridad? Por favor, <1>contáctenos</1> y le responderemos sin demora."
+ },
+ "7e0f0ed88b8e": {
+  "en": "Security & Customer Data | MiseView",
+  "t": "Seguridad y datos de clientes | MiseView"
+ },
+ "ff4c8cf66299": {
+  "en": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "t": "Cómo protege MiseView las facturas, las recetas y los datos financieros de los restaurantes: inicio de sesión, separación de datos, roles, pagos, exportación y eliminación."
+ },
+ "76b684eda9e4": {
+  "en": "Talk to us.",
+  "t": "Hable con nosotros."
+ },
+ "4b4f7b1d0f5b": {
+  "en": "Questions, a demo request or support.",
+  "t": "Preguntas, solicitudes de demostración o soporte."
+ },
+ "f1ab30df0c90": {
+  "en": "Helpful to include",
+  "t": "Conviene incluir"
+ },
+ "a99fd5d30f46": {
+  "en": "How many invoices you receive each week",
+  "t": "Cuántas facturas recibe cada semana"
+ },
+ "187c18167638": {
+  "en": "Roughly how many menu items you sell",
+  "t": "Aproximadamente cuántos platos vende"
+ },
+ "739faf8eb5c8": {
+  "en": "How you track food cost today",
+  "t": "Cómo lleva hoy el control del costo de alimentos"
+ },
+ "b01d3510968c": {
+  "en": "The number you wish you knew",
+  "t": "La cifra que le gustaría conocer"
+ },
+ "670651e5b706": {
+  "en": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "t": "Grupos de restaurantes, proveedores, socios y prensa: usen el <1>formulario de consulta</1>."
+ },
+ "dc2661eea803": {
+  "en": "Send a message",
+  "t": "Envíe un mensaje"
+ },
+ "017d20818cc3": {
+  "en": "We reply by email, usually from the founder directly.",
+  "t": "Respondemos por correo electrónico, normalmente el fundador en persona."
+ },
+ "709a23220f2c": {
+  "en": "Name",
+  "t": "Nombre"
+ },
+ "84add5b29527": {
+  "en": "Email",
+  "t": "Correo electrónico"
+ },
+ "1cce94c03d4a": {
+  "en": "Phone <1>(optional)</1>",
+  "t": "Teléfono <1>(opcional)</1>"
+ },
+ "3585d7553d86": {
+  "en": "Restaurant",
+  "t": "Restaurante"
+ },
+ "49d97c7a8e8d": {
+  "en": "What’s it about?",
+  "t": "¿De qué se trata?"
+ },
+ "6e963a69f4b8": {
+  "en": "A general question",
+  "t": "Una pregunta general"
+ },
+ "e89c5a1fe5b1": {
+  "en": "Request a demo",
+  "t": "Solicitar una demostración"
+ },
+ "37f230a7177c": {
+  "en": "Support with the MiseView app",
+  "t": "Soporte con la aplicación MiseView"
+ },
+ "fa40b3e43621": {
+  "en": "Pricing or billing",
+  "t": "Precios o facturación"
+ },
+ "48f88ac322a0": {
+  "en": "Something else",
+  "t": "Otro asunto"
+ },
+ "68f4145fee7d": {
+  "en": "Message",
+  "t": "Mensaje"
+ },
+ "c70a890d1411": {
+  "en": "Send message",
+  "t": "Enviar mensaje"
+ },
+ "d80e8ef62645": {
+  "en": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "t": "Usamos sus datos solo para responderle. Consulte nuestra <1>política de privacidad</1>."
+ },
+ "1643ddebe87a": {
+  "en": "Message sent.",
+  "t": "Mensaje enviado."
+ },
+ "62f08a7341f1": {
+  "en": "Thanks for reaching out. We’ll reply by email soon.",
+  "t": "Gracias por escribirnos. Le responderemos pronto por correo electrónico."
+ },
+ "d477cfb0aed5": {
+  "en": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Pruebe el escáner en vivo</1><2>Volver al inicio <3>→</3></2>"
+ },
+ "7cab1a5f8376": {
+  "en": "Contact MiseView | Questions, Demos and Support",
+  "t": "Contacte a MiseView | Preguntas, demostraciones y soporte"
+ },
+ "386842561c3f": {
+  "en": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "t": "Contacte a MiseView con una pregunta, una solicitud de demostración o un problema de soporte. Leemos todos los mensajes."
+ },
+ "dacddcd92293": {
+  "en": "Enter your name.",
+  "t": "Ingrese su nombre."
+ },
+ "b5cf031e0611": {
+  "en": "Enter your restaurant or company name.",
+  "t": "Ingrese el nombre de su restaurante o empresa."
+ },
+ "e20902bb7126": {
+  "en": "Write a short message so we know how to help.",
+  "t": "Escriba un mensaje breve para saber cómo ayudarle."
+ },
+ "8f1481e26ca1": {
+  "en": "Enquiries",
+  "t": "Consultas"
+ },
+ "59b768cb4545": {
+  "en": "Partners, groups and press.",
+  "t": "Socios, grupos y prensa."
+ },
+ "3e9c37e0d24b": {
+  "en": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "t": "Grupos de restaurantes, proveedores, socios de integración y medios. Cuéntenos lo que tiene en mente."
+ },
+ "cc14b8c8d5b9": {
+  "en": "Good for",
+  "t": "Ideal para"
+ },
+ "60e540dccd76": {
+  "en": "Groups costing menus across several sites",
+  "t": "Grupos que costean menús en varios locales"
+ },
+ "5e157b08f334": {
+  "en": "Suppliers who want their invoices read cleanly",
+  "t": "Proveedores que quieren que sus facturas se lean sin errores"
+ },
+ "af800ec8bb4e": {
+  "en": "POS, inventory and accounting integrations",
+  "t": "Integraciones con sistemas POS, de inventario y de contabilidad"
+ },
+ "d9cffa2d6589": {
+  "en": "Press, podcasts and speaking requests",
+  "t": "Solicitudes de prensa, pódcast y conferencias"
+ },
+ "8d608d081b5d": {
+  "en": "A quick product question? The <1>contact form</1> is faster.",
+  "t": "¿Una pregunta rápida sobre el producto? El <1>formulario de contacto</1> es más rápido."
+ },
+ "ad01ea72e210": {
+  "en": "Send an enquiry",
+  "t": "Envíe una consulta"
+ },
+ "0f8c81e4d952": {
+  "en": "We’ll come back to you by email.",
+  "t": "Le responderemos por correo electrónico."
+ },
+ "59f279e1f88e": {
+  "en": "Enquiry type",
+  "t": "Tipo de consulta"
+ },
+ "4238dc412264": {
+  "en": "Choose one",
+  "t": "Elija una opción"
+ },
+ "68922542d22b": {
+  "en": "Restaurant group or multi-site",
+  "t": "Grupo de restaurantes o varios locales"
+ },
+ "119e50431efc": {
+  "en": "Supplier or distributor",
+  "t": "Proveedor o distribuidor"
+ },
+ "ccc52a12c329": {
+  "en": "Partnership or integration",
+  "t": "Alianza o integración"
+ },
+ "9eca045e9749": {
+  "en": "Pricing or a guided demo",
+  "t": "Precios o una demostración guiada"
+ },
+ "b19f00c09877": {
+  "en": "Press or media",
+  "t": "Prensa o medios"
+ },
+ "0401729c31ea": {
+  "en": "Investment",
+  "t": "Inversión"
+ },
+ "d8a05b05fb1e": {
+  "en": "Company or restaurant",
+  "t": "Empresa o restaurante"
+ },
+ "9e3d184d46a1": {
+  "en": "Your role <1>(optional)</1>",
+  "t": "Su puesto <1>(opcional)</1>"
+ },
+ "67c4d0506a44": {
+  "en": "Not applicable",
+  "t": "No aplica"
+ },
+ "5d118267976b": {
+  "en": "Tell us more",
+  "t": "Cuéntenos más"
+ },
+ "4fba49b06fc9": {
+  "en": "Send enquiry",
+  "t": "Enviar consulta"
+ },
+ "3946ff101709": {
+  "en": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "t": "Usamos sus datos solo para responderle. Consulte nuestra <1>política de privacidad</1>."
+ },
+ "128c401b986e": {
+  "en": "Enquiry received.",
+  "t": "Consulta recibida."
+ },
+ "9b731b595c0c": {
+  "en": "Thanks. We’ll get back to you shortly.",
+  "t": "Gracias. Le responderemos en breve."
+ },
+ "dbfdb45cfa76": {
+  "en": "Partners, Groups & Press Enquiries | MiseView",
+  "t": "Consultas de socios, grupos y prensa | MiseView"
+ },
+ "177b98bb4b0e": {
+  "en": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "t": "Grupos de restaurantes, proveedores, socios de integración y prensa: envíe una consulta a MiseView."
+ },
+ "2b964e98268d": {
+  "en": "Enter your company or restaurant.",
+  "t": "Ingrese su empresa o restaurante."
+ },
+ "cfccf7795553": {
+  "en": "e.g. Owner, Head chef",
+  "t": "p. ej., Propietario, Chef ejecutivo"
+ },
+ "10ee1cada000": {
+  "en": "Tell us a little about your enquiry.",
+  "t": "Cuéntenos un poco sobre su consulta."
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "Gracias"
+ },
+ "fa97725633bd": {
+  "en": "Got it.",
+  "t": "Recibido."
+ },
+ "858f9c252895": {
+  "en": "Your details arrived safely. We’ll be in touch soon.",
+  "t": "Sus datos llegaron sin problemas. Nos pondremos en contacto pronto."
+ },
+ "786c530adb2e": {
+  "en": "<1>Back to home</1><2>Scan an invoice</2>",
+  "t": "<1>Volver al inicio</1><2>Escanear una factura</2>"
+ },
+ "e24f43ad4a98": {
+  "en": "Thank you | MiseView",
+  "t": "Gracias | MiseView"
+ },
+ "5a66c83a555b": {
+  "en": "Your submission was received.",
+  "t": "Recibimos su envío."
+ },
+ "1807837e70f0": {
+  "en": "This page isn’t on the menu.",
+  "t": "Esta página no está en el menú."
+ },
+ "aae5c0460d61": {
+  "en": "The link may be old or mistyped. These are good places to start.",
+  "t": "Es posible que el enlace sea antiguo o tenga un error. Estos son buenos lugares para empezar."
+ },
+ "e110faa3e0cd": {
+  "en": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "t": "<1>Inicio</1><2>Producto</2><3>Precios <4>→</4></3>"
+ },
+ "09e5187817d8": {
+  "en": "Page not found | MiseView",
+  "t": "Página no encontrada | MiseView"
+ },
+ "af3f69e85511": {
+  "en": "The page you were looking for could not be found.",
+  "t": "No se pudo encontrar la página que buscaba."
+ },
+ "222fb16a1201": {
+  "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "t": "Ha escaneado muchas facturas en poco tiempo. Por favor, espere un rato y vuelva a intentarlo."
+ },
+ "45a7a7158639": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "t": "Alcanzó el límite de hoy del escáner gratuito. Empiece una prueba gratuita de MiseView en https://app.miseview.com/signup para escanear más."
+ },
+ "0c65f192a173": {
+  "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "t": "El escáner gratuito alcanzó su límite diario. Por favor, vuelva a intentarlo mañana."
+ },
+ "b4feb5e6fd80": {
+  "en": "The free scanner is temporarily unavailable. Please try again later.",
+  "t": "El escáner gratuito no está disponible temporalmente. Por favor, vuelva a intentarlo más tarde."
+ },
+ "39c5c101c45a": {
+  "en": "This scanner can only be used from miseview.com.",
+  "t": "Este escáner solo se puede usar desde miseview.com."
+ },
+ "38f42dd10d48": {
+  "en": "The upload could not be read.",
+  "t": "No se pudo leer el archivo subido."
+ },
+ "6af936763549": {
+  "en": "That file is too large. Please use a file under 7 MB.",
+  "t": "Ese archivo es demasiado grande. Por favor, use un archivo de menos de 7 MB."
+ },
+ "51be37af90d2": {
+  "en": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "t": "Por favor, suba una foto (JPEG, PNG, WebP) o un PDF."
+ },
+ "593dae07ecf5": {
+  "en": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "t": "Ese archivo no parece ser una foto ni un PDF válidos. Por favor, pruebe con otro archivo."
+ },
+ "1329e565b465": {
+  "en": "Please complete the verification and try again.",
+  "t": "Por favor, complete la verificación y vuelva a intentarlo."
+ },
+ "cba41814177b": {
+  "en": "lb",
+  "t": "lb"
+ },
+ "526c6e03564b": {
+  "en": "oz",
+  "t": "oz"
+ },
+ "212a18f0a2b1": {
+  "en": "fl oz",
+  "t": "fl oz"
+ },
+ "03ec648cb18e": {
+  "en": "gal",
+  "t": "gal"
+ },
+ "b6f9e6ea09c1": {
+  "en": "qt",
+  "t": "qt"
+ },
+ "bc811258ae9f": {
+  "en": "pt",
+  "t": "pt"
+ },
+ "2c80b2a2bbaf": {
+  "en": "ea",
+  "t": "c/u"
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "cada uno"
+ },
+ "1389845b02c0": {
+  "en": "kg",
+  "t": "kg"
+ },
+ "54fd1711209f": {
+  "en": "g",
+  "t": "g"
+ },
+ "07c342be6e56": {
+  "en": "l",
+  "t": "l"
+ },
+ "d160e0986aca": {
+  "en": "L",
+  "t": "L"
+ },
+ "b331fc67af2f": {
+  "en": "ml",
+  "t": "ml"
+ },
+ "0df9eea0bad5": {
+  "en": "unit",
+  "t": "unidad"
+ },
+ "6406510c31e0": {
+  "en": "case",
+  "t": "caja"
+ },
+ "04500e0d54e0": {
+  "en": "dozen",
+  "t": "docena"
+ },
+ "6c9fc9908984": {
+  "en": "Close menu",
+  "t": "Cerrar menú"
+ },
+ "ab90d9d736f9": {
+  "en": "This field is required.",
+  "t": "Este campo es obligatorio."
+ },
+ "75d15267ea4e": {
+  "en": "Enter a valid email address, like name@restaurant.com.",
+  "t": "Ingrese un correo electrónico válido, como nombre@restaurante.com."
+ },
+ "962bc148a616": {
+  "en": "Check the format of this field.",
+  "t": "Revise el formato de este campo."
+ },
+ "91551fa5a2fd": {
+  "en": "This looks too short.",
+  "t": "Parece demasiado corto."
+ },
+ "709d64b628d0": {
+  "en": "This is too long.",
+  "t": "Es demasiado largo."
+ },
+ "aec179948893": {
+  "en": "Please check the highlighted fields.",
+  "t": "Por favor, revise los campos resaltados."
+ },
+ "cf765512cc6d": {
+  "en": "Sending…",
+  "t": "Enviando…"
+ },
+ "9de5a331d990": {
+  "en": "Thanks. We received your submission.",
+  "t": "Gracias. Recibimos su envío."
+ },
+ "b8a6a0919292": {
+  "en": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "t": "No se pudo enviar. Revise su conexión y vuelva a intentarlo. Si sigue fallando, escríbanos por correo electrónico desde la página de contacto."
+ },
+ "329d1c3bd1af": {
+  "en": "Enter a whole number from {min} to {max}.",
+  "t": "Ingrese un número entero de {min} a {max}."
+ },
+ "710d2f4ee941": {
+  "en": "Enter a number from {min} to {max}.",
+  "t": "Ingrese un número de {min} a {max}."
+ },
+ "08831924dbc1": {
+  "en": "Under 1 min",
+  "t": "Menos de 1 min"
+ },
+ "a47d8efbcf4d": {
+  "en": "{m} min",
+  "t": "{m} min"
+ },
+ "c650b3cefb97": {
+  "en": "{h} hrs",
+  "t": "{h} h"
+ },
+ "406f5682c2d1": {
+  "en": "{h} hr",
+  "t": "{h} h"
+ },
+ "698d7aaa30dd": {
+  "en": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "t": "No puede ser mayor que su costo de alimentos actual ({fc}%). Se usarán {fc} puntos."
+ },
+ "5c681f9a12d5": {
+  "en": "Not from cash savings",
+  "t": "No con el ahorro en efectivo"
+ },
+ "3516f559c3fb": {
+  "en": "Under 1 day",
+  "t": "Menos de 1 día"
+ },
+ "a55aaec450c5": {
+  "en": "More than a year",
+  "t": "Más de un año"
+ },
+ "c752c6dea2f9": {
+  "en": "{n} days",
+  "t": "{n} días"
+ },
+ "7ee59d6fabe1": {
+  "en": "Per-location revenue × {n} locations = {total} a year.",
+  "t": "Ingresos por local × {n} locales = {total} al año."
+ },
+ "c6ad6c916d46": {
+  "en": "Per-location revenue × 1 location = {total} a year.",
+  "t": "Ingresos por local × 1 local = {total} al año."
+ },
+ "8ceb003afaf7": {
+  "en": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "t": "Ingresos combinados de los {n} locales = {total} al año, sin volver a multiplicar."
+ },
+ "71bb4287b702": {
+  "en": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "t": "Ingresos combinados de su local = {total} al año, sin volver a multiplicar."
+ },
+ "10e654799101": {
+  "en": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "t": "Desglose anual: ahorro en costo de alimentos {food}, ahorro en nómina {payroll}, tiempo reasignado {realloc}, suscripción menos {sub}, beneficio económico neto {net}."
+ },
+ "039dbf6c70ce": {
+  "en": "At {price}/month and ${rate}/hour.",
+  "t": "A {price}/mes y ${rate}/hora."
+ },
+ "e3cacdcf6ecf": {
+  "en": "Chicken breast, boneless",
+  "t": "Pechuga de pollo, deshuesada"
+ },
+ "2d6b29b467e0": {
+  "en": "Brioche buns, 4\"",
+  "t": "Pan brioche, 4\""
+ },
+ "8dd067efd326": {
+  "en": "Mayonnaise, heavy duty",
+  "t": "Mayonesa, uso industrial"
+ },
+ "1ae1d8d51021": {
+  "en": "All-purpose flour",
+  "t": "Harina de uso general"
+ },
+ "a68666bdf0e8": {
+  "en": "Canola fry oil",
+  "t": "Aceite de canola para freír"
+ },
+ "20afaf977e12": {
+  "en": "Breading",
+  "t": "Empanizado"
+ },
+ "e9c35cbc519b": {
+  "en": "flour, buttermilk, oil",
+  "t": "harina, suero de leche, aceite"
+ },
+ "a99a6854c87d": {
+  "en": "Smash burger",
+  "t": "Hamburguesa smash"
+ },
+ "95ec05297c8c": {
+  "en": "No change",
+  "t": "Sin cambio"
+ },
+ "4753ca76c7f3": {
+  "en": "Reading sample invoice…",
+  "t": "Leyendo la factura de ejemplo…"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "Total:"
+ },
+ "074ab1871c9c": {
+  "en": "Recipe costs updated",
+  "t": "Costos de recetas actualizados"
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "Vigilar"
+ },
+ "e29a79fe0c34": {
+  "en": "Review",
+  "t": "Revisar"
+ },
+ "30aa2f6018b3": {
+  "en": "No chicken",
+  "t": "Sin pollo"
+ },
+ "5558e64ba1db": {
+  "en": "Reading the invoice…",
+  "t": "Leyendo la factura…"
+ },
+ "3416f9b80b60": {
+  "en": "Finding every line item…",
+  "t": "Buscando cada línea…"
+ },
+ "5ad37b4f819f": {
+  "en": "Reading pack sizes…",
+  "t": "Leyendo las presentaciones…"
+ },
+ "183dfde0b391": {
+  "en": "Working out your price per unit…",
+  "t": "Calculando su precio por unidad…"
+ },
+ "ff2538b7cbed": {
+  "en": "Checking the math…",
+  "t": "Verificando las cuentas…"
+ },
+ "03eb00f1916e": {
+  "en": "Almost there…",
+  "t": "Ya casi…"
+ },
+ "de747d6222f2": {
+  "en": "Please choose a photo or a PDF of your invoice.",
+  "t": "Por favor, elija una foto o un PDF de su factura."
+ },
+ "4f2a21b92f34": {
+  "en": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "t": "Ese PDF pesa más de 7 MB. Intente exportar una copia más pequeña o tomarle una foto a la página."
+ },
+ "08e491317b1d": {
+  "en": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "t": "Este formato de foto no se puede abrir en su navegador. Por favor, use JPEG o PNG, o configure su cámara en “Más compatible”."
+ },
+ "40751042e595": {
+  "en": "We couldn’t scan that one.",
+  "t": "No pudimos escanear esa factura."
+ },
+ "36c4a06fc249": {
+  "en": "Scanning…",
+  "t": "Escaneando…"
+ },
+ "9a3ea0598e7f": {
+  "en": "Something went wrong. Please try again.",
+  "t": "Algo salió mal. Por favor, vuelva a intentarlo."
+ },
+ "5c20ad9c30cb": {
+  "en": "The scan was interrupted. Please try again.",
+  "t": "El escaneo se interrumpió. Por favor, vuelva a intentarlo."
+ },
+ "67124f44ff88": {
+  "en": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "t": "Esto no parece una factura de proveedor. Pruebe con una foto de la página completa de la factura."
+ },
+ "5807972952d4": {
+  "en": "Pack size unclear",
+  "t": "Presentación poco clara"
+ },
+ "ba03aa8b94b1": {
+  "en": "Supplier invoice",
+  "t": "Factura de proveedor"
+ },
+ "f71106fefb6b": {
+  "en": "Invoice {n}",
+  "t": "Factura {n}"
+ },
+ "d0e61e115e0b": {
+  "en": "Invoice details not printed",
+  "t": "Datos de la factura no impresos"
+ },
+ "4a76e9ac398a": {
+  "en": "1 item read",
+  "t": "1 artículo leído"
+ },
+ "9aee2e9572ab": {
+  "en": "{n} items read",
+  "t": "{n} artículos leídos"
+ },
+ "e77e8b5fd3a3": {
+  "en": "{n} priced per unit",
+  "t": "{n} con precio por unidad"
+ },
+ "ddf9d0a939fb": {
+  "en": "Lines add up to the subtotal",
+  "t": "Las líneas suman el subtotal"
+ },
+ "2ce8b683121f": {
+  "en": "Lines total {lines}, invoice says {subtotal}",
+  "t": "Las líneas suman {lines}, la factura dice {subtotal}"
+ },
+ "1f4d16b001d4": {
+  "en": "{n} to review",
+  "t": "{n} por revisar"
+ },
+ "ddb3cacefb82": {
+  "en": "Check flags",
+  "t": "Revise las alertas"
+ },
+ "9591213329cb": {
+  "en": "Math doesn’t add up",
+  "t": "Las cuentas no cuadran"
+ },
+ "99d4ceaeba01": {
+  "en": "Low confidence",
+  "t": "Baja confianza"
+ },
+ "97f7359ed801": {
+  "en": "Subtotal",
+  "t": "Subtotal:"
+ },
+ "9be70f66f8dd": {
+  "en": "Tax",
+  "t": "Impuesto:"
+ },
+ "50d6d206a126": {
+  "en": "1 ingredient",
+  "t": "1 ingrediente"
+ },
+ "175d2d030d82": {
+  "en": "{n} ingredients",
+  "t": "{n} ingredientes"
+ },
+ "9573c1f80d8f": {
+  "en": "Week {n}",
+  "t": "Semana {n}"
+ },
+ "543989167732": {
+  "en": "Sales {v}",
+  "t": "Ventas {v}"
+ },
+ "d10f62616cd2": {
+  "en": "Food cost {v}",
+  "t": "Costo de alimentos {v}"
+ },
+ "b6e64f78009a": {
+  "en": "Kept {v}",
+  "t": "Lo que se queda {v}"
+ },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "Hecho"
+ },
+ "ae18b70a520d": {
+  "en": "Reading…",
+  "t": "Leyendo…"
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "Listo"
+ },
+ "536d1becc4f5": {
+  "en": "▲ {pct} since last invoice",
+  "t": "▲ {pct} desde la última factura"
+ },
+ "e4ec86e92355": {
+  "en": "last invoice",
+  "t": "última factura"
+ },
+ "ebed2e438929": {
+  "en": "{price} per pound",
+  "t": "{price} por libra"
+ },
+ "cef0efe31b8c": {
+  "en": "cost {cost} · food cost {fc}",
+  "t": "costo {cost} · costo de alimentos {fc}"
+ },
+ "584a3de23aee": {
+  "en": "Review price",
+  "t": "Revisar precio"
+ }
+}

@@ -1196,3 +1196,24 @@ fieldset.roi-group { border: 0; margin: 0; padding-inline: 0; min-width: 0; }
 .site-footer .updates .updates-row input[type="email"]:focus { border-color: var(--blue-on-dark); box-shadow: 0 0 0 3px rgba(126, 163, 255, .2); }
 .site-footer .updates .err-msg { color: var(--red-on-dark); font-size: 13px; }
 .site-footer .updates [aria-invalid="true"] { border-color: var(--red-on-dark) !important; }
+
+/* ---------- Language menu (header) and language row (mobile menu) ---------- */
+.lang-menu { position: relative; }
+.lang-menu > summary { list-style: none; display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 11px; border-radius: 999px; cursor: pointer; font-size: 13.5px; font-weight: 600; letter-spacing: .02em; color: inherit; box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 28%, transparent); transition: box-shadow .2s, background-color .2s; user-select: none; }
+.lang-menu > summary::-webkit-details-marker { display: none; }
+.lang-menu > summary:hover, .lang-menu[open] > summary { box-shadow: inset 0 0 0 1px currentColor; }
+.lang-menu > summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.lang-menu ul { position: absolute; right: 0; top: calc(100% + 8px); z-index: 80; min-width: 176px; margin: 0; padding: 6px; list-style: none; background: #fff; color: var(--ink); border-radius: 12px; box-shadow: var(--shadow-lg); border: 1px solid var(--line); }
+.lang-menu li a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 8px; font-size: 15px; color: var(--ink); text-decoration: none; }
+.lang-menu li a:hover, .lang-menu li a:focus-visible { background: var(--mist); outline: none; }
+.lang-menu li a[aria-current="true"] { font-weight: 700; }
+.lang-menu li a[aria-current="true"]::after { content: "✓"; color: var(--blue); }
+.mobile-lang { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 4px; }
+.mobile-lang a { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line-strong); font-size: 15px; text-decoration: none; color: inherit; }
+.mobile-lang a[aria-current="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.in-english { font-size: .82em; opacity: .7; white-space: nowrap; }
+
+/* Chinese: system Chinese fonts after the Latin font (which has no Chinese letters); no tight tracking or uppercase. */
+html:lang(zh-Hans) { --sans: "Bricolage Grotesque", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Source Han Sans SC", sans-serif; }
+html:lang(zh-Hans) :is(h1, h2, h3, h4, .mega, .huge, .kicker, .eyebrow, .label-head) { letter-spacing: 0; text-transform: none; }
+html:lang(zh-Hans) body { line-break: strict; word-break: normal; }
