@@ -1217,3 +1217,18 @@ fieldset.roi-group { border: 0; margin: 0; padding-inline: 0; min-width: 0; }
 html:lang(zh-Hans) { --sans: "Bricolage Grotesque", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Source Han Sans SC", sans-serif; }
 html:lang(zh-Hans) :is(h1, h2, h3, h4, .mega, .huge, .kicker, .eyebrow, .label-head) { letter-spacing: 0; text-transform: none; }
 html:lang(zh-Hans) body { line-break: strict; word-break: normal; }
+/* Narrow phones: the language button shrinks to its globe so the menu button stays on screen. */
+@media (max-width: 480px) {
+  .lang-menu > summary { padding: 0 9px; gap: 0; }
+  .lang-menu > summary [data-lang-current] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .nav-actions { gap: 6px; }
+}
+/* Narrow phones: longer translated labels wrap instead of running off the screen. */
+@media (max-width: 420px) {
+  .status { white-space: normal; max-width: 100%; height: auto; line-height: 1.35; }
+  .segmented { display: flex; max-width: 100%; }
+  .segmented label { flex: 1 1 0; min-width: 0; }
+  .segmented span { white-space: normal; text-align: center; padding: 7px 8px; }
+}
+/* Chinese headings need more line height than tight Latin display type. */
+html:lang(zh-Hans) :is(h1, h2, h3, .mega, .huge) { line-height: 1.18; }

@@ -60,3 +60,25 @@ jobs:
         run: npm test
         env:
           MISEVIEW_DB_DEFAULTS: legacy
+
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+      # scanner safeguards, Netlify settings in sync, and every translation present and valid
+      - run: npm test
+      # the translated pages (/es, /fr, /zh) must match the English pages and translations: rebuild and compare
+      - name: Translated pages are up to date
+        run: |
+          node tools/i18n.mjs build
+          git diff --exit-code -- public ':!public/sitemap.xml' || { echo "::error::English pages or translations changed without rebuilding the translated pages. Run: cd site && node tools/i18n.mjs extract && node tools/i18n.mjs build"; exit 1; }

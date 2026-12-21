@@ -573,3 +573,20 @@ scanning with on-device cropping, push notifications for the Monday recap) to be
   over 30% lighter blue) and what was kept, a counter of "kept after food cost · before labor & rent", notes at week 6
   (chicken up 10.8%) and week 8 (flagged, re-priced), and a hover tooltip per week. One axis, legend, illustrative
   caption. Without motion the hero is photo + headline only.
+
+## 2026-12-20 — Website in Spanish, French and Simplified Chinese (branch feature/site-i18n)
+- Language button (globe + code) in every page's header and mobile menu; plain links, same page in the other
+  language; hreflang tags and a multilingual sitemap. Translated sites at /es, /fr, /zh (12 pages each); Terms and
+  Privacy stay English (marked "(en inglés)" etc.).
+- tools/i18n.mjs: extracts every sentence (inline markup masked as numbered markers), checks translations (missing,
+  markers, {placeholders}, every number/price, untranslated text; "same": true for words identical by design) and
+  builds the pages by swapping text only (test proves English-as-translation reproduces the pages). Script strings
+  wrapped in mvT() → <lang>/strings.js. CI now runs the site tests and fails if translated pages are stale.
+- Process: one translator per language with a shared glossary (i18n/GUIDE.md), an independent reviewer per language
+  (zh 24, es 38, fr 89 fixes), then a blind back-translation of 116 high-risk sentences per language compared with the
+  English (1 meaning error fixed: zh "tens of thousands" → "thousands"; ~20 strength nuances fixed, e.g. fr "carte"
+  → "carte bancaire" since "carte" also means menu, "review" vs "needs adjustment", break-even vs profitable).
+- Found and fixed: the self-hosted Bricolage font file was the latin-ext subset (no é/ñ/À/’); replaced with the latin
+  subset (78 KB, founder approved). Language button shrinks to its globe under 480 px; long labels wrap.
+- Checked: 1,920 links stay in-language; 300+ page loads at 360–1440 px with no overflow; script text (calculators,
+  price toy, chart tooltips) translated in each language. Not yet reviewed by a native speaker: see i18n/REVIEW.md.

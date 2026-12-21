@@ -69,7 +69,7 @@
  },
  "b2bc0c005f30": {
   "en": "Checked",
-  "t": "核对"
+  "t": "已核对"
  },
  "5c472d3da335": {
   "en": "Every line",
@@ -117,7 +117,7 @@
  },
  "43725bffeadc": {
   "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
-  "t": "#10482 · 11月24日"
+  "t": "<1>Harbor Foodservice</1><2>#10482 · 11月24日</2>"
  },
  "2443148b9c62": {
   "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
@@ -269,7 +269,7 @@
  },
  "ee100c8a0d23": {
   "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
-  "t": "每份菜品流失的几美分，一年累积下来就是数千美元。下面看看钱都流到了哪里。"
+  "t": "每份菜品上的几美分，一年累积下来就是数千美元。下面看看这些钱都去了哪里。"
  },
  "f8728db0112b": {
   "en": "Prices rise without anyone noticing.",
@@ -361,7 +361,7 @@
  },
  "c5021abb8acd": {
   "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
-  "t": "<1><2>14</2><3>天</3></1><4>免费试用。开始试用需绑定银行卡；可随时取消。</4>"
+  "t": "<1><2>14</2><3>天</3></1><4>免费试用。开始试用需绑定信用卡或借记卡；可随时取消。</4>"
  },
  "7ddd66b689c9": {
   "en": "Try it",
@@ -397,7 +397,7 @@
  },
  "2036001c6db0": {
   "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
-  "t": "示例菜单和销量，价格为虚构。食材成本率不超过28%为健康，不超过32%为关注，超出则为需调整。"
+  "t": "示例菜单和销量，价格为虚构。食材成本率不超过28%为健康，不超过32%为关注，超出则为需复核。"
  },
  "3c4a18a19252": {
   "en": "In the app today",
@@ -425,7 +425,7 @@
  },
  "115d9e9eb0ce": {
   "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
-  "t": "导入配方后，份量成本会根据发票上的价格保持最新。"
+  "t": "导入配方后，每份成本会根据发票上的价格保持最新。"
  },
  "3203515b8e72": {
   "en": "Menu profitability",
@@ -469,7 +469,7 @@
  },
  "61009291d922": {
   "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
-  "t": "以下功能尚未开发，因此我们不作宣称：QuickBooks或Xero、人工成本核算、原生手机应用，以及向供应商下单。<1>查看完整平台 →</1>"
+  "t": "以下功能尚未开发，因此我们不作宣称：QuickBooks或Xero对接、人工成本核算、原生手机应用，以及向供应商下单。<1>查看完整平台 →</1>"
  },
  "88535df45625": {
   "en": "Savings calculator",
@@ -665,7 +665,7 @@
  },
  "83ee58341521": {
   "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
-  "t": "所有结果均为根据您输入的假设得出的估算，不作任何保证，也不构成财务或会计建议。只有在带薪工时或加班确实减少时，才会产生工资节省。"
+  "t": "所有结果均为根据您输入的假设得出的估算，不予保证，也不构成财务或会计建议。只有在带薪工时或加班确实减少时，才会产生工资节省。"
  },
  "e5811185f70e": {
   "en": "Subscription break-even",
@@ -761,7 +761,7 @@
  },
  "504d8c5092d8": {
   "en": "Start with a 14-day free trial. A card is required to start.",
-  "t": "先享14天免费试用。开始试用需绑定银行卡。"
+  "t": "先享14天免费试用。开始试用需绑定信用卡或借记卡。"
  },
  "b1cba2db1f69": {
   "en": "MiseView",
@@ -789,7 +789,7 @@
  },
  "679d14bbb044": {
   "en": "Recipe import and automatic portion costing",
-  "t": "配方导入与自动份量成本核算"
+  "t": "配方导入与每份成本自动核算"
  },
  "24e4cb7cd6b8": {
   "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
@@ -805,7 +805,7 @@
  },
  "275d0d6e964a": {
   "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
-  "t": "以上功能现已在应用中全部提供。本网站上的<1>在线发票扫描工具</1>无需注册账户即可免费试用。"
+  "t": "以上功能如今都已在应用中提供。本网站上的<1>在线发票扫描工具</1>无需注册账户即可免费体验。"
  },
  "abaec4522bf6": {
   "en": "Billing",
@@ -817,7 +817,7 @@
  },
  "9bdf8fdc8c31": {
   "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
-  "t": "每家餐厅均可享受14天免费试用，开始试用需绑定银行卡。<1>在线发票扫描工具</1>无需账户，始终免费使用。"
+  "t": "每家餐厅均可享受14天免费试用，开始试用需绑定信用卡或借记卡。<1>在线发票扫描工具</1>仍可免费使用，无需账户。"
  },
  "319aaae4dec4": {
   "en": "Cancellation",
@@ -825,7 +825,7 @@
  },
  "0d92e132a929": {
   "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
-  "t": "可随时在应用的“账单”中取消。您的套餐将持续到已付费周期结束；已付费的时间不予退款。"
+  "t": "可随时在应用的“账单”（Billing）中取消。您的套餐将持续到已付费周期结束；已付费的时间不予退款。"
  },
  "f9e2d8c21b7b": {
   "en": "Locations, limits & support",
@@ -857,11 +857,11 @@
  },
  "8eda8ab615ca": {
   "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
-  "t": "MiseView由一位餐厅经营者创立，他深知商业厨房每天面临的财务挑战、行政工作负担和运营压力。"
+  "t": "MiseView的创始人是一位餐厅经营者，深知商业厨房每天面临的财务挑战、行政工作负担和运营压力。"
  },
  "fb207f8c67c1": {
   "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
-  "t": "我们的使命是为餐厅老板提供所需的财务透明度，而不给他们本已繁忙的日程再添工作。"
+  "t": "我们的使命是让餐厅老板看清所需的财务状况，同时不给他们本已繁忙的日程再添工作。"
  },
  "bb801892ab33": {
   "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
@@ -929,7 +929,7 @@
  },
  "e1a61c830c44": {
   "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
-  "t": "发票读取、配方成本核算、价格追踪、菜单盈利分析和每周损益表，现已在应用中全部提供。您可以先开始14天免费试用，或者无需账户，直接在本网站试用免费发票扫描工具。"
+  "t": "发票读取、配方成本核算、价格追踪、菜单盈利分析和每周损益表，如今都已在应用中提供。您可以先开始14天免费试用，或者无需账户，直接在本网站试用免费发票扫描工具。"
  },
  "a8fa5071d11c": {
   "en": "How does invoice scanning work?",
@@ -973,7 +973,7 @@
  },
  "989fe311eab4": {
   "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
-  "t": "以下是目前的实际情况：网站和应用仅通过HTTPS提供服务；每家餐厅的数据在数据库中通过行级安全机制相互隔离，每个请求都在服务器端进行授权；老板可通过团队角色决定谁能看到哪些内容；付款由Stripe处理，因此MiseView永远不会看到银行卡号。本网站上的免费扫描工具不会存储您的发票或其结果。"
+  "t": "以下是目前的实际情况：网站和应用仅通过HTTPS提供服务；每家餐厅的数据在数据库中通过行级安全机制相互隔离，每个请求都在服务器端进行授权；老板可通过团队角色决定谁能看到哪些内容；付款由Stripe处理，因此MiseView永远不会看到卡号。本网站上的免费扫描工具不会存储您的发票或其结果。"
  },
  "45c7d869a7e1": {
   "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
@@ -985,7 +985,7 @@
  },
  "ff6a8ba79902": {
   "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
-  "t": "先享14天免费试用；开始试用需绑定银行卡。之后，MiseView的价格为每家门店每月$179，或每家门店每年$1,948，可节省$200。价格以美元计，如适用销售税，将在结账时另行加收。"
+  "t": "先享14天免费试用；开始试用需绑定信用卡或借记卡。之后，MiseView的价格为每家门店每月$179，或每家门店每年$1,948，可节省$200。价格以美元计，如适用销售税，将在结账时另行加收。"
  },
  "69e9d117f29b": {
   "en": "Can I cancel my subscription?",
@@ -993,7 +993,7 @@
  },
  "a90eecee7563": {
   "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
-  "t": "可以。可随时在应用的“账单”中取消。您的套餐将持续到已付费周期结束；已付费的时间不予退款。请参阅我们的<1>服务条款</1>。"
+  "t": "可以。可随时在应用的“账单”（Billing）中取消。您的套餐将持续到已付费周期结束；已付费的时间不予退款。请参阅我们的<1>服务条款</1>。"
  },
  "8aab93e26963": {
   "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
@@ -1129,7 +1129,7 @@
  },
  "13850de74216": {
   "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
-  "t": "餐厅厨房出餐架上挂着的点餐单"
+  "t": "餐厅厨房挂单架上挂着的点餐单"
  },
  "7e439c353ec8": {
   "en": "On this page",
@@ -1233,7 +1233,7 @@
  },
  "caf8c32e58e8": {
   "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
-  "t": "<1>MiseView目前的状态。</1>发票读取、配方成本核算、食材价格历史、菜单盈利分析和报表，现已在应用中全部提供。仍在计划中的功能会在下方标明。本网站上的免费发票扫描工具无需账户即可使用。"
+  "t": "<1>MiseView目前的状态。</1>发票读取、配方成本核算、食材价格历史、菜单盈利分析和报表，如今都已在应用中提供。仍在计划中的功能会在下方标明。本网站上的免费发票扫描工具无需账户即可使用。"
  },
  "45d8d528d518": {
   "en": "Intelligent invoice processing",
@@ -1293,7 +1293,7 @@
  },
  "152a5035bf6b": {
   "en": "Pack",
-  "t": "包装"
+  "t": "包装规格"
  },
  "16a067af179c": {
   "en": "Your price",
@@ -1389,7 +1389,7 @@
  },
  "52b458cbac17": {
   "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
-  "t": "<1>计算配方和批量成本</1><2>现已推出</2>"
+  "t": "<1>计算配方和整批成本</1><2>现已推出</2>"
  },
  "61bb31a73e4c": {
   "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
@@ -1513,7 +1513,7 @@
  },
  "b6a9821dd21d": {
   "en": "Supplier · pack",
-  "t": "供应商 · 包装"
+  "t": "供应商 · 包装规格"
  },
  "9254c4bba00f": {
   "en": "Case",
@@ -1669,7 +1669,7 @@
  },
  "64c0f50cd32a": {
   "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
-  "t": "<1>按月、按周统计支出，以及本月、本年累计支出</1><2>现已推出</2>"
+  "t": "<1>按月统计支出，以及本周、本月、本年累计支出</1><2>现已推出</2>"
  },
  "e0c2a231e1b5": {
   "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
@@ -1797,7 +1797,7 @@
  },
  "93f0ec41f391": {
   "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
-  "t": "您的数据归您所有。您可以随时将全部数据下载为CSV文件的ZIP压缩包，老板也可以在应用的“账户”中永久删除餐厅及其数据。本网站上的免费扫描工具不会保留您的发票。"
+  "t": "您的数据归您所有。您可以随时将全部数据下载为CSV文件的ZIP压缩包，老板也可以在应用的“账户”（Account & data）中永久删除餐厅及其数据。本网站上的免费扫描工具不会保留您的发票。"
  },
  "3d317f84d6b0": {
   "en": "How much administrative time could I save?",
@@ -1873,7 +1873,7 @@
  },
  "1dcdfa963c9e": {
   "en": "Small menus and tight margins mean every item has to earn its spot.",
-  "t": "菜单小、利润薄，意味着每道菜品都必须物有所值。"
+  "t": "菜单小、利润薄，意味着每道菜品都必须靠实力在菜单上占有一席之地。"
  },
  "77bdc259fc58": {
   "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
@@ -1901,7 +1901,7 @@
  },
  "d1f2080c295a": {
   "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
-  "t": "<1>成千上万份订单，每份涨$0.10</1><2>查看价格变动对每道菜品每月的影响。</2>"
+  "t": "<1>数千份订单，每份涨$0.10</1><2>查看价格变动对每道菜品每月的影响。</2>"
  },
  "c4fb269822ce": {
   "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
@@ -1977,7 +1977,7 @@
  },
  "0c20044e4580": {
   "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
-  "t": "<1>为活动放大配方用量</1><2>批量成本和每份成本。</2>"
+  "t": "<1>为活动放大配方用量</1><2>整批成本和每份成本。</2>"
  },
  "058ebc1ff98e": {
   "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
@@ -2005,7 +2005,7 @@
  },
  "bc7f1a62ee24": {
   "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
-  "t": "<1>面向投资方的报表</1><2>跨门店合并报表。计划中。</2>"
+  "t": "<1>面向老板的报表</1><2>跨门店合并报表。计划中。</2>"
  },
  "a3efa082f505": {
   "en": "Talk to us about your group <1>→</1>",
@@ -2125,7 +2125,7 @@
  },
  "de140434e69c": {
   "en": "See where it’s heading.",
-  "t": "看看它将带来什么。"
+  "t": "看看接下来会怎样。"
  },
  "148185655069": {
   "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
@@ -2157,7 +2157,7 @@
  },
  "75d5f4cd9330": {
   "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
-  "t": "2026年11月24日"
+  "t": "<1>发票</1><2>#10482</2><3/><4>2026年11月24日</4>"
  },
  "ecdda59aea5e": {
   "en": "Item",
@@ -2297,7 +2297,7 @@
  },
  "8729bbd7a1d6": {
   "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
-  "t": "状态以28%的目标食材成本率为基准：不超过28%为健康，不超过32%为关注，高于32%为需调整。示例菜单，价格为虚构。"
+  "t": "状态以28%的目标食材成本率为基准：不超过28%为健康，不超过32%为关注，高于32%为需复核。示例菜单，价格为虚构。"
  },
  "55da96efdded": {
   "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
@@ -2341,7 +2341,7 @@
  },
  "0263e63b1d2c": {
   "en": "Ready for the full picture?",
-  "t": "想看完整的全貌吗？"
+  "t": "想看全貌吗？"
  },
  "16ec2e691416": {
   "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
@@ -2349,11 +2349,11 @@
  },
  "32e36722a23e": {
   "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
-  "t": "餐厅发票扫描：免费试用 | MiseView"
+  "t": "餐厅发票扫描：免费体验 | MiseView"
  },
  "cdc27bc32a72": {
   "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
-  "t": "拍下一张真实的供应商发票，MiseView会读取每一行，算出您每磅、每加仑或每个的价格，并核对计算。免费试用。"
+  "t": "拍下一张真实的供应商发票，MiseView会读取每一行，算出您每磅、每加仑或每个的价格，并核对计算。可免费体验。"
  },
  "b292bce4522e": {
   "en": "Selected invoice preview",
@@ -2417,7 +2417,7 @@
  },
  "70136b08c678": {
   "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
-  "t": "配方中的每种食材都会与您供应商发票上的最新价格匹配，并换算为配方所用的单位。批量成本除以出品量，即得出每份成本。酱汁等子配方会先核算成本，再带入每道用到它们的菜品。新发票到来时，受影响的配方会重新核算成本。"
+  "t": "配方中的每种食材都会与您供应商发票上的最新价格匹配，并换算为配方所用的单位。整批成本除以出品量，即得出每份成本。酱汁等子配方会先核算成本，再带入每道用到它们的菜品。新发票到来时，受影响的配方会重新核算成本。"
  },
  "59c8840d5d42": {
   "en": "Can I manage multiple restaurant locations?",
@@ -2461,7 +2461,7 @@
  },
  "bf9ccb298c15": {
   "en": "Financial visibility, without more work.",
-  "t": "财务透明，无需增加工作。"
+  "t": "看清财务，无需增加工作。"
  },
  "e8b8fc735028": {
   "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
@@ -2549,7 +2549,7 @@
  },
  "d6b8aac4136e": {
   "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
-  "t": "MiseView由一位餐厅经营者创立，旨在让老板获得财务透明度，而无需增加行政工作。"
+  "t": "MiseView由一位餐厅经营者创立，旨在让老板看清财务状况，而无需增加行政工作。"
  },
  "e73a133ec1a7": {
   "en": "Your numbers are your business.",
@@ -2557,7 +2557,7 @@
  },
  "546d00a3c600": {
   "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
-  "t": "餐厅财务数据值得认真对待。以下是我们目前已落实的措施，以及我们不作宣称的内容。"
+  "t": "餐厅财务数据值得认真对待。以下如实列出我们目前已落实的措施，以及我们不作宣称的内容。"
  },
  "7f8f8647e325": {
   "en": "In place today",
@@ -2657,7 +2657,7 @@
  },
  "c537ab74bccf": {
   "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
-  "t": "订阅由Stripe处理。MiseView永远不会看到或存储银行卡号。"
+  "t": "订阅由Stripe处理。MiseView永远不会看到或存储卡号。"
  },
  "e8cd27a50d8f": {
   "en": "Export and deletion",
@@ -2677,7 +2677,7 @@
  },
  "200a4ec6235c": {
   "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
-  "t": "MiseView目前未持有SOC 2或任何其他安全认证，除本页所述内容外，我们不对加密标准或合规计划作任何宣称。如有变化，我们会在此说明。"
+  "t": "MiseView目前未持有SOC 2或任何其他安全认证，除本页所述内容外，我们不对加密标准或合规计划作任何宣称。一旦情况有变，我们会在此说明。"
  },
  "76104ea56f04": {
   "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
@@ -2693,7 +2693,7 @@
  },
  "76b684eda9e4": {
   "en": "Talk to us.",
-  "t": "联系我们。"
+  "t": "和我们聊聊。"
  },
  "4b4f7b1d0f5b": {
   "en": "Questions, a demo request or support.",
@@ -3253,7 +3253,7 @@
  },
  "e29a79fe0c34": {
   "en": "Review",
-  "t": "需调整"
+  "t": "需复核"
  },
  "30aa2f6018b3": {
   "en": "No chicken",
@@ -3329,7 +3329,7 @@
  },
  "d0e61e115e0b": {
   "en": "Invoice details not printed",
-  "t": "发票上未印有发票信息"
+  "t": "未印有发票号或日期"
  },
  "4a76e9ac398a": {
   "en": "1 item read",
@@ -3429,6 +3429,6 @@
  },
  "584a3de23aee": {
   "en": "Review price",
-  "t": "需调整价格"
+  "t": "需复核售价"
  }
 }

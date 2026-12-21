@@ -38,6 +38,8 @@ good professional translator would write the original for them: clear, plain, co
    - Short unit strings from scripts: see the glossary (`lb`, `oz`, `gal`, `ea`, …).
    - `MiseView · New contact message` style strings are not in the list (email subjects stay English).
 
+9. **Intentionally identical.** If the right translation is spelled exactly like the English (es/fr `Total`, fr `Menu`), keep it identical and add `"same": true` to that entry. Never alter a word (extra colon, invisible space) just to make it differ.
+
 ## Language specifics
 - **Spanish (es):** neutral Latin American Spanish as used in the US. Address the reader as **usted**. `costo` (not
   coste), `computadora`, `celular`, `correo electrónico`. Use ¿…? and ¡…! where English has a question/exclamation.

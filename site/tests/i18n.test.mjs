@@ -34,7 +34,7 @@ for (const lang of Object.keys(LANGS)) {
     for (const p of PAGES) for (const u of unitsOf(pub(p))) {
       const e = tr[idOf(u.text)];
       assert.ok(e, `${lang}: missing translation for "${u.text.slice(0, 80)}" (${p})`);
-      assert.deepEqual(problems(u.text, e.t, lang), [], `${lang}: "${u.text.slice(0, 80)}"`);
+      assert.deepEqual(problems(u.text, e.t, lang, e.same === true), [], `${lang}: "${u.text.slice(0, 80)}"`);
     }
   });
 }

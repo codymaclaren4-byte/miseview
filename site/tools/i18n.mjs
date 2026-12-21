@@ -190,7 +190,7 @@ export const idOf = (text) => createHash('sha1').update(text).digest('hex').slic
 /* ---------------- validation ---------------- */
 const markers = (s) => (s.match(/<\/?\d+\/?>/g) || []).slice().sort();
 const numbersIn = (s) => (s.replace(/<\/?\d+\/?>/g, ' ').replace(/\{\w+\}/g, ' ').match(/\d+(?:[.,]\d+)*/g) || []).map((n) => n.replace(/,/g, '')).sort();
-export function problems(src, t, lang) {
+export function problems(src, t, lang, same = false) {   // same: the translator marked it intentionally identical (e.g. "Total")
   const out = [];
   if (typeof t !== 'string' || !t.trim()) return ['missing'];
   const a = markers(src).join(), b = markers(t).join();
@@ -215,8 +215,8 @@ export function problems(src, t, lang) {
   if (na !== nb) out.push(`numbers differ: [${na}] vs [${nb}]`);
   if (/[<>]/.test(t.replace(/<\/?\d+\/?>/g, ''))) out.push('stray < or >');
   // unchanged text is fine only when it is all names, codes or numbers
-  const KEEP = /MiseView|Square|Toast|Stripe|Supabase|Anthropic|Google|Apple|Netlify|Postmark|QuickBooks|Xero|Unsplash|Harbor Foodservice|Green Valley Produce|Northside Dairy|Coastal Bakery|Valley Provisions|Harbor Street Kitchen|Harborview Bistro|\b[A-Z0-9][A-Z0-9\/.&-]*\b|\S+@\S+|https?:\/\/\S+|\$/g;
-  if (lang && t === src && /\p{L}{4,}/u.test(src.replace(/<\/?\d+\/?>/g, ' ').replace(KEEP, ''))) out.push('identical to English');
+  const KEEP = /MiseView|Square|Toast|Stripe|Supabase|Anthropic|Google|Apple|Netlify|Postmark|QuickBooks|Xero|Unsplash|Harbor Foodservice|Green Valley Produce|Northside Dairy|Coastal Bakery|Valley Provisions|Harbor Street Kitchen|Harborview Bistro|Metro Wholesale|\b[A-Z0-9][A-Z0-9\/.&-]*\b|\S+@\S+|https?:\/\/\S+|\$/g;
+  if (lang && !same && t === src && /\p{L}{4,}/u.test(src.replace(/<\/?\d+\/?>/g, ' ').replace(KEEP, ''))) out.push('identical to English');
   return out;
 }
 
@@ -286,7 +286,7 @@ function check(langs = Object.keys(LANGS)) {
   for (const lang of langs) {
     const tr = load(lang);
     for (const u of src) {
-      const p = problems(u.text, tr[u.id]?.t, lang);
+      const p = problems(u.text, tr[u.id]?.t, lang, tr[u.id]?.same === true);
       if (p.length) { bad++; if (bad <= 40) console.log(`${lang} ${u.id} ${p.join('; ')}\n   EN: ${u.text.slice(0, 140)}\n   ${lang.toUpperCase()}: ${String(tr[u.id]?.t ?? '').slice(0, 140)}`); }
       else if (tr[u.id].en !== u.text) { bad++; console.log(`${lang} ${u.id} English changed since translation`); }
     }
