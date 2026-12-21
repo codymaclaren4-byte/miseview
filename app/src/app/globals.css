@@ -702,3 +702,70 @@ p { margin: 0; text-wrap: pretty; }
 /* iPhone/iPad: how to add MiseView to the home screen (Overview). */
 .install-hint { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; }
 .install-hint .link-btn { flex: none; }
+
+/* Event invoices (/events): editor, actions and the printable customer copy. */
+.event-editor { display: grid; gap: 16px; }
+.event-editor fieldset { border: 1px solid var(--line); margin: 0; min-width: 0; }
+.event-editor legend { padding: 0 6px; }
+.edit-grid .wide2 { grid-column: span 2; }
+.ev-lines input:not([type="checkbox"]), .ev-lines select { width: 100%; min-height: 36px; padding: 0 8px; border: 1px solid var(--line-strong); border-radius: var(--r-sm, 6px); background: #fff; font-size: 14px; }
+.ev-lines td:first-child { min-width: 220px; }
+.ev-lines input.qty { width: 80px; text-align: right; }
+.ev-lines input.price { width: 110px; text-align: right; }
+.ev-lines .per-guest { display: flex; gap: 4px; align-items: center; justify-content: flex-end; color: var(--slate-500); margin-top: 4px; white-space: nowrap; }
+.ev-add, .ev-btns, .ev-savebar, .ev-print-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ev-add { margin-top: 12px; }
+.ev-two { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.ev-charges { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; }
+.ev-pair { display: flex; gap: 6px; }
+.ev-pair input { flex: 1; min-width: 0; }
+.ev-pair select { width: 72px; }
+.check-row { display: flex; gap: 8px; align-items: center; align-self: end; padding-bottom: 10px; }
+.f.check-row input[type="checkbox"], .ev-lines input[type="checkbox"] { width: 18px; height: 18px; min-height: 0; padding: 0; flex: none; }
+.check-row > span:first-child { font-weight: 400; }
+.ev-totals dl { margin: 0; display: grid; gap: 6px; }
+.ev-totals dl div { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; }
+.ev-totals dl dt { color: var(--slate-600); }
+.ev-totals dl .grand { border-top: 1px solid var(--line); padding-top: 8px; font-weight: 650; font-size: 17px; }
+.ev-totals dl .grand dt { color: var(--ink); }
+.ev-actions { display: grid; gap: 12px; }
+.ev-panel { display: grid; gap: 12px; padding: 14px 16px; border-radius: var(--r-lg); background: var(--mist); }
+.ev-search { min-height: 36px; padding: 0 10px; border: 1px solid var(--line-strong); border-radius: var(--r); background: #fff; font-size: 14px; width: 260px; max-width: 100%; }
+.kpis dd.bad { color: var(--red); }
+.ev-print-bar { margin-bottom: 16px; }
+.ev-doc { position: relative; background: #fff; color: #111; border: 1px solid var(--line); border-radius: var(--r-lg); padding: 40px 44px; max-width: 860px; font-size: 14.5px; line-height: 1.45; overflow: hidden; }
+.ev-doc p { margin: 0; }
+.ev-doc h3 { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #666; margin: 0 0 6px; font-weight: 600; }
+.ev-pre { white-space: pre-line; }
+.ev-muted { color: #666; }
+.ev-doc-head { display: flex; justify-content: space-between; gap: 24px; padding-bottom: 20px; border-bottom: 2px solid #111; }
+.ev-org { font-size: 24px; margin: 0 0 4px; letter-spacing: -.01em; }
+.ev-doc-meta h2 { font-size: 26px; margin: 0 0 8px; text-align: right; text-transform: uppercase; letter-spacing: .06em; }
+.ev-doc-meta dl, .ev-doc-totals { margin: 0; display: grid; gap: 4px; }
+.ev-doc-meta dl div, .ev-doc-totals div { display: flex; justify-content: space-between; gap: 18px; }
+.ev-doc-meta dt { color: #666; }
+.ev-doc-parties { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 20px 0; }
+.ev-doc-lines { width: 100%; border-collapse: collapse; margin: 4px 0 16px; }
+.ev-doc-lines th { text-align: left; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #666; border-bottom: 1px solid #bbb; padding: 8px 6px; }
+.ev-doc-lines td { padding: 9px 6px; border-bottom: 1px solid #e4e4e4; vertical-align: top; }
+.ev-doc-lines .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ev-doc-totals { margin-left: auto; width: min(380px, 100%); font-variant-numeric: tabular-nums; }
+.ev-doc-totals .grand { border-top: 1px solid #111; padding-top: 6px; margin-top: 2px; font-weight: 700; font-size: 16px; }
+.ev-doc-totals .ev-paid dt { color: #444; font-size: 13.5px; }
+.ev-doc-note { margin-top: 18px; }
+.ev-stamp { position: absolute; top: 120px; right: 40px; transform: rotate(-14deg); border: 4px solid currentColor; border-radius: 8px; padding: 4px 18px; font-size: 40px; font-weight: 800; letter-spacing: .1em; opacity: .22; pointer-events: none; }
+.ev-stamp.paid { color: #127a3e; }
+.ev-stamp.void { color: #b42318; }
+@media (max-width: 900px) {
+  .ev-two, .ev-charges, .ev-doc-parties { grid-template-columns: 1fr; }
+  .edit-grid .wide2 { grid-column: auto; }
+  .ev-doc { padding: 24px 20px; }
+}
+@media print {
+  .app-side, .app-foot, .trial-bar, .no-print, .install-hint { display: none !important; }
+  .app-shell { display: block !important; }
+  .app-main { margin: 0 !important; padding: 0 !important; background: #fff !important; }
+  body { background: #fff !important; }
+  .page { padding: 0 !important; max-width: none !important; }
+  .ev-doc { border: 0; border-radius: 0; padding: 0; max-width: none; }
+}
