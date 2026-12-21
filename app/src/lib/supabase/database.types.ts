@@ -1813,6 +1813,7 @@ export type Database = {
       }
       sales_imports: {
         Row: {
+          event_invoice_id: string | null
           created_at: string
           created_by: string | null
           file_name: string
@@ -1829,6 +1830,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          event_invoice_id?: string | null
           created_at?: string
           created_by?: string | null
           file_name: string
@@ -1844,6 +1846,7 @@ export type Database = {
           source?: string
         }
         Update: {
+          event_invoice_id?: string | null
           created_at?: string
           created_by?: string | null
           file_name?: string
@@ -1910,6 +1913,7 @@ export type Database = {
       }
       sales_lines: {
         Row: {
+          category: string | null
           id: string
           import_id: string
           item_key: string
@@ -1924,6 +1928,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          category?: string | null
           id?: string
           import_id: string
           item_key: string
@@ -1937,6 +1942,7 @@ export type Database = {
           sale_date: string
         }
         Update: {
+          category?: string | null
           id?: string
           import_id?: string
           item_key?: string
@@ -1976,6 +1982,343 @@ export type Database = {
             columns: ["org_id"]
             isOneToOne: false
             referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      event_invoice_lines: {
+        Row: {
+          amount: number
+          category: string
+          description: string
+          id: string
+          invoice_id: string
+          net_amount: number
+          org_id: string
+          per_person: boolean
+          position: number
+          quantity: number
+          taxable: boolean
+          unit_price: number
+        }
+        ComputedFields: never
+        Insert: {
+          amount: number
+          category?: string
+          description: string
+          id?: string
+          invoice_id: string
+          net_amount: number
+          org_id: string
+          per_person?: boolean
+          position: number
+          quantity: number
+          taxable?: boolean
+          unit_price: number
+        }
+        Update: {
+          amount?: number
+          category?: string
+          description?: string
+          id?: string
+          invoice_id?: string
+          net_amount?: number
+          org_id?: string
+          per_person?: boolean
+          position?: number
+          quantity?: number
+          taxable?: boolean
+          unit_price?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "event_invoice_lines_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "event_invoice_lines_invoice_id_fkey"
+            columns: ["invoice_id"]
+            isOneToOne: false
+            referencedRelation: "event_invoices"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      event_invoice_payments: {
+        Row: {
+          amount: number
+          created_at: string
+          created_by: string | null
+          id: string
+          invoice_id: string
+          kind: string
+          method: string
+          org_id: string
+          paid_on: string
+          reference: string | null
+          removed_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          amount: number
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          invoice_id: string
+          kind?: string
+          method: string
+          org_id: string
+          paid_on: string
+          reference?: string | null
+          removed_at?: string | null
+        }
+        Update: {
+          amount?: number
+          created_at?: string
+          created_by?: string | null
+          id?: string
+          invoice_id?: string
+          kind?: string
+          method?: string
+          org_id?: string
+          paid_on?: string
+          reference?: string | null
+          removed_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "event_invoice_payments_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "event_invoice_payments_invoice_id_fkey"
+            columns: ["invoice_id"]
+            isOneToOne: false
+            referencedRelation: "event_invoices"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      event_invoice_settings: {
+        Row: {
+          contact: string | null
+          default_terms_days: number
+          next_number: number
+          org_id: string
+          payment_note: string | null
+          prefix: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          contact?: string | null
+          default_terms_days?: number
+          next_number?: number
+          org_id: string
+          payment_note?: string | null
+          prefix?: string
+          updated_at?: string
+        }
+        Update: {
+          contact?: string | null
+          default_terms_days?: number
+          next_number?: number
+          org_id?: string
+          payment_note?: string | null
+          prefix?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "event_invoice_settings_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      event_invoices: {
+        Row: {
+          billing_address: string | null
+          created_at: string
+          created_by: string | null
+          customer_company: string | null
+          customer_email: string | null
+          customer_name: string
+          customer_phone: string | null
+          deleted_at: string | null
+          discount_amount: number
+          discount_kind: string | null
+          discount_value: number | null
+          due_date: string
+          event_date: string
+          event_name: string
+          gratuity_amount: number
+          gratuity_kind: string | null
+          gratuity_value: number | null
+          guest_count: number | null
+          id: string
+          invoice_number: string
+          issue_date: string
+          location_id: string
+          notes: string | null
+          org_id: string
+          paid_at: string | null
+          sent_at: string | null
+          service_amount: number
+          service_pct: number | null
+          service_taxable: boolean
+          status: string
+          subtotal: number
+          tax_amount: number
+          tax_pct: number | null
+          terms: string | null
+          total: number
+          updated_at: string
+          void_reason: string | null
+          voided_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          billing_address?: string | null
+          created_at?: string
+          created_by?: string | null
+          customer_company?: string | null
+          customer_email?: string | null
+          customer_name: string
+          customer_phone?: string | null
+          deleted_at?: string | null
+          discount_amount?: number
+          discount_kind?: string | null
+          discount_value?: number | null
+          due_date: string
+          event_date: string
+          event_name: string
+          gratuity_amount?: number
+          gratuity_kind?: string | null
+          gratuity_value?: number | null
+          guest_count?: number | null
+          id?: string
+          invoice_number: string
+          issue_date: string
+          location_id: string
+          notes?: string | null
+          org_id: string
+          paid_at?: string | null
+          sent_at?: string | null
+          service_amount?: number
+          service_pct?: number | null
+          service_taxable?: boolean
+          status?: string
+          subtotal?: number
+          tax_amount?: number
+          tax_pct?: number | null
+          terms?: string | null
+          total?: number
+          updated_at?: string
+          void_reason?: string | null
+          voided_at?: string | null
+        }
+        Update: {
+          billing_address?: string | null
+          created_at?: string
+          created_by?: string | null
+          customer_company?: string | null
+          customer_email?: string | null
+          customer_name?: string
+          customer_phone?: string | null
+          deleted_at?: string | null
+          discount_amount?: number
+          discount_kind?: string | null
+          discount_value?: number | null
+          due_date?: string
+          event_date?: string
+          event_name?: string
+          gratuity_amount?: number
+          gratuity_kind?: string | null
+          gratuity_value?: number | null
+          guest_count?: number | null
+          id?: string
+          invoice_number?: string
+          issue_date?: string
+          location_id?: string
+          notes?: string | null
+          org_id?: string
+          paid_at?: string | null
+          sent_at?: string | null
+          service_amount?: number
+          service_pct?: number | null
+          service_taxable?: boolean
+          status?: string
+          subtotal?: number
+          tax_amount?: number
+          tax_pct?: number | null
+          terms?: string | null
+          total?: number
+          updated_at?: string
+          void_reason?: string | null
+          voided_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "event_invoices_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "event_invoices_location_id_fkey"
+            columns: ["location_id"]
+            isOneToOne: false
+            referencedRelation: "locations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      event_sales_changes: {
+        Row: {
+          changed_at: string
+          id: number
+          location_id: string
+          org_id: string
+          sale_date: string
+        }
+        ComputedFields: never
+        Insert: {
+          changed_at?: string
+          id?: number
+          location_id: string
+          org_id: string
+          sale_date: string
+        }
+        Update: {
+          changed_at?: string
+          id?: number
+          location_id?: string
+          org_id?: string
+          sale_date?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "event_sales_changes_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "event_sales_changes_location_id_fkey"
+            columns: ["location_id"]
+            isOneToOne: false
+            referencedRelation: "locations"
             referencedColumns: ["id"]
           },
         ]
@@ -2513,6 +2856,9 @@ export type Database = {
           reason: string
         }[]
       }
+      next_event_invoice_number: { Args: { p_org: string }; Returns: string }
+      save_event_invoice_lines: { Args: { p_invoice: string; p_lines: Json }; Returns: number }
+      post_event_sales: { Args: { p_invoice: string }; Returns: string }
       stock_out_valued: {
         Args: { p_from: string; p_org: string; p_to: string }
         Returns: {

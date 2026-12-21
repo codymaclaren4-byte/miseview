@@ -261,7 +261,8 @@ export function costMenuItem(item: MenuItem, ctx: CostContext, memo = new Map<st
 // ---------------------------------------------------------------------------
 /** What a sale counts as: food (incl. non-alcoholic drinks), alcohol (bar), or not sales at all (gift cards, merch, tips). */
 export type SalesCategory = 'food' | 'alcohol' | 'not_sales';
-export type SoldItem = { menuItemId: string | null; itemName: string; quantity: D; netSales: D; category?: SalesCategory };
+/** fromEvent: billed on an event invoice (not a POS dish). Counted in sales by its category, never "unmatched". */
+export type SoldItem = { menuItemId: string | null; itemName: string; quantity: D; netSales: D; category?: SalesCategory; fromEvent?: boolean };
 export type OngoingUsage = { ingredientId: string; quantity: D; unit: string }; // per week
 
 export type WeekResult = {
@@ -277,6 +278,7 @@ export type WeekResult = {
   actualFoodCostPct: D | null;  // purchases / sales
   theoreticalFoodCostPct: D | null;
   unmatchedSales: { itemName: string; netSales: D; quantity: D }[];
+  eventSales: D;                // from event invoices, all categories (already inside the totals above)
   incompleteItems: string[];    // sold items whose recipe cost is incomplete
   ongoingIssues: CostIssue[];
 };
@@ -295,15 +297,18 @@ export function computeWeek(input: {
   let alcoholSales = new Decimal(0);
   let notSales = new Decimal(0);
   let menuCost = new Decimal(0);
+  let eventSales = new Decimal(0);
   const unmatched = new Map<string, { itemName: string; netSales: D; quantity: D }>();
   const incomplete = new Set<string>();
 
   for (const s of input.sales) {
     const category = s.category ?? 'food';
+    if (s.fromEvent) eventSales = eventSales.plus(s.netSales);
     if (category === 'not_sales') { notSales = notSales.plus(s.netSales); continue; }
     netSales = netSales.plus(s.netSales);
     if (category === 'alcohol') { alcoholSales = alcoholSales.plus(s.netSales); continue; } // bar: not food cost
     foodSales = foodSales.plus(s.netSales);
+    if (s.fromEvent) continue; // event food has no per-dish recipe cost; it isn't a POS item to match
     const item = s.menuItemId ? input.menu.get(s.menuItemId) : undefined;
     if (!item) {
       const u = unmatched.get(s.itemName) ?? { itemName: s.itemName, netSales: new Decimal(0), quantity: new Decimal(0) };
@@ -339,7 +344,7 @@ export function computeWeek(input: {
   return {
     netSales, foodSales, alcoholSales, notSales, purchases: input.purchases, theoreticalCost: theoretical, menuCost, ongoingCost, ongoingNonFoodCost,
     actualFoodCostPct: pct(input.purchases), theoreticalFoodCostPct: pct(theoretical),
-    unmatchedSales: [...unmatched.values()].sort((a, b) => b.netSales.comparedTo(a.netSales)),
+    unmatchedSales: [...unmatched.values()].sort((a, b) => b.netSales.comparedTo(a.netSales)), eventSales,
     incompleteItems: [...incomplete].sort(), ongoingIssues,
   };
 }

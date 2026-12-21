@@ -49,6 +49,7 @@ export default async function SalesPage({ searchParams }: { searchParams: Promis
         </div>
         <div className="head-actions">
           <Link className="btn btn-ghost" href="/sales/connect">{posList?.length ? 'POS connection' : 'Connect your POS'}</Link>
+          <Link className="btn btn-ghost" href="/events">Event invoices</Link>
           <Link className="btn btn-ghost" href="/pnl">Weekly P&amp;L</Link>
         </div>
       </header>
