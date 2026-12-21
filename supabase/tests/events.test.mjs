@@ -198,3 +198,15 @@ test('anon sees nothing and can’t call the functions', async () => {
   await assert.rejects(as(db, 'anon', (tx) => tx.query('select public.next_event_invoice_number($1)', [org])));
   await assert.rejects(as(db, 'anon', (tx) => tx.query('select public.post_event_sales($1)', [org])));
 });
+
+test('saving lines is all or nothing, and only for your own invoices', async () => {
+  const inv = (await newInvoice(owner)).id;
+  const ok = [{ position: 0, description: 'Buffet', quantity: 30, unit_price: 42, per_person: true, category: 'food', taxable: true, amount: 1260, net_amount: 1260 }];
+  assert.equal((await as(db, manager, (tx) => one(tx, 'select public.save_event_invoice_lines($1, $2::jsonb) as n', [inv, JSON.stringify(ok)]))).n, 1);
+  const bad = [...ok, { ...ok[0], position: 1, description: '' }]; // second line invalid: nothing changes
+  await assert.rejects(as(db, owner, (tx) => tx.query('select public.save_event_invoice_lines($1, $2::jsonb)', [inv, JSON.stringify(bad)])));
+  assert.equal((await rows(owner, 'select description from public.event_invoice_lines where invoice_id = $1', [inv])).map((r) => r.description).join(), 'Buffet');
+  await assert.rejects(as(db, outsider, (tx) => tx.query('select public.save_event_invoice_lines($1, $2::jsonb)', [inv, '[]'])));
+  await assert.rejects(as(db, chef, (tx) => tx.query('select public.save_event_invoice_lines($1, $2::jsonb)', [inv, '[]'])));
+  assert.equal((await rows(owner, 'select id from public.event_invoice_lines where invoice_id = $1', [inv])).length, 1);
+});

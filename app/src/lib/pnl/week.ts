@@ -7,6 +7,7 @@ import { splitPurchases } from '@/core/categories';
 import { splitStockOut } from '@/core/stockout';
 import { loadCosting } from '@/lib/costing/context';
 import { fetchAll } from '@/lib/supabase/paging';
+import { isEventItemKey } from '@/core/events';
 
 /** Stored P&L for one week. All money as exact decimal strings. */
 export type WeekData = {
@@ -39,6 +40,8 @@ export type WeekData = {
   purchasesBySupplier: { supplier: string; total: string; invoices: number }[];
   /** Stock sold or moved out this week, at what was paid for it; already taken out of purchases (food) and
    *  notInFoodCost (bar, non-food). Missing on weeks calculated before this existed. */
+  /** Sales from event invoices this week (all categories; already inside the totals). Missing on older weeks. */
+  eventSales?: string;
   stockOut?: { food: string; alcohol: string; nonFood: string; count: number; unpriced: number };
 };
 
@@ -66,6 +69,7 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
   const soldItems = sales.map((r) => ({
     menuItemId: r.menu_item_id, itemName: r.item_name, quantity: parseAmount(r.quantity) ?? new Decimal(0), netSales: parseAmount(r.net_sales) ?? new Decimal(0),
     category: (r.sales_category === 'alcohol' || r.sales_category === 'not_sales' ? r.sales_category : 'food') as SalesCategory,
+    fromEvent: isEventItemKey(r.item_key),
   }));
   // Only food (and non-alcoholic beverage) lines count as food cost. Everything else is shown separately.
   const split = splitPurchases((invoices ?? []).map((i) => ({
@@ -122,13 +126,14 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
     items, unmatched: w.unmatchedSales.map((u) => ({ itemName: u.itemName, quantity: s(u.quantity), netSales: s(u.netSales) })),
     incomplete: w.incompleteItems, ongoing: ongoingDetail,
     purchasesBySupplier: [...bySupplier.entries()].map(([supplier, v]) => ({ supplier, total: s(v.total), invoices: v.invoices })).sort((a, b) => Number(b.total) - Number(a.total)),
+    eventSales: s(w.eventSales),
     stockOut: { food: s(stockOut.food), alcohol: s(stockOut.alcohol), nonFood: s(stockOut.nonFood), count: stockOut.count, unpriced: stockOut.unpriced },
   };
 }
 
 /**
- * Latest time data for the week changed: sales imported, invoices approved, sold items matched to the menu, or stock
- * going out added, changed or removed.
+ * Latest time data for the week changed: sales imported, invoices approved, sold items matched to the menu, stock
+ * going out added, changed or removed, or event invoice sales posted, changed or taken out (voided, moved).
  * Used to tell people a frozen week has newer data. Scoped to the location when one is selected.
  */
 export async function latestDataChange(supabase: SupabaseClient<Database>, orgId: string, weekStart: string, locationId: string | null = null): Promise<string | null> {
@@ -137,13 +142,15 @@ export async function latestDataChange(supabase: SupabaseClient<Database>, orgId
   let invQ = supabase.from('invoices').select('approved_at').eq('org_id', orgId).eq('status', 'approved').gte('invoice_date', weekStart).lte('invoice_date', weekEnd);
   let matchQ = supabase.from('sales_lines').select('matched_at').eq('org_id', orgId).gte('sale_date', weekStart).lte('sale_date', weekEnd).not('matched_at', 'is', null);
   let outQ = supabase.from('stock_out').select('updated_at').eq('org_id', orgId).gte('out_date', weekStart).lte('out_date', weekEnd); // removed ones too
-  if (locationId) { impQ = impQ.eq('location_id', locationId); invQ = invQ.eq('location_id', locationId); matchQ = matchQ.eq('location_id', locationId); outQ = outQ.eq('location_id', locationId); }
-  const [{ data: imp }, { data: inv }, { data: matched }, { data: out }] = await Promise.all([
+  let evQ = supabase.from('event_sales_changes').select('changed_at').eq('org_id', orgId).gte('sale_date', weekStart).lte('sale_date', weekEnd); // voided/moved too
+  if (locationId) { impQ = impQ.eq('location_id', locationId); invQ = invQ.eq('location_id', locationId); matchQ = matchQ.eq('location_id', locationId); outQ = outQ.eq('location_id', locationId); evQ = evQ.eq('location_id', locationId); }
+  const [{ data: imp }, { data: inv }, { data: matched }, { data: out }, { data: ev }] = await Promise.all([
     impQ.order('created_at', { ascending: false }).limit(1),
     invQ.order('approved_at', { ascending: false }).limit(1),
     matchQ.order('matched_at', { ascending: false }).limit(1),
     outQ.order('updated_at', { ascending: false }).limit(1),
+    evQ.order('changed_at', { ascending: false }).limit(1),
   ]);
-  const times = [imp?.[0]?.created_at, inv?.[0]?.approved_at, matched?.[0]?.matched_at, out?.[0]?.updated_at].filter((t): t is string => !!t);
+  const times = [imp?.[0]?.created_at, inv?.[0]?.approved_at, matched?.[0]?.matched_at, out?.[0]?.updated_at, ev?.[0]?.changed_at].filter((t): t is string => !!t);
   return times.length ? times.sort().at(-1)! : null;
 }

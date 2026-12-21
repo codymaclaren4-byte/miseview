@@ -42,6 +42,7 @@ function salesNote(d: WeekData): string {
   const parts = [
     parseAmount(d.alcoholSales)?.greaterThan(0) ? `+ ${formatMoney(d.alcoholSales)} bar` : null,
     parseAmount(d.notSales)?.greaterThan(0) ? `${formatMoney(d.notSales)} gift cards/other not counted` : null,
+    parseAmount(d.eventSales)?.greaterThan(0) ? `includes ${formatMoney(d.eventSales)} from event invoices` : null,
   ].filter(Boolean);
   return parts.length ? parts.join(" · ") : `${d.salesRowCount} sales row${d.salesRowCount === 1 ? "" : "s"}`;
 }
@@ -128,7 +129,7 @@ export default async function PnlPage({ searchParams }: { searchParams: Promise<
           <span className="muted small">{sel.frozen ? `Frozen ${formatDate(sel.frozenAt)} · prices as of ${formatDate(d.pricesAsOf)}` : 'Live: updates as data comes in'}</span>
         </div>
         {sel.newerData && (
-          <p className="notice">New sales, invoices or stock going out for this week changed after it was frozen.<RecalcButton weekStart={d.weekStart} locationId={locationId} /> to include them (prices stay as of that week).</p>
+          <p className="notice">New sales, invoices, event invoices or stock going out for this week changed after it was frozen.<RecalcButton weekStart={d.weekStart} locationId={locationId} /> to include them (prices stay as of that week).</p>
         )}
         <dl className="kpis">
           <div><dt>Food sales</dt><dd className="tnum">{formatMoney(d.foodSales ?? d.netSales)}<small>{salesNote(d)}</small></dd></div>

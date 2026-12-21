@@ -372,3 +372,23 @@ language sql stable security invoker set search_path = '' as $$
          count(*)::int
   from s group by month order by month;
 $$;
+
+-- Replace an invoice's lines in one step (all or nothing). Runs with the caller's own access (row-level security).
+create function public.save_event_invoice_lines(p_invoice uuid, p_lines jsonb)
+returns integer language plpgsql security invoker set search_path = '' as $$
+declare v_org uuid; v_n integer;
+begin
+  select org_id into v_org from public.event_invoices where id = p_invoice;
+  if v_org is null then raise exception 'not found' using errcode = '42501'; end if;
+  if jsonb_typeof(p_lines) <> 'array' or jsonb_array_length(p_lines) > 200 then raise exception 'bad lines'; end if;
+  delete from public.event_invoice_lines where invoice_id = p_invoice;
+  insert into public.event_invoice_lines (org_id, invoice_id, position, description, quantity, unit_price, per_person, category, taxable, amount, net_amount)
+  select v_org, p_invoice, r.position, r.description, r.quantity, r.unit_price, r.per_person, r.category, r.taxable, r.amount, r.net_amount
+  from jsonb_to_recordset(p_lines) as r(position int, description text, quantity numeric, unit_price numeric, per_person boolean,
+                                        category text, taxable boolean, amount numeric, net_amount numeric);
+  get diagnostics v_n = row_count;
+  return v_n;
+end;
+$$;
+revoke execute on function public.save_event_invoice_lines(uuid, jsonb) from public, anon;
+grant execute on function public.save_event_invoice_lines(uuid, jsonb) to authenticated;

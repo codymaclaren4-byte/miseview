@@ -116,3 +116,29 @@ describe('form input', () => {
     expect((parseInput('8.875', 'percent') as Decimal).toFixed()).toBe('8.875');
   });
 });
+
+describe('event sales in the weekly P&L', () => {
+  it('count by category, are never "unmatched", and food cost % stays over food sales (hand-checked)', async () => {
+    const { computeWeek } = await import('./costing');
+    const { isEventItemKey } = await import('./events');
+    const id = '3f0c5a8e-1111-4222-8333-944445555666';
+    expect(isEventItemKey(`event:${id}:food`)).toBe(true);
+    expect(isEventItemKey('event: rehearsal dinner')).toBe(false);
+    // POS: $1,000 unmatched food. Event: food $2,496, bar $816, room fee + service $1,008. Food purchases $1,048.
+    const w = computeWeek({
+      sales: [
+        { menuItemId: null, itemName: 'Lemonade', quantity: d(1), netSales: d('1000.00') },
+        { menuItemId: null, itemName: 'Event EV-0001 · food', quantity: d(1), netSales: d('2496.00'), category: 'food', fromEvent: true },
+        { menuItemId: null, itemName: 'Event EV-0001 · bar drinks', quantity: d(1), netSales: d('816.00'), category: 'alcohol', fromEvent: true },
+        { menuItemId: null, itemName: 'Event EV-0001 · not sales', quantity: d(1), netSales: d('1008.00'), category: 'not_sales', fromEvent: true },
+      ],
+      purchases: d('1048.00'), menu: new Map(), ongoing: [], ctx: { recipes: new Map(), ingredients: new Map(), prices: new Map() },
+    });
+    expect(str(w.foodSales)).toBe('3496.00');
+    expect(str(w.alcoholSales)).toBe('816.00');
+    expect(str(w.notSales)).toBe('1008.00');
+    expect(str(w.eventSales)).toBe('4320.00');
+    expect(w.unmatchedSales.map((u) => u.itemName)).toEqual(['Lemonade']);
+    expect(w.actualFoodCostPct!.toFixed(2)).toBe('29.98'); // 1,048 / 3,496
+  });
+});

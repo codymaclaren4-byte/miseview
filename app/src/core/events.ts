@@ -144,3 +144,6 @@ export function parseInput(raw: string | null | undefined, kind: 'money' | 'perc
   if (d.decimalPlaces() > places) return { error: kind === 'money' ? 'Use whole cents, e.g. 12.50.' : `Use at most ${places} decimal places.` };
   return d;
 }
+
+/** Sales lines posted from an event invoice have item keys "event:<invoice id>:<category>". */
+export const isEventItemKey = (key: string | null | undefined) => !!key && /^event:[0-9a-f-]{36}:(food|alcohol|not_sales)$/.test(key);

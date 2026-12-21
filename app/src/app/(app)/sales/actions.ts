@@ -79,7 +79,7 @@ export async function importSales(input: ImportInput): Promise<Result<{ importId
   }
   // Already imported for these days at this location? Importing again would count those sales twice.
   const { data: overlapping } = await supabase.from('sales_imports').select('id, file_name, period_start, period_end, source')
-    .eq('org_id', ws.org.id).eq('location_id', locationId).lte('period_start', periodEnd).gte('period_end', periodStart);
+    .eq('org_id', ws.org.id).eq('location_id', locationId).neq('source', 'event').lte('period_start', periodEnd).gte('period_end', periodStart); // event invoices are separate revenue
   if (overlapping?.length) {
     const files = overlapping.filter((o) => o.source === 'file').map((o) => `“${o.file_name}” (${o.period_start} to ${o.period_end})`);
     const synced = overlapping.filter((o) => o.source !== 'file').length;
