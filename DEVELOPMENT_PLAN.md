@@ -695,3 +695,6 @@ Founder request: an invoice maker for private events, catering and buyouts that 
 - Phone page height 27,926 → 20,737 px. Fixed two older layout bugs found on the way: the invoice card had a fixed
   300 px width (overlapped the item list at mid widths) and the "6/6 lines read" counter's number was label-sized.
 - Not checked on a real iPhone (desktop browser runs both versions smoothly).
+- Champagne accent #D9A441 (founder) on the dark homepage sections only: section labels, the highlighted words of the
+  "walks out the back door" line, the over-30% weeks in the chart, price-rise labels and the "Watch" state in the
+  chicken-price toy. Blue stays the action color (buttons, links). Contrast on the dark background ≈ 8.6:1.
