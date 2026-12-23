@@ -364,3 +364,17 @@ html:not(.fx) .h-chart { display: none; }   /* without motion the hero is the ph
 @media (max-width: 760px) { .scene-stage, html:not(.fx) .scene-stage { padding: 64px 0; } .s-chart { padding: 48px 0 64px; } .s-chart .hc-plot { height: 220px; } }
 .scan-board .paper { width: auto; min-width: 0; }
 .s-meter strong span { font-size: inherit; color: inherit; }
+
+/* ---------- Champagne accent (founder, 2026-12-23): #D9A441 on the dark homepage sections only. ----------
+   Blue stays the action color (buttons, links); champagne marks what to notice: section labels, the highlighted
+   words, price rises and the over-30% weeks. #D9A441 on the dark background is about 8.6:1 contrast. */
+:root { --champagne: #d9a441; }
+.cine .kicker { color: var(--champagne); }
+.statement .w.hot.lit { color: var(--champagne); }
+.hc-plot .wk.spike .fc, .lg-spike { fill: var(--champagne); background: var(--champagne); }
+.hc-fc strong.hot { color: var(--champagne); }
+[data-price-delta], .xchip .delta { color: var(--champagne); }
+.plate.hit { border-color: rgba(217, 164, 65, .55); }
+.toy-dish[data-state="watch"] { border-color: rgba(217, 164, 65, .6); }
+.toy-dish[data-state="watch"] .st { color: var(--champagne); }
+.price-dial small[data-price-delta] { color: var(--champagne); }
