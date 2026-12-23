@@ -1,0 +1,3483 @@
+{
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "Lumaktaw sa nilalaman"
+ },
+ "8791f32ca243": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "t": "<1>Produkto</1><2>Paano Ito Gumagana</2><3>Subukan</3><4>Presyo</4><5>Scanner</5><6>Tungkol</6>"
+ },
+ "910ff19ecd93": {
+  "en": "<1>Log In</1> <2>Get Started</2>",
+  "t": "<1>Mag-log In</1> <2>Magsimula</2>"
+ },
+ "1e0fbc1468d6": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Produkto</1><2>Paano Ito Gumagana</2><3>Subukan</3><4>Presyo</4><5>Tungkol</5><6>Live na invoice scanner</6><7>Mag-log In</7>"
+ },
+ "c91d9bfea19a": {
+  "en": "<1>Get Started</1> <2>Calculate Your Savings</2>",
+  "t": "<1>Magsimula</1> <2>Kalkulahin ang Matitipid</2>"
+ },
+ "d9d66b6cd092": {
+  "en": "<1>Kept after food cost · before labor & rent</1><2>$0</2>",
+  "t": "<1>Natira pagkatapos ng food cost · bago ang labor at upa</1><2>$0</2>"
+ },
+ "f2c2afc23caa": {
+  "en": "<1>Food cost this week</1><2>—</2>",
+  "t": "<1>Food cost ngayong linggo</1><2>—</2>"
+ },
+ "0d3c66af33fe": {
+  "en": "<1>Week 6 · chicken up 10.8%</1><2>Food cost jumps to 31.4%</2>",
+  "t": "<1>Linggo 6 · tumaas ang manok nang 10.8%</1><2>Tumalon ang food cost sa 31.4%</2>"
+ },
+ "4d7be0a5fdd1": {
+  "en": "<1>Week 8 · flagged, re-priced</1><2>Back under 30% and falling</2>",
+  "t": "<1>Linggo 8 · na-flag, binago ang presyo</1><2>Balik sa ilalim ng 30% at pababa pa</2>"
+ },
+ "cd97a4afd6ec": {
+  "en": "<1><2></2>Kept</1><3><4></4>Food cost</3><5><6></6>Over 30%</5><7>12 weeks</7>",
+  "t": "<1><2></2>Natira</1><3><4></4>Food cost</3><5><6></6>Lampas 30%</5><7>12 linggo</7>"
+ },
+ "7dd58eee3057": {
+  "en": "Illustrative: a fictional restaurant’s 12 weeks of sales, split into food cost and what it kept. Not customer results.",
+  "t": "Halimbawa lamang: 12 linggong benta ng isang kathang-isip na restaurant, hinati sa food cost at sa natira rito. Hindi ito resulta ng customer."
+ },
+ "85425386629b": {
+  "en": "Photo: mediha ekici / Unsplash",
+  "t": "Larawan: mediha ekici / Unsplash"
+ },
+ "9663083f6ce8": {
+  "en": "<1><2>Know your costs.</2></1><3><4>Keep your profits.</4></3>",
+  "t": "<1><2>Alamin ang gastos mo.</2></1><3><4>Ingatan ang kita mo.</4></3>"
+ },
+ "2dbd252d3cf4": {
+  "en": "Photograph a supplier invoice. MiseView reads every line, works out what you really pay per pound, and shows what it does to every plate on your menu.",
+  "t": "Kunan ng litrato ang invoice ng supplier. Binabasa ng MiseView ang bawat linya, kinukuwenta kung magkano talaga ang binabayaran mo kada pound, at ipinapakita ang epekto nito sa bawat plato sa menu mo."
+ },
+ "f0a07d25d159": {
+  "en": "Start free · then $179/mo<1> per location</1> <2>→</2>",
+  "t": "Magsimula nang libre · pagkatapos ay $179/buwan<1> kada branch</1> <2>→</2>"
+ },
+ "b04377e557d9": {
+  "en": "Per invoice",
+  "t": "Kada invoice"
+ },
+ "ce70caaad427": {
+  "en": "1 photo",
+  "t": "1 litrato"
+ },
+ "b2bc0c005f30": {
+  "en": "Checked",
+  "t": "Nasuri"
+ },
+ "5c472d3da335": {
+  "en": "Every line",
+  "t": "Bawat linya"
+ },
+ "22357ca6e782": {
+  "en": "Free trial",
+  "t": "Free trial",
+  "same": true
+ },
+ "176e595a08b4": {
+  "en": "14 days",
+  "t": "14 araw"
+ },
+ "3ac963a774b3": {
+  "en": "Breaks even at",
+  "t": "Break-even sa"
+ },
+ "389b217ed0b1": {
+  "en": "1 h 39 m/wk",
+  "t": "1 h 39 m/linggo"
+ },
+ "d921a30f9297": {
+  "en": "<1>MiseView</1> <2>How it works</2> <3>Price changes</3> <4>Try it</4> <5>What’s included</5> <6>Savings</6> <7>Pricing</7> <8>Get Started</8>",
+  "t": "<1>MiseView</1> <2>Paano ito gumagana</2> <3>Pagbabago ng presyo</3> <4>Subukan</4> <5>Mga kasama</5> <6>Matitipid</6> <7>Presyo</7> <8>Magsimula</8>"
+ },
+ "9a42b8205e18": {
+  "en": "01 · Capture & extract",
+  "t": "01 · Kunan at basahin"
+ },
+ "05e605c81d63": {
+  "en": "One photo.<1/>Every line, understood.",
+  "t": "Isang litrato.<1/>Bawat linya, naiintindihan."
+ },
+ "5685bf24fd8a": {
+  "en": "MiseView finds the supplier, invoice number and date, every item, pack size and price, then works out what you actually pay per pound, gallon or each. Line totals are checked against the invoice, so mistakes surface before they spread.",
+  "t": "Hinahanap ng MiseView ang supplier, invoice number at petsa, bawat item, pack size at presyo, saka kinukuwenta kung magkano talaga ang binabayaran mo kada pound, gallon o piraso. Sinusuri ang kabuuan ng bawat linya laban sa invoice, kaya lumilitaw ang mga mali bago pa kumalat."
+ },
+ "2aa49fe767a3": {
+  "en": "<1><2>0</2>/6</1><3>lines read</3>",
+  "t": "<1><2>0</2>/6</1><3>linyang nabasa</3>"
+ },
+ "5e2a86ac3687": {
+  "en": "<1>Ready</1><2>no typing</2>",
+  "t": "<1>Handa na</1><2>walang ita-type</2>"
+ },
+ "43725bffeadc": {
+  "en": "<1>Harbor Foodservice</1><2>#10482 · Nov 24</2>",
+  "t": "<1>Harbor Foodservice</1><2>#10482 · Nob 24</2>"
+ },
+ "2443148b9c62": {
+  "en": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>",
+  "t": "<1>CHKN BRST BNLS 4/10LB</1><2>94.00</2>"
+ },
+ "87687ec071a1": {
+  "en": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>",
+  "t": "<1>BUN BRIOCHE 4/12CT</1><2>28.80</2>"
+ },
+ "dcb6f5dd4489": {
+  "en": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>",
+  "t": "<1>MAYO HVY DTY 4/1GAL</1><2>49.20</2>"
+ },
+ "cb658b4e69f7": {
+  "en": "<1>FLOUR AP 50LB</1><2>21.50</2>",
+  "t": "<1>FLOUR AP 50LB</1><2>21.50</2>"
+ },
+ "e4a5dfdb9d3e": {
+  "en": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>",
+  "t": "<1>OIL CANOLA FRY 35LB</1><2>38.15</2>"
+ },
+ "27b3d53c4d10": {
+  "en": "<1>FUEL SURCHARGE</1><2>4.95</2>",
+  "t": "<1>FUEL SURCHARGE</1><2>4.95</2>"
+ },
+ "1347d74ba9bb": {
+  "en": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "t": "<1>Chicken breast</1><2>$2.35/lb</2><3>40 lb</3><4>+10.8%</4>",
+  "same": true
+ },
+ "a8770d3c166e": {
+  "en": "<1>Brioche buns</1><2>$0.60/ea</2><3>48 ct</3><4>+7.1%</4>",
+  "t": "<1>Brioche buns</1><2>$0.60/pc</2><3>48 pc</3><4>+7.1%</4>"
+ },
+ "bde940ff06a0": {
+  "en": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "t": "<1>Mayonnaise</1><2>$12.30/gal</2><3>4 gal</3><4>+7.9%</4>",
+  "same": true
+ },
+ "4b553dddd5b4": {
+  "en": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "t": "<1>All-purpose flour</1><2>$0.43/lb</2><3>50 lb</3><4></4>",
+  "same": true
+ },
+ "e625bf0404fe": {
+  "en": "<1>Canola fry oil</1><2>$1.09/lb</2><3>35 lb</3><4></4>",
+  "t": "<1>Canola oil na pamprito</1><2>$1.09/lb</2><3>35 lb</3><4></4>"
+ },
+ "fa61162adfa0": {
+  "en": "<1>Fuel surcharge</1><2>$4.95</2><3>fee</3><4></4>",
+  "t": "<1>Fuel surcharge</1><2>$4.95</2><3>bayad</3><4></4>"
+ },
+ "250d68eed0ad": {
+  "en": "<1>✓ Totals match</1><2>$236.60</2><3>lines + fees = invoice total</3><4></4>",
+  "t": "<1>✓ Tugma ang kabuuan</1><2>$236.60</2><3>linya + fees = kabuuan ng invoice</3><4></4>"
+ },
+ "5c5fdc6dc996": {
+  "en": "Illustrative · sample invoice, fictional supplier",
+  "t": "Halimbawa lamang · sample na invoice, kathang-isip na supplier"
+ },
+ "9a4d50df353b": {
+  "en": "02 · Connect",
+  "t": "02 · Ikonekta"
+ },
+ "36dbc86d8594": {
+  "en": "Chicken goes up on Tuesday. Your menu knows on Tuesday.",
+  "t": "Tumaas ang manok sa Martes. Alam na ng menu mo sa Martes din."
+ },
+ "5d8a3fbb48f6": {
+  "en": "<1>Chicken breast, per lb</1> <2>$2.12</2> <3>last invoice</3>",
+  "t": "<1>Chicken breast, kada lb</1> <2>$2.12</2> <3>huling invoice</3>"
+ },
+ "6d0a8fd53ede": {
+  "en": "Chicken sandwich",
+  "t": "Chicken sandwich",
+  "same": true
+ },
+ "ea562931f20e": {
+  "en": "Menu price",
+  "t": "Presyo sa menu"
+ },
+ "71ed9f155352": {
+  "en": "Plate cost",
+  "t": "Gastos kada plato"
+ },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "Margin",
+  "same": true
+ },
+ "7fb64e3fd19d": {
+  "en": "Chicken tenders",
+  "t": "Chicken tenders",
+  "same": true
+ },
+ "4cedcb229327": {
+  "en": "Grilled chicken salad",
+  "t": "Grilled chicken salad",
+  "same": true
+ },
+ "2fe8641ccfc8": {
+  "en": "Every recipe that uses an ingredient is re-costed from the invoice that changed it. No spreadsheet to update.",
+  "t": "Muling kinukuwenta ang bawat recipe na gumagamit ng isang sangkap mula sa invoice na nagbago nito. Walang spreadsheet na kailangang i-update."
+ },
+ "66ce8a0413da": {
+  "en": "<1>Gross profit, per month</1><2/><3>$0</3>",
+  "t": "<1>Gross profit, kada buwan</1><2/><3>$0</3>"
+ },
+ "d4aaa2c7f858": {
+  "en": "Illustrative · sample volumes of 1,100 sandwiches, 800 tenders and 450 salads a month",
+  "t": "Halimbawa lamang · sample na dami na 1,100 sandwich, 800 tenders at 450 salad kada buwan"
+ },
+ "3fc56b707e5c": {
+  "en": "<1>75.8%</1><2>ingredient-level margin</2>",
+  "t": "<1>75.8%</1><2>margin batay sa sangkap</2>"
+ },
+ "c5373349e7d8": {
+  "en": "03 · Understand",
+  "t": "03 · Unawain"
+ },
+ "42f5127befdb": {
+  "en": "Know what every plate earns.",
+  "t": "Alamin ang kinikita ng bawat plato."
+ },
+ "55fba946cedb": {
+  "en": "Menu price, ingredient cost, gross profit and margin, for every item you sell, from the prices you actually paid.",
+  "t": "Presyo sa menu, gastos sa sangkap, gross profit at margin, para sa bawat item na ibinebenta mo, mula sa mga presyong talagang binayaran mo."
+ },
+ "680a48fbf037": {
+  "en": "<1>Menu price</1><2>$13.25</2>",
+  "t": "<1>Presyo sa menu</1><2>$13.25</2>"
+ },
+ "533f879610dc": {
+  "en": "<1>Ingredient cost</1><2>$3.21 · 24.2%</2>",
+  "t": "<1>Gastos sa sangkap</1><2>$3.21 · 24.2%</2>"
+ },
+ "22656ff4330b": {
+  "en": "<1>Gross profit before other costs</1><2>$10.04</2>",
+  "t": "<1>Gross profit bago ang ibang gastos</1><2>$10.04</2>"
+ },
+ "c3469c63dfa7": {
+  "en": "Illustrative · chicken sandwich, fictional restaurant",
+  "t": "Halimbawa lamang · chicken sandwich, kathang-isip na restaurant"
+ },
+ "440230808386": {
+  "en": "<1>A</1> <2>few</2> <3>cents</3> <4>a</4> <5>pound.</5> <6>Invoice</6> <7>after</7> <8>invoice.</8> <9>The</9> <10>menu</10> <11>price</11> <12>stays</12> <13>the</13> <14>same,</14> <15>and</15> <16>your</16> <17>margin</17> <18>quietly</18> <19>walks</19> <20>out</20> <21>the</21> <22>back</22> <23>door.</23>",
+  "t": "<1>Ilang</1> <2>sentimo</2> <3>kada</3> <4>pound.</4> <5>Invoice</5> <6>pagkatapos</6> <7>ng invoice.</7> <8>Pareho</8> <9>pa rin</9> <10>ang</10> <11>presyo</11> <12>sa menu,</12> <13>at</13> <14>tahimik</14> <15>na</15> <16>lumalabas</16> <17>ang</17> <18>iyong</18> <19>margin</19> <20>sa</20> <21>pinto</21> <22>sa</22> <23>likod.</23>"
+ },
+ "754bbf8bee37": {
+  "en": "Where profit leaks",
+  "t": "Kung saan tumutulo ang kita"
+ },
+ "7973525183f0": {
+  "en": "Small leaks.<1/>Every single week.",
+  "t": "Maliliit na tagas.<1/>Linggo-linggo."
+ },
+ "ee100c8a0d23": {
+  "en": "Pennies per plate become thousands of dollars a year. Here’s where they go.",
+  "t": "Ang ilang sentimo kada plato ay nagiging libu-libong dolyar sa isang taon. Narito kung saan napupunta ang mga ito."
+ },
+ "f8728db0112b": {
+  "en": "Prices rise without anyone noticing.",
+  "t": "Tumataas ang presyo nang walang nakakapansin."
+ },
+ "9e55dd247f17": {
+  "en": "A few cents a pound, invoice after invoice.",
+  "t": "Ilang sentimo kada pound, invoice pagkatapos ng invoice."
+ },
+ "e2d2ebb21e52": {
+  "en": "Menu prices stay put.",
+  "t": "Hindi nagbabago ang presyo sa menu."
+ },
+ "59b924e3f0a6": {
+  "en": "The menu was priced against last year’s costs.",
+  "t": "Ang presyo sa menu ay batay sa gastos noong nakaraang taon."
+ },
+ "5dab631b4de3": {
+  "en": "Managers type invoices.",
+  "t": "Mga manager ang nagta-type ng invoice."
+ },
+ "48820754682d": {
+  "en": "Hours at a desk that belong on the floor.",
+  "t": "Oras sa mesa na dapat ay nasa floor."
+ },
+ "a7289b529cec": {
+  "en": "Recipe spreadsheets go stale.",
+  "t": "Naluluma ang mga recipe spreadsheet."
+ },
+ "9871d7b02eb9": {
+  "en": "Costed once, then rarely touched again.",
+  "t": "Kinuwenta minsan, saka bihira nang galawin."
+ },
+ "d02ed2843503": {
+  "en": "Plate costs are guesses.",
+  "t": "Hula lang ang gastos kada plato."
+ },
+ "2fc38887e30f": {
+  "en": "Margins are estimated, not measured.",
+  "t": "Tantiya ang margin, hindi sinusukat."
+ },
+ "80b3f2e96fd6": {
+  "en": "Orders go out blind.",
+  "t": "Nag-o-order nang walang basehan."
+ },
+ "e7e1c7f1b7a9": {
+  "en": "No idea what you paid for it last month.",
+  "t": "Hindi mo alam kung magkano ang binayaran mo noong nakaraang buwan."
+ },
+ "0425814f9f93": {
+  "en": "Paperwork becomes overtime.",
+  "t": "Nauuwi sa overtime ang paperwork."
+ },
+ "980d19ebc7e2": {
+  "en": "Finished after the shift, often at overtime rates.",
+  "t": "Tinatapos pagkatapos ng shift, kadalasan sa overtime rate."
+ },
+ "b691257bc499": {
+  "en": "THE FIX",
+  "t": "ANG SOLUSYON"
+ },
+ "9d91f8689529": {
+  "en": "See it the day it happens.",
+  "t": "Makita ito sa mismong araw na nangyari."
+ },
+ "afa3d09bbadb": {
+  "en": "MiseView turns every invoice into current costs, current margins and a clear next step.",
+  "t": "Ginagawa ng MiseView ang bawat invoice na kasalukuyang gastos, kasalukuyang margin at malinaw na susunod na hakbang."
+ },
+ "58c76110f09c": {
+  "en": "By the numbers",
+  "t": "Sa mga numero"
+ },
+ "62b790d8fc5c": {
+  "en": "Built to give you time back.",
+  "t": "Ginawa para maibalik ang oras mo."
+ },
+ "c6f135b0c0f6": {
+  "en": "<1><2>1</2><3>photo</3></1><4>to capture an invoice, from your phone or computer.</4>",
+  "t": "<1><2>1</2><3>litrato</3></1><4>para makuha ang isang invoice, mula sa phone o computer mo.</4>"
+ },
+ "f855c2916a44": {
+  "en": "<1>Every<2>line</2></1><3>checked against the invoice total before it reaches your costs.</3>",
+  "t": "<1>Bawat<2>linya</2></1><3>sinusuri laban sa kabuuan ng invoice bago umabot sa gastos mo.</3>"
+ },
+ "a4a9810ca870": {
+  "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
+  "t": "<1>1<2>oras</2> <3>39</3><4>min</4></1><5>na natipid na bayad na oras kada linggo ay sapat nang pambayad sa plan, sa $25 kada oras.</5>"
+ },
+ "c5021abb8acd": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "t": "<1><2>14</2><3>araw</3></1><4>na free trial. Kailangan ng card para magsimula; puwedeng mag-cancel anumang oras.</4>"
+ },
+ "7ddd66b689c9": {
+  "en": "Try it",
+  "t": "Subukan"
+ },
+ "1f4e248dbe31": {
+  "en": "Drag the price of chicken.",
+  "t": "I-drag ang presyo ng manok."
+ },
+ "0ef10294f7c7": {
+  "en": "Watch three dishes react. This is the question MiseView answers every time an invoice arrives.",
+  "t": "Panoorin ang reaksyon ng tatlong putahe. Ito ang tanong na sinasagot ng MiseView tuwing may dumating na invoice."
+ },
+ "44beb251d265": {
+  "en": "<1>Chicken breast, per lb</1><2/>",
+  "t": "<1>Chicken breast, kada lb</1><2/>"
+ },
+ "6a5101cb2906": {
+  "en": "last invoice $2.12 · target food cost 28%",
+  "t": "huling invoice $2.12 · target na food cost 28%"
+ },
+ "4d7a8d454bc5": {
+  "en": "Chicken breast price per pound",
+  "t": "Presyo ng chicken breast kada pound"
+ },
+ "80ea156e1b83": {
+  "en": "Healthy",
+  "t": "Maayos"
+ },
+ "b0d0e3564a3a": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1> <2>−$276</2>",
+  "t": "<1>Pagbabago sa buwanang gross profit kumpara sa $2.12/lb</1> <2>−$276</2>"
+ },
+ "2036001c6db0": {
+  "en": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "t": "Sample na menu at dami, kathang-isip na presyo. Maayos kung 28% food cost o mas mababa, bantayan hanggang 32%, suriin kung lampas."
+ },
+ "3c4a18a19252": {
+  "en": "In the app today",
+  "t": "Nasa app na ngayon"
+ },
+ "cd46dc380b02": {
+  "en": "Everything between the invoice and the plate.",
+  "t": "Lahat ng nasa pagitan ng invoice at ng plato."
+ },
+ "bb374ac52a46": {
+  "en": "Available now",
+  "t": "Available na"
+ },
+ "a2617a26a352": {
+  "en": "Invoice scanning",
+  "t": "Pag-scan ng invoice"
+ },
+ "7088b16bd035": {
+  "en": "Photo or PDF. Supplier, date, items, pack sizes and price per base unit, with lines that need a look flagged for review.",
+  "t": "Litrato o PDF. Supplier, petsa, mga item, pack size at presyo kada base unit, at naka-flag para sa review ang mga linyang kailangang tingnan."
+ },
+ "5a7e41715f86": {
+  "en": "Recipe import & costing",
+  "t": "Pag-import at pagkuwenta ng recipe"
+ },
+ "115d9e9eb0ce": {
+  "en": "Bring recipes in, and portion costs stay current from the prices on your invoices.",
+  "t": "Ipasok ang mga recipe mo, at nananatiling updated ang gastos kada portion batay sa mga presyo sa invoice mo."
+ },
+ "3203515b8e72": {
+  "en": "Menu profitability",
+  "t": "Kita ng menu"
+ },
+ "e26184327c0f": {
+  "en": "Plate cost, food cost % and margin for every item.",
+  "t": "Gastos kada plato, food cost % at margin para sa bawat item."
+ },
+ "08f3939fecc7": {
+  "en": "Supplier price alerts",
+  "t": "Alert sa presyo ng supplier"
+ },
+ "cd5b855667c0": {
+  "en": "See every increase, and compare vendors for the same item.",
+  "t": "Makita ang bawat pagtaas, at ikumpara ang mga supplier para sa parehong item."
+ },
+ "78915ded8e80": {
+  "en": "Weekly recap",
+  "t": "Lingguhang recap"
+ },
+ "f797594b914b": {
+  "en": "Last week’s food cost and where the money went, every Monday.",
+  "t": "Food cost noong nakaraang linggo at kung saan napunta ang pera, tuwing Lunes."
+ },
+ "4f8ba77d2f2d": {
+  "en": "Inventory counts & reporting",
+  "t": "Inventory count at reporting"
+ },
+ "cb26d43b0cd9": {
+  "en": "Spending, food cost and a weekly P&L, from what you bought and what you sold.",
+  "t": "Gastusin, food cost at lingguhang P&L, mula sa binili at ibinenta mo."
+ },
+ "e8fabe8b9500": {
+  "en": "Square & Toast sales",
+  "t": "Benta mula sa Square at Toast"
+ },
+ "53af8aa92eea": {
+  "en": "Connect your POS for daily sales, or upload a CSV from any other system.",
+  "t": "Ikonekta ang POS mo para sa araw-araw na benta, o mag-upload ng CSV mula sa ibang system."
+ },
+ "61009291d922": {
+  "en": "Not built yet, so we don’t claim it: QuickBooks or Xero, labor costing, a native mobile app, or ordering from suppliers. <1>See the full platform →</1>",
+  "t": "Hindi pa nagagawa, kaya hindi namin sinasabing mayroon na: QuickBooks o Xero, pagkuwenta ng labor, native na mobile app, o pag-order sa mga supplier. <1>Tingnan ang buong platform →</1>"
+ },
+ "88535df45625": {
+  "en": "Savings calculator",
+  "t": "Calculator ng matitipid"
+ },
+ "88f8fd8f3837": {
+  "en": "Calculate your savings.",
+  "t": "Kalkulahin ang matitipid mo."
+ },
+ "7fc44e6d6a96": {
+  "en": "Adjust the assumptions to match your restaurant. Every result updates as you go.",
+  "t": "Ayusin ang mga palagay para tumugma sa restaurant mo. Nag-a-update ang bawat resulta habang binabago mo."
+ },
+ "18c7434890a6": {
+  "en": "<1>Net economic benefit / yr</1><2>$22,652</2><3>Details ↓</3>",
+  "t": "<1>Net na benepisyo / taon</1><2>$22,652</2><3>Detalye ↓</3>"
+ },
+ "852907e53833": {
+  "en": "Your restaurant",
+  "t": "Ang restaurant mo"
+ },
+ "93e061c64db2": {
+  "en": "Monthly revenue",
+  "t": "Buwanang benta"
+ },
+ "de9347378458": {
+  "en": "Revenue entered as",
+  "t": "Paano inilagay ang benta"
+ },
+ "5df81561e7b9": {
+  "en": "Per location",
+  "t": "Kada branch"
+ },
+ "797a4917230e": {
+  "en": "All locations",
+  "t": "Lahat ng branch"
+ },
+ "b1d1fa9c4b34": {
+  "en": "Revenue for one location × 1 location.",
+  "t": "Benta ng isang branch × 1 branch."
+ },
+ "a8312fd0f65e": {
+  "en": "Number of locations",
+  "t": "Bilang ng branch"
+ },
+ "aad4cf8b6627": {
+  "en": "Administrative time",
+  "t": "Oras sa admin"
+ },
+ "daa8c4ba36f3": {
+  "en": "Weekly admin hours per location<1>Invoices, price updates, recipe costing, reports</1>",
+  "t": "Lingguhang oras sa admin kada branch<1>Invoice, pag-update ng presyo, pagkuwenta ng recipe, report</1>"
+ },
+ "a23c4292a16b": {
+  "en": "hrs",
+  "t": "oras"
+ },
+ "8041df1a90d6": {
+  "en": "Share of that work automated",
+  "t": "Bahagi ng trabahong na-automate"
+ },
+ "100235887057": {
+  "en": "Fully loaded hourly employee cost<1>Wages plus taxes and benefits</1>",
+  "t": "Kabuuang gastos kada oras sa empleyado<1>Sahod kasama ang tax at benepisyo</1>"
+ },
+ "0c880eae6b69": {
+  "en": "/hr",
+  "t": "/oras"
+ },
+ "dbde19c6fae5": {
+  "en": "Recovered hours that reduce payroll<1>Fewer paid hours or less overtime. The rest is reallocated time.</1>",
+  "t": "Nabawing oras na nagbabawas sa payroll<1>Mas kaunting bayad na oras o mas kaunting overtime. Ang natitira ay oras na nailipat sa ibang trabaho.</1>"
+ },
+ "e6e1b5861255": {
+  "en": "Food cost",
+  "t": "Food cost",
+  "same": true
+ },
+ "1d76301c0334": {
+  "en": "Current food cost",
+  "t": "Kasalukuyang food cost"
+ },
+ "d1fb16255c21": {
+  "en": "Potential food cost reduction<1>Percentage points</1>",
+  "t": "Posibleng bawas sa food cost<1>Percentage points</1>"
+ },
+ "4abdfc6d463e": {
+  "en": "pts",
+  "t": "pts"
+ },
+ "f015f559f169": {
+  "en": "Estimates use one MiseView subscription per location at <1>$179 per month</1>.",
+  "t": "Ang mga tantiya ay gumagamit ng isang MiseView subscription kada branch sa <1>$179 kada buwan</1>."
+ },
+ "7c30f1c4974b": {
+  "en": "Reset to the example scenario",
+  "t": "Ibalik sa halimbawang sitwasyon"
+ },
+ "ca1739e77cb1": {
+  "en": "<1>Total net economic benefit · per year</1> <2>$22,652</2>",
+  "t": "<1>Kabuuang net na benepisyo · kada taon</1> <2>$22,652</2>"
+ },
+ "a239b651a2e7": {
+  "en": "Cash savings plus the value of time reallocated to other work, after the subscription cost.",
+  "t": "Cash na matitipid at ang halaga ng oras na nailipat sa ibang trabaho, pagkatapos ibawas ang subscription."
+ },
+ "7cc73ad2d7f0": {
+  "en": "<1>Estimated net cash savings</1><2>$17,452</2><3>Payroll + food cost savings − subscription</3>",
+  "t": "<1>Tantiyang net na cash na matitipid</1><2>$17,452</2><3>Matitipid sa payroll + matitipid sa food cost − subscription</3>"
+ },
+ "c1d809bc6799": {
+  "en": "<1>Cash return</1><2>812%</2><3>Net cash savings ÷ annual subscription</3>",
+  "t": "<1>Cash return</1><2>812%</2><3>Net na cash na matitipid ÷ taunang subscription</3>"
+ },
+ "1bd506bb2cae": {
+  "en": "Where the value comes from",
+  "t": "Saan nanggagaling ang halaga"
+ },
+ "19697c4cd329": {
+  "en": "Food cost savings",
+  "t": "Matitipid sa food cost"
+ },
+ "470f1f730236": {
+  "en": "Payroll savings",
+  "t": "Matitipid sa payroll"
+ },
+ "7bace2dbc416": {
+  "en": "Reallocated time",
+  "t": "Oras na nailipat"
+ },
+ "8fde48f31aff": {
+  "en": "Subscription",
+  "t": "Subscription",
+  "same": true
+ },
+ "fba62ba11730": {
+  "en": "Net benefit",
+  "t": "Net na benepisyo"
+ },
+ "569e00cf33dc": {
+  "en": "Weekly hours recovered",
+  "t": "Lingguhang oras na nabawi"
+ },
+ "b31e9840036f": {
+  "en": "Monthly hours recovered",
+  "t": "Buwanang oras na nabawi"
+ },
+ "3991b9f00229": {
+  "en": "Annual hours recovered",
+  "t": "Taunang oras na nabawi"
+ },
+ "068eaa8a5a17": {
+  "en": "Annual labor value",
+  "t": "Taunang halaga ng labor"
+ },
+ "6776a5048329": {
+  "en": "Estimated payroll savings",
+  "t": "Tantiyang matitipid sa payroll"
+ },
+ "c0c9e074feb6": {
+  "en": "Reallocated time value",
+  "t": "Halaga ng oras na nailipat"
+ },
+ "acc1c1879b51": {
+  "en": "Annual food cost savings",
+  "t": "Taunang matitipid sa food cost"
+ },
+ "fdb44d92dc2e": {
+  "en": "Total potential annual benefit",
+  "t": "Kabuuang posibleng taunang benepisyo"
+ },
+ "0baa81aff20d": {
+  "en": "Subscription for a year (monthly plan)",
+  "t": "Subscription sa isang taon (buwanang plan)"
+ },
+ "c984411cf2ed": {
+  "en": "New food cost",
+  "t": "Bagong food cost"
+ },
+ "9915cffa6482": {
+  "en": "Break-even, weekly paid time",
+  "t": "Break-even, lingguhang bayad na oras"
+ },
+ "02b10d843770": {
+  "en": "1 hr 39 min",
+  "t": "1 oras 39 min"
+ },
+ "58eeb5ed4334": {
+  "en": "Cash savings cover a year in",
+  "t": "Nababayaran ng cash na matitipid ang isang taon sa loob ng"
+ },
+ "8c54f3de952a": {
+  "en": "40 days",
+  "t": "40 araw"
+ },
+ "83ee58341521": {
+  "en": "All results are estimates based on the assumptions you enter. They are not guaranteed and are not financial or accounting advice. Payroll savings only occur when paid hours or overtime are actually reduced.",
+  "t": "Lahat ng resulta ay tantiya batay sa mga palagay na inilagay mo. Hindi ito garantisado at hindi ito payong pinansyal o accounting. Nagkakaroon lamang ng matitipid sa payroll kapag talagang nabawasan ang bayad na oras o overtime."
+ },
+ "e5811185f70e": {
+  "en": "Subscription break-even",
+  "t": "Break-even ng subscription"
+ },
+ "3d99f6a7457c": {
+  "en": "How much paid time covers the subscription?",
+  "t": "Gaano karaming bayad na oras ang sasagot sa subscription?"
+ },
+ "3264b8dd5a8e": {
+  "en": "<1>Weekly paid time saved to break even</1> <2>1 hr 39 min</2> <3>At $179/month and $25/hour.</3>",
+  "t": "<1>Lingguhang bayad na oras na kailangang matipid para mag-break even</1> <2>1 oras 39 min</2> <3>Sa $179/buwan at $25/oras.</3>"
+ },
+ "ed9297358473": {
+  "en": "Hourly employee cost<1>Fully loaded: wages, taxes and benefits</1>",
+  "t": "Gastos kada oras sa empleyado<1>Kabuuan: sahod, tax at benepisyo</1>"
+ },
+ "7b374fddf286": {
+  "en": "Weekly paid time saved to break even on the $179 monthly plan, by hourly employee cost",
+  "t": "Lingguhang bayad na oras na kailangang matipid para mag-break even sa $179 na buwanang plan, ayon sa gastos kada oras sa empleyado"
+ },
+ "00c0afc06387": {
+  "en": "Hourly cost",
+  "t": "Gastos kada oras"
+ },
+ "153b375a4610": {
+  "en": "Weekly break-even",
+  "t": "Lingguhang break-even"
+ },
+ "533e33bebdc2": {
+  "en": "$15/hr",
+  "t": "$15/oras"
+ },
+ "b1f7f0bf66f0": {
+  "en": "2 hrs 45 min",
+  "t": "2 oras 45 min"
+ },
+ "9b1484380d3a": {
+  "en": "$20/hr",
+  "t": "$20/oras"
+ },
+ "18ac36fb787c": {
+  "en": "2 hrs 4 min",
+  "t": "2 oras 4 min"
+ },
+ "8cc3cc4418f7": {
+  "en": "$25/hr",
+  "t": "$25/oras"
+ },
+ "05979cd10129": {
+  "en": "$30/hr",
+  "t": "$30/oras"
+ },
+ "345aef94c529": {
+  "en": "1 hr 23 min",
+  "t": "1 oras 23 min"
+ },
+ "a4a4873fa4c2": {
+  "en": "$40/hr",
+  "t": "$40/oras"
+ },
+ "f94d0bfc668f": {
+  "en": "1 hr 2 min",
+  "t": "1 oras 2 min"
+ },
+ "e57b82093115": {
+  "en": "$50/hr",
+  "t": "$50/oras"
+ },
+ "6542948fc996": {
+  "en": "50 min",
+  "t": "50 min"
+ },
+ "5eff9ef3af0c": {
+  "en": "$60/hr",
+  "t": "$60/oras"
+ },
+ "b31b28ad784f": {
+  "en": "41 min",
+  "t": "41 min"
+ },
+ "d8c2dd7a9a34": {
+  "en": "Weekly break-even hours = monthly subscription × 12 ÷ 52 ÷ hourly employee cost. This assumes the recovered time actually reduces paid hours or overtime.",
+  "t": "Lingguhang break-even na oras = buwanang subscription × 12 ÷ 52 ÷ gastos kada oras sa empleyado. Ipinapalagay nito na talagang nababawasan ng nabawing oras ang bayad na oras o overtime."
+ },
+ "a0d9bbad5f93": {
+  "en": "Pricing",
+  "t": "Presyo"
+ },
+ "45aa51f28063": {
+  "en": "One plan. One price.",
+  "t": "Isang plan. Isang presyo."
+ },
+ "504d8c5092d8": {
+  "en": "Start with a 14-day free trial. A card is required to start.",
+  "t": "Magsimula sa 14 na araw na free trial. Kailangan ng card para magsimula."
+ },
+ "b1cba2db1f69": {
+  "en": "MiseView",
+  "t": "MiseView"
+ },
+ "c2ad82ce777b": {
+  "en": "<1><2>$179</2></1><3>per location per month</3>",
+  "t": "<1><2>$179</2></1><3>kada branch kada buwan</3>"
+ },
+ "6a1738fab59f": {
+  "en": "Or <1>$1,948</1> per location per year, which saves $200.",
+  "t": "O <1>$1,948</1> kada branch kada taon, kaya makakatipid ka ng $200."
+ },
+ "af376f0aedc8": {
+  "en": "Breaks even if it saves about <1>1 hr 39 min</1> of paid admin time a week at $25/hour.",
+  "t": "Break-even kung makakatipid ito ng mga <1>1 oras 39 min</1> na bayad na oras sa admin kada linggo sa $25/oras."
+ },
+ "bd2cb051773a": {
+  "en": "Get Started",
+  "t": "Magsimula"
+ },
+ "a035ae445629": {
+  "en": "What the plan covers",
+  "t": "Ano ang sakop ng plan"
+ },
+ "679d14bbb044": {
+  "en": "Recipe import and automatic portion costing",
+  "t": "Pag-import ng recipe at awtomatikong pagkuwenta ng gastos kada portion"
+ },
+ "24e4cb7cd6b8": {
+  "en": "Menu item costing, food cost % and price-change suggestions in your weekly recap",
+  "t": "Pagkuwenta ng gastos ng item sa menu, food cost % at mungkahi sa pagbabago ng presyo sa lingguhang recap mo"
+ },
+ "58a00cb93306": {
+  "en": "Supplier price alerts and vendor comparisons",
+  "t": "Alert sa presyo ng supplier at paghahambing ng mga supplier"
+ },
+ "b6df897d2a7e": {
+  "en": "Inventory counts and financial reporting",
+  "t": "Inventory count at financial reporting"
+ },
+ "275d0d6e964a": {
+  "en": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "t": "Lahat ng nasa itaas ay available na sa app ngayon. Libreng subukan ang <1>live na invoice scanner</1> sa website na ito kahit walang account."
+ },
+ "abaec4522bf6": {
+  "en": "Billing",
+  "t": "Billing",
+  "same": true
+ },
+ "8a0018bd1383": {
+  "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
+  "t": "Ang mga presyo ay nasa US dollar, kada branch. Magbayad buwan-buwan ($179) o taun-taon ($1,948, kaya makakatipid ng $200). Idinadagdag sa checkout ang sales tax, kung saan ito naaangkop."
+ },
+ "9bdf8fdc8c31": {
+  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "Bawat restaurant ay may 14 na araw na free trial. Kailangan ng card para simulan ito. Nananatiling libre ang <1>live na invoice scanner</1> kahit walang account."
+ },
+ "319aaae4dec4": {
+  "en": "Cancellation",
+  "t": "Pag-cancel"
+ },
+ "0d92e132a929": {
+  "en": "Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded.",
+  "t": "Mag-cancel anumang oras mula sa Billing sa app. Tuloy ang plan mo hanggang sa katapusan ng panahong binayaran mo; hindi nire-refund ang nabayarang panahon."
+ },
+ "f9e2d8c21b7b": {
+  "en": "Locations, limits & support",
+  "t": "Branch, limitasyon at suporta"
+ },
+ "456e35d96c94": {
+  "en": "Each location is its own subscription. Support is by <1>contact form</1>.",
+  "t": "Bawat branch ay may sariling subscription. Ang suporta ay sa pamamagitan ng <1>contact form</1>."
+ },
+ "decdc5fa0ee5": {
+  "en": "Pricing details and billing questions <1>→</1>",
+  "t": "Detalye ng presyo at tanong sa billing <1>→</1>"
+ },
+ "5a2d8eadc273": {
+  "en": "Our story",
+  "t": "Ang aming kuwento"
+ },
+ "282b8870bb1d": {
+  "en": "Built in the kitchen. Not just behind a computer.",
+  "t": "Ginawa sa kusina. Hindi lang sa harap ng computer."
+ },
+ "d94817f2d6a2": {
+  "en": "About MiseView <1>→</1>",
+  "t": "Tungkol sa MiseView <1>→</1>"
+ },
+ "304370414189": {
+  "en": "Restaurant owners shouldn’t have to spend hours entering invoices, updating spreadsheets, and recalculating recipes just to understand whether they’re making money.",
+  "t": "Hindi dapat gumugol ng ilang oras ang mga may-ari ng restaurant sa pag-encode ng invoice, pag-update ng spreadsheet at muling pagkuwenta ng recipe para lang malaman kung kumikita sila."
+ },
+ "8eda8ab615ca": {
+  "en": "MiseView was created by a restaurant operator who understands the financial challenges, administrative workload, and operational pressures that commercial kitchens face every day.",
+  "t": "Ang MiseView ay ginawa ng isang restaurant operator na nakakaintindi sa mga hamong pinansyal, sa dami ng trabahong admin at sa pressure sa operasyon na hinaharap ng mga commercial kitchen araw-araw."
+ },
+ "fb207f8c67c1": {
+  "en": "Our mission is to give restaurant owners the financial visibility they need without adding more work to their already demanding schedules.",
+  "t": "Ang misyon namin ay bigyan ang mga may-ari ng restaurant ng malinaw na tingin sa finances na kailangan nila, nang hindi dinaragdagan ang trabaho sa abala na nilang iskedyul."
+ },
+ "bb801892ab33": {
+  "en": "<1>Founder, MiseView</1><2>Restaurant operator</2>",
+  "t": "<1>Founder, MiseView</1><2>Nagpapatakbo ng restaurant</2>"
+ },
+ "51b5251d8610": {
+  "en": "Made for the way your kitchen runs.",
+  "t": "Ginawa para sa takbo ng kusina mo."
+ },
+ "e6c8c9d3b8dd": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning?",
+  "t": "Iba't ibang operasyon, iisang tanong: magkano talaga ang gastos sa bawat item, at magkano ang kinikita nito?"
+ },
+ "1add2969b5f6": {
+  "en": "<1>Independent restaurants</1><2>Know your plate costs without a back-office team.</2>",
+  "t": "<1>Independent na restaurant</1><2>Alamin ang gastos kada plato nang walang back-office team.</2>"
+ },
+ "6488e041fd87": {
+  "en": "<1>Food trucks</1><2>Small menus, tight margins, invoices from the cab.</2>",
+  "t": "<1>Food truck</1><2>Maliit na menu, manipis na margin, invoice mula sa loob ng truck.</2>"
+ },
+ "cc280756a561": {
+  "en": "<1>Quick-service restaurants</1><2>High volume makes every cent per item count.</2>",
+  "t": "<1>Quick-service na restaurant</1><2>Sa malaking volume, mahalaga ang bawat sentimo kada item.</2>"
+ },
+ "903a5127abe6": {
+  "en": "<1>Full-service restaurants</1><2>Broad menus and many suppliers, kept current.</2>",
+  "t": "<1>Full-service na restaurant</1><2>Malawak na menu at maraming supplier, laging updated.</2>"
+ },
+ "99961fed09f6": {
+  "en": "<1>Cafés</1><2>Price drinks and pastries against real ingredient costs.</2>",
+  "t": "<1>Café</1><2>Presyuhan ang inumin at pastry batay sa totoong gastos sa sangkap.</2>"
+ },
+ "570ba64de11b": {
+  "en": "<1>Caterers</1><2>Quote events from today’s prices, not last quarter’s.</2>",
+  "t": "<1>Caterer</1><2>Mag-quote ng event mula sa presyo ngayon, hindi noong nakaraang quarter.</2>"
+ },
+ "d0b26206f5ef": {
+  "en": "<1>Multi-location groups</1><2>Compare purchasing and margins across sites.</2>",
+  "t": "<1>Grupong may maraming branch</1><2>Ikumpara ang pagbili at margin sa iba't ibang branch.</2>"
+ },
+ "03688ba6aa34": {
+  "en": "FAQ",
+  "t": "FAQ"
+ },
+ "b8652c0c661c": {
+  "en": "Questions, answered.",
+  "t": "Mga tanong, sinagot."
+ },
+ "c13706131487": {
+  "en": "Straight answers about what MiseView does and how billing works.",
+  "t": "Diretsong sagot tungkol sa ginagawa ng MiseView at kung paano gumagana ang billing."
+ },
+ "15e20a398478": {
+  "en": "<1>See all questions <2>→</2></1><3>Ask us directly <4>→</4></3>",
+  "t": "<1>Tingnan lahat ng tanong <2>→</2></1><3>Direktang magtanong <4>→</4></3>"
+ },
+ "236ad7c16ac8": {
+  "en": "What is MiseView?",
+  "t": "Ano ang MiseView?"
+ },
+ "36fb85f6191b": {
+  "en": "MiseView is restaurant financial intelligence software. It turns supplier invoices, recipes and ingredient prices into clear numbers: what each dish costs to make, what it earns, and which price changes are affecting your margins.",
+  "t": "Ang MiseView ay restaurant financial intelligence software. Ginagawa nitong malinaw na numero ang mga invoice ng supplier, recipe at presyo ng sangkap: magkano ang gastos sa paggawa ng bawat putahe, magkano ang kinikita nito, at aling pagbabago ng presyo ang nakakaapekto sa margin mo."
+ },
+ "e1a61c830c44": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "t": "Ang pagbasa ng invoice, pagkuwenta ng recipe, pagsubaybay sa presyo, kita ng menu at lingguhang P&L ay available na lahat sa app ngayon. Magsimula sa 14 na araw na free trial, o subukan ang libreng invoice scanner sa website na ito kahit walang account."
+ },
+ "a8fa5071d11c": {
+  "en": "How does invoice scanning work?",
+  "t": "Paano gumagana ang pag-scan ng invoice?"
+ },
+ "22ddfafebb1b": {
+  "en": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
+  "t": "Kunan ng litrato o i-upload ang invoice ng supplier bilang JPEG, PNG, WebP o PDF na hanggang 7 MB. Binabasa ng MiseView ang bawat linya (sangkap, pack size, dami, presyo kada unit at kabuuan ng linya), kinukuwenta ang presyo mo kada pound, gallon o piraso, at sinusuri kung tugma ang kabuuan ng mga linya sa kabuuan ng invoice."
+ },
+ "dd79a90224c9": {
+  "en": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
+  "t": "Hindi itinatago ng <1>live na scanner</1> ang file mo o ang mga resulta. Nananatili ang mga ito sa browser tab mo hanggang isara mo ito o i-download bilang CSV."
+ },
+ "35dc88f3b071": {
+  "en": "Can I photograph handwritten recipes?",
+  "t": "Puwede ko bang kunan ng litrato ang mga sulat-kamay na recipe?"
+ },
+ "8fce5f72ea5f": {
+  "en": "Yes. Upload photos or PDFs of your recipes, handwritten or printed, and MiseView imports them for you to review before they’re saved.",
+  "t": "Oo. Mag-upload ng litrato o PDF ng mga recipe mo, sulat-kamay man o naka-print, at ini-import ng MiseView ang mga ito para ma-review mo bago i-save."
+ },
+ "6aa9d6d8c218": {
+  "en": "How accurate is the AI?",
+  "t": "Gaano katumpak ang AI?"
+ },
+ "bd542cb98d12": {
+  "en": "Accuracy depends on photo quality and the invoice layout, and we don’t publish an accuracy rate yet. Every scan checks that quantity × price matches each line total and that the lines add up to the subtotal, and flags lines with low confidence. Always compare extracted values with the original invoice.",
+  "t": "Nakadepende ang katumpakan sa kalidad ng litrato at sa layout ng invoice, at hindi pa kami naglalathala ng accuracy rate. Sa bawat scan, sinusuri kung tugma ang dami × presyo sa kabuuan ng bawat linya at kung tugma ang kabuuan ng mga linya sa subtotal, at fina-flag ang mga linyang mababa ang kumpiyansa. Laging ikumpara ang mga nakuhang value sa orihinal na invoice."
+ },
+ "825debbca58e": {
+  "en": "Does MiseView integrate with my POS system?",
+  "t": "Kumokonekta ba ang MiseView sa POS system ko?"
+ },
+ "6ada9d428bcf": {
+  "en": "Yes. Square and Toast connect directly and sync your sales and menu items. Any other POS works by uploading a sales CSV. If you’d like a direct connection to another system, <1>tell us which one you use</1>.",
+  "t": "Oo. Direktang kumokonekta ang Square at Toast at sini-sync ang benta at mga item sa menu mo. Gumagana ang ibang POS sa pamamagitan ng pag-upload ng sales CSV. Kung gusto mo ng direktang koneksyon sa ibang system, <1>sabihin sa amin kung alin ang gamit mo</1>."
+ },
+ "6b8fa1e6cdc6": {
+  "en": "Is my financial information secure?",
+  "t": "Ligtas ba ang impormasyong pinansyal ko?"
+ },
+ "989fe311eab4": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "t": "Ito ang totoo ngayon: gumagana lamang sa HTTPS ang site at app; hiwalay ang data ng bawat restaurant sa database gamit ang row-level security, at bawat request ay ina-authorize sa server; ang mga may-ari ang nagpapasya kung sino ang makakakita ng ano gamit ang team roles; at ang mga bayad ay hinahawakan ng Stripe, kaya hindi kailanman nakikita ng MiseView ang card number. Hindi itinatago ng libreng scanner sa website na ito ang invoice mo o ang mga resulta nito."
+ },
+ "45c7d869a7e1": {
+  "en": "We don’t claim certifications we haven’t earned. See our <1>security page</1> for details.",
+  "t": "Hindi kami nagke-claim ng mga certification na hindi pa namin nakukuha. Tingnan ang aming <1>security page</1> para sa detalye."
+ },
+ "db37d13c1094": {
+  "en": "How does billing work?",
+  "t": "Paano gumagana ang billing?"
+ },
+ "ff6a8ba79902": {
+  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "Magsimula sa 14 na araw na free trial; kailangan ng card para magsimula. Pagkatapos nito, ang MiseView ay $179 kada branch kada buwan, o $1,948 kada branch kada taon, kaya makakatipid ng $200. Ang mga presyo ay nasa US dollar, at idinadagdag sa checkout ang sales tax, kung saan ito naaangkop."
+ },
+ "69e9d117f29b": {
+  "en": "Can I cancel my subscription?",
+  "t": "Puwede ko bang i-cancel ang subscription ko?"
+ },
+ "a90eecee7563": {
+  "en": "Yes. Cancel any time from Billing in the app. Your plan runs to the end of the period you’ve paid for; paid time isn’t refunded. See our <1>Terms of Service</1>.",
+  "t": "Oo. Mag-cancel anumang oras mula sa Billing sa app. Tuloy ang plan mo hanggang sa katapusan ng panahong binayaran mo; hindi nire-refund ang nabayarang panahon. Tingnan ang aming <1>Mga Tuntunin ng Serbisyo</1>."
+ },
+ "8aab93e26963": {
+  "en": "<1>Every ingredient.</1><2>Every hour.</2><3>Every dollar.</3>",
+  "t": "<1>Bawat sangkap.</1><2>Bawat oras.</2><3>Bawat dolyar.</3>"
+ },
+ "d6e16a0f73d7": {
+  "en": "See where your money goes, understand what your menu earns, and spend less time managing the numbers.",
+  "t": "Tingnan kung saan napupunta ang pera mo, unawain ang kinikita ng menu mo, at gumugol ng mas kaunting oras sa pag-aasikaso ng mga numero."
+ },
+ "0d8bc9718feb": {
+  "en": "<1>Get Started with MiseView <2>→</2></1> <3>Calculate Your Savings</3>",
+  "t": "<1>Magsimula sa MiseView <2>→</2></1> <3>Kalkulahin ang Matitipid</3>"
+ },
+ "54f052989219": {
+  "en": "<1>Invoices</1><2>Recipes</2><3>Ingredient prices</3><4>Menu margins</4>",
+  "t": "<1>Invoice</1><2>Recipe</2><3>Presyo ng sangkap</3><4>Margin ng menu</4>"
+ },
+ "1affba8ab86b": {
+  "en": "Restaurant financial intelligence. Invoices, recipes and ingredient prices turned into clear numbers about what your menu costs and earns.",
+  "t": "Restaurant financial intelligence. Ang mga invoice, recipe at presyo ng sangkap ay ginagawang malinaw na numero tungkol sa gastos at kinikita ng menu mo."
+ },
+ "8842e5b44771": {
+  "en": "Leave this empty",
+  "t": "Iwanang blangko ito"
+ },
+ "67f10cb797ec": {
+  "en": "Product updates",
+  "t": "Mga update sa produkto"
+ },
+ "d6981f74767d": {
+  "en": "Subscribe",
+  "t": "Mag-subscribe"
+ },
+ "dd3b86d1ef21": {
+  "en": "Product",
+  "t": "Produkto"
+ },
+ "123a7f2fcc9a": {
+  "en": "Platform",
+  "t": "Platform",
+  "same": true
+ },
+ "8cecc82d72d6": {
+  "en": "How It Works",
+  "t": "Paano Ito Gumagana"
+ },
+ "65c0f53ee780": {
+  "en": "Live invoice scanner",
+  "t": "Live na invoice scanner"
+ },
+ "ab772c4da09d": {
+  "en": "Who it’s for",
+  "t": "Para kanino ito"
+ },
+ "7a1994999d18": {
+  "en": "Company",
+  "t": "Kumpanya"
+ },
+ "6b21fb791ac0": {
+  "en": "About",
+  "t": "Tungkol"
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "Makipag-ugnayan"
+ },
+ "f32d5a3b17e6": {
+  "en": "Support",
+  "t": "Suporta"
+ },
+ "6915658d3335": {
+  "en": "Partners & groups",
+  "t": "Partner at grupo"
+ },
+ "33a579ffc0dc": {
+  "en": "Trust",
+  "t": "Tiwala"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "Seguridad"
+ },
+ "9db108ba6b7f": {
+  "en": "Privacy Policy",
+  "t": "Patakaran sa Privacy"
+ },
+ "0c8a9a95e21a": {
+  "en": "Terms of Service",
+  "t": "Mga Tuntunin ng Serbisyo"
+ },
+ "5f039f03f58c": {
+  "en": "© <1>2026</1> MiseView. All rights reserved.",
+  "t": "© <1>2026</1> MiseView. Nakalaan ang lahat ng karapatan."
+ },
+ "bb7521504a06": {
+  "en": "<1>Privacy</1><2>Terms</2><3>Security</3>",
+  "t": "<1>Privacy</1><2>Mga Tuntunin</2><3>Seguridad</3>"
+ },
+ "3097f59df651": {
+  "en": "MiseView | Restaurant Food Cost & Invoice Scanning Software",
+  "t": "MiseView | Software para sa Food Cost at Pag-scan ng Invoice ng Restaurant"
+ },
+ "7acf35e1ee1b": {
+  "en": "MiseView turns supplier invoices, recipes and ingredient prices into restaurant financial intelligence. Reduce admin hours, control food cost and protect your margins.",
+  "t": "Ginagawa ng MiseView ang mga invoice ng supplier, recipe at presyo ng sangkap na restaurant financial intelligence. Bawasan ang oras sa admin, kontrolin ang food cost at protektahan ang margin mo."
+ },
+ "1c9e3aca225a": {
+  "en": "MiseView. Know your costs. Keep your profits.",
+  "t": "MiseView. Alamin ang gastos mo. Ingatan ang kita mo."
+ },
+ "73ab14585493": {
+  "en": "MiseView home",
+  "t": "Home ng MiseView"
+ },
+ "a9a96ec01949": {
+  "en": "Primary",
+  "t": "Pangunahin"
+ },
+ "8a6503260eae": {
+  "en": "Language: English",
+  "t": "Wika: Tagalog"
+ },
+ "197101e9db29": {
+  "en": "Open menu",
+  "t": "Buksan ang menu"
+ },
+ "b1d702459399": {
+  "en": "Mobile",
+  "t": "Mobile",
+  "same": true
+ },
+ "89b86ab0e66f": {
+  "en": "Language",
+  "t": "Wika"
+ },
+ "13850de74216": {
+  "en": "Order tickets hanging from the ticket rail in a restaurant kitchen",
+  "t": "Mga order ticket na nakasabit sa ticket rail sa kusina ng restaurant"
+ },
+ "7e439c353ec8": {
+  "en": "On this page",
+  "t": "Sa pahinang ito"
+ },
+ "22ead348807c": {
+  "en": "Sample invoice from Harbor Foodservice, total $236.60",
+  "t": "Sample na invoice mula sa Harbor Foodservice, kabuuang $236.60"
+ },
+ "8a9400005c3b": {
+  "en": "The problem",
+  "t": "Ang problema"
+ },
+ "cb0824855783": {
+  "en": "Savings calculator inputs",
+  "t": "Mga input ng calculator ng matitipid"
+ },
+ "cb42812d8e88": {
+  "en": "Monthly revenue slider",
+  "t": "Slider ng buwanang benta"
+ },
+ "103c1d1541da": {
+  "en": "Number of locations slider",
+  "t": "Slider ng bilang ng branch"
+ },
+ "82111bf37120": {
+  "en": "Weekly admin hours per location slider",
+  "t": "Slider ng lingguhang oras sa admin kada branch"
+ },
+ "d93934598203": {
+  "en": "Share of that work automated slider",
+  "t": "Slider ng bahagi ng trabahong na-automate"
+ },
+ "687b0b03a06f": {
+  "en": "Fully loaded hourly employee cost slider",
+  "t": "Slider ng kabuuang gastos kada oras sa empleyado"
+ },
+ "beedf51f4f3c": {
+  "en": "Recovered hours that reduce payroll slider",
+  "t": "Slider ng nabawing oras na nagbabawas sa payroll"
+ },
+ "f38d2db1c453": {
+  "en": "Current food cost slider",
+  "t": "Slider ng kasalukuyang food cost"
+ },
+ "31d8cb4413d4": {
+  "en": "Potential food cost reduction slider",
+  "t": "Slider ng posibleng bawas sa food cost"
+ },
+ "dbde0fcabc1b": {
+  "en": "Breakdown of annual benefit",
+  "t": "Breakdown ng taunang benepisyo"
+ },
+ "d00215ee8715": {
+  "en": "Hourly employee cost in dollars",
+  "t": "Gastos kada oras sa empleyado sa dolyar"
+ },
+ "70668a18b608": {
+  "en": "Hourly employee cost slider",
+  "t": "Slider ng gastos kada oras sa empleyado"
+ },
+ "5e9c78953f13": {
+  "en": "You’re on the list. We’ll email you product updates.",
+  "t": "Nasa listahan ka na. Mag-e-email kami sa iyo ng mga update sa produkto."
+ },
+ "8498c090dc33": {
+  "en": "you@restaurant.com",
+  "t": "you@restaurant.com"
+ },
+ "14864a386ba4": {
+  "en": "Enter your email address.",
+  "t": "Ilagay ang email address mo."
+ },
+ "902c91d94e0f": {
+  "en": "Legal",
+  "t": "Legal",
+  "same": true
+ },
+ "95796acb2105": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Produkto</1><2>Paano Ito Gumagana</2><3>Matitipid</3><4>Presyo</4><5>Tungkol</5>"
+ },
+ "92a9f0040167": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "t": "<1>Produkto</1><2>Paano Ito Gumagana</2><3>Matitipid</3><4>Presyo</4><5>Tungkol</5><6>Live na invoice scanner</6><7>Mag-log In</7>"
+ },
+ "c4643d6e97a2": {
+  "en": "The platform",
+  "t": "Ang platform"
+ },
+ "f15828db1a64": {
+  "en": "The numbers behind your menu, kept current.",
+  "t": "Ang mga numero sa likod ng menu mo, laging updated."
+ },
+ "cd8315e3ffc1": {
+  "en": "MiseView connects the invoices you already receive and the recipes you already make to the numbers that decide your profit: plate cost, margin and the price changes that move them.",
+  "t": "Ikinokonekta ng MiseView ang mga invoice na natatanggap mo na at ang mga recipe na ginagawa mo na sa mga numerong nagpapasya sa kita mo: gastos kada plato, margin at ang mga pagbabago ng presyo na gumagalaw sa mga ito."
+ },
+ "31c353f1bac9": {
+  "en": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "t": "<1>Magsimula</1><2>Subukan ang live na invoice scanner</2>"
+ },
+ "caf8c32e58e8": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "t": "<1>Nasaan ang MiseView ngayon.</1> Ang pagbasa ng invoice, pagkuwenta ng recipe, history ng presyo ng sangkap, kita ng menu at reporting ay available na lahat sa app ngayon. May label sa ibaba ang anumang pinaplano pa lang. Gumagana ang libreng invoice scanner sa website na ito kahit walang account."
+ },
+ "45d8d528d518": {
+  "en": "Intelligent invoice processing",
+  "t": "Matalinong pagproseso ng invoice"
+ },
+ "f6b116f20267": {
+  "en": "Photograph or upload a supplier invoice. MiseView reads every line, works out what you’re really paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Kunan ng litrato o i-upload ang invoice ng supplier. Binabasa ng MiseView ang bawat linya, kinukuwenta kung magkano talaga ang binabayaran mo kada pound, gallon o piraso, at sinusuri ang kuwenta laban sa kabuuan ng invoice."
+ },
+ "15eb30073205": {
+  "en": "<1>Photograph or upload invoices (photo or PDF)</1><2>Available now</2>",
+  "t": "<1>Kunan ng litrato o i-upload ang invoice (litrato o PDF)</1><2>Available na</2>"
+ },
+ "8f068b34b56d": {
+  "en": "<1>Extract supplier, invoice number and date</1><2>Available now</2>",
+  "t": "<1>Kunin ang supplier, invoice number at petsa</1><2>Available na</2>"
+ },
+ "b0030d62daeb": {
+  "en": "<1>Identify ingredient names</1><2>Available now</2>",
+  "t": "<1>Tukuyin ang pangalan ng sangkap</1><2>Available na</2>"
+ },
+ "2a4fa8058de1": {
+  "en": "<1>Extract quantities, pack sizes and units</1><2>Available now</2>",
+  "t": "<1>Kunin ang dami, pack size at unit</1><2>Available na</2>"
+ },
+ "078f6aae0376": {
+  "en": "<1>Extract pricing and price per base unit</1><2>Available now</2>",
+  "t": "<1>Kunin ang presyo at presyo kada base unit</1><2>Available na</2>"
+ },
+ "dca024b39f2b": {
+  "en": "<1>Flag lines that need review</1><2>Available now</2>",
+  "t": "<1>I-flag ang mga linyang kailangang i-review</1><2>Available na</2>"
+ },
+ "ac1efe9448e4": {
+  "en": "<1>Correct extracted values in place</1><2>Available now</2>",
+  "t": "<1>Itama agad ang mga nakuhang value</1><2>Available na</2>"
+ },
+ "5513fedb7098": {
+  "en": "<1>Save purchasing history to your account</1><2>Available now</2>",
+  "t": "<1>I-save ang history ng pagbili sa account mo</1><2>Available na</2>"
+ },
+ "69301d489af6": {
+  "en": "<1>Financial benefit</1><2>Reduce paid data-entry hours.</2>",
+  "t": "<1>Benepisyong pinansyal</1><2>Bawasan ang bayad na oras sa data entry.</2>"
+ },
+ "8003f231d546": {
+  "en": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 lines</3>",
+  "t": "<1>Harbor Foodservice</1><2/><3>Invoice #10482 · 6 linya</3>"
+ },
+ "094651e44643": {
+  "en": "Totals match",
+  "t": "Tugma ang kabuuan"
+ },
+ "7ddfd264324f": {
+  "en": "Ingredient",
+  "t": "Sangkap"
+ },
+ "152a5035bf6b": {
+  "en": "Pack",
+  "t": "Pack",
+  "same": true
+ },
+ "16a067af179c": {
+  "en": "Your price",
+  "t": "Presyo mo"
+ },
+ "92c658ab7c06": {
+  "en": "<1></1>Chicken breast",
+  "t": "<1></1>Chicken breast",
+  "same": true
+ },
+ "72b4bd5f7137": {
+  "en": "4/10 LB",
+  "t": "4/10 LB"
+ },
+ "5d140157e31a": {
+  "en": "<1>$2.35</1>/lb",
+  "t": "<1>$2.35</1>/lb"
+ },
+ "07d5c07e6967": {
+  "en": "<1></1>Brioche buns",
+  "t": "<1></1>Brioche buns",
+  "same": true
+ },
+ "414d8929ce21": {
+  "en": "4/12 CT",
+  "t": "4/12 CT"
+ },
+ "b50da20a5001": {
+  "en": "<1>$0.60</1>/ea",
+  "t": "<1>$0.60</1>/pc"
+ },
+ "86451e9f9015": {
+  "en": "<1></1>Mayonnaise",
+  "t": "<1></1>Mayonnaise",
+  "same": true
+ },
+ "5cb051b0fe17": {
+  "en": "4/1 GAL",
+  "t": "4/1 GAL"
+ },
+ "aaba8cd9fc99": {
+  "en": "<1>$12.30</1>/gal",
+  "t": "<1>$12.30</1>/gal"
+ },
+ "0ac675aa7b03": {
+  "en": "<1></1>All-purpose flour",
+  "t": "<1></1>All-purpose flour",
+  "same": true
+ },
+ "e91930370a51": {
+  "en": "50 LB",
+  "t": "50 LB"
+ },
+ "b9945356ac05": {
+  "en": "<1>$0.43</1>/lb",
+  "t": "<1>$0.43</1>/lb"
+ },
+ "11d146b4db0e": {
+  "en": "<1></1>Canola fry oil",
+  "t": "<1></1>Canola oil na pamprito"
+ },
+ "9a9bca33e417": {
+  "en": "35 LB",
+  "t": "35 LB"
+ },
+ "38dc672a2108": {
+  "en": "<1>$1.09</1>/lb",
+  "t": "<1>$1.09</1>/lb"
+ },
+ "f0d02e24f0b4": {
+  "en": "One line flagged for a quick review. Illustrative output.",
+  "t": "Isang linya ang na-flag para sa mabilis na review. Halimbawang output lamang."
+ },
+ "68f93a08fb53": {
+  "en": "Illustrative interface with sample data.",
+  "t": "Halimbawang interface na may sample na data."
+ },
+ "8a9c6cfaa0af": {
+  "en": "Automatic recipe costing",
+  "t": "Awtomatikong pagkuwenta ng recipe"
+ },
+ "ed36c46acef9": {
+  "en": "Bring the recipe book you already have. Photograph handwritten or printed pages, or enter ingredients directly, and every recipe is costed from your latest invoice prices.",
+  "t": "Gamitin ang recipe book na mayroon ka na. Kunan ng litrato ang mga pahinang sulat-kamay o naka-print, o direktang ilagay ang mga sangkap, at kinukuwenta ang bawat recipe mula sa pinakabagong presyo sa invoice mo."
+ },
+ "f7f6b5f4840a": {
+  "en": "<1>Photograph existing recipe books</1><2>Available now</2>",
+  "t": "<1>Kunan ng litrato ang mga recipe book mo</1><2>Available na</2>"
+ },
+ "1b141e48df3d": {
+  "en": "<1>Digitize handwritten or printed recipes</1><2>Available now</2>",
+  "t": "<1>I-digitize ang mga recipe na sulat-kamay o naka-print</1><2>Available na</2>"
+ },
+ "368ef30de8f9": {
+  "en": "<1>Enter ingredients and quantities</1><2>Available now</2>",
+  "t": "<1>Ilagay ang mga sangkap at dami</1><2>Available na</2>"
+ },
+ "52b458cbac17": {
+  "en": "<1>Calculate recipe and batch costs</1><2>Available now</2>",
+  "t": "<1>Kuwentahin ang gastos ng recipe at batch</1><2>Available na</2>"
+ },
+ "61bb31a73e4c": {
+  "en": "<1>Update costs automatically when prices change</1><2>Available now</2>",
+  "t": "<1>Awtomatikong ina-update ang gastos kapag nagbago ang presyo</1><2>Available na</2>"
+ },
+ "9790491342e3": {
+  "en": "<1>Calculate cost per portion</1><2>Available now</2>",
+  "t": "<1>Kuwentahin ang gastos kada portion</1><2>Available na</2>"
+ },
+ "ac10738f35d0": {
+  "en": "<1>Financial benefit</1><2>Reduce repetitive management work and see true plate costs.</2>",
+  "t": "<1>Benepisyong pinansyal</1><2>Bawasan ang paulit-ulit na trabaho sa pamamahala at makita ang totoong gastos kada plato.</2>"
+ },
+ "34c0da424838": {
+  "en": "<1>Chicken sandwich</1><2/><3>From recipe book, page 14 · 1 portion</3>",
+  "t": "<1>Chicken sandwich</1><2/><3>Mula sa recipe book, pahina 14 · 1 portion</3>"
+ },
+ "1e5ff9e500c2": {
+  "en": "Qty",
+  "t": "Dami"
+ },
+ "64ae43e8fe76": {
+  "en": "Cost",
+  "t": "Gastos"
+ },
+ "9501a9425ce7": {
+  "en": "Chicken breast",
+  "t": "Chicken breast",
+  "same": true
+ },
+ "96772d93705a": {
+  "en": "8 oz",
+  "t": "8 oz"
+ },
+ "073967aa3184": {
+  "en": "Brioche bun",
+  "t": "Brioche bun",
+  "same": true
+ },
+ "b6acd13a6d98": {
+  "en": "1 ea",
+  "t": "1 pc"
+ },
+ "fd362cfc9ad7": {
+  "en": "Breading <1>flour, buttermilk, fry oil</1>",
+  "t": "Breading <1>harina, buttermilk, mantikang pamprito</1>"
+ },
+ "7f01fe787c49": {
+  "en": "batch",
+  "t": "batch",
+  "same": true
+ },
+ "243575238ffc": {
+  "en": "Pickles",
+  "t": "Pickles",
+  "same": true
+ },
+ "34ae80bdb6a2": {
+  "en": "2 oz",
+  "t": "2 oz"
+ },
+ "499833d11fcf": {
+  "en": "Seasoning",
+  "t": "Seasoning",
+  "same": true
+ },
+ "a50d72d50b5e": {
+  "en": "0.4 oz",
+  "t": "0.4 oz"
+ },
+ "4b1427aeddd9": {
+  "en": "Mayonnaise",
+  "t": "Mayonnaise",
+  "same": true
+ },
+ "f594b72ee707": {
+  "en": "1.5 fl oz",
+  "t": "1.5 fl oz"
+ },
+ "e20bf16cd3e0": {
+  "en": "Cost per portion",
+  "t": "Gastos kada portion"
+ },
+ "18257b32d782": {
+  "en": "Food cost at $13.25",
+  "t": "Food cost sa $13.25"
+ },
+ "a100e17bfcdb": {
+  "en": "Ingredient price intelligence",
+  "t": "Kaalaman sa presyo ng sangkap"
+ },
+ "627476a3b986": {
+  "en": "Every invoice becomes a price record. See how each ingredient’s cost has moved, compare suppliers on a like-for-like basis, and know when something important changes.",
+  "t": "Nagiging record ng presyo ang bawat invoice. Tingnan kung paano gumalaw ang gastos ng bawat sangkap, ikumpara ang mga supplier sa parehong batayan, at malaman kapag may mahalagang nagbago."
+ },
+ "311284216c4c": {
+  "en": "<1>Compare prices across invoices scanned in one session</1><2>Available now</2>",
+  "t": "<1>Ikumpara ang presyo sa mga invoice na na-scan sa isang session</1><2>Available na</2>"
+ },
+ "21e1cfecf503": {
+  "en": "<1>Normalize pack sizes to price per lb, gal or each</1><2>Available now</2>",
+  "t": "<1>Gawing presyo kada lb, gal o piraso ang mga pack size</1><2>Available na</2>"
+ },
+ "506c5d5b2a2c": {
+  "en": "<1>Track historical ingredient prices</1><2>Available now</2>",
+  "t": "<1>Subaybayan ang history ng presyo ng sangkap</1><2>Available na</2>"
+ },
+ "e12a1c722b9a": {
+  "en": "<1>Identify price increases automatically</1><2>Available now</2>",
+  "t": "<1>Awtomatikong tukuyin ang pagtaas ng presyo</1><2>Available na</2>"
+ },
+ "bd3cdcbf26b8": {
+  "en": "<1>Compare normalized supplier prices</1><2>Available now</2>",
+  "t": "<1>Ikumpara ang normalized na presyo ng supplier</1><2>Available na</2>"
+ },
+ "cbe7d815432d": {
+  "en": "<1>Alerts when important ingredient costs change</1><2>Available now</2>",
+  "t": "<1>Alert kapag nagbago ang gastos ng mahahalagang sangkap</1><2>Available na</2>"
+ },
+ "48485e006a82": {
+  "en": "<1>Financial benefit</1><2>Find opportunities to reduce purchasing costs.</2>",
+  "t": "<1>Benepisyong pinansyal</1><2>Humanap ng paraan para bawasan ang gastos sa pagbili.</2>"
+ },
+ "7712c26bede0": {
+  "en": "<1>Chicken breast, boneless</1><2/><3>Price per lb · last 12 weeks</3>",
+  "t": "<1>Chicken breast, boneless</1><2/><3>Presyo kada lb · huling 12 linggo</3>"
+ },
+ "b6a9821dd21d": {
+  "en": "Supplier · pack",
+  "t": "Supplier · pack",
+  "same": true
+ },
+ "9254c4bba00f": {
+  "en": "Case",
+  "t": "Kahon"
+ },
+ "410e58263ccb": {
+  "en": "Per lb",
+  "t": "Kada lb"
+ },
+ "7c2e03121c1c": {
+  "en": "Harbor Foodservice · 4/10 lb",
+  "t": "Harbor Foodservice · 4/10 lb"
+ },
+ "5211d334754f": {
+  "en": "Valley Provisions · 2/20 lb",
+  "t": "Valley Provisions · 2/20 lb"
+ },
+ "a00eb9fdddd9": {
+  "en": "<1>$2.18</1> <2>Lowest</2>",
+  "t": "<1>$2.18</1> <2>Pinakamababa</2>"
+ },
+ "d484946296b0": {
+  "en": "Metro Wholesale · 10 lb",
+  "t": "Metro Wholesale · 10 lb"
+ },
+ "0b415be9788a": {
+  "en": "Connect recipe costs to menu prices to see the ingredient-level gross profit and food cost of every item, and what a supplier price change does to each one.",
+  "t": "Ikonekta ang gastos ng recipe sa presyo sa menu para makita ang gross profit batay sa sangkap at ang food cost ng bawat item, at ang epekto ng pagbabago ng presyo ng supplier sa bawat isa."
+ },
+ "653180d228d3": {
+  "en": "<1>Track menu prices</1><2>Available now</2>",
+  "t": "<1>Subaybayan ang presyo sa menu</1><2>Available na</2>"
+ },
+ "4ad8d276a64d": {
+  "en": "<1>Calculate ingredient-level gross profit</1><2>Available now</2>",
+  "t": "<1>Kuwentahin ang gross profit batay sa sangkap</1><2>Available na</2>"
+ },
+ "ada8234c1282": {
+  "en": "<1>Calculate food cost percentages</1><2>Available now</2>",
+  "t": "<1>Kuwentahin ang food cost percentage</1><2>Available na</2>"
+ },
+ "e2541b5d283b": {
+  "en": "<1>Identify high- and low-margin items</1><2>Available now</2>",
+  "t": "<1>Tukuyin ang mga item na mataas at mababa ang margin</1><2>Available na</2>"
+ },
+ "4b69982116e9": {
+  "en": "<1>See the effect of supplier price changes</1><2>Available now</2>",
+  "t": "<1>Makita ang epekto ng pagbabago ng presyo ng supplier</1><2>Available na</2>"
+ },
+ "04c9b5c1f6cc": {
+  "en": "<1>Evaluate menu price adjustments</1><2>Available now</2>",
+  "t": "<1>Suriin ang pag-adjust ng presyo sa menu</1><2>Available na</2>"
+ },
+ "f7e27de068d6": {
+  "en": "<1>Financial benefit</1><2>Make menu decisions with the numbers in front of you.</2>",
+  "t": "<1>Benepisyong pinansyal</1><2>Magdesisyon sa menu habang nasa harap mo ang mga numero.</2>"
+ },
+ "ce012eeb7c12": {
+  "en": "<1>Menu profitability</1><2/><3>Ingredient-level margin · sample menu</3>",
+  "t": "<1>Kita ng menu</1><2/><3>Margin batay sa sangkap · sample na menu</3>"
+ },
+ "0a50ba15911a": {
+  "en": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "t": "<1>Grilled chicken salad <2>· $14.50</2></1><3>79.4%</3>",
+  "same": true
+ },
+ "921d5ddafbfa": {
+  "en": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "t": "<1>Chicken tenders <2>· $12.00</2></1><3>78.3%</3>",
+  "same": true
+ },
+ "3773d375b47b": {
+  "en": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "t": "<1>Chicken sandwich <2>· $13.25</2></1><3>75.8%</3>",
+  "same": true
+ },
+ "801e95d66b84": {
+  "en": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "t": "<1>Smash burger <2>· $14.00</2></1><3>71.8%</3>",
+  "same": true
+ },
+ "24e760d23f16": {
+  "en": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "t": "<1>Loaded fries <2>· $13.00</2></1><3>68.0%</3>",
+  "same": true
+ },
+ "ba284e93d176": {
+  "en": "Loaded fries is below the 70% margin line: review the price or portion.",
+  "t": "Nasa ilalim ng 70% margin line ang Loaded fries: suriin ang presyo o ang portion."
+ },
+ "c8f5825395db": {
+  "en": "Financial reporting",
+  "t": "Mga financial report"
+ },
+ "53aad560fe8a": {
+  "en": "Purchasing trends, ingredient spend and margin reports without assembling a spreadsheet at the end of the month.",
+  "t": "Trend ng pagbili, gastos sa sangkap at margin report nang hindi na kailangang bumuo ng spreadsheet sa katapusan ng buwan."
+ },
+ "e2d1c35d0547": {
+  "en": "<1>Export scanned invoice data to CSV</1><2>Available now</2>",
+  "t": "<1>I-export sa CSV ang data ng na-scan na invoice</1><2>Available na</2>"
+ },
+ "09578b01c425": {
+  "en": "<1>View purchasing trends</1><2>Available now</2>",
+  "t": "<1>Tingnan ang trend ng pagbili</1><2>Available na</2>"
+ },
+ "d4cdf87c3744": {
+  "en": "<1>Track ingredient expenses</1><2>Available now</2>",
+  "t": "<1>Subaybayan ang gastos sa sangkap</1><2>Available na</2>"
+ },
+ "aad69feba6e5": {
+  "en": "<1>Export all your data (ZIP of CSVs)</1><2>Available now</2>",
+  "t": "<1>I-export ang lahat ng data mo (ZIP ng mga CSV)</1><2>Available na</2>"
+ },
+ "38fcdda12854": {
+  "en": "<1>Export to Excel</1><2>Planned</2>",
+  "t": "<1>I-export sa Excel</1><2>Pinaplano</2>"
+ },
+ "981530c71ffe": {
+  "en": "<1>Location-specific performance</1><2>Planned</2>",
+  "t": "<1>Performance kada branch</1><2>Pinaplano</2>"
+ },
+ "1c698a42f0bb": {
+  "en": "<1>Financial benefit</1><2>Spend less time compiling spreadsheets and reports.</2>",
+  "t": "<1>Benepisyong pinansyal</1><2>Mas kaunting oras sa pagbuo ng spreadsheet at report.</2>"
+ },
+ "aca5c12b3dd3": {
+  "en": "<1>Purchasing by category</1><2/><3>Last 4 weeks · sample data</3>",
+  "t": "<1>Pagbili ayon sa kategorya</1><2/><3>Huling 4 na linggo · sample na data</3>"
+ },
+ "09fbed545347": {
+  "en": "<1><2></2>Protein</1><3><4></4>Bakery & dry</3><5><6></6>Dairy</5><7><8></8>Produce</7>",
+  "t": "<1><2></2>Protina</1><3><4></4>Bakery at dry goods</3><5><6></6>Dairy</5><7><8></8>Gulay at prutas</7>"
+ },
+ "124f64aa37db": {
+  "en": "Data export (ZIP of CSVs)",
+  "t": "Pag-export ng data (ZIP ng mga CSV)"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "Available",
+  "same": true
+ },
+ "c0c7df8a284b": {
+  "en": "Excel export",
+  "t": "Pag-export sa Excel"
+ },
+ "9cbe42aaff60": {
+  "en": "Planned",
+  "t": "Pinaplano"
+ },
+ "c48006873976": {
+  "en": "Also in the app",
+  "t": "Kasama rin sa app"
+ },
+ "4a6c9f644e96": {
+  "en": "<1>Weekly P&L: actual vs theoretical food cost</1><2>Available now</2>",
+  "t": "<1>Lingguhang P&L: aktwal kumpara sa teoretikal na food cost</1><2>Available na</2>"
+ },
+ "64c0f50cd32a": {
+  "en": "<1>Spending by month, and week, month and year to date</1><2>Available now</2>",
+  "t": "<1>Gastusin kada buwan, at week-to-date, month-to-date at year-to-date</1><2>Available na</2>"
+ },
+ "e0c2a231e1b5": {
+  "en": "<1>Square and Toast sales and menu sync (any POS by CSV upload)</1><2>Available now</2>",
+  "t": "<1>Sync ng benta at menu sa Square at Toast (anumang POS sa pag-upload ng CSV)</1><2>Available na</2>"
+ },
+ "05b1c3b99506": {
+  "en": "<1>Team members with roles</1><2>Available now</2>",
+  "t": "<1>Mga team member na may role</1><2>Available na</2>"
+ },
+ "95932c8f6e66": {
+  "en": "<1>Weekly recap email every Monday</1><2>Available now</2>",
+  "t": "<1>Lingguhang recap email tuwing Lunes</1><2>Available na</2>"
+ },
+ "3e4ba0851b3a": {
+  "en": "<1>Stock sold or moved out taken out of food cost</1><2>Available now</2>",
+  "t": "<1>Inaalis sa food cost ang stock na naibenta o inilipat palabas</1><2>Available na</2>"
+ },
+ "a7cb4515d101": {
+  "en": "<1>Fryer oil cost per fried dish</1><2>Available now</2>",
+  "t": "<1>Gastos sa mantikang pamprito kada piniritong putahe</1><2>Available na</2>"
+ },
+ "69e68a105f54": {
+  "en": "<1>AI advisor that answers questions about your own numbers</1><2>Available now</2>",
+  "t": "<1>AI advisor na sumasagot sa mga tanong tungkol sa sarili mong mga numero</1><2>Available na</2>"
+ },
+ "742c530fef37": {
+  "en": "How it fits together",
+  "t": "Paano nagkakaugnay ang lahat"
+ },
+ "ac4289cd3a9a": {
+  "en": "One invoice. Five connected steps.",
+  "t": "Isang invoice. Limang magkakaugnay na hakbang."
+ },
+ "7bd287c80f2a": {
+  "en": "Capture, extract, connect, understand, act. Each step feeds the next, so a price change on a Tuesday delivery reaches your menu decisions the same day.",
+  "t": "Kunan, basahin, ikonekta, unawain, kumilos. Bawat hakbang ay nagpapasa sa susunod, kaya ang pagbabago ng presyo sa delivery noong Martes ay umaabot sa mga desisyon mo sa menu sa parehong araw."
+ },
+ "fd928d2636d3": {
+  "en": "01 · Capture",
+  "t": "01 · Kunan"
+ },
+ "533100edca5a": {
+  "en": "Photograph or upload a supplier invoice from your phone or computer.",
+  "t": "Kunan ng litrato o i-upload ang invoice ng supplier mula sa phone o computer mo."
+ },
+ "523e44cb7a5a": {
+  "en": "02 · Extract",
+  "t": "02 · Basahin"
+ },
+ "a9faae477cce": {
+  "en": "Supplier, invoice details, ingredients, pack sizes, quantities and prices are read and checked against the invoice totals.",
+  "t": "Binabasa ang supplier, detalye ng invoice, mga sangkap, pack size, dami at presyo, at sinusuri laban sa kabuuan ng invoice."
+ },
+ "37520e10699e": {
+  "en": "03 · Connect",
+  "t": "03 · Ikonekta"
+ },
+ "d58fdc741e5b": {
+  "en": "New prices are matched to the ingredients in your recipes, and affected recipe costs update.",
+  "t": "Itinutugma ang mga bagong presyo sa mga sangkap sa recipe mo, at nag-a-update ang gastos ng mga apektadong recipe."
+ },
+ "5eb06bd31888": {
+  "en": "04 · Understand",
+  "t": "04 · Unawain"
+ },
+ "85eaf47533df": {
+  "en": "Every menu item gets an ingredient cost, a gross profit and a margin you can compare.",
+  "t": "Bawat item sa menu ay may gastos sa sangkap, gross profit at margin na puwede mong ikumpara."
+ },
+ "e7401dbb95c6": {
+  "en": "05 · Act",
+  "t": "05 · Kumilos"
+ },
+ "3db7e6256750": {
+  "en": "Price increases come with their effect on your menu and the options worth weighing.",
+  "t": "Kasama sa bawat pagtaas ng presyo ang epekto nito sa menu mo at ang mga opsyong dapat pag-isipan."
+ },
+ "e23b2d169e0e": {
+  "en": "Watch it step by step <1>→</1>",
+  "t": "Panoorin nang hakbang-hakbang <1>→</1>"
+ },
+ "13de5cf901fa": {
+  "en": "Every ingredient. Every hour. Every dollar.",
+  "t": "Bawat sangkap. Bawat oras. Bawat dolyar."
+ },
+ "827457c176d0": {
+  "en": "<1>Get Started with MiseView <2>→</2></1><3>Calculate Your Savings</3>",
+  "t": "<1>Magsimula sa MiseView <2>→</2></1><3>Kalkulahin ang Matitipid</3>"
+ },
+ "709f6e106299": {
+  "en": "Restaurant Cost Management Software Platform | MiseView",
+  "t": "Software Platform para sa Cost Management ng Restaurant | MiseView"
+ },
+ "3b66f2fa03e0": {
+  "en": "Invoice scanning, automated recipe costing, ingredient price tracking, menu profitability analysis and reporting for restaurants. See what’s available today.",
+  "t": "Pag-scan ng invoice, awtomatikong pagkuwenta ng recipe, pagsubaybay sa presyo ng sangkap, pagsusuri sa kita ng menu at reporting para sa mga restaurant. Tingnan kung ano ang available ngayon."
+ },
+ "6c91c0441554": {
+  "en": "Illustrative chicken breast price rising from $2.12 to $2.35 per pound over 12 weeks",
+  "t": "Halimbawa lamang: presyo ng chicken breast na tumataas mula $2.12 hanggang $2.35 kada pound sa loob ng 12 linggo"
+ },
+ "ff71834961fd": {
+  "en": "Illustrative weekly purchasing: protein is the largest category every week",
+  "t": "Halimbawa lamang ng lingguhang pagbili: protina ang pinakamalaking kategorya bawat linggo"
+ },
+ "90e40d504340": {
+  "en": "Get started",
+  "t": "Magsimula"
+ },
+ "cb2111e2f343": {
+  "en": "Billing questions",
+  "t": "Mga tanong sa billing"
+ },
+ "ce4a598c1caa": {
+  "en": "The fine print, in plain words.",
+  "t": "Ang fine print, sa simpleng salita."
+ },
+ "f8847cc18c65": {
+  "en": "All questions <1>→</1>",
+  "t": "Lahat ng tanong <1>→</1>"
+ },
+ "e5f8e75cd516": {
+  "en": "What happens to my data if I cancel?",
+  "t": "Ano ang mangyayari sa data ko kapag nag-cancel ako?"
+ },
+ "93f0ec41f391": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "t": "Sa iyo ang data mo. I-download ang lahat bilang ZIP ng mga CSV file anumang oras, at puwedeng permanenteng burahin ng owner ang restaurant at ang data nito mula sa Account sa app. Hindi itinatago ng libreng scanner sa website na ito ang mga invoice mo."
+ },
+ "3d317f84d6b0": {
+  "en": "How much administrative time could I save?",
+  "t": "Gaano karaming oras sa admin ang puwede kong matipid?"
+ },
+ "f6a52ce3050c": {
+  "en": "It depends on how many invoices you receive, how many recipes you cost and how you work today. In our illustrative example, weekly cost-management tasks drop from 10.5 hours to 1.25 hours. Use the <1>savings calculator</1> with your own numbers. These are estimates, not guarantees.",
+  "t": "Depende ito sa dami ng invoice na natatanggap mo, sa dami ng recipe na kinukuwenta mo at sa paraan ng trabaho mo ngayon. Sa aming halimbawa, ang lingguhang trabaho sa cost management ay bumababa mula 10.5 oras hanggang 1.25 oras. Gamitin ang <1>calculator ng matitipid</1> gamit ang sarili mong mga numero. Mga tantiya ito, hindi garantiya."
+ },
+ "da41cf65f546": {
+  "en": "Start with the numbers.",
+  "t": "Magsimula sa mga numero."
+ },
+ "5ab5c33920aa": {
+  "en": "Start your 14-day free trial. Cancel any time.",
+  "t": "Simulan ang 14 na araw na free trial mo. Mag-cancel anumang oras."
+ },
+ "f3ba99580ba1": {
+  "en": "Pricing | MiseView Restaurant Cost Management Software",
+  "t": "Presyo | MiseView Software para sa Cost Management ng Restaurant"
+ },
+ "589c4a86029e": {
+  "en": "MiseView is $179 per location per month, or $1,948 per location per year (save $200). Start with a 14-day free trial.",
+  "t": "Ang MiseView ay $179 kada branch kada buwan, o $1,948 kada branch kada taon (makatipid ng $200). Magsimula sa 14 na araw na free trial."
+ },
+ "8acb0f45808a": {
+  "en": "MiseView subscription",
+  "t": "Subscription sa MiseView"
+ },
+ "b1aa9b0af4ba": {
+  "en": "Different operations, the same question: what does each item really cost, and what is it earning? Here’s how MiseView fits yours.",
+  "t": "Iba't ibang operasyon, iisang tanong: magkano talaga ang gastos sa bawat item, at magkano ang kinikita nito? Ganito babagay ang MiseView sa iyo."
+ },
+ "08ec8efa8183": {
+  "en": "<1>Independent restaurants</1><2>Food trucks</2><3>Quick-service restaurants</3><4>Full-service restaurants</4><5>Cafés</5><6>Caterers</6><7>Multi-location groups</7>",
+  "t": "<1>Independent na restaurant</1><2>Food truck</2><3>Quick-service na restaurant</3><4>Full-service na restaurant</4><5>Café</5><6>Caterer</6><7>Grupong may maraming branch</7>"
+ },
+ "41ff94c46319": {
+  "en": "Independent restaurants",
+  "t": "Independent na restaurant"
+ },
+ "ee36ccbc56f7": {
+  "en": "Know your plate costs without a back-office team.",
+  "t": "Alamin ang gastos kada plato nang walang back-office team."
+ },
+ "3b5d73c88938": {
+  "en": "You’re the owner, the buyer and often the bookkeeper. MiseView takes the data entry off your plate.",
+  "t": "Ikaw ang owner, ang taga-bili at madalas pati ang bookkeeper. Inaalis ng MiseView sa iyo ang data entry."
+ },
+ "b162177abef3": {
+  "en": "<1>Invoices pile up in the office</1><2>Photograph them at delivery and the prices are read for you.</2>",
+  "t": "<1>Nagpapatong-patong ang invoice sa opisina</1><2>Kunan ng litrato pagdating ng delivery at babasahin ang mga presyo para sa iyo.</2>"
+ },
+ "601acf041a35": {
+  "en": "<1>Plate costs are educated guesses</1><2>Recipes costed from what you actually paid.</2>",
+  "t": "<1>Tantiya lang ang gastos kada plato</1><2>Mga recipe na kinuwenta mula sa talagang binayaran mo.</2>"
+ },
+ "5bc742f4d286": {
+  "en": "<1>No time for spreadsheets</1><2>Prices, recipes and margins in one place instead of five files.</2>",
+  "t": "<1>Walang oras para sa spreadsheet</1><2>Presyo, recipe at margin sa iisang lugar sa halip na limang file.</2>"
+ },
+ "5d7992d5cf0f": {
+  "en": "Get Started <1>→</1>",
+  "t": "Magsimula <1>→</1>"
+ },
+ "9a67ffbdec21": {
+  "en": "Food trucks",
+  "t": "Food truck"
+ },
+ "314856c21524": {
+  "en": "Small menus, tight margins, invoices from the cab.",
+  "t": "Maliit na menu, manipis na margin, invoice mula sa loob ng truck."
+ },
+ "1dcdfa963c9e": {
+  "en": "Small menus and tight margins mean every item has to earn its spot.",
+  "t": "Dahil maliit ang menu at manipis ang margin, kailangang kumita ang bawat item para manatili sa menu."
+ },
+ "77bdc259fc58": {
+  "en": "<1>Buying from distributors and club stores</1><2>Scan invoices and receipts from any supplier.</2>",
+  "t": "<1>Bumibili sa distributor at club store</1><2>I-scan ang invoice at resibo mula sa kahit anong supplier.</2>"
+ },
+ "655528aaa563": {
+  "en": "<1>A short menu with no room for a weak item</1><2>Know the ingredient margin on each one.</2>",
+  "t": "<1>Maikling menu na walang puwang sa mahinang item</1><2>Alamin ang margin sa sangkap ng bawat isa.</2>"
+ },
+ "614297b80899": {
+  "en": "<1>Prices change between restocks</1><2>See which ingredients moved before you buy again.</2>",
+  "t": "<1>Nagbabago ang presyo sa pagitan ng restock</1><2>Tingnan kung aling sangkap ang gumalaw bago ka bumili ulit.</2>"
+ },
+ "fa3a0dff89c7": {
+  "en": "Quick-service restaurants",
+  "t": "Quick-service na restaurant"
+ },
+ "4f03b57bb0c0": {
+  "en": "High volume makes every cent per item count.",
+  "t": "Sa malaking volume, mahalaga ang bawat sentimo kada item."
+ },
+ "a661af86dbcc": {
+  "en": "Volume turns every cent per item into real money each month.",
+  "t": "Dahil sa volume, nagiging totoong pera bawat buwan ang bawat sentimo kada item."
+ },
+ "d1f2080c295a": {
+  "en": "<1>A $0.10 increase across thousands of orders</1><2>See the monthly effect of a price change on each item.</2>",
+  "t": "<1>Pagtaas na $0.10 sa libu-libong order</1><2>Tingnan ang buwanang epekto ng pagbabago ng presyo sa bawat item.</2>"
+ },
+ "c4fb269822ce": {
+  "en": "<1>Standardized builds</1><2>Cost each recipe exactly, portion by portion.</2>",
+  "t": "<1>Standardized na build</1><2>Kuwentahin nang eksakto ang bawat recipe, portion kada portion.</2>"
+ },
+ "69b98f3a8eeb": {
+  "en": "<1>Menu and promo pricing</1><2>Evaluate a price change before it goes on the board.</2>",
+  "t": "<1>Presyo sa menu at promo</1><2>Suriin ang pagbabago ng presyo bago ito ilagay sa board.</2>"
+ },
+ "4ffb25173c94": {
+  "en": "Full-service restaurants",
+  "t": "Full-service na restaurant"
+ },
+ "fee0903d3631": {
+  "en": "Broad menus and many suppliers, kept current.",
+  "t": "Malawak na menu at maraming supplier, laging updated."
+ },
+ "4c93e0cf4b8d": {
+  "en": "Broad menus, many suppliers and constant change.",
+  "t": "Malawak na menu, maraming supplier at palaging pagbabago."
+ },
+ "7a2c2cfdfd2b": {
+  "en": "<1>Dozens of recipes and sub-recipes</1><2>Sauces and preps costed once and carried into every dish.</2>",
+  "t": "<1>Dose-dosenang recipe at sub-recipe</1><2>Mga sauce at prep na kinuwenta minsan at dinadala sa bawat putahe.</2>"
+ },
+ "3b7bb10aa9bb": {
+  "en": "<1>Several distributors for similar items</1><2>Compare suppliers on a normalized price per lb, gal or each.</2>",
+  "t": "<1>Ilang distributor para sa magkakatulad na item</1><2>Ikumpara ang mga supplier sa normalized na presyo kada lb, gal o piraso.</2>"
+ },
+ "03de9296ceb3": {
+  "en": "<1>Chef and manager time</1><2>Less time on admin, more time in the kitchen and on the floor.</2>",
+  "t": "<1>Oras ng chef at manager</1><2>Mas kaunting oras sa admin, mas maraming oras sa kusina at sa floor.</2>"
+ },
+ "0c7184e33f1d": {
+  "en": "Cafés",
+  "t": "Café"
+ },
+ "dd9f86c48ffa": {
+  "en": "Price drinks and pastries against real ingredient costs.",
+  "t": "Presyuhan ang inumin at pastry batay sa totoong gastos sa sangkap."
+ },
+ "9e2fd7ac3dbb": {
+  "en": "Small tickets and thin margins leave little room for guesswork.",
+  "t": "Sa maliit na ticket at manipis na margin, halos walang puwang para manghula."
+ },
+ "b875e484a394": {
+  "en": "<1>Drinks priced by habit</1><2>Cost each drink and pastry from real ingredient prices.</2>",
+  "t": "<1>Presyo ng inumin na nakasanayan lang</1><2>Kuwentahin ang bawat inumin at pastry mula sa totoong presyo ng sangkap.</2>"
+ },
+ "faac1ad7706d": {
+  "en": "<1>Dairy and coffee prices that swing</1><2>Keep an eye on the ingredients that move most.</2>",
+  "t": "<1>Pabago-bagong presyo ng dairy at kape</1><2>Bantayan ang mga sangkap na pinakamadalas gumalaw.</2>"
+ },
+ "36b117a97eb7": {
+  "en": "<1>Owner-operated</1><2>Minutes of admin instead of hours.</2>",
+  "t": "<1>Owner-operated</1><2>Ilang minuto lang sa admin sa halip na ilang oras.</2>"
+ },
+ "e49a423783b7": {
+  "en": "Caterers",
+  "t": "Caterer"
+ },
+ "4d24b3c2d534": {
+  "en": "Quote events from today’s prices, not last quarter’s.",
+  "t": "Mag-quote ng event mula sa presyo ngayon, hindi noong nakaraang quarter."
+ },
+ "369b542768e0": {
+  "en": "Every quote is a bet on what ingredients will cost.",
+  "t": "Bawat quote ay taya sa magiging gastos ng mga sangkap."
+ },
+ "f8869ea572ff": {
+  "en": "<1>Quotes built on old prices</1><2>Price menus from your most recent invoice costs.</2>",
+  "t": "<1>Quote na batay sa lumang presyo</1><2>Presyuhan ang menu mula sa pinakabagong gastos sa invoice mo.</2>"
+ },
+ "0c20044e4580": {
+  "en": "<1>Scaling recipes for events</1><2>Batch and per-portion costs.</2>",
+  "t": "<1>Pag-scale ng recipe para sa event</1><2>Gastos kada batch at kada portion.</2>"
+ },
+ "058ebc1ff98e": {
+  "en": "<1>Purchasing that varies by event</1><2>See what each event’s ingredients actually cost.</2>",
+  "t": "<1>Pagbiling nag-iiba bawat event</1><2>Tingnan kung magkano talaga ang sangkap ng bawat event.</2>"
+ },
+ "5af74d0d826f": {
+  "en": "Multi-location groups",
+  "t": "Grupong may maraming branch"
+ },
+ "30ceff5aacb1": {
+  "en": "Compare purchasing and margins across sites.",
+  "t": "Ikumpara ang pagbili at margin sa iba't ibang branch."
+ },
+ "b57fadb8d95a": {
+  "en": "Consistency across sites starts with the same numbers everywhere.",
+  "t": "Ang pagkakapare-pareho sa mga branch ay nagsisimula sa parehong numero sa lahat ng lugar."
+ },
+ "5f0a397b4c82": {
+  "en": "<1>Each location buys a little differently</1><2>Compare purchasing across locations. Planned.</2>",
+  "t": "<1>Medyo iba ang pagbili ng bawat branch</1><2>Ikumpara ang pagbili sa mga branch. Pinaplano.</2>"
+ },
+ "b13bd5439710": {
+  "en": "<1>Shared recipes from a central kitchen</1><2>Shared recipes with location-level costs. Planned.</2>",
+  "t": "<1>Shared na recipe mula sa central kitchen</1><2>Shared na recipe na may gastos kada branch. Pinaplano.</2>"
+ },
+ "bc7f1a62ee24": {
+  "en": "<1>Reporting for ownership</1><2>Consolidated reporting across sites. Planned.</2>",
+  "t": "<1>Reporting para sa mga may-ari</1><2>Pinagsamang reporting sa lahat ng branch. Pinaplano.</2>"
+ },
+ "a3efa082f505": {
+  "en": "Talk to us about your group <1>→</1>",
+  "t": "Kausapin kami tungkol sa grupo mo <1>→</1>"
+ },
+ "f3f8f91c8482": {
+  "en": "Restaurant Food Cost Software for Every Kind of Kitchen | MiseView",
+  "t": "Food Cost Software ng Restaurant para sa Lahat ng Uri ng Kusina | MiseView"
+ },
+ "a72d5c2599e9": {
+  "en": "How MiseView helps independent restaurants, food trucks, quick-service, full-service, cafés, caterers and multi-location groups control food cost and admin time.",
+  "t": "Paano tinutulungan ng MiseView ang mga independent na restaurant, food truck, quick-service, full-service, café, caterer at grupong may maraming branch na kontrolin ang food cost at oras sa admin."
+ },
+ "d3da76aa328a": {
+  "en": "Restaurant types",
+  "t": "Uri ng restaurant"
+ },
+ "667a2a11d5ba": {
+  "en": "<1>Live</1> · Try it with a real invoice",
+  "t": "<1>Live</1> · Subukan gamit ang totoong invoice"
+ },
+ "05ae803557fa": {
+  "en": "Photograph an invoice. Get your real prices.",
+  "t": "Kunan ng litrato ang invoice. Makuha ang totoong presyo mo."
+ },
+ "e8386ddd7382": {
+  "en": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "t": "Mag-upload ng invoice ng supplier at babasahin ng MiseView ang bawat linya, kukuwentahin kung magkano talaga ang binabayaran mo kada pound, gallon o piraso, at susuriin ang kuwenta laban sa kabuuan ng invoice."
+ },
+ "72bda7590852": {
+  "en": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "t": "<1>Mag-scan ng invoice</1><2>O tingnan ang sample na demo <3>→</3></2>"
+ },
+ "909f1386a2ce": {
+  "en": "01 · Upload",
+  "t": "01 · I-upload"
+ },
+ "52a70b1be7e1": {
+  "en": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "t": "<1>Kumuha ng litrato o pumili ng file</1><2>JPEG, PNG, WebP o PDF · hanggang 7 MB · o i-drag dito</2>"
+ },
+ "c2a6c079078b": {
+  "en": "Scan invoice",
+  "t": "I-scan ang invoice"
+ },
+ "e43fe31e0446": {
+  "en": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
+  "t": "Ilapag nang patag ang invoice, punuin ang frame at iwasan ang anino. Ligtas na ipinapadala ang file mo sa isang AI model para basahin ang mga presyo. Hindi ito itinatago ng MiseView. Iwasan ang mga dokumentong may personal na impormasyon o detalye ng payment card."
+ },
+ "84cf171fe5eb": {
+  "en": "02 · Results",
+  "t": "02 · Resulta"
+ },
+ "8407dd952665": {
+  "en": "Every line, priced per unit.",
+  "t": "Bawat linya, may presyo kada unit."
+ },
+ "fa7096837573": {
+  "en": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
+  "t": "Mag-upload ng invoice para makita ang bawat item, ang pack size nito at ang totoong gastos kada pound, gallon o piraso, na may pagsusuri ng kuwenta laban sa kabuuan ng invoice."
+ },
+ "8d8a6d77241f": {
+  "en": "<1>Reading the invoice…</1><2>Scanning</2>",
+  "t": "<1>Binabasa ang invoice…</1><2>Nag-i-scan</2>"
+ },
+ "02ab23067735": {
+  "en": "This usually takes 10 to 40 seconds.",
+  "t": "Karaniwang inaabot ito ng 10 hanggang 40 segundo."
+ },
+ "e75fa4bf0311": {
+  "en": "Extracted",
+  "t": "Nakuha"
+ },
+ "7fd7c1ce27ce": {
+  "en": "Line total",
+  "t": "Kabuuan ng linya"
+ },
+ "eaa216ad406c": {
+  "en": "Download CSV",
+  "t": "I-download ang CSV"
+ },
+ "b3fe964286dd": {
+  "en": "Scan another",
+  "t": "Mag-scan ulit"
+ },
+ "e1571ff18b02": {
+  "en": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
+  "t": "Laging ikumpara ang mga nakuhang value sa orihinal na invoice. Ang mga row na naka-mark para sa review ay mababa ang kumpiyansa o hindi tugma ang kuwenta."
+ },
+ "ac1f0cabd1bc": {
+  "en": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
+  "t": "<1>Ang price list mo</1><2>Binuo mula sa mga invoice na na-scan sa pagbisitang ito. Mag-scan ng pangalawang invoice para makita ang pagbabago ng presyo.</2>"
+ },
+ "55edd462872a": {
+  "en": "Supplier",
+  "t": "Supplier",
+  "same": true
+ },
+ "d57abbaa0244": {
+  "en": "Latest price",
+  "t": "Pinakabagong presyo"
+ },
+ "50f94286ba30": {
+  "en": "Previous",
+  "t": "Dati"
+ },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "Pagbabago"
+ },
+ "841e7988e343": {
+  "en": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
+  "t": "Sa browser tab na ito lamang nakatago. Bahagi ng <1>MiseView account</1> ang pag-save ng history ng presyo: magsimula sa 14 na araw na free trial."
+ },
+ "a8bde815700e": {
+  "en": "Sample demonstration",
+  "t": "Sample na demonstrasyon"
+ },
+ "de140434e69c": {
+  "en": "See where it’s heading.",
+  "t": "Tingnan kung saan ito patungo."
+ },
+ "148185655069": {
+  "en": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
+  "t": "Kapag nakakonekta na ang mga invoice at recipe, ganito umaabot sa menu mo ang isang pagbabago ng presyo. Nakahandang sample na data, malinaw na may label."
+ },
+ "df5c6311c73c": {
+  "en": "<1>1</1><2>Sample invoice</2>",
+  "t": "<1>1</1><2>Sample na invoice</2>"
+ },
+ "e78cd0da9a33": {
+  "en": "<1>2</1><2>Extracted data</2>",
+  "t": "<1>2</1><2>Nakuhang data</2>"
+ },
+ "ee444497a904": {
+  "en": "<1>3</1><2>Recipe cost</2>",
+  "t": "<1>3</1><2>Gastos ng recipe</2>"
+ },
+ "95fcd943f7f4": {
+  "en": "<1>4</1><2>Menu impact</2>",
+  "t": "<1>4</1><2>Epekto sa menu</2>"
+ },
+ "0d06b0ac3100": {
+  "en": "Sample data · no AI processing",
+  "t": "Sample na data · walang AI processing"
+ },
+ "be901314a481": {
+  "en": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
+  "t": "<1>Harbor Foodservice</1><2>Broadline na distribusyon · Route 14</2>"
+ },
+ "75d5f4cd9330": {
+  "en": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
+  "t": "<1>INVOICE</1><2>#10482</2><3/><4>Nob 24, 2026</4>"
+ },
+ "ecdda59aea5e": {
+  "en": "Item",
+  "t": "Item",
+  "same": true
+ },
+ "82b4b0e4204e": {
+  "en": "Ext.",
+  "t": "Ext."
+ },
+ "98dfa1aa2f4b": {
+  "en": "CHKN BRST BNLS SKLS",
+  "t": "CHKN BRST BNLS SKLS"
+ },
+ "b4f336ed339f": {
+  "en": "BUN BRIOCHE 4IN",
+  "t": "BUN BRIOCHE 4IN"
+ },
+ "58e272ffdfcb": {
+  "en": "MAYO HVY DTY",
+  "t": "MAYO HVY DTY"
+ },
+ "2252da2b0092": {
+  "en": "FLOUR AP BLEACHED",
+  "t": "FLOUR AP BLEACHED"
+ },
+ "a81dc11a3443": {
+  "en": "OIL CANOLA FRY",
+  "t": "OIL CANOLA FRY"
+ },
+ "b1473a364316": {
+  "en": "FUEL SURCHARGE",
+  "t": "FUEL SURCHARGE"
+ },
+ "42cd897cc035": {
+  "en": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
+  "t": "<1>Subtotal 231.65</1><2><3>Kabuuan $236.60</3></2>"
+ },
+ "63c33a961ca7": {
+  "en": "Run sample extraction",
+  "t": "Patakbuhin ang sample na extraction"
+ },
+ "44c57abd888a": {
+  "en": "Reset",
+  "t": "I-reset"
+ },
+ "dfd4fdbf14f8": {
+  "en": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
+  "t": "Inuulit lamang ng demonstrasyong ito ang mga nakahandang resulta para sa isang kathang-isip na invoice. Walang ina-upload o sinusuri."
+ },
+ "8340fb8af926": {
+  "en": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
+  "t": "<1>Magsimula sa sample na invoice.</1>Patakbuhin ang extraction para makita kung paano nagiging maayos at may presyong data ng sangkap ang bawat naka-print na linya."
+ },
+ "b98ddd554f31": {
+  "en": "Extracted from invoice #10482",
+  "t": "Nakuha mula sa invoice #10482"
+ },
+ "ce0ae6cf9633": {
+  "en": "Math checked",
+  "t": "Nasuri ang kuwenta"
+ },
+ "fa9efb286c81": {
+  "en": "vs #10391",
+  "t": "kumpara sa #10391"
+ },
+ "5cc2fbb8ec5b": {
+  "en": "Update recipe costs",
+  "t": "I-update ang gastos ng recipe"
+ },
+ "80e2160b218c": {
+  "en": "3 price changes affect 4 menu items.",
+  "t": "3 pagbabago ng presyo ang nakakaapekto sa 4 na item sa menu."
+ },
+ "5ebec63a5c1b": {
+  "en": "Chicken sandwich · per portion",
+  "t": "Chicken sandwich · kada portion"
+ },
+ "819ce1b1f2fd": {
+  "en": "Recipe re-costed",
+  "t": "Nakuwenta ulit ang recipe"
+ },
+ "74f39697ac32": {
+  "en": "Before",
+  "t": "Dati"
+ },
+ "e3b82040565b": {
+  "en": "Now",
+  "t": "Ngayon"
+ },
+ "cf1136492054": {
+  "en": "<1>Ingredient cost</1><2>$3.21</2>",
+  "t": "<1>Gastos sa sangkap</1><2>$3.21</2>"
+ },
+ "c639f3529c33": {
+  "en": "<1>Gross profit</1><2>$10.04</2>",
+  "t": "<1>Gross profit</1><2>$10.04</2>",
+  "same": true
+ },
+ "ffd9929d9d2f": {
+  "en": "<1>Ingredient margin</1><2>75.8%</2>",
+  "t": "<1>Margin sa sangkap</1><2>75.8%</2>"
+ },
+ "8951800e397d": {
+  "en": "What if chicken keeps climbing?",
+  "t": "Paano kung patuloy na tumaas ang manok?"
+ },
+ "7f9f989de604": {
+  "en": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "t": "Galawin ang presyo para makita kung paano binabago ng iisang sangkap ang margin ng bawat putaheng gumagamit nito."
+ },
+ "1f052df02370": {
+  "en": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "t": "Presyo ng chicken breast<1>Kada lb · huling invoice $2.12</1>"
+ },
+ "b4578557f597": {
+  "en": "/lb",
+  "t": "/lb"
+ },
+ "e412d03e920c": {
+  "en": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "t": "<1>Pagbabago sa buwanang gross profit kumpara sa $2.12/lb</1><2>−$276</2><3>Batay sa sample na buwanang dami: 1,100 sandwich, 800 tenders, 450 salad.</3>"
+ },
+ "ea085a242e62": {
+  "en": "Sample menu profitability",
+  "t": "Sample na kita ng menu"
+ },
+ "f23d4cbe2896": {
+  "en": "Menu item",
+  "t": "Item sa menu"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "Presyo"
+ },
+ "bae7d5be7082": {
+  "en": "Status",
+  "t": "Status",
+  "same": true
+ },
+ "8729bbd7a1d6": {
+  "en": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "t": "Ikinukumpara ng status ang food cost sa 28% na target: maayos kung 28% o mas mababa, bantayan hanggang 32%, suriin kung lampas 32%. Sample na menu, kathang-isip na presyo."
+ },
+ "55da96efdded": {
+  "en": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "t": "<1>May totoong invoice ka? Binabasa ng live na scanner ang sarili mong file.</1> <2>I-scan ang sarili mong invoice <3>→</3></2>"
+ },
+ "a7f126e13ea3": {
+  "en": "Menu margin calculator <1>Available now</1>",
+  "t": "Menu margin calculator <1>Available na</1>"
+ },
+ "37a914dc0a3f": {
+  "en": "Price with confidence.",
+  "t": "Magpresyo nang may kumpiyansa."
+ },
+ "a2e81e801a97": {
+  "en": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "t": "Ilagay ang gastos kada plato at presyo sa menu para makita ang food cost, gross profit at ang presyong aabot sa target mo."
+ },
+ "26b572fb77fc": {
+  "en": "Ingredient cost per plate ($)",
+  "t": "Gastos sa sangkap kada plato ($)"
+ },
+ "e6af524b3b15": {
+  "en": "Menu price ($)",
+  "t": "Presyo sa menu ($)"
+ },
+ "8e001ace4705": {
+  "en": "Target food cost (%)",
+  "t": "Target na food cost (%)"
+ },
+ "ee156044ac0c": {
+  "en": "Gross profit before other expenses",
+  "t": "Gross profit bago ang ibang gastos"
+ },
+ "66438575c6dc": {
+  "en": "Ingredient-level gross margin",
+  "t": "Gross margin batay sa sangkap"
+ },
+ "c9500815cd77": {
+  "en": "Price that hits your target",
+  "t": "Presyong aabot sa target mo"
+ },
+ "0263e63b1d2c": {
+  "en": "Ready for the full picture?",
+  "t": "Handa ka na ba sa buong larawan?"
+ },
+ "16ec2e691416": {
+  "en": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "t": "Handa na sa app ang pagkuwenta ng recipe, history ng presyo at kita ng menu. Magsimula sa 14 na araw na free trial."
+ },
+ "32e36722a23e": {
+  "en": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "t": "Pag-scan ng Invoice ng Restaurant: Subukan nang Libre | MiseView"
+ },
+ "cdc27bc32a72": {
+  "en": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "t": "Kunan ng litrato ang totoong invoice ng supplier at babasahin ng MiseView ang bawat linya, kukuwentahin ang presyo mo kada pound, gallon o piraso, at susuriin ang kuwenta. Libreng subukan."
+ },
+ "b292bce4522e": {
+  "en": "Selected invoice preview",
+  "t": "Preview ng napiling invoice"
+ },
+ "304b14ba1a64": {
+  "en": "Remove file",
+  "t": "Alisin ang file"
+ },
+ "d626d497a8e0": {
+  "en": "Demonstration steps",
+  "t": "Mga hakbang ng demonstrasyon"
+ },
+ "44a6805a8ec4": {
+  "en": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "t": "Sample na invoice ng supplier mula sa Harbor Foodservice, numero 10482, limang linya ng produkto na may kabuuang $236.60"
+ },
+ "84ec117c2ac3": {
+  "en": "Chicken breast price slider",
+  "t": "Slider ng presyo ng chicken breast"
+ },
+ "7200b37e6b14": {
+  "en": "Straight answers about what MiseView does, what it costs and how billing works.",
+  "t": "Diretsong sagot tungkol sa ginagawa ng MiseView, kung magkano ito at kung paano gumagana ang billing."
+ },
+ "0964cde361ef": {
+  "en": "Still curious?",
+  "t": "May tanong ka pa?"
+ },
+ "616751241ad0": {
+  "en": "We read every message.",
+  "t": "Binabasa namin ang bawat mensahe."
+ },
+ "3621bbf0158c": {
+  "en": "If your question isn’t here, ask us directly.",
+  "t": "Kung wala rito ang tanong mo, direktang magtanong sa amin."
+ },
+ "4832e45812a2": {
+  "en": "Contact us",
+  "t": "Makipag-ugnayan sa amin"
+ },
+ "e86339c2aae8": {
+  "en": "Can I upload invoices from different suppliers?",
+  "t": "Puwede ba akong mag-upload ng invoice mula sa iba't ibang supplier?"
+ },
+ "1dd6b9dbfaa4": {
+  "en": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Oo. Hindi nakatali ang scanner sa format ng iisang distributor. Binabasa nito ang mga invoice mula sa mga broadline distributor at mula sa mga supplier ng gulay at prutas, karne, dairy, bakery, inumin at paper goods. Maaaring kailanganin ng mas maraming review ang mga kakaibang layout o malabong litrato."
+ },
+ "2f6c7b233d4e": {
+  "en": "Can I correct extracted information?",
+  "t": "Puwede ko bang itama ang nakuhang impormasyon?"
+ },
+ "29501d8ff51d": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "t": "Oo. Sa app, bawat invoice na binabasa ng MiseView ay naghihintay ng review mo, at puwede mong itama ang anumang value bago ito isama sa mga presyo at gastos mo. Hina-highlight ng libreng scanner sa website na ito ang mga linyang kailangang i-review, at puwede mong i-download ang mga resulta nito bilang CSV."
+ },
+ "8bca9469b021": {
+  "en": "How are recipe costs calculated?",
+  "t": "Paano kinukuwenta ang gastos ng recipe?"
+ },
+ "70136b08c678": {
+  "en": "Each ingredient in a recipe is matched to its latest price from your supplier invoices and converted to the recipe’s unit. The batch cost is divided by the yield to give a cost per portion. Sub-recipes like sauces are costed first and carried into every dish that uses them. When a new invoice arrives, affected recipes are re-costed.",
+  "t": "Bawat sangkap sa recipe ay itinutugma sa pinakabagong presyo nito mula sa mga invoice ng supplier mo at kino-convert sa unit ng recipe. Hinahati ang gastos ng batch sa yield para makuha ang gastos kada portion. Ang mga sub-recipe tulad ng sauce ay unang kinukuwenta at dinadala sa bawat putaheng gumagamit nito. Kapag may dumating na bagong invoice, kinukuwenta ulit ang mga apektadong recipe."
+ },
+ "59c8840d5d42": {
+  "en": "Can I manage multiple restaurant locations?",
+  "t": "Puwede ko bang pamahalaan ang maraming branch ng restaurant?"
+ },
+ "388e5be3bec9": {
+  "en": "Yes. Each location is billed as its own subscription, and the P&L can be viewed per location. For larger groups, use the <1>enquiry form</1> and we’ll talk through your setup.",
+  "t": "Oo. Bawat branch ay sinisingil bilang sariling subscription, at puwedeng tingnan ang P&L kada branch. Para sa mas malalaking grupo, gamitin ang <1>enquiry form</1> at pag-uusapan natin ang setup mo."
+ },
+ "b362508f4178": {
+  "en": "Is there an iPhone app?",
+  "t": "May iPhone app ba?"
+ },
+ "dcc7ab213243": {
+  "en": "MiseView runs in your phone’s browser, so there’s nothing to download. On an iPhone, open <1>app.miseview.com</1> in Safari, tap Share, then “Add to Home Screen”: it gets its own icon and opens full screen like an app, and you can photograph invoices straight from the camera.",
+  "t": "Tumatakbo ang MiseView sa browser ng phone mo, kaya walang kailangang i-download. Sa iPhone, buksan ang <1>app.miseview.com</1> sa Safari, i-tap ang Share, saka ang “Add to Home Screen”: magkakaroon ito ng sariling icon at bubukas nang full screen na parang app, at puwede kang kumuha ng litrato ng invoice diretso mula sa camera."
+ },
+ "588fae83bfd9": {
+  "en": "There isn’t an App Store app yet.",
+  "t": "Wala pang app sa App Store."
+ },
+ "8d6190d81baa": {
+  "en": "Can I export my data?",
+  "t": "Puwede ko bang i-export ang data ko?"
+ },
+ "64c0b81756cf": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "t": "Oo. I-download ang lahat ng data mo bilang ZIP ng mga CSV file anumang oras, kaya hindi kailanman nakakulong ang impormasyon mo. Ang mga scan mula sa libreng scanner sa website na ito ay nada-download bilang CSV."
+ },
+ "68ee6b44d25e": {
+  "en": "FAQ | MiseView Restaurant Invoice Scanning & Recipe Costing",
+  "t": "FAQ | MiseView Pag-scan ng Invoice at Pagkuwenta ng Recipe para sa Restaurant"
+ },
+ "73b149167e97": {
+  "en": "Answers about MiseView invoice scanning, recipe costing, accuracy, POS integration, security, billing, cancellation and data export.",
+  "t": "Mga sagot tungkol sa pag-scan ng invoice ng MiseView, pagkuwenta ng recipe, katumpakan, POS integration, seguridad, billing, pag-cancel at pag-export ng data."
+ },
+ "e7160fb8ff52": {
+  "en": "About MiseView",
+  "t": "Tungkol sa MiseView"
+ },
+ "bf9ccb298c15": {
+  "en": "Financial visibility, without more work.",
+  "t": "Malinaw na tingin sa finances, walang dagdag na trabaho."
+ },
+ "e8b8fc735028": {
+  "en": "The name comes from <1>mise en place</1>: everything in its place before service. MiseView applies that discipline to the numbers, with every cost in view.",
+  "t": "Ang pangalan ay mula sa <1>mise en place</1>: lahat ay nasa lugar bago ang serbisyo. Ginagamit ng MiseView ang disiplinang iyon sa mga numero, kitang-kita ang bawat gastos."
+ },
+ "eea07538476e": {
+  "en": "What we believe",
+  "t": "Ang aming paniniwala"
+ },
+ "c41379798076": {
+  "en": "Three principles.",
+  "t": "Tatlong prinsipyo."
+ },
+ "bfc3a6e39960": {
+  "en": "They shape every screen we build and every number we show.",
+  "t": "Hinuhubog nito ang bawat screen na ginagawa namin at bawat numerong ipinapakita namin."
+ },
+ "74409d87b13f": {
+  "en": "Kitchen first",
+  "t": "Kusina muna"
+ },
+ "ba2d796e01d6": {
+  "en": "Built for the people working the line and running the office, not for accountants. If it adds steps to a busy day, it doesn’t ship.",
+  "t": "Ginawa para sa mga nagtatrabaho sa line at nagpapatakbo ng opisina, hindi para sa mga accountant. Kung nagdadagdag ito ng hakbang sa abalang araw, hindi namin ito ilalabas."
+ },
+ "a32d69e64b69": {
+  "en": "Honest numbers",
+  "t": "Tapat na numero"
+ },
+ "126c6549005d": {
+  "en": "Every figure traceable to an invoice and a recipe you confirmed. Demonstrations are labeled as demonstrations, and estimates as estimates.",
+  "t": "Bawat numero ay matutunton sa isang invoice at recipe na kinumpirma mo. May label ang mga demonstrasyon bilang demonstrasyon, at ang mga tantiya bilang tantiya."
+ },
+ "c7aa4d499cd2": {
+  "en": "Less typing",
+  "t": "Mas kaunting pag-type"
+ },
+ "47c026ce5208": {
+  "en": "Photograph the invoices and recipe books you already have instead of keying them in twice.",
+  "t": "Kunan ng litrato ang mga invoice at recipe book na mayroon ka na sa halip na i-type ang mga ito nang dalawang beses."
+ },
+ "657f11109dd6": {
+  "en": "Where we are today",
+  "t": "Nasaan kami ngayon"
+ },
+ "6aaf40ee173b": {
+  "en": "Live, and built in the open.",
+  "t": "Live, at ginagawa nang hayagan."
+ },
+ "2b2a411197a3": {
+  "en": "Company stage",
+  "t": "Yugto ng kumpanya"
+ },
+ "65c821a596ce": {
+  "en": "Live",
+  "t": "Live",
+  "same": true
+ },
+ "b06734447f78": {
+  "en": "Available to use now",
+  "t": "Magagamit na ngayon"
+ },
+ "ec8dcad3322d": {
+  "en": "Invoice reading, recipe costing, price history, menu profitability, weekly P&L",
+  "t": "Pagbasa ng invoice, pagkuwenta ng recipe, history ng presyo, kita ng menu, lingguhang P&L"
+ },
+ "63402aa8de91": {
+  "en": "Free without an account",
+  "t": "Libre kahit walang account"
+ },
+ "9069e98160e4": {
+  "en": "Customer accounts",
+  "t": "Customer account"
+ },
+ "bc80ca69dde5": {
+  "en": "Start a 14-day free trial",
+  "t": "Magsimula ng 14 na araw na free trial"
+ },
+ "ed4768639a5c": {
+  "en": "$179 per location per month, or $1,948 per year",
+  "t": "$179 kada branch kada buwan, o $1,948 kada taon"
+ },
+ "24cd19df207f": {
+  "en": "About MiseView | Built by a Restaurant Operator",
+  "t": "Tungkol sa MiseView | Ginawa ng isang Restaurant Operator"
+ },
+ "d6b8aac4136e": {
+  "en": "MiseView was created by a restaurant operator to give owners financial visibility without more administrative work.",
+  "t": "Ang MiseView ay ginawa ng isang restaurant operator para bigyan ang mga may-ari ng malinaw na tingin sa finances nang walang dagdag na trabahong admin."
+ },
+ "e73a133ec1a7": {
+  "en": "Your numbers are your business.",
+  "t": "Ang mga numero mo ay negosyo mo."
+ },
+ "546d00a3c600": {
+  "en": "Restaurant financial data deserves care. Here’s exactly what’s in place today, and what we don’t claim.",
+  "t": "Dapat ingatan ang financial data ng restaurant. Narito mismo kung ano ang mayroon na ngayon, at kung ano ang hindi namin kine-claim."
+ },
+ "7f8f8647e325": {
+  "en": "In place today",
+  "t": "Mayroon na ngayon"
+ },
+ "9f56b83174ef": {
+  "en": "The live invoice scanner and this website.",
+  "t": "Ang live na invoice scanner at ang website na ito."
+ },
+ "ad117c46e559": {
+  "en": "Encrypted connections",
+  "t": "Naka-encrypt na koneksyon"
+ },
+ "efeba8c3a7fb": {
+  "en": "The site is served only over HTTPS. Requests over plain HTTP are redirected.",
+  "t": "Gumagana lamang ang site sa HTTPS. Ang mga request sa plain HTTP ay nire-redirect."
+ },
+ "15c1148de617": {
+  "en": "Invoices aren’t stored",
+  "t": "Hindi itinatago ang mga invoice"
+ },
+ "32adefdaeb1c": {
+  "en": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
+  "t": "Ang mga file na ini-scan mo ay ipinapadala sa isang AI model provider, sa pamamagitan ng aming hosting provider, para lamang basahin ang mga line item at presyo. Hindi sine-save ng MiseView ang file o ang mga resulta; nananatili ang mga ito sa browser tab mo hanggang isara mo ito o i-download ang mga ito."
+ },
+ "78d5368d3477": {
+  "en": "Upload checks on the server",
+  "t": "Pagsusuri ng upload sa server"
+ },
+ "ee243e7a4c64": {
+  "en": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
+  "t": "Tumatanggap ang scanner ng JPEG, PNG, WebP, GIF at PDF file na hanggang 7 MB. Sinusuri sa server ang uri ng file, laki at content signature bago iproseso ang anuman."
+ },
+ "e663f74edb9d": {
+  "en": "Rate limiting",
+  "t": "Limitasyon sa dami ng scan"
+ },
+ "45ee77bf67de": {
+  "en": "Repeated scans from the same connection are limited to prevent abuse.",
+  "t": "Nililimitahan ang paulit-ulit na scan mula sa iisang koneksyon para maiwasan ang pang-aabuso."
+ },
+ "c42a4d527308": {
+  "en": "No secrets in your browser",
+  "t": "Walang sikreto sa browser mo"
+ },
+ "d7f555b7533c": {
+  "en": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "t": "Sa server lamang nakatago ang mga key para sa AI service. Walang sensitibong ipinapadala sa code ng website."
+ },
+ "a114b74b662f": {
+  "en": "Analytics stay out of your data",
+  "t": "Hindi umaabot ang analytics sa data mo"
+ },
+ "01eb7c002d16": {
+  "en": "If analytics are enabled, they only receive page visits and anonymous interaction events. Invoice contents, recipes, calculator values and form entries are never sent to analytics or advertising services.",
+  "t": "Kung naka-enable ang analytics, page visit at anonymous na interaction event lamang ang natatanggap nito. Hindi kailanman ipinapadala sa analytics o advertising service ang laman ng invoice, recipe, value sa calculator at mga inilagay sa form."
+ },
+ "73fba01302b2": {
+  "en": "Form protection",
+  "t": "Proteksyon ng form"
+ },
+ "8bb81d4e5704": {
+  "en": "Contact and access forms use spam filtering and are stored by our hosting provider so we can reply.",
+  "t": "Gumagamit ng spam filtering ang mga contact at access form at itinatago ng aming hosting provider para makasagot kami."
+ },
+ "eb30912f5b54": {
+  "en": "Your MiseView account.",
+  "t": "Ang MiseView account mo."
+ },
+ "30d653fbfd7e": {
+  "en": "Secure sign-in",
+  "t": "Ligtas na pag-sign in"
+ },
+ "dafd2e571d25": {
+  "en": "Sign in with email and password, with email verification and password recovery, or with Google.",
+  "t": "Mag-sign in gamit ang email at password, na may email verification at password recovery, o gamit ang Google."
+ },
+ "9157904988df": {
+  "en": "Customer data isolation",
+  "t": "Paghihiwalay ng data ng customer"
+ },
+ "c1447dd62949": {
+  "en": "Each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server, so one restaurant can never see another’s invoices, recipes or prices.",
+  "t": "Hiwalay ang data ng bawat restaurant sa database gamit ang row-level security, at bawat request ay ina-authorize sa server, kaya hindi kailanman makikita ng isang restaurant ang invoice, recipe o presyo ng iba."
+ },
+ "b3e3bbc9103b": {
+  "en": "Access control",
+  "t": "Kontrol sa access"
+ },
+ "38cbe375acff": {
+  "en": "Team members have roles (owner, manager, chef or employee), so owners decide who can see financial data.",
+  "t": "May role ang mga team member (owner, manager, chef o empleyado), kaya ang mga owner ang nagpapasya kung sino ang makakakita ng financial data."
+ },
+ "44357ae55a21": {
+  "en": "Payments",
+  "t": "Mga bayad"
+ },
+ "c537ab74bccf": {
+  "en": "Subscriptions are handled by Stripe. MiseView never sees or stores card numbers.",
+  "t": "Hinahawakan ng Stripe ang mga subscription. Hindi kailanman nakikita o itinatago ng MiseView ang card number."
+ },
+ "e8cd27a50d8f": {
+  "en": "Export and deletion",
+  "t": "Pag-export at pagbura"
+ },
+ "76231e333e8c": {
+  "en": "Download all of your data as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from the app.",
+  "t": "I-download ang lahat ng data mo bilang ZIP ng mga CSV file anumang oras, at puwedeng permanenteng burahin ng owner ang restaurant at ang data nito mula sa app."
+ },
+ "9f5b227d5c18": {
+  "en": "What we don’t claim",
+  "t": "Ang hindi namin kine-claim"
+ },
+ "f7aa2767154e": {
+  "en": "No badges we haven’t earned.",
+  "t": "Walang badge na hindi namin nakuha."
+ },
+ "200a4ec6235c": {
+  "en": "MiseView does not currently hold SOC 2 or any other security certification, and we don’t make claims about encryption standards or compliance programs beyond what’s described on this page. When that changes, we’ll say so here.",
+  "t": "Sa ngayon, walang SOC 2 o anumang ibang security certification ang MiseView, at hindi kami nagke-claim tungkol sa encryption standard o compliance program lampas sa nakasaad sa pahinang ito. Kapag nagbago iyon, sasabihin namin dito."
+ },
+ "76104ea56f04": {
+  "en": "Found a security concern? Please <1>contact us</1> and we’ll respond promptly.",
+  "t": "May nakita kang alalahanin sa seguridad? <1>Makipag-ugnayan sa amin</1> at agad kaming sasagot."
+ },
+ "7e0f0ed88b8e": {
+  "en": "Security & Customer Data | MiseView",
+  "t": "Seguridad at Data ng Customer | MiseView"
+ },
+ "ff4c8cf66299": {
+  "en": "How MiseView protects invoices, recipes and restaurant financial data: sign-in, data separation, roles, payments, export and deletion.",
+  "t": "Paano pinoprotektahan ng MiseView ang mga invoice, recipe at financial data ng restaurant: pag-sign in, paghihiwalay ng data, role, bayad, pag-export at pagbura."
+ },
+ "76b684eda9e4": {
+  "en": "Talk to us.",
+  "t": "Kausapin kami."
+ },
+ "4b4f7b1d0f5b": {
+  "en": "Questions, a demo request or support.",
+  "t": "Mga tanong, request ng demo o suporta."
+ },
+ "f1ab30df0c90": {
+  "en": "Helpful to include",
+  "t": "Makatutulong kung isasama mo"
+ },
+ "a99fd5d30f46": {
+  "en": "How many invoices you receive each week",
+  "t": "Ilang invoice ang natatanggap mo kada linggo"
+ },
+ "187c18167638": {
+  "en": "Roughly how many menu items you sell",
+  "t": "Humigit-kumulang ilang item sa menu ang ibinebenta mo"
+ },
+ "739faf8eb5c8": {
+  "en": "How you track food cost today",
+  "t": "Paano mo sinusubaybayan ang food cost ngayon"
+ },
+ "b01d3510968c": {
+  "en": "The number you wish you knew",
+  "t": "Ang numerong sana ay alam mo"
+ },
+ "670651e5b706": {
+  "en": "Restaurant groups, suppliers, partners and press: use the <1>enquiry form</1>.",
+  "t": "Mga restaurant group, supplier, partner at press: gamitin ang <1>enquiry form</1>."
+ },
+ "dc2661eea803": {
+  "en": "Send a message",
+  "t": "Magpadala ng mensahe"
+ },
+ "017d20818cc3": {
+  "en": "We reply by email, usually from the founder directly.",
+  "t": "Sumasagot kami sa email, kadalasan ay mismong ang founder."
+ },
+ "709a23220f2c": {
+  "en": "Name",
+  "t": "Pangalan"
+ },
+ "84add5b29527": {
+  "en": "Email",
+  "t": "Email",
+  "same": true
+ },
+ "1cce94c03d4a": {
+  "en": "Phone <1>(optional)</1>",
+  "t": "Phone <1>(opsyonal)</1>"
+ },
+ "3585d7553d86": {
+  "en": "Restaurant",
+  "t": "Restaurant",
+  "same": true
+ },
+ "49d97c7a8e8d": {
+  "en": "What’s it about?",
+  "t": "Tungkol saan ito?"
+ },
+ "6e963a69f4b8": {
+  "en": "A general question",
+  "t": "Pangkalahatang tanong"
+ },
+ "e89c5a1fe5b1": {
+  "en": "Request a demo",
+  "t": "Mag-request ng demo"
+ },
+ "37f230a7177c": {
+  "en": "Support with the MiseView app",
+  "t": "Suporta sa MiseView app"
+ },
+ "fa40b3e43621": {
+  "en": "Pricing or billing",
+  "t": "Presyo o billing"
+ },
+ "48f88ac322a0": {
+  "en": "Something else",
+  "t": "Iba pa"
+ },
+ "68f4145fee7d": {
+  "en": "Message",
+  "t": "Mensahe"
+ },
+ "c70a890d1411": {
+  "en": "Send message",
+  "t": "Ipadala ang mensahe"
+ },
+ "d80e8ef62645": {
+  "en": "We use your details only to reply. See our <1>privacy policy</1>.",
+  "t": "Ginagamit lamang namin ang detalye mo para sumagot. Tingnan ang aming <1>patakaran sa privacy</1>."
+ },
+ "1643ddebe87a": {
+  "en": "Message sent.",
+  "t": "Naipadala ang mensahe."
+ },
+ "62f08a7341f1": {
+  "en": "Thanks for reaching out. We’ll reply by email soon.",
+  "t": "Salamat sa pakikipag-ugnayan. Sasagot kami sa email sa lalong madaling panahon."
+ },
+ "d477cfb0aed5": {
+  "en": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Subukan ang live na scanner</1><2>Bumalik sa home <3>→</3></2>"
+ },
+ "7cab1a5f8376": {
+  "en": "Contact MiseView | Questions, Demos and Support",
+  "t": "Makipag-ugnayan sa MiseView | Mga Tanong, Demo at Suporta"
+ },
+ "386842561c3f": {
+  "en": "Contact MiseView with a question, a demo request or a support issue. We read every message.",
+  "t": "Makipag-ugnayan sa MiseView para sa tanong, request ng demo o problema sa suporta. Binabasa namin ang bawat mensahe."
+ },
+ "dacddcd92293": {
+  "en": "Enter your name.",
+  "t": "Ilagay ang pangalan mo."
+ },
+ "b5cf031e0611": {
+  "en": "Enter your restaurant or company name.",
+  "t": "Ilagay ang pangalan ng restaurant o kumpanya mo."
+ },
+ "e20902bb7126": {
+  "en": "Write a short message so we know how to help.",
+  "t": "Sumulat ng maikling mensahe para malaman namin kung paano makakatulong."
+ },
+ "8f1481e26ca1": {
+  "en": "Enquiries",
+  "t": "Mga inquiry"
+ },
+ "59b768cb4545": {
+  "en": "Partners, groups and press.",
+  "t": "Mga partner, grupo at press."
+ },
+ "3e9c37e0d24b": {
+  "en": "Restaurant groups, suppliers, integration partners and media. Tell us what you have in mind.",
+  "t": "Mga restaurant group, supplier, integration partner at media. Sabihin sa amin ang nasa isip mo."
+ },
+ "cc14b8c8d5b9": {
+  "en": "Good for",
+  "t": "Angkop para sa"
+ },
+ "60e540dccd76": {
+  "en": "Groups costing menus across several sites",
+  "t": "Mga grupong nagkukuwenta ng menu sa iba't ibang branch"
+ },
+ "5e157b08f334": {
+  "en": "Suppliers who want their invoices read cleanly",
+  "t": "Mga supplier na gustong mabasa nang malinis ang kanilang invoice"
+ },
+ "af800ec8bb4e": {
+  "en": "POS, inventory and accounting integrations",
+  "t": "Mga integration sa POS, inventory at accounting"
+ },
+ "d9cffa2d6589": {
+  "en": "Press, podcasts and speaking requests",
+  "t": "Request para sa press, podcast at speaking"
+ },
+ "8d608d081b5d": {
+  "en": "A quick product question? The <1>contact form</1> is faster.",
+  "t": "Mabilis na tanong tungkol sa produkto? Mas mabilis ang <1>contact form</1>."
+ },
+ "ad01ea72e210": {
+  "en": "Send an enquiry",
+  "t": "Magpadala ng inquiry"
+ },
+ "0f8c81e4d952": {
+  "en": "We’ll come back to you by email.",
+  "t": "Babalikan ka namin sa email."
+ },
+ "59f279e1f88e": {
+  "en": "Enquiry type",
+  "t": "Uri ng inquiry"
+ },
+ "4238dc412264": {
+  "en": "Choose one",
+  "t": "Pumili ng isa"
+ },
+ "68922542d22b": {
+  "en": "Restaurant group or multi-site",
+  "t": "Restaurant group o multi-site"
+ },
+ "119e50431efc": {
+  "en": "Supplier or distributor",
+  "t": "Supplier o distributor"
+ },
+ "ccc52a12c329": {
+  "en": "Partnership or integration",
+  "t": "Partnership o integration"
+ },
+ "9eca045e9749": {
+  "en": "Pricing or a guided demo",
+  "t": "Presyo o guided demo"
+ },
+ "b19f00c09877": {
+  "en": "Press or media",
+  "t": "Press o media"
+ },
+ "0401729c31ea": {
+  "en": "Investment",
+  "t": "Pamumuhunan"
+ },
+ "d8a05b05fb1e": {
+  "en": "Company or restaurant",
+  "t": "Kumpanya o restaurant"
+ },
+ "9e3d184d46a1": {
+  "en": "Your role <1>(optional)</1>",
+  "t": "Ang role mo <1>(opsyonal)</1>"
+ },
+ "67c4d0506a44": {
+  "en": "Not applicable",
+  "t": "Hindi naaangkop"
+ },
+ "5d118267976b": {
+  "en": "Tell us more",
+  "t": "Magkuwento pa"
+ },
+ "4fba49b06fc9": {
+  "en": "Send enquiry",
+  "t": "Ipadala ang inquiry"
+ },
+ "3946ff101709": {
+  "en": "We use your details only to respond. See our <1>privacy policy</1>.",
+  "t": "Ginagamit lamang namin ang detalye mo para sumagot. Tingnan ang aming <1>patakaran sa privacy</1>."
+ },
+ "128c401b986e": {
+  "en": "Enquiry received.",
+  "t": "Natanggap ang inquiry."
+ },
+ "9b731b595c0c": {
+  "en": "Thanks. We’ll get back to you shortly.",
+  "t": "Salamat. Babalikan ka namin sa lalong madaling panahon."
+ },
+ "dbfdb45cfa76": {
+  "en": "Partners, Groups & Press Enquiries | MiseView",
+  "t": "Mga Inquiry mula sa Partner, Grupo at Press | MiseView"
+ },
+ "177b98bb4b0e": {
+  "en": "Restaurant groups, suppliers, integration partners and press: send MiseView an enquiry.",
+  "t": "Mga restaurant group, supplier, integration partner at press: magpadala ng inquiry sa MiseView."
+ },
+ "2b964e98268d": {
+  "en": "Enter your company or restaurant.",
+  "t": "Ilagay ang kumpanya o restaurant mo."
+ },
+ "cfccf7795553": {
+  "en": "e.g. Owner, Head chef",
+  "t": "hal. Owner, Head chef"
+ },
+ "10ee1cada000": {
+  "en": "Tell us a little about your enquiry.",
+  "t": "Magkuwento nang kaunti tungkol sa inquiry mo."
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "Salamat"
+ },
+ "fa97725633bd": {
+  "en": "Got it.",
+  "t": "Natanggap na."
+ },
+ "858f9c252895": {
+  "en": "Your details arrived safely. We’ll be in touch soon.",
+  "t": "Ligtas na dumating ang detalye mo. Makikipag-ugnayan kami sa iyo sa lalong madaling panahon."
+ },
+ "786c530adb2e": {
+  "en": "<1>Back to home</1><2>Scan an invoice</2>",
+  "t": "<1>Bumalik sa home</1><2>Mag-scan ng invoice</2>"
+ },
+ "e24f43ad4a98": {
+  "en": "Thank you | MiseView",
+  "t": "Salamat | MiseView"
+ },
+ "5a66c83a555b": {
+  "en": "Your submission was received.",
+  "t": "Natanggap ang isinumite mo."
+ },
+ "1807837e70f0": {
+  "en": "This page isn’t on the menu.",
+  "t": "Wala sa menu ang pahinang ito."
+ },
+ "aae5c0460d61": {
+  "en": "The link may be old or mistyped. These are good places to start.",
+  "t": "Maaaring luma o mali ang pagkaka-type ng link. Puwede kang magsimula sa mga ito."
+ },
+ "e110faa3e0cd": {
+  "en": "<1>Home</1><2>Product</2><3>Pricing <4>→</4></3>",
+  "t": "<1>Home</1><2>Produkto</2><3>Presyo <4>→</4></3>"
+ },
+ "09e5187817d8": {
+  "en": "Page not found | MiseView",
+  "t": "Hindi nahanap ang pahina | MiseView"
+ },
+ "af3f69e85511": {
+  "en": "The page you were looking for could not be found.",
+  "t": "Hindi mahanap ang pahinang hinahanap mo."
+ },
+ "222fb16a1201": {
+  "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
+  "t": "Marami kang na-scan na invoice sa maikling panahon. Maghintay muna nang kaunti at subukan ulit."
+ },
+ "45a7a7158639": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
+  "t": "Naabot mo na ang limitasyon ngayong araw para sa libreng scanner. Magsimula ng libreng MiseView trial sa https://app.miseview.com/signup para makapag-scan pa."
+ },
+ "0c65f192a173": {
+  "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
+  "t": "Naabot na ng libreng scanner ang pang-araw-araw na limitasyon nito. Subukan ulit bukas."
+ },
+ "b4feb5e6fd80": {
+  "en": "The free scanner is temporarily unavailable. Please try again later.",
+  "t": "Pansamantalang hindi magagamit ang libreng scanner. Subukan ulit mamaya."
+ },
+ "39c5c101c45a": {
+  "en": "This scanner can only be used from miseview.com.",
+  "t": "Magagamit lamang ang scanner na ito mula sa miseview.com."
+ },
+ "38f42dd10d48": {
+  "en": "The upload could not be read.",
+  "t": "Hindi mabasa ang upload."
+ },
+ "6af936763549": {
+  "en": "That file is too large. Please use a file under 7 MB.",
+  "t": "Masyadong malaki ang file na iyan. Gumamit ng file na mas mababa sa 7 MB."
+ },
+ "51be37af90d2": {
+  "en": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
+  "t": "Mag-upload ng litrato (JPEG, PNG, WebP) o PDF."
+ },
+ "593dae07ecf5": {
+  "en": "That file doesn’t look like a valid photo or PDF. Please try another file.",
+  "t": "Mukhang hindi valid na litrato o PDF ang file na iyan. Subukan ang ibang file."
+ },
+ "1329e565b465": {
+  "en": "Please complete the verification and try again.",
+  "t": "Kumpletuhin ang verification at subukan ulit."
+ },
+ "cba41814177b": {
+  "en": "lb",
+  "t": "lb"
+ },
+ "526c6e03564b": {
+  "en": "oz",
+  "t": "oz"
+ },
+ "212a18f0a2b1": {
+  "en": "fl oz",
+  "t": "fl oz"
+ },
+ "03ec648cb18e": {
+  "en": "gal",
+  "t": "gal"
+ },
+ "b6f9e6ea09c1": {
+  "en": "qt",
+  "t": "qt"
+ },
+ "bc811258ae9f": {
+  "en": "pt",
+  "t": "pt"
+ },
+ "2c80b2a2bbaf": {
+  "en": "ea",
+  "t": "pc"
+ },
+ "b32f279e548b": {
+  "en": "each",
+  "t": "bawat isa"
+ },
+ "1389845b02c0": {
+  "en": "kg",
+  "t": "kg"
+ },
+ "54fd1711209f": {
+  "en": "g",
+  "t": "g"
+ },
+ "07c342be6e56": {
+  "en": "l",
+  "t": "l"
+ },
+ "d160e0986aca": {
+  "en": "L",
+  "t": "L"
+ },
+ "b331fc67af2f": {
+  "en": "ml",
+  "t": "ml"
+ },
+ "0df9eea0bad5": {
+  "en": "unit",
+  "t": "unit",
+  "same": true
+ },
+ "6406510c31e0": {
+  "en": "case",
+  "t": "kahon"
+ },
+ "04500e0d54e0": {
+  "en": "dozen",
+  "t": "dosena"
+ },
+ "6c9fc9908984": {
+  "en": "Close menu",
+  "t": "Isara ang menu"
+ },
+ "ab90d9d736f9": {
+  "en": "This field is required.",
+  "t": "Kailangan ang field na ito."
+ },
+ "75d15267ea4e": {
+  "en": "Enter a valid email address, like name@restaurant.com.",
+  "t": "Maglagay ng valid na email address, tulad ng name@restaurant.com."
+ },
+ "962bc148a616": {
+  "en": "Check the format of this field.",
+  "t": "Suriin ang format ng field na ito."
+ },
+ "91551fa5a2fd": {
+  "en": "This looks too short.",
+  "t": "Mukhang masyadong maikli ito."
+ },
+ "709d64b628d0": {
+  "en": "This is too long.",
+  "t": "Masyadong mahaba ito."
+ },
+ "aec179948893": {
+  "en": "Please check the highlighted fields.",
+  "t": "Suriin ang mga naka-highlight na field."
+ },
+ "cf765512cc6d": {
+  "en": "Sending…",
+  "t": "Ipinapadala…"
+ },
+ "9de5a331d990": {
+  "en": "Thanks. We received your submission.",
+  "t": "Salamat. Natanggap namin ang isinumite mo."
+ },
+ "b8a6a0919292": {
+  "en": "That didn’t send. Check your connection and try again. If it keeps failing, email us from the contact page.",
+  "t": "Hindi ito naipadala. Suriin ang koneksyon mo at subukan ulit. Kung patuloy na pumapalya, mag-email sa amin mula sa contact page."
+ },
+ "329d1c3bd1af": {
+  "en": "Enter a whole number from {min} to {max}.",
+  "t": "Maglagay ng buong numero mula {min} hanggang {max}."
+ },
+ "710d2f4ee941": {
+  "en": "Enter a number from {min} to {max}.",
+  "t": "Maglagay ng numero mula {min} hanggang {max}."
+ },
+ "08831924dbc1": {
+  "en": "Under 1 min",
+  "t": "Wala pang 1 min"
+ },
+ "a47d8efbcf4d": {
+  "en": "{m} min",
+  "t": "{m} min"
+ },
+ "c650b3cefb97": {
+  "en": "{h} hrs",
+  "t": "{h} oras"
+ },
+ "406f5682c2d1": {
+  "en": "{h} hr",
+  "t": "{h} oras"
+ },
+ "698d7aaa30dd": {
+  "en": "Can’t be more than your current food cost ({fc}%). Using {fc} points.",
+  "t": "Hindi puwedeng lumampas sa kasalukuyang food cost mo ({fc}%). Gagamitin ang {fc} points."
+ },
+ "5c681f9a12d5": {
+  "en": "Not from cash savings",
+  "t": "Hindi mula sa cash na matitipid"
+ },
+ "3516f559c3fb": {
+  "en": "Under 1 day",
+  "t": "Wala pang 1 araw"
+ },
+ "a55aaec450c5": {
+  "en": "More than a year",
+  "t": "Mahigit isang taon"
+ },
+ "c752c6dea2f9": {
+  "en": "{n} days",
+  "t": "{n} araw"
+ },
+ "7ee59d6fabe1": {
+  "en": "Per-location revenue × {n} locations = {total} a year.",
+  "t": "Benta kada branch × {n} branch = {total} kada taon."
+ },
+ "c6ad6c916d46": {
+  "en": "Per-location revenue × 1 location = {total} a year.",
+  "t": "Benta kada branch × 1 branch = {total} kada taon."
+ },
+ "8ceb003afaf7": {
+  "en": "Combined revenue for all {n} locations = {total} a year, not multiplied again.",
+  "t": "Pinagsamang benta ng lahat ng {n} branch = {total} kada taon, hindi na ulit pinarami."
+ },
+ "71bb4287b702": {
+  "en": "Combined revenue for your location = {total} a year, not multiplied again.",
+  "t": "Pinagsamang benta ng branch mo = {total} kada taon, hindi na ulit pinarami."
+ },
+ "10e654799101": {
+  "en": "Annual breakdown: food cost savings {food}, payroll savings {payroll}, reallocated time {realloc}, subscription minus {sub}, net economic benefit {net}.",
+  "t": "Taunang breakdown: matitipid sa food cost {food}, matitipid sa payroll {payroll}, oras na nailipat {realloc}, subscription bawas {sub}, net na benepisyo {net}."
+ },
+ "039dbf6c70ce": {
+  "en": "At {price}/month and ${rate}/hour.",
+  "t": "Sa {price}/buwan at ${rate}/oras."
+ },
+ "e3cacdcf6ecf": {
+  "en": "Chicken breast, boneless",
+  "t": "Chicken breast, boneless",
+  "same": true
+ },
+ "2d6b29b467e0": {
+  "en": "Brioche buns, 4\"",
+  "t": "Brioche buns, 4\"",
+  "same": true
+ },
+ "8dd067efd326": {
+  "en": "Mayonnaise, heavy duty",
+  "t": "Mayonnaise, heavy duty",
+  "same": true
+ },
+ "1ae1d8d51021": {
+  "en": "All-purpose flour",
+  "t": "All-purpose flour",
+  "same": true
+ },
+ "a68666bdf0e8": {
+  "en": "Canola fry oil",
+  "t": "Canola oil na pamprito"
+ },
+ "20afaf977e12": {
+  "en": "Breading",
+  "t": "Breading",
+  "same": true
+ },
+ "e9c35cbc519b": {
+  "en": "flour, buttermilk, oil",
+  "t": "harina, buttermilk, mantika"
+ },
+ "a99a6854c87d": {
+  "en": "Smash burger",
+  "t": "Smash burger",
+  "same": true
+ },
+ "95ec05297c8c": {
+  "en": "No change",
+  "t": "Walang pagbabago"
+ },
+ "4753ca76c7f3": {
+  "en": "Reading sample invoice…",
+  "t": "Binabasa ang sample na invoice…"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "Kabuuan"
+ },
+ "074ab1871c9c": {
+  "en": "Recipe costs updated",
+  "t": "Na-update ang gastos ng recipe"
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "Bantayan"
+ },
+ "e29a79fe0c34": {
+  "en": "Review",
+  "t": "Suriin"
+ },
+ "30aa2f6018b3": {
+  "en": "No chicken",
+  "t": "Walang manok"
+ },
+ "5558e64ba1db": {
+  "en": "Reading the invoice…",
+  "t": "Binabasa ang invoice…"
+ },
+ "3416f9b80b60": {
+  "en": "Finding every line item…",
+  "t": "Hinahanap ang bawat line item…"
+ },
+ "5ad37b4f819f": {
+  "en": "Reading pack sizes…",
+  "t": "Binabasa ang mga pack size…"
+ },
+ "183dfde0b391": {
+  "en": "Working out your price per unit…",
+  "t": "Kinukuwenta ang presyo mo kada unit…"
+ },
+ "ff2538b7cbed": {
+  "en": "Checking the math…",
+  "t": "Sinusuri ang kuwenta…"
+ },
+ "03eb00f1916e": {
+  "en": "Almost there…",
+  "t": "Malapit na…"
+ },
+ "de747d6222f2": {
+  "en": "Please choose a photo or a PDF of your invoice.",
+  "t": "Pumili ng litrato o PDF ng invoice mo."
+ },
+ "4f2a21b92f34": {
+  "en": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
+  "t": "Mas malaki sa 7 MB ang PDF na iyan. Subukang mag-export ng mas maliit na kopya o kunan ng litrato ang pahina."
+ },
+ "08e491317b1d": {
+  "en": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
+  "t": "Hindi mabuksan sa browser mo ang format ng litratong ito. Gumamit ng JPEG o PNG, o itakda ang camera mo sa “Most compatible”."
+ },
+ "40751042e595": {
+  "en": "We couldn’t scan that one.",
+  "t": "Hindi namin iyon ma-scan."
+ },
+ "36c4a06fc249": {
+  "en": "Scanning…",
+  "t": "Nag-i-scan…"
+ },
+ "9a3ea0598e7f": {
+  "en": "Something went wrong. Please try again.",
+  "t": "May nangyaring mali. Subukan ulit."
+ },
+ "5c20ad9c30cb": {
+  "en": "The scan was interrupted. Please try again.",
+  "t": "Naantala ang scan. Subukan ulit."
+ },
+ "67124f44ff88": {
+  "en": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
+  "t": "Mukhang hindi ito invoice ng supplier. Subukan ang litrato ng buong pahina ng invoice."
+ },
+ "5807972952d4": {
+  "en": "Pack size unclear",
+  "t": "Malabo ang pack size"
+ },
+ "ba03aa8b94b1": {
+  "en": "Supplier invoice",
+  "t": "Invoice ng supplier"
+ },
+ "f71106fefb6b": {
+  "en": "Invoice {n}",
+  "t": "Invoice {n}",
+  "same": true
+ },
+ "d0e61e115e0b": {
+  "en": "Invoice details not printed",
+  "t": "Walang naka-print na detalye ng invoice"
+ },
+ "4a76e9ac398a": {
+  "en": "1 item read",
+  "t": "1 item ang nabasa"
+ },
+ "9aee2e9572ab": {
+  "en": "{n} items read",
+  "t": "{n} item ang nabasa"
+ },
+ "e77e8b5fd3a3": {
+  "en": "{n} priced per unit",
+  "t": "{n} may presyo kada unit"
+ },
+ "ddf9d0a939fb": {
+  "en": "Lines add up to the subtotal",
+  "t": "Tugma ang mga linya sa subtotal"
+ },
+ "2ce8b683121f": {
+  "en": "Lines total {lines}, invoice says {subtotal}",
+  "t": "Kabuuan ng linya {lines}, sabi ng invoice {subtotal}"
+ },
+ "1f4d16b001d4": {
+  "en": "{n} to review",
+  "t": "{n} na susuriin"
+ },
+ "ddb3cacefb82": {
+  "en": "Check flags",
+  "t": "Tingnan ang mga flag"
+ },
+ "9591213329cb": {
+  "en": "Math doesn’t add up",
+  "t": "Hindi tugma ang kuwenta"
+ },
+ "99d4ceaeba01": {
+  "en": "Low confidence",
+  "t": "Mababang kumpiyansa"
+ },
+ "97f7359ed801": {
+  "en": "Subtotal",
+  "t": "Subtotal",
+  "same": true
+ },
+ "9be70f66f8dd": {
+  "en": "Tax",
+  "t": "Tax"
+ },
+ "50d6d206a126": {
+  "en": "1 ingredient",
+  "t": "1 sangkap"
+ },
+ "175d2d030d82": {
+  "en": "{n} ingredients",
+  "t": "{n} sangkap"
+ },
+ "9573c1f80d8f": {
+  "en": "Week {n}",
+  "t": "Linggo {n}"
+ },
+ "543989167732": {
+  "en": "Sales {v}",
+  "t": "Benta {v}"
+ },
+ "d10f62616cd2": {
+  "en": "Food cost {v}",
+  "t": "Food cost {v}",
+  "same": true
+ },
+ "b6e64f78009a": {
+  "en": "Kept {v}",
+  "t": "Natira {v}"
+ },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "Tapos na"
+ },
+ "ae18b70a520d": {
+  "en": "Reading…",
+  "t": "Binabasa…"
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "Handa na"
+ },
+ "536d1becc4f5": {
+  "en": "▲ {pct} since last invoice",
+  "t": "▲ {pct} mula noong huling invoice"
+ },
+ "e4ec86e92355": {
+  "en": "last invoice",
+  "t": "huling invoice"
+ },
+ "ebed2e438929": {
+  "en": "{price} per pound",
+  "t": "{price} kada pound"
+ },
+ "cef0efe31b8c": {
+  "en": "cost {cost} · food cost {fc}",
+  "t": "gastos {cost} · food cost {fc}"
+ },
+ "584a3de23aee": {
+  "en": "Review price",
+  "t": "Suriin ang presyo"
+ }
+}

@@ -39,3 +39,13 @@ Amharic has the fewest professional-translation resources behind it, so check it
 - Amharic: ቅርንጫፍ (location), ግምታዊ ስሌት (estimate, must not read as "guess"), ጤናማ (Healthy), loanwords ኢንቮይስ/ሜኑ/ስካነር.
 - Hebrew: פאונד (pound), "תקין / במעקב / לבדיקה", סורק חשבוניות אונליין (live scanner), the iPhone labels ״שיתוף״ /
   ״הוספה למסך הבית״; "{n} ימים" shows "1 ימים" in the rare case the payback rounds to exactly one day.
+
+## Korean, Tagalog and Ukrainian (added 2026-12-22)
+Same five checks for /ko, /tl, /uk. Each went through translation, a full review (ko 28, tl 41, uk 28 entries changed)
+and the blind back-translation of the 116 high-risk lines (fixes: ko 3, tl 2, uk 1). Words worth a second opinion:
+- Korean: 식자재 원가/원가율, 거래처 (supplier), 인보이스, 매장 (location), 양호 / 주의 / 재검토, "Every dollar" as 모든 비용,
+  units kept in Latin letters (lb, oz) as Korean-American owners write them, iPhone setting 호환성 우선.
+- Tagalog: written as Filipino business Taglish on purpose (invoice, food cost, supplier, margin stay English);
+  "branch" for location, "benta" for sales and "kita" for profit, "pc" for ea; 49 short labels are identical to English.
+- Ukrainian: собівартість продуктів, заклад (location), «Норма / Увага / Переглянути», «Мʼясо й риба» for Protein,
+  iPhone labels «Поширити» / «На початковий екран» and the camera format «Найсумісніший» (not checked on a device).

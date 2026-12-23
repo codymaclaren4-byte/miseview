@@ -676,3 +676,22 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   viewing the Overview / P&L stores recap and frozen-week snapshots, so remove those too when cleaning up test data.
 - Not checked: the browser's actual print dialog (print CSS hides the app's menus; checked on screen only); chef /
   employee view in the browser (covered by page role checks and DB tests).
+
+## 2026-12-23 — Korean, Tagalog and Ukrainian (branch feature/site-i18n)
+- Added /ko /tl /uk (20 languages in the menu). Translated, reviewed and back-translated on 2026-12-22 (see
+  i18n/REVIEW.md); that work had stopped before the languages were registered in tools/i18n.mjs. Finished now:
+  registered (LANGS, HTML_LANG, CODE, "in English" labels), 404 redirects in both netlify.toml files, system fonts
+  for Korean (Apple SD Gothic Neo / Malgun Gothic) and Ukrainian Cyrillic; Tagalog keeps Bricolage (Latin letters).
+- Checked: all 19 translations valid; site tests pass; 244 pages / 21,845 links resolve; ko/tl/uk layouts clean at
+  360/375/414/768/1280 px; the two-column language menu still fits on screen with 20 languages.
+
+## 2026-12-23 — Simpler homepage motion (founder: "overwhelming", drops frames on iOS)
+- Nothing on the homepage is pinned to the screen or tied to the scroll position any more. The six scroll-driven
+  scenes now sit in normal page flow and each plays its short animation once (1.6 s, on a timer) when its top passes
+  70% of the screen; reduced motion shows the finished states. Per scroll frame the page now only updates the reading
+  bar and the chapter highlight (before: six scenes' layout reads, SVG redraws and a scaled full-screen photo).
+- Hero is a still photo with the headline; the 12-week profit chart moved to its own section right below it and its
+  bars grow once. Magnetic buttons removed. Blur behind the headers removed (costly on iPhones), backgrounds made opaque.
+- Phone page height 27,926 → 20,737 px. Fixed two older layout bugs found on the way: the invoice card had a fixed
+  300 px width (overlapped the item list at mid widths) and the "6/6 lines read" counter's number was label-sized.
+- Not checked on a real iPhone (desktop browser runs both versions smoothly).

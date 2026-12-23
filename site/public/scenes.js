@@ -1,14 +1,13 @@
 /* MiseView homepage scenes.
-   Normal page scrolling drives every scene (no scroll hijacking): each [data-scene] is a tall track with a sticky
-   stage, and its progress p (0 → 1) is written to --p and handed to the scene's renderer. All numbers are the same
-   illustrative sample (fictional restaurant) used across the site. Reduced motion: final states, no pinning. */
+   Simple motion: every scene sits in normal page flow and plays its short animation once, when it first comes into
+   view (no pinning, nothing tied to the scroll position). All numbers are the same illustrative sample (fictional
+   restaurant) used across the site. Reduced motion: finished states, no animation. */
 (() => {
   'use strict';
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const root = document.documentElement;
   const fx = root.classList.contains('fx');
-  const finePointer = matchMedia('(pointer: fine)').matches;
   const track = window.mvTrack || (() => {});
   const T = window.mvT || ((x, v) => (v ? x.replace(/\{(\w+)\}/g, (m, k) => (k in v ? String(v[k]) : m)) : x));
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
@@ -102,41 +101,19 @@
   }
 
   const renderers = {
-    /* Hero: the real photo (orders coming in), then what the restaurant kept. p 0→0.3 the headline steps aside and the
-       photo settles back; p 0.24→0.7 twelve weeks of sales build bar by bar, split into food cost and what was kept;
-       a chicken price jump in week 6 shows as food cost growing, and week 8 recovers. Illustrative numbers. */
-    hero(el, p) {
+    /* Hero: the real photo (orders coming in) with the headline. Still: the photo is placed once (and on resize). */
+    hero(el) {
       const photo = el._ph || (el._ph = $(".h-photo", el));
-      const frameEl = $(".h-frame", el), copy = $(".h-copy", el), dim = $(".h-dim", el), chart = $(".h-chart", el);
+      const frameEl = $(".h-frame", el);
       const cw = photo.clientWidth, ch = photo.clientHeight;
-      if (!el._g || el._g.cw !== cw || el._g.ch !== ch) {
-        const AR = 2000 / 2500;                                                  // the photo is portrait
-        const tall = cw / ch < 1;
-        let W, H, ox, oy;
-        if (tall) { W = Math.max(cw, ch * AR); H = W / AR; ox = (cw - W) / 2; oy = (ch - H) * 0.3; }      // fills the screen
-        else { H = ch * 1.12; W = H * AR; ox = cw - W * 0.97; oy = -(H - ch) * 0.4; }                    // sits right, full height
-        frameEl.style.width = W + "px"; frameEl.style.height = H + "px";
-        el._g = { cw, ch, tall, W, H, ox, oy };
-        chartBuild(chart);
-      }
-      const g = el._g;
-      // the photo settles back and darkens a little, so the chart reads on top of it
-      const settle = ease(seg(p, 0.06, 0.4));
-      const sc = 1 + 0.05 * settle;
-      frameEl.style.transform = `translate3d(${(g.ox - (sc - 1) * g.W / 2 + (g.tall ? 0 : settle * g.cw * 0.03)).toFixed(1)}px, ${(g.oy - (sc - 1) * g.H / 2).toFixed(1)}px, 0) scale(${sc.toFixed(4)})`;
-      dim.style.opacity = ((g.tall ? 0.62 : 0.25) * seg(p, 0.1, 0.32)).toFixed(3);
-      // the headline steps aside (one motion, not a cut)
-      const out = seg(p, 0.06, 0.3);
-      copy.style.transform = `translate3d(0, ${(ease(out) * g.ch * 0.3).toFixed(1)}px, 0)`;
-      copy.style.opacity = (1 - out).toFixed(3);
-      copy.style.visibility = out >= 1 ? "hidden" : "";
-      // the chart rises in where the headline was, then fills week by week
-      const cin = ease(seg(p, 0.16, 0.3));
-      chart.style.opacity = cin.toFixed(3);
-      chart.style.setProperty("--cy", ((1 - cin) * 40).toFixed(1) + "px");
-      chart.classList.toggle("on", cin > 0.01);
-      chartDraw(chart, WEEKS.map((_, i) => ease(seg(p, 0.24 + i * 0.038, 0.31 + i * 0.038))));
-      if (p > 0.72) once("hero", () => track("story_progress", { step: "hero" }));
+      if (el._g && el._g.cw === cw && el._g.ch === ch) return;
+      const AR = 2000 / 2500;                                                  // the photo is portrait
+      let W, H, ox, oy;
+      if (cw / ch < 1) { W = Math.max(cw, ch * AR); H = W / AR; ox = (cw - W) / 2; oy = (ch - H) * 0.3; }  // fills the screen
+      else { H = ch * 1.12; W = H * AR; ox = cw - W * 0.97; oy = -(H - ch) * 0.4; }                        // sits right, full height
+      frameEl.style.width = W + "px"; frameEl.style.height = H + "px";
+      frameEl.style.transform = `translate(${ox.toFixed(1)}px, ${oy.toFixed(1)}px)`;
+      el._g = { cw, ch };
     },
     statement(el, p) {
       const words = el._w || (el._w = $$('.w', el));
@@ -195,67 +172,64 @@
 
   const scenes = $$('[data-scene]').map((el) => ({ el, fn: renderers[el.dataset.scene] })).filter((s) => s.fn);
 
-  // "Finished" means the end of a scene, except the hero, whose resting state is its first frame.
-  const rest = (el) => (el.dataset.scene === 'hero' ? 0 : 1);
-  const finalState = () => scenes.forEach(({ el, fn }) => fn(el, rest(el)));
-
-  // A scene whose content doesn't fit the screen (short phones, big text) isn't pinned: it shows its finished state
-  // in normal flow, so nothing is ever cut off.
-  const fit = () => {
-    if (!fx) return;
-    scenes.forEach((s) => {
-      s.el.classList.remove('unpin');
-      s.el._top = null;
-      const stage = s.el.firstElementChild;
-      s.unpinned = s.el.dataset.scene !== 'hero' && stage.scrollHeight > stage.clientHeight + 2;
-      s.el.classList.toggle('unpin', s.unpinned);
-      if (s.unpinned) s.fn(s.el, rest(s.el));
-    });
+  /* Simple motion: nothing is pinned and nothing follows the scroll position. Each scene sits in normal page flow and
+     plays its short animation once, on a timer, when it first comes into view (the finished state without motion).
+     This keeps scrolling smooth on phones: no per-frame layout reads while the page moves. */
+  const PLAY_MS = 1600;
+  const play = (fn, el, ms = PLAY_MS) => {
+    if (!fx) { fn(el, 1); return; }
+    const t0 = performance.now();
+    const step = (now) => { const t = Math.min(1, (now - t0) / ms); fn(el, t); if (t < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
   };
-  fit();
 
+  const hero = scenes.find((s) => s.el.dataset.scene === 'hero');
+  const story = scenes.filter((s) => s !== hero);
+  story.forEach(({ el, fn }) => { el.classList.add('unpin'); fn(el, fx ? 0 : 1); });
+  if (hero) hero.fn(hero.el);
+
+  // The 12-week chart (illustrative): bars grow week by week once, when the chart comes into view.
+  const chart = $('.s-chart .h-chart');
+  const chartPlay = (_el, p) => chartDraw(chart, WEEKS.map((_, i) => ease(seg(p, i * 0.055, i * 0.055 + 0.4))));
+  if (chart) { chartBuild(chart); chartPlay(chart, fx ? 0 : 1); }
+
+  if (fx && 'IntersectionObserver' in window) {
+    const started = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      started.unobserve(e.target);
+      if (e.target === chart) { play(chartPlay, chart, 1800); once('hero', () => track('story_progress', { step: 'hero' })); return; }
+      const s = story.find((x) => x.el === e.target);
+      if (s) play(s.fn, s.el);
+    }), { rootMargin: '0px 0px -30% 0px' });
+    story.forEach(({ el }) => started.observe(el));
+    if (chart) started.observe(chart);
+  } else {
+    story.forEach(({ el, fn }) => fn(el, 1));
+    if (chart) chartPlay(chart, 1);
+  }
+
+  // Reading progress and the chapter bar: two cheap updates per frame while scrolling.
   let ticking = false;
   const frame = () => {
     ticking = false;
     const vh = innerHeight;
     if (bar) bar.style.setProperty('--read', (scrollY / Math.max(1, document.documentElement.scrollHeight - vh)).toFixed(4));
-    if (fx) {
-      for (const { el, fn, unpinned } of scenes) {
-        if (unpinned) continue;
-        const r = el.getBoundingClientRect();
-        if (r.bottom < -vh || r.top > vh * 1.5) continue;
-        const stage = el.firstElementChild;
-        const span = Math.max(1, r.height - stage.offsetHeight);
-        if (el._top == null) el._top = parseFloat(getComputedStyle(stage).top) || 0;
-        fn(el, clamp((el._top - r.top) / span));
-      }
-    }
-    // chapter bar: last chapter whose top has passed the middle of the screen
     let on = null;
     for (const c of chapters) if (c.el.getBoundingClientRect().top < vh * 0.45) on = c;
     chapters.forEach((c) => c.a.classList.toggle('on', c === on));
   };
   const request = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
-  if (!fx) finalState();
   frame();
   addEventListener('scroll', request, { passive: true });
-  let resizeT = 0;
+  let resizeT = 0, lastW = innerWidth;
   addEventListener('resize', () => {
     clearTimeout(resizeT);
-    resizeT = setTimeout(() => { scenes.forEach(({ el }) => { el._shift = 0; }); fit(); request(); }, 150);
+    resizeT = setTimeout(() => {
+      if (hero) hero.fn(hero.el);
+      if (chart && innerWidth !== lastW) { lastW = innerWidth; const g = chart._g; chartBuild(chart); if (g) chartDraw(chart, g); }
+      request();
+    }, 150);
   });
-  document.fonts?.ready.then(() => { fit(); request(); });
-
-  /* ---------- magnetic buttons (mouse only) ---------- */
-  if (fx && finePointer) {
-    $$('[data-magnetic]').forEach((b) => {
-      b.addEventListener('pointermove', (e) => {
-        const r = b.getBoundingClientRect();
-        b.style.transform = `translate(${((e.clientX - r.left) / r.width - 0.5) * 10}px, ${((e.clientY - r.top) / r.height - 0.5) * 8}px)`;
-      });
-      b.addEventListener('pointerleave', () => { b.style.transform = ''; });
-    });
-  }
 
   /* ---------- reveal on view + count-ups ---------- */
   const countUp = (el) => {
