@@ -727,3 +727,9 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   readable on phones. Only hard-stop tricks that draw solid shapes remain (slider fill, select arrows, +/- icons).
 - Accent: founder prefers champagne #D9A441 over Royal Purple. Champagne now marks the homepage highlights (section
   labels, key words, over-30% weeks, price rises, "Watch" dishes) and the AI Advisor icon. 9.0:1 on Obsidian, 6.5:1 on Slate.
+- "Where profit leaks" cards (founder: "look really empty"): each card now shows a small illustrative example (rising
+  chicken price, flat menu price vs rising plate cost, an invoice typed by hand, a spreadsheet last touched 01/2025, a
+  guessed "$3.??" plate cost, an unknown last price, a near-midnight clock at 1.5×, and the fix: "$2.35 · Recipe costs
+  updated"). Four across on desktop, two on tablets, one on phones; cards rise in one after another. Labels reuse
+  existing translated strings, so all 20 languages needed no new translation; RTL keeps "old → new" prices left-to-right.
+  Marked "Illustrative interface with sample data."
