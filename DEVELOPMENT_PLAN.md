@@ -737,3 +737,4 @@ Founder request: an invoice maker for private events, catering and buyouts that 
 - Removed "A card is required to start" (founder) from the homepage, pricing, FAQ, signup page and the FAQ search data,
   in all 20 languages (each translation edited by removing exactly that sentence or clause; validator passes). The site
   does not say a card is *not* needed. The app's billing page still states the charge date before the card is entered.
+- "In the app today" section (founder: hard to read): it still had the old cream background behind white text. Now Obsidian with Slate tiles, teal "Available now" badges, champagne label; all text ≥ 4.5:1.
