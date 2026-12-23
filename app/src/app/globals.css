@@ -772,13 +772,13 @@ p { margin: 0; text-wrap: pretty; }
 
 /* ===== Dark palette (founder, 2026-12-23) =====
    Obsidian #05060A background · Electric Blue #0066FF brand/buttons · Neon Teal #00E6B8 success/growth ·
-   Slate #1F2937 cards/panels · Cool Silver #A1AEBF secondary text · White #FFFFFF text · Royal Purple #7C3AED special accents.
-   Text tints for contrast on dark (WCAG AA ≥ 4.5:1): blue text #5C9BFF, purple text #A78BFA. Warnings/errors keep amber/red
+   Slate #1F2937 cards/panels · Cool Silver #A1AEBF secondary text · White #FFFFFF text · Champagne #D9A441 special accents (founder chose it over Royal Purple).
+   Text tints for contrast on dark (WCAG AA ≥ 4.5:1): blue text #5C9BFF; champagne needs no tint (8.9:1 on Obsidian, 6.0:1 on Slate). Warnings/errors keep amber/red
    (the palette has no warning color). Every color the UI uses is set here; rules above only reference these names. */
 :root {
   color-scheme: dark;
   --obsidian: #05060a; --card: #1f2937; --field: #111827; --silver: #a1aebf;
-  --teal: #00e6b8; --purple: #7c3aed; --purple-text: #a78bfa;
+  --teal: #00e6b8; --champagne: #d9a441;
   --navy-950: #05060a; --navy-900: #0b0f17; --navy-850: #111827; --navy-800: #1f2937; --navy-700: #2b3646;
   --ink: #ffffff; --charcoal: #e5e9f0;
   --slate-700: #c3ccd8; --slate-600: #a1aebf; --slate-500: #a1aebf; --slate-400: #8391a5; --slate-300: #4b5563;
@@ -801,7 +801,7 @@ p { margin: 0; text-wrap: pretty; }
 .f input, .f select, .f textarea, .month-filter select, .ev-search, .ev-lines input, .ev-lines select { color: var(--ink); }
 .app-shell { background: var(--obsidian); }
 .page-head { background: linear-gradient(160deg, var(--navy-850), var(--obsidian)); }
-.nav-item[href="/advisor"] svg { color: var(--purple-text); }
+.nav-item[href="/advisor"] svg { color: var(--champagne); }
 .flag-count, .flag-list li::before { color: var(--obsidian); }
 
 /* ===== Solid colors only (founder, 2026-12-23): no gradients, glows, fades or ledger-line patterns. ===== */

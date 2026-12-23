@@ -725,3 +725,5 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   ledger-line patterns on the website and dashboard (sidebar, page headers, sign-in, hero, pricing, chart area fill,
   skeletons now pulse instead of shimmer, blurred backdrops). The hero photo has a flat dark tint so the headline stays
   readable on phones. Only hard-stop tricks that draw solid shapes remain (slider fill, select arrows, +/- icons).
+- Accent: founder prefers champagne #D9A441 over Royal Purple. Champagne now marks the homepage highlights (section
+  labels, key words, over-30% weeks, price rises, "Watch" dishes) and the AI Advisor icon. 9.0:1 on Obsidian, 6.5:1 on Slate.
