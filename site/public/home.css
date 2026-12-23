@@ -391,3 +391,10 @@ html:not(.fx) .h-chart { display: none; }   /* without motion the hero is the ph
 .home .site-header:not(.is-open) { background: rgba(5, 6, 10, .94); }
 .chapter-bar { background: rgba(5, 6, 10, .96); }
 .tile { color: var(--ink); }
+
+/* ===== Solid colors only (founder, 2026-12-23). The hero photo keeps an even, flat dark tint so the headline stays
+   readable on phones; no fades at its edges. ===== */
+.h-shade { background: rgba(5, 6, 10, .38); }
+.h-frame::before, .h-frame::after, .leak-card::before { content: none; }
+.plate { background: rgba(255, 255, 255, .03); }
+.toy { background: var(--void); }

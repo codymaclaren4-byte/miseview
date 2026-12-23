@@ -71,7 +71,7 @@ Founder has limited coding experience: explain external setup step by step, neve
 - UI matches miseview.com (founder request, 2026-12-01): dark theme (founder palette, 2026-12-23): Obsidian #05060A background, Electric Blue
   #0066FF buttons, Neon Teal #00E6B8 success/growth, Slate #1F2937 cards, Cool Silver #A1AEBF secondary text, white text,
   Royal Purple #7C3AED special accents (AI Advisor, homepage highlights). Text tints for contrast: blue #5C9BFF, purple
-  #A78BFA. Tokens are the "Dark palette" block at the end of `globals.css` and `site/public/style.css` (the "Visual refresh" layer at the end of `globals.css`). Motion is limited to
+  #A78BFA. Tokens are the "Dark palette" block at the end of `globals.css` and `site/public/style.css`. Solid colors only: no gradients, glows or blur (founder, 2026-12-23). Motion is limited to
   hover lifts and press feedback: nothing may delay content (founder: clicks must feel instant). `(app)/loading.tsx`
   shows a skeleton the moment a tab is clicked; never make a page wait on background work (use `after()`).
 - Errors shown to users are plain-language; details go to server logs (no secrets or customer financial data in logs).

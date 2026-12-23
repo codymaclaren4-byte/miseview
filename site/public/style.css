@@ -1310,3 +1310,14 @@ html:lang(ko) .s-hero h1 .line { padding-top: .12em; }
 .stage::before { background-image: radial-gradient(rgba(255, 255, 255, .06) 1px, transparent 1px); }
 .f input, .f select, .f textarea { color: var(--ink); }
 .foot-col h2, .foot-bottom, .foot-bottom a { color: var(--slate-400); }
+
+/* ===== Solid colors only (founder, 2026-12-23): no gradients, glows, fades or ledger-line patterns. ===== */
+.hero-home { background: var(--navy-950); }
+.hero-home::before, .final::before, .stage::before { content: none; }
+.stage { background: var(--field); }
+.pain-chart .chart-frame { background: rgba(255, 255, 255, .03); }
+.plan-offer { background: var(--blue-050); }
+.ghost-rows i { background: var(--field); }
+.skel i { background: var(--line-soft); animation: solid-pulse 1.2s ease-in-out infinite alternate; }
+@keyframes solid-pulse { from { opacity: 1; } to { opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { .skel i { animation: none; } }

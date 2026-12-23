@@ -803,3 +803,19 @@ p { margin: 0; text-wrap: pretty; }
 .page-head { background: linear-gradient(160deg, var(--navy-850), var(--obsidian)); }
 .nav-item[href="/advisor"] svg { color: var(--purple-text); }
 .flag-count, .flag-list li::before { color: var(--obsidian); }
+
+/* ===== Solid colors only (founder, 2026-12-23): no gradients, glows, fades or ledger-line patterns. ===== */
+.app-side { background: var(--navy-900); }
+.app-side::before, .page-head::before, .auth-shell::before, .kpis div::before { content: none; }
+.nav-item.active { background: rgba(0, 102, 255, .22); box-shadow: inset 2px 0 0 var(--blue-on-dark); }
+.app-user .avatar { background: var(--blue); }
+.page-head { background: var(--navy-900); box-shadow: none; border: 1px solid var(--line); }
+.auth-shell { background: var(--obsidian); }
+.trial-bar { background: var(--blue-050); }
+.plan-choice { background: var(--card); }
+.skel, .page-head .skel { background: var(--line); animation: none; }
+.page-head .skel { background: rgba(255, 255, 255, .1); }
+@media (prefers-reduced-motion: no-preference) { .skel { animation: mv-pulse 1.2s ease-in-out infinite alternate; } }
+@keyframes mv-pulse { from { opacity: 1; } to { opacity: .55; } }
+:root { --glow: none; }
+.org-chip, .modal-backdrop { -webkit-backdrop-filter: none; backdrop-filter: none; } .modal-backdrop { background: rgba(5, 6, 10, .75); }

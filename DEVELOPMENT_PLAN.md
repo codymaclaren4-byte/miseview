@@ -721,3 +721,7 @@ Founder request: an invoice maker for private events, catering and buyouts that 
 - Kept light on purpose: invoice-paper mockups on the site, the printable event invoice, and the weekly recap email.
 - Automated contrast scan: 16 English site pages and all 16 dashboard pages pass (fixed the footer labels and the
   flag-count badge). Site tests 35/35, linkcheck 0 problems; app tsc clean, vitest 245/245.
+- Solid colors only (founder: gradients "look AI generated"): removed every visible gradient, glow, fade and the
+  ledger-line patterns on the website and dashboard (sidebar, page headers, sign-in, hero, pricing, chart area fill,
+  skeletons now pulse instead of shimmer, blurred backdrops). The hero photo has a flat dark tint so the headline stays
+  readable on phones. Only hard-stop tricks that draw solid shapes remain (slider fill, select arrows, +/- icons).
