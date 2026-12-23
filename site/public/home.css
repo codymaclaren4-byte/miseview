@@ -348,3 +348,19 @@ html:not(.fx) .h-chart { display: none; }   /* without motion the hero is the ph
 
 /* Right-to-left pages: the card strip starts at the right and slides the other way. */
 [dir="rtl"] .leak-track { transform: translate3d(calc(var(--p, 0) * var(--leak-shift, 0px)), 0, 0); }
+
+/* ---------- Simple motion (2026-12-23): nothing is pinned to the screen while scrolling. ----------
+   Scenes sit in normal flow and play once when they come into view (scenes.js); the hero is a still photo with the
+   headline, and the 12-week chart has its own section below it. No blur behind the bars: it is costly on phones. */
+.scene, html:not(.fx) .scene { height: auto; }
+.scene-stage, html:not(.fx) .scene-stage { position: relative; top: 0; height: auto; min-height: 0; padding: 88px 0; overflow: visible; }
+.s-hero .scene-stage, html:not(.fx) .s-hero .scene-stage { position: relative; top: 0; height: calc(100vh - var(--header-h)); height: calc(100svh - var(--header-h)); min-height: 520px; padding: 0; overflow: hidden; }
+.h-frame, .h-copy { will-change: auto; }
+.s-chart { padding: 72px 0 88px; }
+.s-chart .h-chart, html:not(.fx) .s-chart .h-chart { position: relative; inset: auto; display: grid; width: min(760px, 100%); margin: 0 auto; transform: none; opacity: 1; visibility: visible; will-change: auto; }
+.home .site-header:not(.is-open), .chapter-bar { -webkit-backdrop-filter: none; backdrop-filter: none; }
+.home .site-header:not(.is-open) { background: rgba(15, 14, 12, .94); }
+.chapter-bar { background: rgba(15, 14, 12, .96); }
+@media (max-width: 760px) { .scene-stage, html:not(.fx) .scene-stage { padding: 64px 0; } .s-chart { padding: 48px 0 64px; } .s-chart .hc-plot { height: 220px; } }
+.scan-board .paper { width: auto; min-width: 0; }
+.s-meter strong span { font-size: inherit; color: inherit; }

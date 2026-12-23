@@ -1266,3 +1266,13 @@ html:lang(he) :is(h1, h2, h3, h4, .mega, .huge, .kicker, .eyebrow, .label-head) 
 /* Language menu with 17 languages: compact two-column list that always fits on screen (scrolls if the window is very short). */
 .lang-menu ul { right: auto; inset-inline-end: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; width: max-content; min-width: 0; max-width: calc(100vw - 24px); max-height: calc(100vh - 90px); max-height: calc(100dvh - 90px); overflow-y: auto; overscroll-behavior: contain; padding: 5px; }
 .lang-menu li a { gap: 8px; padding: 7px 10px; font-size: 14px; line-height: 1.25; white-space: nowrap; }
+/* Korean and Ukrainian: system fonts after the Latin font (Korean letters and Ukrainian Cyrillic are not in it). Tagalog uses Latin letters, so it keeps Bricolage. */
+html:lang(ko) { --sans: "Bricolage Grotesque", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Nanum Gothic", sans-serif; }
+html:lang(uk) { --sans: "Bricolage Grotesque", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+html:is(:lang(ko), :lang(uk)) :is(h1, h2, h3, h4, .mega, .huge, .kicker, .eyebrow, .label-head) { letter-spacing: 0; text-transform: none; }
+html:lang(ko) body { word-break: keep-all; overflow-wrap: anywhere; }
+html:lang(ko) :is(h1, h2, h3, .mega, .huge) { line-height: 1.2; }
+html:lang(ko) .s-hero h1 .line { padding-top: .12em; }
+/* No blur behind the scrolled header: it is costly on phones while the page moves. */
+.site-header.is-scrolled, .site-header.is-open { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(255, 255, 255, .98); }
+.site-header { transition: background-color .35s, border-color .35s, color .35s; }
