@@ -710,3 +710,14 @@ Founder request: an invoice maker for private events, catering and buyouts that 
 - No green (founder, same day): "good" states (on-target food cost, savings, done/OK badges, credits) are palette blue
   (#1A5FDB text, #2675FF fills, #7FAEFF on dark). Spending chart: "Left after food cost" line is charcoal #24262C so it
   stays distinct from the blue Food sales line. The Google sign-in logo keeps Google's own colors.
+
+## 2026-12-23 — Dark palette (replaces the earlier palette the same day)
+- Founder palette: Obsidian Black #05060A (background), Electric Blue #0066FF (brand/buttons), Neon Teal #00E6B8
+  (success/growth), Slate Gray #1F2937 (cards/panels), Cool Silver #A1AEBF (secondary text), White (text), Royal Purple
+  #7C3AED (special accents). Website and dashboard are now fully dark.
+- Contrast: #0066FF and #7C3AED are below 4.5:1 as small text on dark, so text uses tints #5C9BFF and #A78BFA; buttons
+  and fills use the exact colors (white on #0066FF 4.8:1). Warnings/errors keep amber/red (no warning color in the palette).
+- Purple marks the AI Advisor nav icon and the homepage highlights (section labels, key words, over-30% weeks).
+- Kept light on purpose: invoice-paper mockups on the site, the printable event invoice, and the weekly recap email.
+- Automated contrast scan: 16 English site pages and all 16 dashboard pages pass (fixed the footer labels and the
+  flag-count badge). Site tests 35/35, linkcheck 0 problems; app tsc clean, vitest 245/245.

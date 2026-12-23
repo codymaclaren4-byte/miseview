@@ -12,9 +12,9 @@ export type TrendPoint = {
 };
 type SeriesKey = 'sales' | 'cost' | 'left';
 const SERIES: { key: SeriesKey; name: string; color: string; dash?: string }[] = [
-  { key: 'sales', name: 'Food sales', color: '#2675ff' },
-  { key: 'cost', name: 'Food cost', color: '#e8700f', dash: '6 5' },
-  { key: 'left', name: 'Left after food cost', color: '#24262c' },
+  { key: 'sales', name: 'Food sales', color: '#5c9bff' },
+  { key: 'cost', name: 'Food cost', color: '#ff8026', dash: '6 5' },
+  { key: 'left', name: 'Left after food cost', color: '#00e6b8' },
 ];
 
 const W = 760, H = 280, L = 58, R = 128, T = 16, B = 34;
@@ -86,8 +86,8 @@ export function TrendChart({ points, selected, salesVisible }: { points: TrendPo
         <svg viewBox={`0 0 ${W} ${H}`} className="trend-svg" role="img" aria-label="Food sales, food cost and what's left after food cost by month. The table below has every value.">
           <defs>
             <linearGradient id="salesFill" x1="0" x2="0" y1="0" y2="1">
-              <stop offset="0%" stopColor="#2675ff" stopOpacity=".16" />
-              <stop offset="100%" stopColor="#2675ff" stopOpacity="0" />
+              <stop offset="0%" stopColor="#5c9bff" stopOpacity=".16" />
+              <stop offset="100%" stopColor="#5c9bff" stopOpacity="0" />
             </linearGradient>
           </defs>
           {ticks.map((t) => (
@@ -107,7 +107,7 @@ export function TrendChart({ points, selected, salesVisible }: { points: TrendPo
               <g key={s.key}>
                 <path d={path(s.key)} fill="none" stroke={s.color} strokeWidth="2.5" strokeDasharray={s.dash} strokeLinejoin="round" strokeLinecap="round" className="trend-line" />
                 {points.map((p, i) => p[s.key] !== null && (
-                  <circle key={i} cx={x(i)} cy={y(p[s.key]!)} r={hover === i ? 5 : p.month === selected ? 4 : 0} fill="#fff" stroke={s.color} strokeWidth="2.5" />
+                  <circle key={i} cx={x(i)} cy={y(p[s.key]!)} r={hover === i ? 5 : p.month === selected ? 4 : 0} fill="#1f2937" stroke={s.color} strokeWidth="2.5" />
                 ))}
                 {li >= 0 && labels.get(s.key) && <text x={labels.get(s.key)!.x} y={labels.get(s.key)!.y} className="end-label" fill={s.color}>{s.name}</text>}
               </g>
@@ -123,9 +123,9 @@ export function TrendChart({ points, selected, salesVisible }: { points: TrendPo
         {hp && (
           <div className={`trend-tip${x(hover!) / W < 0.25 ? ' at-left' : x(hover!) / W > 0.7 ? ' at-right' : ''}`} style={{ left: `${(x(hover!) / W) * 100}%` }}>
             <strong>{hp.label}</strong>
-            {salesVisible && <span><i style={{ background: '#2675ff' }} />Food sales <b>{hp.salesText}</b></span>}
-            <span><i style={{ background: '#e8700f' }} />Food cost <b>{hp.costText}</b></span>
-            {salesVisible && <span><i style={{ background: '#24262c' }} />Left after food cost <b>{hp.leftText}</b></span>}
+            {salesVisible && <span><i style={{ background: '#5c9bff' }} />Food sales <b>{hp.salesText}</b></span>}
+            <span><i style={{ background: '#ff8026' }} />Food cost <b>{hp.costText}</b></span>
+            {salesVisible && <span><i style={{ background: '#00e6b8' }} />Left after food cost <b>{hp.leftText}</b></span>}
             {salesVisible && <span className="tip-pct">Food cost {hp.pctText} of food sales</span>}
           </div>
         )}
