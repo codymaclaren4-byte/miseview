@@ -733,3 +733,4 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   updated"). Four across on desktop, two on tablets, one on phones; cards rise in one after another. Labels reuse
   existing translated strings, so all 20 languages needed no new translation; RTL keeps "old → new" prices left-to-right.
   Marked "Illustrative interface with sample data."
+- The fix card now matches the others (dark card, blue outline, teal label) and its example shows what its copy says: Cost $2.35, Margin 75.8%, "Review price →" (all existing translated labels).

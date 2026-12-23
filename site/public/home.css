@@ -470,3 +470,13 @@ html:not(.fx) .h-chart { display: none; }   /* without motion the hero is the ph
 .lk-fix .p { font-size: 34px; font-weight: 700; letter-spacing: -.03em; }
 .lk-fix .t { font-size: 12.5px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--teal, #00e6b8); color: #05060a; }
 [dir="rtl"] .lk-rows .v { direction: ltr; }   /* "$4.10 → $4.67" reads old → new in every language */
+
+/* The fix card matches the other cards (founder, 2026-12-23): same dark card, marked by a blue outline and a teal label;
+   its example shows exactly what the copy promises: current cost, current margin, a clear next step. */
+.leak-card.fix { background: var(--void-2); color: var(--light); border: 1px solid var(--blue); }
+.leak-card.fix .n { color: var(--teal); }
+.leak-card.fix p { color: var(--text-mid); }
+.leak-card.fix .lk-vis { background: var(--void); border-color: var(--hair); color: var(--light); flex-direction: column; gap: 8px; }
+.lk-fix .r { font-size: 14px; }
+.lk-fix .r:last-child .l { color: var(--blue-text); font-weight: 600; }
+.lk-fix .go { color: var(--blue-text); }

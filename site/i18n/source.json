@@ -627,8 +627,17 @@
   ]
  },
  {
-  "id": "074ab1871c9c",
-  "text": "Recipe costs updated",
+  "id": "64ae43e8fe76",
+  "text": "Cost",
+  "pages": [
+   "index",
+   "product",
+   "demo"
+  ]
+ },
+ {
+  "id": "584a3de23aee",
+  "text": "Review price",
   "pages": [
    "index"
   ],
@@ -3012,14 +3021,6 @@
  {
   "id": "1e5ff9e500c2",
   "text": "Qty",
-  "pages": [
-   "product",
-   "demo"
-  ]
- },
- {
-  "id": "64ae43e8fe76",
-  "text": "Cost",
   "pages": [
    "product",
    "demo"
@@ -6198,6 +6199,12 @@
   "script": true
  },
  {
+  "id": "074ab1871c9c",
+  "text": "Recipe costs updated",
+  "pages": [],
+  "script": true
+ },
+ {
   "id": "d91ebf5887cf",
   "text": "Watch",
   "pages": [],
@@ -6458,12 +6465,6 @@
  {
   "id": "cef0efe31b8c",
   "text": "cost {cost} · food cost {fc}",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "584a3de23aee",
-  "text": "Review price",
   "pages": [],
   "script": true
  }
