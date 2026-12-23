@@ -35,10 +35,10 @@
   --blue-050: #eaf1ff;
   --blue-100: #d4e3ff;
   --blue-on-dark: #7faeff;
-  --green: #0b7f57;
-  --green-500: #12a06f;
-  --green-050: #e7f5ee;
-  --green-on-dark: #4fd39c;
+  --green: #1a5fdb;
+  --green-500: #2675ff;
+  --green-050: #eaf1ff;
+  --green-on-dark: #7faeff;
   --red: #b93a26;
   --red-050: #fbece8;
   --red-on-dark: #ff8a73;
@@ -177,7 +177,7 @@ table { border-collapse: collapse; width: 100%; }
   padding: 3px 8px; border-radius: var(--r-sm); border: 1px solid var(--line); color: var(--slate-600); background: #fff; white-space: nowrap;
 }
 .status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
-.status-live { color: var(--green); border-color: #bfe3d2; background: var(--green-050); }
+.status-live { color: var(--green); border-color: #c7dbff; background: var(--green-050); }
 .status-dev { color: var(--blue-text); border-color: var(--blue-100); background: var(--blue-050); }
 .status-planned { color: var(--slate-600); }
 .status-sample { color: var(--slate-600); background: var(--mist); }
@@ -991,7 +991,7 @@ form.is-sent .form-success { display: block; }
 .card-head b { font-size: 1.1rem; letter-spacing: -.015em; display: block; }
 .card-head small { color: var(--slate-500); font-size: 13.5px; display: block; margin-top: 2px; }
 .chip { display: inline-flex; align-items: center; gap: 4px; font-family: var(--mono); font-size: 11px; letter-spacing: .05em; text-transform: uppercase; font-weight: 500; padding: 3px 8px; border-radius: var(--r-sm); background: var(--mist); color: var(--slate-600); border: 1px solid var(--line); white-space: nowrap; }
-.chip.ok { background: var(--green-050); color: var(--green); border-color: #bfe3d2; }
+.chip.ok { background: var(--green-050); color: var(--green); border-color: #c7dbff; }
 .chip.alert { background: var(--amber-050); color: var(--amber); border-color: #f0d9a8; }
 .checks-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }

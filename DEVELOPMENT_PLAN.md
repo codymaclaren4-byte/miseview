@@ -707,3 +707,6 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   uses #1A5FDB (5.0:1); orange text on light backgrounds uses #A8480A (5.2–5.8:1). Buttons keep #2675FF.
 - Found and fixed: ko/tl/uk were missing from the language list in tools/i18n.mjs (their pages existed, but a full
   build skipped them). Now registered; site tests 35/35, linkcheck 244 pages 0 problems; app tsc clean, vitest 245/245.
+- No green (founder, same day): "good" states (on-target food cost, savings, done/OK badges, credits) are palette blue
+  (#1A5FDB text, #2675FF fills, #7FAEFF on dark). Spending chart: "Left after food cost" line is charcoal #24262C so it
+  stays distinct from the blue Food sales line. The Google sign-in logo keeps Google's own colors.

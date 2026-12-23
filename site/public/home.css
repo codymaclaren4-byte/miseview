@@ -129,7 +129,7 @@ html:not(.fx) .statement .w{ color: #fff; }
 .xchip em { font-style: normal; font-weight: 800; color: #fff; font-size: 15px; }
 .xchip span { color: var(--text-dim); font-size: 12px; }
 .xchip .delta { font-size: 12px; color: var(--ember); }
-.xchip.check { border-color: rgba(79, 211, 156, .45); background: rgba(79, 211, 156, .08); }
+.xchip.check { border-color: rgba(127, 174, 255, .45); background: rgba(127, 174, 255, .08); }
 .xchip.check strong { color: var(--mint); }
 html:not(.fx) .xchip{ opacity: 1; transform: none; }
 @media (max-width: 960px) {

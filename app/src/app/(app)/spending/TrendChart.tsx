@@ -14,7 +14,7 @@ type SeriesKey = 'sales' | 'cost' | 'left';
 const SERIES: { key: SeriesKey; name: string; color: string; dash?: string }[] = [
   { key: 'sales', name: 'Food sales', color: '#2675ff' },
   { key: 'cost', name: 'Food cost', color: '#e8700f', dash: '6 5' },
-  { key: 'left', name: 'Left after food cost', color: '#0f9465' },
+  { key: 'left', name: 'Left after food cost', color: '#24262c' },
 ];
 
 const W = 760, H = 280, L = 58, R = 128, T = 16, B = 34;
@@ -125,7 +125,7 @@ export function TrendChart({ points, selected, salesVisible }: { points: TrendPo
             <strong>{hp.label}</strong>
             {salesVisible && <span><i style={{ background: '#2675ff' }} />Food sales <b>{hp.salesText}</b></span>}
             <span><i style={{ background: '#e8700f' }} />Food cost <b>{hp.costText}</b></span>
-            {salesVisible && <span><i style={{ background: '#0f9465' }} />Left after food cost <b>{hp.leftText}</b></span>}
+            {salesVisible && <span><i style={{ background: '#24262c' }} />Left after food cost <b>{hp.leftText}</b></span>}
             {salesVisible && <span className="tip-pct">Food cost {hp.pctText} of food sales</span>}
           </div>
         )}

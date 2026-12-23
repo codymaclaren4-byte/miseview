@@ -43,7 +43,7 @@ export function recapEmail(r: Recap, orgName: string, appUrl: string, unsubscrib
   <tr><td style="padding:20px 24px">
     <p style="margin:0 0 8px;font:15px/1.5 Arial,sans-serif;color:#0b1b33">${esc(r.headline)}</p>
     ${r.items.length ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:8px">${items}</table>` : ''}
-    ${r.savings.map((x) => `<p style="margin:12px 0 0;font:14px/1.45 Arial,sans-serif;color:#0a7652"><strong>Good news:</strong> ${esc(x.title)} (saved about ${esc(formatMoney(x.weekly, 'USD', 0))} last week).</p>`).join('')}
+    ${r.savings.map((x) => `<p style="margin:12px 0 0;font:14px/1.45 Arial,sans-serif;color:#1a5fdb"><strong>Good news:</strong> ${esc(x.title)} (saved about ${esc(formatMoney(x.weekly, 'USD', 0))} last week).</p>`).join('')}
     ${r.notes.map((n) => `<p style="margin:12px 0 0;font:13px/1.45 Arial,sans-serif;color:#6b7686">${esc(n)}</p>`).join('')}
     <p style="margin:20px 0 0"><a href="${esc(link('/'))}" style="display:inline-block;background:#2675ff;color:#fff;font:700 14px Arial,sans-serif;padding:11px 18px;border-radius:8px;text-decoration:none">Open MiseView</a></p>
   </td></tr>

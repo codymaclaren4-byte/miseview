@@ -8,7 +8,7 @@
   --slate-700: #3a4453; --slate-600: #4a5566; --slate-500: #5d6878; --slate-400: #8994a4; --slate-300: #b6bec9;
   --line: #e4e0d8; --line-soft: #ece8e0; --line-strong: #d2ccc0; --mist: #eeeaf4; --paper: #f4f1ea;
   --blue: #2675ff; --blue-600: #1a5fdb; --blue-text: #1a5fdb; --blue-050: #eaf1ff; --blue-100: #d4e3ff;
-  --green: #0a7652; --green-050: #e7f5ee;
+  --green: #1a5fdb; --green-050: #eaf1ff;
   --red: #b93a26; --red-050: #fbece8;
   --amber: #a8480a; --amber-050: #fff0e3;
   --sans: "Geist", ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
@@ -426,7 +426,7 @@ p { margin: 0; text-wrap: pretty; }
    ===================================================================================================== */
 :root {
   --r-lg: 12px; --r-xl: 16px;
-  --blue-on-dark: #7faeff; --green-on-dark: #4fd39c; --green-500: #12a06f;
+  --blue-on-dark: #7faeff; --green-on-dark: #7faeff; --green-500: #2675ff;
   --navy-line: rgba(255, 255, 255, .1); --navy-line-strong: rgba(255, 255, 255, .18);
   --card-shadow: 0 1px 2px rgba(9, 11, 16, .05), 0 8px 24px -14px rgba(9, 11, 16, .22);
   --glow: 0 8px 22px -8px rgba(38, 117, 255, .65);
@@ -556,7 +556,7 @@ p { margin: 0; text-wrap: pretty; }
 
 /* ---- Notices and badges ---- */
 .notice { border: 1px solid var(--blue-100); box-shadow: inset 3px 0 0 var(--blue); border-radius: 10px; padding: 12px 14px; }
-.notice.ok { border-color: #c9eadb; box-shadow: inset 3px 0 0 var(--green-500); }
+.notice.ok { border-color: #c7dbff; box-shadow: inset 3px 0 0 var(--green-500); }
 .notice.warn-notice { border-color: #ffd2b0; box-shadow: inset 3px 0 0 #ff8026; }
 .badge { letter-spacing: .005em; }
 .badge-ok::before, .badge-bad::before, .badge-warn::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; margin-right: 6px; }
@@ -668,7 +668,7 @@ p { margin: 0; text-wrap: pretty; }
 .app-foot a { color: var(--slate-500); text-decoration: underline; text-underline-offset: 2px; }
 .app-foot a:hover { color: var(--ink); }
 .renewal-consent { margin: 0 0 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--mist); }
-/* Accessibility (WCAG AA contrast): text colors adjusted Dec 2026 — green #0a7652 (5.0:1 on its badge), sidebar labels, chart axes. */
+/* Accessibility (WCAG AA contrast): text colors adjusted Dec 2026 — green #1a5fdb (5.0:1 on its badge), sidebar labels, chart axes. */
 .hp { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 /* Weekly recap card (Overview): biggest money leaks, each with its dollars a week in a left column. */
 .recap-card { background: #fff; box-shadow: var(--card-shadow); border-left: 3px solid var(--blue); }
@@ -754,7 +754,7 @@ p { margin: 0; text-wrap: pretty; }
 .ev-doc-totals .ev-paid dt { color: #444; font-size: 13.5px; }
 .ev-doc-note { margin-top: 18px; }
 .ev-stamp { position: absolute; top: 120px; right: 40px; transform: rotate(-14deg); border: 4px solid currentColor; border-radius: 8px; padding: 4px 18px; font-size: 40px; font-weight: 800; letter-spacing: .1em; opacity: .22; pointer-events: none; }
-.ev-stamp.paid { color: #127a3e; }
+.ev-stamp.paid { color: #1a5fdb; }
 .ev-stamp.void { color: #b42318; }
 @media (max-width: 900px) {
   .ev-two, .ev-charges, .ev-doc-parties { grid-template-columns: 1fr; }
