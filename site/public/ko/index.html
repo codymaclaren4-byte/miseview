@@ -28,7 +28,7 @@
 <link rel="alternate" hreflang="am" href="https://miseview.com/am/">
 <link rel="alternate" hreflang="he" href="https://miseview.com/he/">
 <link rel="alternate" hreflang="x-default" href="https://miseview.com/">
-<meta name="theme-color" content="#081426">
+<meta name="theme-color" content="#0d1017">
 <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
@@ -74,7 +74,7 @@
 </div>
 <main id="main">
 <div class="read-progress" aria-hidden="true"></div>
-<section class="cine scene s-hero" data-scene="hero" style="--len:300vh" aria-labelledby="hero-h">
+<section class="cine scene s-hero" data-scene="hero" aria-labelledby="hero-h">
   <div class="scene-stage">
     <div class="h-photo">
       <div class="h-frame">
@@ -83,26 +83,12 @@
       <div class="h-shade" aria-hidden="true"></div>
       <div class="h-dim" aria-hidden="true"></div>
     </div>
-    <figure class="h-chart" aria-labelledby="hc-cap">
-      <div class="hc-head">
-        <div><span class="hc-k">식자재 원가를 뺀 금액 · 인건비·임대료 차감 전</span><strong class="tnum" data-kept>$0</strong></div>
-        <div class="hc-fc"><span class="hc-k">이번 주 식자재 원가</span><strong class="tnum" data-fc>—</strong></div>
-      </div>
-      <div class="hc-plot">
-        <svg viewBox="0 0 640 260" preserveAspectRatio="none" aria-hidden="true" data-plot></svg>
-        <div class="hc-note" data-note="5"><b>6주차 · 닭고기 10.8% 인상</b><span>식자재 원가율 31.4%로 급등</span></div>
-        <div class="hc-note" data-note="7"><b>8주차 · 알림 확인 후 가격 재조정</b><span>다시 30% 미만, 계속 하락 중</span></div>
-        <div class="hc-tip" role="status" aria-live="polite" hidden></div>
-      </div>
-      <div class="hc-legend" aria-hidden="true"><span><i class="lg-kept"></i>남은 금액</span><span><i class="lg-fc"></i>식자재 원가</span><span><i class="lg-spike"></i>30% 초과</span><span class="hc-weeks">12주</span></div>
-      <figcaption id="hc-cap" class="hc-foot">예시: 가상의 레스토랑의 12주간 매출을 식자재 원가와 남은 금액으로 나눈 것입니다. 실제 고객 결과가 아닙니다.</figcaption>
-    </figure>
     <a class="h-credit" href="https://unsplash.com/photos/torn-receipts-hanging-from-a-metal-dispenser-s26Waan4roY" rel="noopener" target="_blank">사진: mediha ekici / Unsplash</a>
     <div class="container h-copy">
       <h1 id="hero-h" class="mega"><span class="line"><span>원가를 파악하고,</span></span><span class="line"><span>이익을 지키세요.</span></span></h1>
       <p class="lede-xl fade-in">거래처 인보이스를 사진으로 찍으세요. MiseView가 모든 항목을 읽고, 파운드당 실제로 얼마를 내는지 계산해, 메뉴의 모든 요리에 어떤 영향을 주는지 보여 드립니다.</p>
       <div class="h-foot fade-in d2">
-        <a class="pill-cta blue" data-magnetic href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="hero">무료로 시작 · 이후<span class="pl"> 매장당</span> 월 $179 <span class="arr" aria-hidden="true">→</span></a>
+        <a class="pill-cta blue" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="hero">무료로 시작 · 이후<span class="pl"> 매장당</span> 월 $179 <span class="arr" aria-hidden="true">→</span></a>
         <dl class="h-specs">
           <div><dt>인보이스당</dt><dd>사진 1장</dd></div>
           <div><dt>검증</dt><dd>모든 항목</dd></div>
@@ -120,7 +106,26 @@
   </div>
 </nav>
 
-<section class="cine scene s-scan" id="how-it-works" data-scene="scan" style="--len:320vh" aria-labelledby="scan-h">
+<section class="cine s-chart">
+  <div class="container">
+    <figure class="h-chart" aria-labelledby="hc-cap">
+      <div class="hc-head">
+        <div><span class="hc-k">식자재 원가를 뺀 금액 · 인건비·임대료 차감 전</span><strong class="tnum" data-kept>$0</strong></div>
+        <div class="hc-fc"><span class="hc-k">이번 주 식자재 원가</span><strong class="tnum" data-fc>—</strong></div>
+      </div>
+      <div class="hc-plot">
+        <svg viewBox="0 0 640 260" preserveAspectRatio="none" aria-hidden="true" data-plot></svg>
+        <div class="hc-note" data-note="5"><b>6주차 · 닭고기 10.8% 인상</b><span>식자재 원가율 31.4%로 급등</span></div>
+        <div class="hc-note" data-note="7"><b>8주차 · 알림 확인 후 가격 재조정</b><span>다시 30% 미만, 계속 하락 중</span></div>
+        <div class="hc-tip" role="status" aria-live="polite" hidden></div>
+      </div>
+      <div class="hc-legend" aria-hidden="true"><span><i class="lg-kept"></i>남은 금액</span><span><i class="lg-fc"></i>식자재 원가</span><span><i class="lg-spike"></i>30% 초과</span><span class="hc-weeks">12주</span></div>
+      <figcaption id="hc-cap" class="hc-foot">예시: 가상의 레스토랑의 12주간 매출을 식자재 원가와 남은 금액으로 나눈 것입니다. 실제 고객 결과가 아닙니다.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cine scene s-scan" id="how-it-works" data-scene="scan" aria-labelledby="scan-h">
   <div class="scene-stage"><div class="container">
     <div class="s-copy">
       <p class="kicker">01 · 촬영 및 추출</p>
@@ -158,7 +163,7 @@
   </div></div>
 </section>
 
-<section class="cine scene s-ripple" id="ripple" data-scene="ripple" style="--len:300vh" aria-labelledby="ripple-h">
+<section class="cine scene s-ripple" id="ripple" data-scene="ripple" aria-labelledby="ripple-h">
   <div class="scene-stage"><div class="container">
     <div class="ripple-head">
       <div>
@@ -182,11 +187,11 @@
   </div></div>
 </section>
 
-<section class="cine scene s-margin" data-scene="margin" style="--len:240vh" aria-labelledby="margin-h">
+<section class="cine scene s-margin" data-scene="margin" aria-labelledby="margin-h">
   <div class="scene-stage"><div class="container">
     <div class="ring-wrap">
       <svg viewBox="-220 -220 440 440" aria-hidden="true">
-        <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eceae6"/><stop offset="1" stop-color="#eceae6"/></linearGradient></defs>
+        <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f1ea"/><stop offset="1" stop-color="#f4f1ea"/></linearGradient></defs>
         <circle class="track" r="200"/>
         <circle class="cost" r="200" style="stroke-dasharray:0 2000"/>
         <circle class="profit" r="200" style="stroke-dasharray:0 2000"/>
@@ -207,13 +212,13 @@
   </div></div>
 </section>
 
-<section class="cine scene statement" data-scene="statement" style="--len:220vh" aria-label="문제점">
+<section class="cine scene statement" data-scene="statement" aria-label="문제점">
   <div class="scene-stage"><div class="container">
     <p><span class="w">파운드당</span> <span class="w">겨우</span> <span class="w">몇</span> <span class="w">센트</span> <span class="w">차이.</span> <span class="w">인보이스가</span> <span class="w">한</span> <span class="w">장</span> <span class="w">한</span> <span class="w">장</span> <span class="w">쌓일</span> <span class="w">때마다.</span> <span class="w">메뉴</span> <span class="w">가격은</span> <span class="w">그대로인데,</span> <span class="w">매장의</span> <span class="w">마진은</span> <span class="w hot">아무도</span> <span class="w hot">모르게</span> <span class="w hot">조용히</span> <span class="w hot">뒷문으로</span> <span class="w hot">새어</span> <span class="w hot">나갑니다.</span></p>
   </div></div>
 </section>
 
-<section class="cine scene s-leak" data-scene="leak" style="--len:280vh" aria-labelledby="leak-h">
+<section class="cine scene s-leak" data-scene="leak" aria-labelledby="leak-h">
   <div class="scene-stage">
     <div class="container leak-head">
       <div><p class="kicker">이익이 새는 곳</p><h2 id="leak-h" class="huge">작은 누수가<br>매주 반복됩니다.</h2></div>

@@ -698,3 +698,12 @@ Founder request: an invoice maker for private events, catering and buyouts that 
 - Champagne accent #D9A441 (founder) on the dark homepage sections only: section labels, the highlighted words of the
   "walks out the back door" line, the over-30% weeks in the chart, price-rise labels and the "Watch" state in the
   chicken-price toy. Blue stays the action color (buttons, links). Contrast on the dark background ≈ 8.6:1.
+
+## 2026-12-23 — New color palette (website and dashboard)
+- Founder palette: blue #2675FF, cool black #090B10, warm black #100C09, off-white #F4F1EA, lavender #EEEAF4, orange #FF8026.
+- Applied by exact color swaps (navy → cool black, white page background → off-white, light greys → lavender/warm,
+  amber warnings → orange, champagne accent → orange). The homepage hero photo keeps its warm black.
+- Accessibility: palette blue on off-white is 3.7:1, below the 4.5:1 text minimum, so blue *text* on light backgrounds
+  uses #1A5FDB (5.0:1); orange text on light backgrounds uses #A8480A (5.2–5.8:1). Buttons keep #2675FF.
+- Found and fixed: ko/tl/uk were missing from the language list in tools/i18n.mjs (their pages existed, but a full
+  build skipped them). Now registered; site tests 35/35, linkcheck 244 pages 0 problems; app tsc clean, vitest 245/245.

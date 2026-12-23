@@ -3,8 +3,8 @@
   "short_name": "MiseView",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#081426",
-  "theme_color": "#081426",
+  "background_color": "#0d1017",
+  "theme_color": "#0d1017",
   "icons": [
     {
       "src": "/apple-touch-icon.png",

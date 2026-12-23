@@ -12,8 +12,8 @@ export type TrendPoint = {
 };
 type SeriesKey = 'sales' | 'cost' | 'left';
 const SERIES: { key: SeriesKey; name: string; color: string; dash?: string }[] = [
-  { key: 'sales', name: 'Food sales', color: '#1f5bff' },
-  { key: 'cost', name: 'Food cost', color: '#c27a0e', dash: '6 5' },
+  { key: 'sales', name: 'Food sales', color: '#2675ff' },
+  { key: 'cost', name: 'Food cost', color: '#e8700f', dash: '6 5' },
   { key: 'left', name: 'Left after food cost', color: '#0f9465' },
 ];
 
@@ -86,8 +86,8 @@ export function TrendChart({ points, selected, salesVisible }: { points: TrendPo
         <svg viewBox={`0 0 ${W} ${H}`} className="trend-svg" role="img" aria-label="Food sales, food cost and what's left after food cost by month. The table below has every value.">
           <defs>
             <linearGradient id="salesFill" x1="0" x2="0" y1="0" y2="1">
-              <stop offset="0%" stopColor="#1f5bff" stopOpacity=".16" />
-              <stop offset="100%" stopColor="#1f5bff" stopOpacity="0" />
+              <stop offset="0%" stopColor="#2675ff" stopOpacity=".16" />
+              <stop offset="100%" stopColor="#2675ff" stopOpacity="0" />
             </linearGradient>
           </defs>
           {ticks.map((t) => (
@@ -123,8 +123,8 @@ export function TrendChart({ points, selected, salesVisible }: { points: TrendPo
         {hp && (
           <div className={`trend-tip${x(hover!) / W < 0.25 ? ' at-left' : x(hover!) / W > 0.7 ? ' at-right' : ''}`} style={{ left: `${(x(hover!) / W) * 100}%` }}>
             <strong>{hp.label}</strong>
-            {salesVisible && <span><i style={{ background: '#1f5bff' }} />Food sales <b>{hp.salesText}</b></span>}
-            <span><i style={{ background: '#c27a0e' }} />Food cost <b>{hp.costText}</b></span>
+            {salesVisible && <span><i style={{ background: '#2675ff' }} />Food sales <b>{hp.salesText}</b></span>}
+            <span><i style={{ background: '#e8700f' }} />Food cost <b>{hp.costText}</b></span>
             {salesVisible && <span><i style={{ background: '#0f9465' }} />Left after food cost <b>{hp.leftText}</b></span>}
             {salesVisible && <span className="tip-pct">Food cost {hp.pctText} of food sales</span>}
           </div>

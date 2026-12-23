@@ -136,6 +136,21 @@
   to = "/he/404.html"
   status = 404
 
+[[redirects]]
+  from = "/ko/*"
+  to = "/ko/404.html"
+  status = 404
+
+[[redirects]]
+  from = "/tl/*"
+  to = "/tl/404.html"
+  status = 404
+
+[[redirects]]
+  from = "/uk/*"
+  to = "/uk/404.html"
+  status = 404
+
 [[headers]]
   for = "/*"
   [headers.values]
