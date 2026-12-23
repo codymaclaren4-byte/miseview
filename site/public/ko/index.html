@@ -28,7 +28,7 @@
 <link rel="alternate" hreflang="am" href="https://miseview.com/am/">
 <link rel="alternate" hreflang="he" href="https://miseview.com/he/">
 <link rel="alternate" hreflang="x-default" href="https://miseview.com/">
-<meta name="theme-color" content="#081426">
+<meta name="theme-color" content="#05060a">
 <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
@@ -74,7 +74,7 @@
 </div>
 <main id="main">
 <div class="read-progress" aria-hidden="true"></div>
-<section class="cine scene s-hero" data-scene="hero" style="--len:300vh" aria-labelledby="hero-h">
+<section class="cine scene s-hero" data-scene="hero" aria-labelledby="hero-h">
   <div class="scene-stage">
     <div class="h-photo">
       <div class="h-frame">
@@ -83,26 +83,12 @@
       <div class="h-shade" aria-hidden="true"></div>
       <div class="h-dim" aria-hidden="true"></div>
     </div>
-    <figure class="h-chart" aria-labelledby="hc-cap">
-      <div class="hc-head">
-        <div><span class="hc-k">식자재 원가를 뺀 금액 · 인건비·임대료 차감 전</span><strong class="tnum" data-kept>$0</strong></div>
-        <div class="hc-fc"><span class="hc-k">이번 주 식자재 원가</span><strong class="tnum" data-fc>—</strong></div>
-      </div>
-      <div class="hc-plot">
-        <svg viewBox="0 0 640 260" preserveAspectRatio="none" aria-hidden="true" data-plot></svg>
-        <div class="hc-note" data-note="5"><b>6주차 · 닭고기 10.8% 인상</b><span>식자재 원가율 31.4%로 급등</span></div>
-        <div class="hc-note" data-note="7"><b>8주차 · 알림 확인 후 가격 재조정</b><span>다시 30% 미만, 계속 하락 중</span></div>
-        <div class="hc-tip" role="status" aria-live="polite" hidden></div>
-      </div>
-      <div class="hc-legend" aria-hidden="true"><span><i class="lg-kept"></i>남은 금액</span><span><i class="lg-fc"></i>식자재 원가</span><span><i class="lg-spike"></i>30% 초과</span><span class="hc-weeks">12주</span></div>
-      <figcaption id="hc-cap" class="hc-foot">예시: 가상의 레스토랑의 12주간 매출을 식자재 원가와 남은 금액으로 나눈 것입니다. 실제 고객 결과가 아닙니다.</figcaption>
-    </figure>
     <a class="h-credit" href="https://unsplash.com/photos/torn-receipts-hanging-from-a-metal-dispenser-s26Waan4roY" rel="noopener" target="_blank">사진: mediha ekici / Unsplash</a>
     <div class="container h-copy">
       <h1 id="hero-h" class="mega"><span class="line"><span>원가를 파악하고,</span></span><span class="line"><span>이익을 지키세요.</span></span></h1>
       <p class="lede-xl fade-in">거래처 인보이스를 사진으로 찍으세요. MiseView가 모든 항목을 읽고, 파운드당 실제로 얼마를 내는지 계산해, 메뉴의 모든 요리에 어떤 영향을 주는지 보여 드립니다.</p>
       <div class="h-foot fade-in d2">
-        <a class="pill-cta blue" data-magnetic href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="hero">무료로 시작 · 이후<span class="pl"> 매장당</span> 월 $179 <span class="arr" aria-hidden="true">→</span></a>
+        <a class="pill-cta blue" href="https://app.miseview.com/signup" data-track="cta_click" data-track-location="hero">무료로 시작 · 이후<span class="pl"> 매장당</span> 월 $179 <span class="arr" aria-hidden="true">→</span></a>
         <dl class="h-specs">
           <div><dt>인보이스당</dt><dd>사진 1장</dd></div>
           <div><dt>검증</dt><dd>모든 항목</dd></div>
@@ -120,7 +106,26 @@
   </div>
 </nav>
 
-<section class="cine scene s-scan" id="how-it-works" data-scene="scan" style="--len:320vh" aria-labelledby="scan-h">
+<section class="cine s-chart">
+  <div class="container">
+    <figure class="h-chart" aria-labelledby="hc-cap">
+      <div class="hc-head">
+        <div><span class="hc-k">식자재 원가를 뺀 금액 · 인건비·임대료 차감 전</span><strong class="tnum" data-kept>$0</strong></div>
+        <div class="hc-fc"><span class="hc-k">이번 주 식자재 원가</span><strong class="tnum" data-fc>—</strong></div>
+      </div>
+      <div class="hc-plot">
+        <svg viewBox="0 0 640 260" preserveAspectRatio="none" aria-hidden="true" data-plot></svg>
+        <div class="hc-note" data-note="5"><b>6주차 · 닭고기 10.8% 인상</b><span>식자재 원가율 31.4%로 급등</span></div>
+        <div class="hc-note" data-note="7"><b>8주차 · 알림 확인 후 가격 재조정</b><span>다시 30% 미만, 계속 하락 중</span></div>
+        <div class="hc-tip" role="status" aria-live="polite" hidden></div>
+      </div>
+      <div class="hc-legend" aria-hidden="true"><span><i class="lg-kept"></i>남은 금액</span><span><i class="lg-fc"></i>식자재 원가</span><span><i class="lg-spike"></i>30% 초과</span><span class="hc-weeks">12주</span></div>
+      <figcaption id="hc-cap" class="hc-foot">예시: 가상의 레스토랑의 12주간 매출을 식자재 원가와 남은 금액으로 나눈 것입니다. 실제 고객 결과가 아닙니다.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cine scene s-scan" id="how-it-works" data-scene="scan" aria-labelledby="scan-h">
   <div class="scene-stage"><div class="container">
     <div class="s-copy">
       <p class="kicker">01 · 촬영 및 추출</p>
@@ -158,7 +163,7 @@
   </div></div>
 </section>
 
-<section class="cine scene s-ripple" id="ripple" data-scene="ripple" style="--len:300vh" aria-labelledby="ripple-h">
+<section class="cine scene s-ripple" id="ripple" data-scene="ripple" aria-labelledby="ripple-h">
   <div class="scene-stage"><div class="container">
     <div class="ripple-head">
       <div>
@@ -182,11 +187,11 @@
   </div></div>
 </section>
 
-<section class="cine scene s-margin" data-scene="margin" style="--len:240vh" aria-labelledby="margin-h">
+<section class="cine scene s-margin" data-scene="margin" aria-labelledby="margin-h">
   <div class="scene-stage"><div class="container">
     <div class="ring-wrap">
       <svg viewBox="-220 -220 440 440" aria-hidden="true">
-        <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eceae6"/><stop offset="1" stop-color="#eceae6"/></linearGradient></defs>
+        
         <circle class="track" r="200"/>
         <circle class="cost" r="200" style="stroke-dasharray:0 2000"/>
         <circle class="profit" r="200" style="stroke-dasharray:0 2000"/>
@@ -207,28 +212,29 @@
   </div></div>
 </section>
 
-<section class="cine scene statement" data-scene="statement" style="--len:220vh" aria-label="문제점">
+<section class="cine scene statement" data-scene="statement" aria-label="문제점">
   <div class="scene-stage"><div class="container">
     <p><span class="w">파운드당</span> <span class="w">겨우</span> <span class="w">몇</span> <span class="w">센트</span> <span class="w">차이.</span> <span class="w">인보이스가</span> <span class="w">한</span> <span class="w">장</span> <span class="w">한</span> <span class="w">장</span> <span class="w">쌓일</span> <span class="w">때마다.</span> <span class="w">메뉴</span> <span class="w">가격은</span> <span class="w">그대로인데,</span> <span class="w">매장의</span> <span class="w">마진은</span> <span class="w hot">아무도</span> <span class="w hot">모르게</span> <span class="w hot">조용히</span> <span class="w hot">뒷문으로</span> <span class="w hot">새어</span> <span class="w hot">나갑니다.</span></p>
   </div></div>
 </section>
 
-<section class="cine scene s-leak" data-scene="leak" style="--len:280vh" aria-labelledby="leak-h">
+<section class="cine scene s-leak" data-scene="leak" aria-labelledby="leak-h">
   <div class="scene-stage">
     <div class="container leak-head">
       <div><p class="kicker">이익이 새는 곳</p><h2 id="leak-h" class="huge">작은 누수가<br>매주 반복됩니다.</h2></div>
       <p class="lede-xl" style="margin:0;max-width:24em">접시당 몇 푼이 일 년이면 수천 달러가 됩니다. 그 돈이 새는 곳은 이렇습니다.</p>
     </div>
     <div class="leak-track">
-      <article class="leak-card"><span class="n">01</span><div><h3>아무도 모르는 사이 가격이 오릅니다.</h3><p>인보이스가 올 때마다 파운드당 몇 센트씩.</p></div></article>
-      <article class="leak-card"><span class="n">02</span><div><h3>메뉴 가격은 그대로입니다.</h3><p>메뉴 가격은 작년 원가를 기준으로 정해졌습니다.</p></div></article>
-      <article class="leak-card"><span class="n">03</span><div><h3>매니저가 인보이스를 직접 입력합니다.</h3><p>홀에 있어야 할 시간을 책상에서 보냅니다.</p></div></article>
-      <article class="leak-card"><span class="n">04</span><div><h3>레시피 스프레드시트는 금방 낡습니다.</h3><p>한 번 원가를 계산한 뒤 거의 손대지 않습니다.</p></div></article>
-      <article class="leak-card"><span class="n">05</span><div><h3>접시당 원가는 추측일 뿐입니다.</h3><p>마진율은 측정값이 아니라 추정치입니다.</p></div></article>
-      <article class="leak-card"><span class="n">06</span><div><h3>주문은 감으로 나갑니다.</h3><p>지난달 얼마에 샀는지 알 수 없습니다.</p></div></article>
-      <article class="leak-card"><span class="n">07</span><div><h3>서류 작업이 초과 근무가 됩니다.</h3><p>근무가 끝난 뒤, 종종 초과 근무 수당이 붙는 시간에 처리됩니다.</p></div></article>
-      <article class="leak-card fix"><span class="n">해결책</span><div><h3>일이 생긴 그날 바로 확인하세요.</h3><p>MiseView는 모든 인보이스를 최신 원가, 최신 마진율, 그리고 분명한 다음 단계로 바꿔 줍니다.</p></div></article>
+      <article class="leak-card"><span class="n">01</span><div class="lk-vis lk-rise" aria-hidden="true"><span style="--h:22px"><i></i><b>$2.12</b></span><span style="--h:36px"><i></i><b>$2.19</b></span><span class="hot" style="--h:56px"><i></i><b>$2.35</b></span></div><div><h3>아무도 모르는 사이 가격이 오릅니다.</h3><p>인보이스가 올 때마다 파운드당 몇 센트씩.</p></div></article>
+      <article class="leak-card"><span class="n">02</span><div class="lk-vis lk-rows" aria-hidden="true"><div class="r"><div class="l">메뉴 가격</div><div class="v"><b>$16.00</b><em>→</em><b>$16.00</b></div></div><div class="r hot"><div class="l">접시당 원가</div><div class="v"><b>$4.10</b><em>→</em><b>$4.67</b></div></div></div><div><h3>메뉴 가격은 그대로입니다.</h3><p>메뉴 가격은 작년 원가를 기준으로 정해졌습니다.</p></div></article>
+      <article class="leak-card"><span class="n">03</span><div class="lk-vis lk-typing" aria-hidden="true"><div class="sheet"><i></i><i></i><i class="cur"></i><i class="todo"></i></div><div class="count"><b>38/112</b><span><i style="width:34%"></i></span></div></div><div><h3>매니저가 인보이스를 직접 입력합니다.</h3><p>홀에 있어야 할 시간을 책상에서 보냅니다.</p></div></article>
+      <article class="leak-card"><span class="n">04</span><div class="lk-vis lk-grid" aria-hidden="true"><b class="stamp">01/2025</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div><h3>레시피 스프레드시트는 금방 낡습니다.</h3><p>한 번 원가를 계산한 뒤 거의 손대지 않습니다.</p></div></article>
+      <article class="leak-card"><span class="n">05</span><div class="lk-vis lk-guess" aria-hidden="true"><b>$3.<em>??</em></b></div><div><h3>접시당 원가는 추측일 뿐입니다.</h3><p>마진율은 측정값이 아니라 추정치입니다.</p></div></article>
+      <article class="leak-card"><span class="n">06</span><div class="lk-vis lk-rows" aria-hidden="true"><div class="r hot"><div class="l">지난 인보이스</div><div class="v"><b>$ —</b></div></div></div><div><h3>주문은 감으로 나갑니다.</h3><p>지난달 얼마에 샀는지 알 수 없습니다.</p></div></article>
+      <article class="leak-card"><span class="n">07</span><div class="lk-vis lk-clock" aria-hidden="true"><svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M32 32V12M32 32l-4.2-14.8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="32" r="2.6" fill="currentColor"/></svg><b>1.5×</b></div><div><h3>서류 작업이 초과 근무가 됩니다.</h3><p>근무가 끝난 뒤, 종종 초과 근무 수당이 붙는 시간에 처리됩니다.</p></div></article>
+      <article class="leak-card fix"><span class="n">해결책</span><div class="lk-vis lk-rows lk-fix" aria-hidden="true"><div class="r"><div class="l">원가</div><div class="v"><b>$2.35</b></div></div><div class="r"><div class="l">마진율</div><div class="v"><b>75.8%</b></div></div><div class="r"><div class="l">가격 재검토</div><div class="v"><em class="go">→</em></div></div></div><div><h3>일이 생긴 그날 바로 확인하세요.</h3><p>MiseView는 모든 인보이스를 최신 원가, 최신 마진율, 그리고 분명한 다음 단계로 바꿔 줍니다.</p></div></article>
     </div>
+    <p class="container tag-illustrative lk-note">샘플 데이터를 사용한 예시 화면입니다.</p>
   </div>
 </section>
 
@@ -240,7 +246,7 @@
       <div class="spec" data-reveal><strong><span data-count="1">1</span><small>장</small></strong><span>휴대폰이나 컴퓨터에서 사진 한 장으로 인보이스를 등록합니다.</span></div>
       <div class="spec" data-reveal style="--d:.08s"><strong>모든 <small>항목</small></strong><span>원가에 반영하기 전에 인보이스 합계와 대조합니다.</span></div>
       <div class="spec" data-reveal style="--d:.16s"><strong>1<small>시간</small> <span data-count="39">39</span><small>분</small></strong><span>매주 이만큼 유급 시간을 절약하면 시급 $25 기준으로 요금제 비용이 충당됩니다.</span></div>
-      <div class="spec" data-reveal style="--d:.24s"><strong><span data-count="14">14</span><small>일</small></strong><span>무료 체험. 시작하려면 카드가 필요하며, 언제든 해지할 수 있습니다.</span></div>
+      <div class="spec" data-reveal style="--d:.24s"><strong><span data-count="14">14</span><small>일</small></strong><span>무료 체험. 언제든 해지할 수 있습니다.</span></div>
     </div>
   </div>
 </section>
@@ -447,7 +453,7 @@
     <div class="section-head split-head">
       <p class="eyebrow">요금</p>
       <h2 class="h2" id="pricing-h">하나의 요금제. 하나의 가격.</h2>
-      <p class="lede">14일 무료 체험으로 시작하세요. 시작하려면 카드가 필요합니다.</p>
+      <p class="lede">14일 무료 체험으로 시작하세요.</p>
     </div>
     <article class="plan">
       <div class="plan-offer">
@@ -465,7 +471,7 @@
     </article>
     <div class="plan-terms">
       <div><h3>결제</h3><p>가격은 미국 달러, 매장당 기준입니다. 월간($179) 또는 연간($1,948, $200 절약)으로 결제하세요. 판매세는 해당되는 경우 결제 시 추가됩니다.</p></div>
-      <div><h3>무료 체험</h3><p>모든 레스토랑에 14일 무료 체험이 제공됩니다. 체험을 시작하려면 카드가 필요합니다. <a class="inline-link" href="/ko/demo">실시간 인보이스 스캐너</a>는 계속 계정 없이 무료로 사용할 수 있습니다.</p></div>
+      <div><h3>무료 체험</h3><p>모든 레스토랑에 14일 무료 체험이 제공됩니다. <a class="inline-link" href="/ko/demo">실시간 인보이스 스캐너</a>는 계속 계정 없이 무료로 사용할 수 있습니다.</p></div>
       <div><h3>해지</h3><p>앱의 결제 메뉴에서 언제든 해지할 수 있습니다. 요금제는 결제한 기간이 끝날 때까지 유지되며, 이미 결제한 기간은 환불되지 않습니다.</p></div>
       <div><h3>매장, 한도 및 지원</h3><p>매장마다 별도의 구독입니다. 지원은 <a class="inline-link" href="/ko/contact?topic=support">문의 양식</a>을 통해 제공됩니다.</p></div>
     </div>
@@ -502,7 +508,7 @@
         <p class="muted" style="margin-top:18px">MiseView가 하는 일과 결제 방식에 대한 솔직한 답변.</p>
         <div class="actions" style="margin-top:28px;flex-direction:column;align-items:flex-start;gap:12px"><a class="link" href="/ko/faq">모든 질문 보기 <span class="arr">→</span></a><a class="link" href="/ko/contact">직접 문의하기 <span class="arr">→</span></a></div>
       </div>
-      <div class="faq"><details><summary>MiseView는 무엇인가요?</summary><div class="answer"><p>MiseView는 레스토랑 재무 인텔리전스 소프트웨어입니다. 거래처 인보이스, 레시피, 식자재 가격을 명확한 숫자로 바꿔 줍니다. 각 요리를 만드는 데 드는 비용, 벌어들이는 금액, 그리고 마진에 영향을 주는 가격 변동을 보여 드립니다.</p><p>인보이스 판독, 레시피 원가 계산, 가격 추적, 메뉴 수익성, 주간 손익계산서(P&amp;L)를 모두 현재 앱에서 사용할 수 있습니다. 14일 무료 체험으로 시작하거나, 이 웹사이트에서 계정 없이 무료 인보이스 스캐너를 사용해 보세요.</p></div></details><details><summary>인보이스 스캔은 어떻게 작동하나요?</summary><div class="answer"><p>거래처 인보이스를 사진으로 찍거나 최대 7 MB의 JPEG, PNG, WebP 또는 PDF로 업로드하세요. MiseView가 각 항목(식자재, 포장 규격, 수량, 단가, 항목 합계)을 읽고, 파운드, 갤런 또는 개당 가격을 계산한 뒤, 항목들의 합이 인보이스 합계와 맞는지 확인합니다.</p><p><a class="inline-link" href="/ko/demo#scan">실시간 스캐너</a>는 파일이나 결과를 저장하지 않습니다. 브라우저 탭을 닫거나 CSV로 다운로드할 때까지 탭 안에만 남아 있습니다.</p></div></details><details><summary>손으로 쓴 레시피도 사진으로 찍을 수 있나요?</summary><div class="answer"><p>네. 손글씨든 인쇄본이든 레시피 사진이나 PDF를 업로드하면 MiseView가 가져오고, 저장 전에 검토할 수 있습니다.</p></div></details><details><summary>AI는 얼마나 정확한가요?</summary><div class="answer"><p>정확도는 사진 품질과 인보이스 형식에 따라 달라지며, 아직 정확도 수치는 공개하지 않습니다. 모든 스캔에서 수량 × 가격이 각 항목 합계와 일치하는지, 항목들의 합이 소계와 맞는지 확인하고, 신뢰도가 낮은 항목은 표시합니다. 추출된 값은 항상 원본 인보이스와 비교하세요.</p></div></details><details><summary>MiseView는 POS 시스템과 연동되나요?</summary><div class="answer"><p>네. Square와 Toast는 직접 연결되어 매출과 메뉴 항목을 동기화합니다. 다른 POS는 매출 CSV를 업로드하면 됩니다. 다른 시스템과의 직접 연결을 원하시면 <a class="inline-link" href="/ko/contact">사용 중인 시스템을 알려 주세요</a>.</p></div></details><details><summary>재무 정보는 안전한가요?</summary><div class="answer"><p>현재 실제로 적용되고 있는 내용은 다음과 같습니다. 사이트와 앱은 HTTPS로만 제공됩니다. 각 레스토랑의 데이터는 행 수준 보안(row-level security)으로 데이터베이스에서 분리되어 있고, 모든 요청은 서버에서 권한을 확인합니다. 소유자는 팀 역할로 누가 무엇을 볼지 정합니다. 결제는 Stripe가 처리하므로 MiseView는 카드 번호를 볼 수 없습니다. 이 웹사이트의 무료 스캐너는 인보이스나 결과를 저장하지 않습니다.</p><p>취득하지 않은 인증을 내세우지 않습니다. 자세한 내용은 <a class="inline-link" href="/ko/security">보안 페이지</a>를 참고하세요.</p></div></details><details><summary>결제는 어떻게 이루어지나요?</summary><div class="answer"><p>14일 무료 체험으로 시작하세요. 시작하려면 카드가 필요합니다. 이후 MiseView는 매장당 월 $179, 또는 매장당 연 $1,948($200 절약)입니다. 가격은 미국 달러 기준이며, 판매세는 해당되는 경우 결제 시 추가됩니다.</p></div></details><details><summary>구독을 해지할 수 있나요?</summary><div class="answer"><p>네. 앱의 결제 메뉴에서 언제든 해지할 수 있습니다. 요금제는 결제한 기간이 끝날 때까지 유지되며, 이미 결제한 기간은 환불되지 않습니다. <a class="inline-link" href="/terms">서비스 약관 <small class="in-english">(영어)</small></a>을 참고하세요.</p></div></details></div>
+      <div class="faq"><details><summary>MiseView는 무엇인가요?</summary><div class="answer"><p>MiseView는 레스토랑 재무 인텔리전스 소프트웨어입니다. 거래처 인보이스, 레시피, 식자재 가격을 명확한 숫자로 바꿔 줍니다. 각 요리를 만드는 데 드는 비용, 벌어들이는 금액, 그리고 마진에 영향을 주는 가격 변동을 보여 드립니다.</p><p>인보이스 판독, 레시피 원가 계산, 가격 추적, 메뉴 수익성, 주간 손익계산서(P&amp;L)를 모두 현재 앱에서 사용할 수 있습니다. 14일 무료 체험으로 시작하거나, 이 웹사이트에서 계정 없이 무료 인보이스 스캐너를 사용해 보세요.</p></div></details><details><summary>인보이스 스캔은 어떻게 작동하나요?</summary><div class="answer"><p>거래처 인보이스를 사진으로 찍거나 최대 7 MB의 JPEG, PNG, WebP 또는 PDF로 업로드하세요. MiseView가 각 항목(식자재, 포장 규격, 수량, 단가, 항목 합계)을 읽고, 파운드, 갤런 또는 개당 가격을 계산한 뒤, 항목들의 합이 인보이스 합계와 맞는지 확인합니다.</p><p><a class="inline-link" href="/ko/demo#scan">실시간 스캐너</a>는 파일이나 결과를 저장하지 않습니다. 브라우저 탭을 닫거나 CSV로 다운로드할 때까지 탭 안에만 남아 있습니다.</p></div></details><details><summary>손으로 쓴 레시피도 사진으로 찍을 수 있나요?</summary><div class="answer"><p>네. 손글씨든 인쇄본이든 레시피 사진이나 PDF를 업로드하면 MiseView가 가져오고, 저장 전에 검토할 수 있습니다.</p></div></details><details><summary>AI는 얼마나 정확한가요?</summary><div class="answer"><p>정확도는 사진 품질과 인보이스 형식에 따라 달라지며, 아직 정확도 수치는 공개하지 않습니다. 모든 스캔에서 수량 × 가격이 각 항목 합계와 일치하는지, 항목들의 합이 소계와 맞는지 확인하고, 신뢰도가 낮은 항목은 표시합니다. 추출된 값은 항상 원본 인보이스와 비교하세요.</p></div></details><details><summary>MiseView는 POS 시스템과 연동되나요?</summary><div class="answer"><p>네. Square와 Toast는 직접 연결되어 매출과 메뉴 항목을 동기화합니다. 다른 POS는 매출 CSV를 업로드하면 됩니다. 다른 시스템과의 직접 연결을 원하시면 <a class="inline-link" href="/ko/contact">사용 중인 시스템을 알려 주세요</a>.</p></div></details><details><summary>재무 정보는 안전한가요?</summary><div class="answer"><p>현재 실제로 적용되고 있는 내용은 다음과 같습니다. 사이트와 앱은 HTTPS로만 제공됩니다. 각 레스토랑의 데이터는 행 수준 보안(row-level security)으로 데이터베이스에서 분리되어 있고, 모든 요청은 서버에서 권한을 확인합니다. 소유자는 팀 역할로 누가 무엇을 볼지 정합니다. 결제는 Stripe가 처리하므로 MiseView는 카드 번호를 볼 수 없습니다. 이 웹사이트의 무료 스캐너는 인보이스나 결과를 저장하지 않습니다.</p><p>취득하지 않은 인증을 내세우지 않습니다. 자세한 내용은 <a class="inline-link" href="/ko/security">보안 페이지</a>를 참고하세요.</p></div></details><details><summary>결제는 어떻게 이루어지나요?</summary><div class="answer"><p>14일 무료 체험으로 시작하세요. 이후 MiseView는 매장당 월 $179, 또는 매장당 연 $1,948($200 절약)입니다. 가격은 미국 달러 기준이며, 판매세는 해당되는 경우 결제 시 추가됩니다.</p></div></details><details><summary>구독을 해지할 수 있나요?</summary><div class="answer"><p>네. 앱의 결제 메뉴에서 언제든 해지할 수 있습니다. 요금제는 결제한 기간이 끝날 때까지 유지되며, 이미 결제한 기간은 환불되지 않습니다. <a class="inline-link" href="/terms">서비스 약관 <small class="in-english">(영어)</small></a>을 참고하세요.</p></div></details></div>
     </div>
   </div>
 </section>

@@ -12,9 +12,9 @@ export type TrendPoint = {
 };
 type SeriesKey = 'sales' | 'cost' | 'left';
 const SERIES: { key: SeriesKey; name: string; color: string; dash?: string }[] = [
-  { key: 'sales', name: 'Food sales', color: '#1f5bff' },
-  { key: 'cost', name: 'Food cost', color: '#c27a0e', dash: '6 5' },
-  { key: 'left', name: 'Left after food cost', color: '#0f9465' },
+  { key: 'sales', name: 'Food sales', color: '#5c9bff' },
+  { key: 'cost', name: 'Food cost', color: '#ff8026', dash: '6 5' },
+  { key: 'left', name: 'Left after food cost', color: '#00e6b8' },
 ];
 
 const W = 760, H = 280, L = 58, R = 128, T = 16, B = 34;
@@ -84,12 +84,6 @@ export function TrendChart({ points, selected, salesVisible }: { points: TrendPo
       </div>
       <div className="trend-plot" onMouseLeave={() => setHover(null)}>
         <svg viewBox={`0 0 ${W} ${H}`} className="trend-svg" role="img" aria-label="Food sales, food cost and what's left after food cost by month. The table below has every value.">
-          <defs>
-            <linearGradient id="salesFill" x1="0" x2="0" y1="0" y2="1">
-              <stop offset="0%" stopColor="#1f5bff" stopOpacity=".16" />
-              <stop offset="100%" stopColor="#1f5bff" stopOpacity="0" />
-            </linearGradient>
-          </defs>
           {ticks.map((t) => (
             <g key={t}>
               <line x1={L} x2={W - R + 8} y1={y(t)} y2={y(t)} className={t === 0 ? 'zero' : 'grid'} />
@@ -100,14 +94,14 @@ export function TrendChart({ points, selected, salesVisible }: { points: TrendPo
             <text key={p.month} x={x(i)} y={H - 10} textAnchor="middle" className={`axis${p.month === selected ? ' sel' : ''}`}>{p.short}</text>
           ))}
           {hp && <line x1={x(hover!)} x2={x(hover!)} y1={T} y2={H - B} className="crosshair" />}
-          {salesVisible && !hidden.has('sales') && <path d={salesArea()} fill="url(#salesFill)" />}
+          {salesVisible && !hidden.has('sales') && <path d={salesArea()} fill="#5c9bff" fillOpacity=".1" />}
           {series.filter((s) => !hidden.has(s.key)).map((s) => {
             const li = lastIndex(s.key);
             return (
               <g key={s.key}>
                 <path d={path(s.key)} fill="none" stroke={s.color} strokeWidth="2.5" strokeDasharray={s.dash} strokeLinejoin="round" strokeLinecap="round" className="trend-line" />
                 {points.map((p, i) => p[s.key] !== null && (
-                  <circle key={i} cx={x(i)} cy={y(p[s.key]!)} r={hover === i ? 5 : p.month === selected ? 4 : 0} fill="#fff" stroke={s.color} strokeWidth="2.5" />
+                  <circle key={i} cx={x(i)} cy={y(p[s.key]!)} r={hover === i ? 5 : p.month === selected ? 4 : 0} fill="#1f2937" stroke={s.color} strokeWidth="2.5" />
                 ))}
                 {li >= 0 && labels.get(s.key) && <text x={labels.get(s.key)!.x} y={labels.get(s.key)!.y} className="end-label" fill={s.color}>{s.name}</text>}
               </g>
@@ -123,9 +117,9 @@ export function TrendChart({ points, selected, salesVisible }: { points: TrendPo
         {hp && (
           <div className={`trend-tip${x(hover!) / W < 0.25 ? ' at-left' : x(hover!) / W > 0.7 ? ' at-right' : ''}`} style={{ left: `${(x(hover!) / W) * 100}%` }}>
             <strong>{hp.label}</strong>
-            {salesVisible && <span><i style={{ background: '#1f5bff' }} />Food sales <b>{hp.salesText}</b></span>}
-            <span><i style={{ background: '#c27a0e' }} />Food cost <b>{hp.costText}</b></span>
-            {salesVisible && <span><i style={{ background: '#0f9465' }} />Left after food cost <b>{hp.leftText}</b></span>}
+            {salesVisible && <span><i style={{ background: '#5c9bff' }} />Food sales <b>{hp.salesText}</b></span>}
+            <span><i style={{ background: '#ff8026' }} />Food cost <b>{hp.costText}</b></span>
+            {salesVisible && <span><i style={{ background: '#00e6b8' }} />Left after food cost <b>{hp.leftText}</b></span>}
             {salesVisible && <span className="tip-pct">Food cost {hp.pctText} of food sales</span>}
           </div>
         )}

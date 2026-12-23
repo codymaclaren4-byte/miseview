@@ -365,10 +365,6 @@
   "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
   "t": "<1>1<2>saa</2> <3>39</3><4>dak</4></1><5>za muda wa kulipwa zinazookolewa kila wiki hulipia mpango, kwa $25 kwa saa.</5>"
  },
- "c5021abb8acd": {
-  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
-  "t": "<1><2>14</2><3>siku</3></1><4>za jaribio la bure. Kadi ya benki au ya mkopo inahitajika ili kuanza; ghairi wakati wowote.</4>"
- },
  "7ddd66b689c9": {
   "en": "Try it",
   "t": "Ijaribu"
@@ -765,10 +761,6 @@
   "en": "One plan. One price.",
   "t": "Mpango mmoja. Bei moja."
  },
- "504d8c5092d8": {
-  "en": "Start with a 14-day free trial. A card is required to start.",
-  "t": "Anza na jaribio la bure la siku 14. Kadi ya benki au ya mkopo inahitajika ili kuanza."
- },
  "b1cba2db1f69": {
   "en": "MiseView",
   "t": "MiseView",
@@ -821,10 +813,6 @@
  "8a0018bd1383": {
   "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
   "t": "Bei ni kwa dola za Marekani, kwa kila tawi. Lipa kila mwezi ($179) au kila mwaka ($1,948, hivyo unaokoa $200). Kodi ya mauzo, inapohusika, huongezwa wakati wa kulipa."
- },
- "9bdf8fdc8c31": {
-  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
-  "t": "Kila mgahawa unapata jaribio la bure la siku 14. Kadi ya benki au ya mkopo inahitajika ili kulianza. <1>Skana halisi ya ankara</1> inabaki bure kutumia bila akaunti."
  },
  "319aaae4dec4": {
   "en": "Cancellation",
@@ -989,10 +977,6 @@
  "db37d13c1094": {
   "en": "How does billing work?",
   "t": "Malipo yanafanyaje kazi?"
- },
- "ff6a8ba79902": {
-  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
-  "t": "Anza na jaribio la bure la siku 14; kadi ya benki au ya mkopo inahitajika ili kuanza. Baada ya hapo, MiseView ni $179 kwa kila tawi kwa mwezi, au $1,948 kwa kila tawi kwa mwaka, hivyo unaokoa $200. Bei ni kwa dola za Marekani, na kodi ya mauzo, inapohusika, huongezwa wakati wa kulipa."
  },
  "69e9d117f29b": {
   "en": "Can I cancel my subscription?",
@@ -3474,5 +3458,21 @@
  "584a3de23aee": {
   "en": "Review price",
   "t": "Kagua bei"
+ },
+ "f10160f31c8d": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. Cancel any time.</4>",
+  "t": "<1><2>14</2><3>siku</3></1><4>za jaribio la bure. Ghairi wakati wowote.</4>"
+ },
+ "0a1129e8edc6": {
+  "en": "Start with a 14-day free trial.",
+  "t": "Anza na jaribio la bure la siku 14."
+ },
+ "f63ca40b8733": {
+  "en": "Every restaurant gets a 14-day free trial. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "Kila mgahawa unapata jaribio la bure la siku 14. <1>Skana halisi ya ankara</1> inabaki bure kutumia bila akaunti."
+ },
+ "dac80e2467ff": {
+  "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "Anza na jaribio la bure la siku 14. Baada ya hapo, MiseView ni $179 kwa kila tawi kwa mwezi, au $1,948 kwa kila tawi kwa mwaka, hivyo unaokoa $200. Bei ni kwa dola za Marekani, na kodi ya mauzo, inapohusika, huongezwa wakati wa kulipa."
  }
 }

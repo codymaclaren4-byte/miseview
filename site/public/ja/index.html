@@ -28,7 +28,7 @@
 <link rel="alternate" hreflang="am" href="https://miseview.com/am/">
 <link rel="alternate" hreflang="he" href="https://miseview.com/he/">
 <link rel="alternate" hreflang="x-default" href="https://miseview.com/">
-<meta name="theme-color" content="#081426">
+<meta name="theme-color" content="#05060a">
 <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
@@ -191,7 +191,7 @@
   <div class="scene-stage"><div class="container">
     <div class="ring-wrap">
       <svg viewBox="-220 -220 440 440" aria-hidden="true">
-        <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eceae6"/><stop offset="1" stop-color="#eceae6"/></linearGradient></defs>
+        
         <circle class="track" r="200"/>
         <circle class="cost" r="200" style="stroke-dasharray:0 2000"/>
         <circle class="profit" r="200" style="stroke-dasharray:0 2000"/>
@@ -225,15 +225,16 @@
       <p class="lede-xl" style="margin:0;max-width:24em">一皿あたり数セントの差が、年間では数千ドルになります。そのお金の行き先をご覧ください。</p>
     </div>
     <div class="leak-track">
-      <article class="leak-card"><span class="n">01</span><div><h3>誰も気づかないうちに価格が上がる。</h3><p>請求書が届くたびに、ポンドあたり数セントずつ。</p></div></article>
-      <article class="leak-card"><span class="n">02</span><div><h3>メニュー価格は据え置き。</h3><p>メニュー価格は昨年の原価で決めたまま。</p></div></article>
-      <article class="leak-card"><span class="n">03</span><div><h3>マネージャーが請求書を手入力。</h3><p>本来フロアで使うべき時間を、デスクで費やしています。</p></div></article>
-      <article class="leak-card"><span class="n">04</span><div><h3>レシピのスプレッドシートが古くなる。</h3><p>一度原価計算したきり、ほとんど見直されません。</p></div></article>
-      <article class="leak-card"><span class="n">05</span><div><h3>一皿原価は当て推量。</h3><p>粗利率は推定値であり、実測値ではありません。</p></div></article>
-      <article class="leak-card"><span class="n">06</span><div><h3>発注が手探り。</h3><p>先月いくらで買ったのか分からない。</p></div></article>
-      <article class="leak-card"><span class="n">07</span><div><h3>事務作業が残業になる。</h3><p>営業後に片付けることになり、残業代がかかることも少なくありません。</p></div></article>
-      <article class="leak-card fix"><span class="n">解決策</span><div><h3>変化したその日に把握。</h3><p>MiseViewは、すべての請求書を最新の原価、最新の粗利率、そして次に取るべき明確な行動に変えます。</p></div></article>
+      <article class="leak-card"><span class="n">01</span><div class="lk-vis lk-rise" aria-hidden="true"><span style="--h:22px"><i></i><b>$2.12</b></span><span style="--h:36px"><i></i><b>$2.19</b></span><span class="hot" style="--h:56px"><i></i><b>$2.35</b></span></div><div><h3>誰も気づかないうちに価格が上がる。</h3><p>請求書が届くたびに、ポンドあたり数セントずつ。</p></div></article>
+      <article class="leak-card"><span class="n">02</span><div class="lk-vis lk-rows" aria-hidden="true"><div class="r"><div class="l">メニュー価格</div><div class="v"><b>$16.00</b><em>→</em><b>$16.00</b></div></div><div class="r hot"><div class="l">一皿原価</div><div class="v"><b>$4.10</b><em>→</em><b>$4.67</b></div></div></div><div><h3>メニュー価格は据え置き。</h3><p>メニュー価格は昨年の原価で決めたまま。</p></div></article>
+      <article class="leak-card"><span class="n">03</span><div class="lk-vis lk-typing" aria-hidden="true"><div class="sheet"><i></i><i></i><i class="cur"></i><i class="todo"></i></div><div class="count"><b>38/112</b><span><i style="width:34%"></i></span></div></div><div><h3>マネージャーが請求書を手入力。</h3><p>本来フロアで使うべき時間を、デスクで費やしています。</p></div></article>
+      <article class="leak-card"><span class="n">04</span><div class="lk-vis lk-grid" aria-hidden="true"><b class="stamp">01/2025</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div><h3>レシピのスプレッドシートが古くなる。</h3><p>一度原価計算したきり、ほとんど見直されません。</p></div></article>
+      <article class="leak-card"><span class="n">05</span><div class="lk-vis lk-guess" aria-hidden="true"><b>$3.<em>??</em></b></div><div><h3>一皿原価は当て推量。</h3><p>粗利率は推定値であり、実測値ではありません。</p></div></article>
+      <article class="leak-card"><span class="n">06</span><div class="lk-vis lk-rows" aria-hidden="true"><div class="r hot"><div class="l">前回の請求書</div><div class="v"><b>$ —</b></div></div></div><div><h3>発注が手探り。</h3><p>先月いくらで買ったのか分からない。</p></div></article>
+      <article class="leak-card"><span class="n">07</span><div class="lk-vis lk-clock" aria-hidden="true"><svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M32 32V12M32 32l-4.2-14.8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="32" r="2.6" fill="currentColor"/></svg><b>1.5×</b></div><div><h3>事務作業が残業になる。</h3><p>営業後に片付けることになり、残業代がかかることも少なくありません。</p></div></article>
+      <article class="leak-card fix"><span class="n">解決策</span><div class="lk-vis lk-rows lk-fix" aria-hidden="true"><div class="r"><div class="l">原価</div><div class="v"><b>$2.35</b></div></div><div class="r"><div class="l">粗利率</div><div class="v"><b>75.8%</b></div></div><div class="r"><div class="l">価格を見直す</div><div class="v"><em class="go">→</em></div></div></div><div><h3>変化したその日に把握。</h3><p>MiseViewは、すべての請求書を最新の原価、最新の粗利率、そして次に取るべき明確な行動に変えます。</p></div></article>
     </div>
+    <p class="container tag-illustrative lk-note">サンプルデータを使った説明用の画面です。</p>
   </div>
 </section>
 
@@ -245,7 +246,7 @@
       <div class="spec" data-reveal><strong><span data-count="1">1</span><small>枚の写真</small></strong><span>で請求書を取り込み。スマートフォンでもパソコンでも。</span></div>
       <div class="spec" data-reveal style="--d:.08s"><strong>すべての<small>明細行</small></strong><span>を、原価に反映する前に請求書合計と照合。</span></div>
       <div class="spec" data-reveal style="--d:.16s"><strong>1<small>時間</small> <span data-count="39">39</span><small>分</small></strong><span>の給与が発生する作業時間を毎週削減できれば、時給$25でプラン料金をまかなえます。</span></div>
-      <div class="spec" data-reveal style="--d:.24s"><strong><span data-count="14">14</span><small>日間</small></strong><span>の無料トライアル。開始にはクレジットカードまたはデビットカードが必要です。いつでも解約できます。</span></div>
+      <div class="spec" data-reveal style="--d:.24s"><strong><span data-count="14">14</span><small>日間</small></strong><span>の無料トライアル。いつでも解約できます。</span></div>
     </div>
   </div>
 </section>
@@ -452,7 +453,7 @@
     <div class="section-head split-head">
       <p class="eyebrow">料金</p>
       <h2 class="h2" id="pricing-h">プランはひとつ。料金もひとつ。</h2>
-      <p class="lede">14日間の無料トライアルから始められます。開始にはクレジットカードまたはデビットカードが必要です。</p>
+      <p class="lede">14日間の無料トライアルから始められます。</p>
     </div>
     <article class="plan">
       <div class="plan-offer">
@@ -470,7 +471,7 @@
     </article>
     <div class="plan-terms">
       <div><h3>お支払い</h3><p>価格は米ドル、店舗ごとです。月払い（$179）または年払い（$1,948、$200お得）をお選びいただけます。売上税（該当する場合）は決済時に加算されます。</p></div>
-      <div><h3>無料トライアル</h3><p>すべてのレストランに14日間の無料トライアルがあります。開始にはクレジットカードまたはデビットカードが必要です。<a class="inline-link" href="/ja/demo">ライブ請求書スキャナー</a>は、引き続きアカウントなしで無料でご利用いただけます。</p></div>
+      <div><h3>無料トライアル</h3><p>すべてのレストランに14日間の無料トライアルがあります。<a class="inline-link" href="/ja/demo">ライブ請求書スキャナー</a>は、引き続きアカウントなしで無料でご利用いただけます。</p></div>
       <div><h3>解約</h3><p>アプリの「お支払い（Billing）」からいつでも解約できます。プランはお支払い済みの期間の終わりまで有効で、支払い済みの期間分は返金されません。</p></div>
       <div><h3>店舗、上限、サポート</h3><p>店舗ごとに個別のサブスクリプションとなります。サポートは<a class="inline-link" href="/ja/contact?topic=support">お問い合わせフォーム</a>で承ります。</p></div>
     </div>
@@ -507,7 +508,7 @@
         <p class="muted" style="margin-top:18px">MiseViewでできること、お支払いの仕組みについて、率直にお答えします。</p>
         <div class="actions" style="margin-top:28px;flex-direction:column;align-items:flex-start;gap:12px"><a class="link" href="/ja/faq">すべての質問を見る <span class="arr">→</span></a><a class="link" href="/ja/contact">直接問い合わせる <span class="arr">→</span></a></div>
       </div>
-      <div class="faq"><details><summary>MiseViewとは？</summary><div class="answer"><p>MiseViewは、レストラン向けの財務分析ソフトウェアです。仕入先の請求書、レシピ、食材価格を、分かりやすい数字に変えます。各料理の原価はいくらか、いくら稼いでいるか、どの価格変動が粗利率に影響しているかが分かります。</p><p>請求書の読み取り、レシピの原価計算、価格の追跡、メニューの収益性分析、週次損益（P&amp;L）は、すべて現在アプリで利用できます。14日間の無料トライアルから始めるか、このウェブサイトの無料請求書スキャナーをアカウントなしでお試しください。</p></div></details><details><summary>請求書スキャンの仕組みは？</summary><div class="answer"><p>仕入先の請求書を撮影するか、7 MBまでのJPEG、PNG、WebP、PDFファイルとしてアップロードします。MiseViewは各行（食材、規格、数量、単価、行の合計）を読み取り、ポンド・ガロン・個あたりの価格を計算し、明細行の合計が請求書の合計と一致するかを確認します。</p><p><a class="inline-link" href="/ja/demo#scan">ライブスキャナー</a>は、ファイルや結果を保存しません。ブラウザのタブを閉じるか、CSVとしてダウンロードするまで、タブの中にだけ残ります。</p></div></details><details><summary>手書きのレシピを撮影できますか？</summary><div class="answer"><p>はい。手書きでも印刷でも、レシピの写真やPDFをアップロードすると、MiseViewが取り込み、保存前にご自身で確認できます。</p></div></details><details><summary>AIの精度はどのくらいですか？</summary><div class="answer"><p>精度は写真の品質と請求書のレイアウトによって異なり、精度の数値はまだ公表していません。スキャンのたびに、数量×価格が各行の合計と一致するか、明細行の合計が小計と一致するかを確認し、信頼度の低い行にはフラグを付けます。読み取った値は必ず元の請求書と照らし合わせてください。</p></div></details><details><summary>MiseViewは手持ちのPOSシステムと連携できますか？</summary><div class="answer"><p>はい。SquareとToastは直接連携でき、売上とメニュー品目を同期します。その他のPOSレジは、売上のCSVをアップロードすれば利用できます。ほかのシステムとの直接連携をご希望の場合は、<a class="inline-link" href="/ja/contact">お使いのシステムをお知らせください</a>。</p></div></details><details><summary>財務情報は安全ですか？</summary><div class="answer"><p>現時点で事実としてお伝えできるのは次のとおりです：サイトとアプリはHTTPSでのみ配信されています。各レストランのデータは行レベルセキュリティによってデータベース内で分離され、すべてのリクエストはサーバー側で認可されます。オーナーはチームの役割によって誰が何を見られるかを決められます。お支払いはStripeが処理するため、MiseViewがカード番号を目にすることはありません。このウェブサイトの無料スキャナーは、請求書やその結果を保存しません。</p><p>取得していない認証をうたうことはしません。詳しくは<a class="inline-link" href="/ja/security">セキュリティのページ</a>をご覧ください。</p></div></details><details><summary>お支払いの仕組みは？</summary><div class="answer"><p>14日間の無料トライアルから始められます（開始にはクレジットカードまたはデビットカードが必要です）。その後、MiseViewは店舗ごとに月額$179、または店舗ごとに年額$1,948（$200お得）です。価格は米ドルで、売上税（該当する場合）は決済時に加算されます。</p></div></details><details><summary>サブスクリプションは解約できますか？</summary><div class="answer"><p>はい。アプリの「お支払い（Billing）」からいつでも解約できます。プランはお支払い済みの期間の終わりまで有効で、支払い済みの期間分は返金されません。<a class="inline-link" href="/terms">利用規約 <small class="in-english">（英語）</small></a>をご覧ください。</p></div></details></div>
+      <div class="faq"><details><summary>MiseViewとは？</summary><div class="answer"><p>MiseViewは、レストラン向けの財務分析ソフトウェアです。仕入先の請求書、レシピ、食材価格を、分かりやすい数字に変えます。各料理の原価はいくらか、いくら稼いでいるか、どの価格変動が粗利率に影響しているかが分かります。</p><p>請求書の読み取り、レシピの原価計算、価格の追跡、メニューの収益性分析、週次損益（P&amp;L）は、すべて現在アプリで利用できます。14日間の無料トライアルから始めるか、このウェブサイトの無料請求書スキャナーをアカウントなしでお試しください。</p></div></details><details><summary>請求書スキャンの仕組みは？</summary><div class="answer"><p>仕入先の請求書を撮影するか、7 MBまでのJPEG、PNG、WebP、PDFファイルとしてアップロードします。MiseViewは各行（食材、規格、数量、単価、行の合計）を読み取り、ポンド・ガロン・個あたりの価格を計算し、明細行の合計が請求書の合計と一致するかを確認します。</p><p><a class="inline-link" href="/ja/demo#scan">ライブスキャナー</a>は、ファイルや結果を保存しません。ブラウザのタブを閉じるか、CSVとしてダウンロードするまで、タブの中にだけ残ります。</p></div></details><details><summary>手書きのレシピを撮影できますか？</summary><div class="answer"><p>はい。手書きでも印刷でも、レシピの写真やPDFをアップロードすると、MiseViewが取り込み、保存前にご自身で確認できます。</p></div></details><details><summary>AIの精度はどのくらいですか？</summary><div class="answer"><p>精度は写真の品質と請求書のレイアウトによって異なり、精度の数値はまだ公表していません。スキャンのたびに、数量×価格が各行の合計と一致するか、明細行の合計が小計と一致するかを確認し、信頼度の低い行にはフラグを付けます。読み取った値は必ず元の請求書と照らし合わせてください。</p></div></details><details><summary>MiseViewは手持ちのPOSシステムと連携できますか？</summary><div class="answer"><p>はい。SquareとToastは直接連携でき、売上とメニュー品目を同期します。その他のPOSレジは、売上のCSVをアップロードすれば利用できます。ほかのシステムとの直接連携をご希望の場合は、<a class="inline-link" href="/ja/contact">お使いのシステムをお知らせください</a>。</p></div></details><details><summary>財務情報は安全ですか？</summary><div class="answer"><p>現時点で事実としてお伝えできるのは次のとおりです：サイトとアプリはHTTPSでのみ配信されています。各レストランのデータは行レベルセキュリティによってデータベース内で分離され、すべてのリクエストはサーバー側で認可されます。オーナーはチームの役割によって誰が何を見られるかを決められます。お支払いはStripeが処理するため、MiseViewがカード番号を目にすることはありません。このウェブサイトの無料スキャナーは、請求書やその結果を保存しません。</p><p>取得していない認証をうたうことはしません。詳しくは<a class="inline-link" href="/ja/security">セキュリティのページ</a>をご覧ください。</p></div></details><details><summary>お支払いの仕組みは？</summary><div class="answer"><p>14日間の無料トライアルから始められます。その後、MiseViewは店舗ごとに月額$179、または店舗ごとに年額$1,948（$200お得）です。価格は米ドルで、売上税（該当する場合）は決済時に加算されます。</p></div></details><details><summary>サブスクリプションは解約できますか？</summary><div class="answer"><p>はい。アプリの「お支払い（Billing）」からいつでも解約できます。プランはお支払い済みの期間の終わりまで有効で、支払い済みの期間分は返金されません。<a class="inline-link" href="/terms">利用規約 <small class="in-english">（英語）</small></a>をご覧ください。</p></div></details></div>
     </div>
   </div>
 </section>

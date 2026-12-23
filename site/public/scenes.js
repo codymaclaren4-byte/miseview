@@ -163,10 +163,12 @@
       $('[data-ring]', el).textContent = pct(75.8 * t);
       $('[data-gp]', el).textContent = usd(10.04 * t);
     },
-    leak(el, p) {
-      const tr = $('.leak-track', el);
-      el.style.setProperty('--p', seg(p, 0.05, 0.95).toFixed(4));
-      if (!el._shift || el._w !== innerWidth) { el._w = innerWidth; el._shift = Math.max(0, tr.scrollWidth - innerWidth); el.style.setProperty('--leak-shift', el._shift + 'px'); }
+    leak(el, p) {   // cards rise in one after another; only opacity and transform change
+      $$('.leak-card', el).forEach((c, i) => {
+        const t = ease(seg(p, i * 0.07, i * 0.07 + 0.45));
+        c.style.opacity = String(t);
+        c.style.transform = t < 1 ? `translate3d(0, ${((1 - t) * 18).toFixed(1)}px, 0)` : '';
+      });
     },
   };
 

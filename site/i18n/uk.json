@@ -359,10 +359,6 @@
   "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
   "t": "<1>1<2>год</2> <3>39</3><4>хв</4></1><5>зекономленого оплачуваного часу на тиждень покривають вартість тарифу за ставкою $25 на годину.</5>"
  },
- "c5021abb8acd": {
-  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
-  "t": "<1><2>14</2><3>днів</3></1><4>безкоштовного пробного періоду. Для початку потрібна картка; скасувати можна будь-коли.</4>"
- },
  "7ddd66b689c9": {
   "en": "Try it",
   "t": "Спробуйте"
@@ -759,10 +755,6 @@
   "en": "One plan. One price.",
   "t": "Один тариф. Одна ціна."
  },
- "504d8c5092d8": {
-  "en": "Start with a 14-day free trial. A card is required to start.",
-  "t": "Почніть із 14-денного безкоштовного пробного періоду. Для початку потрібна картка."
- },
  "b1cba2db1f69": {
   "en": "MiseView",
   "t": "MiseView"
@@ -814,10 +806,6 @@
  "8a0018bd1383": {
   "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
   "t": "Ціни вказано в доларах США, за заклад. Оплата щомісяця ($179) або щороку ($1,948, економія $200). Податок з продажу, де він застосовується, додається під час оформлення."
- },
- "9bdf8fdc8c31": {
-  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
-  "t": "Кожен ресторан отримує 14-денний безкоштовний пробний період. Щоб його почати, потрібна картка. <1>Онлайн-сканер рахунків</1> і далі можна використовувати безкоштовно без облікового запису."
  },
  "319aaae4dec4": {
   "en": "Cancellation",
@@ -982,10 +970,6 @@
  "db37d13c1094": {
   "en": "How does billing work?",
   "t": "Як працює оплата?"
- },
- "ff6a8ba79902": {
-  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
-  "t": "Почніть із 14-денного безкоштовного пробного періоду; для початку потрібна картка. Після цього MiseView коштує $179 за заклад на місяць або $1,948 за заклад на рік — економія $200. Ціни вказано в доларах США, а податок з продажу, де він застосовується, додається під час оформлення."
  },
  "69e9d117f29b": {
   "en": "Can I cancel my subscription?",
@@ -3430,5 +3414,21 @@
  "584a3de23aee": {
   "en": "Review price",
   "t": "Переглянути ціну"
+ },
+ "f10160f31c8d": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. Cancel any time.</4>",
+  "t": "<1><2>14</2><3>днів</3></1><4>безкоштовного пробного періоду. Скасувати можна будь-коли.</4>"
+ },
+ "0a1129e8edc6": {
+  "en": "Start with a 14-day free trial.",
+  "t": "Почніть із 14-денного безкоштовного пробного періоду."
+ },
+ "f63ca40b8733": {
+  "en": "Every restaurant gets a 14-day free trial. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "Кожен ресторан отримує 14-денний безкоштовний пробний період. <1>Онлайн-сканер рахунків</1> і далі можна використовувати безкоштовно без облікового запису."
+ },
+ "dac80e2467ff": {
+  "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "Почніть із 14-денного безкоштовного пробного періоду. Після цього MiseView коштує $179 за заклад на місяць або $1,948 за заклад на рік — економія $200. Ціни вказано в доларах США, а податок з продажу, де він застосовується, додається під час оформлення."
  }
 }

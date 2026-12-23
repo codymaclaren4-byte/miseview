@@ -359,10 +359,6 @@
   "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
   "t": "<1>1<2>小时</2> <3>39</3><4>分钟</4></1><5>每周节省的带薪工时即可抵消套餐费用（按每小时$25计）。</5>"
  },
- "c5021abb8acd": {
-  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
-  "t": "<1><2>14</2><3>天</3></1><4>免费试用。开始试用需绑定信用卡或借记卡；可随时取消。</4>"
- },
  "7ddd66b689c9": {
   "en": "Try it",
   "t": "动手试试"
@@ -759,10 +755,6 @@
   "en": "One plan. One price.",
   "t": "一个套餐，一个价格。"
  },
- "504d8c5092d8": {
-  "en": "Start with a 14-day free trial. A card is required to start.",
-  "t": "先享14天免费试用。开始试用需绑定信用卡或借记卡。"
- },
  "b1cba2db1f69": {
   "en": "MiseView",
   "t": "MiseView"
@@ -814,10 +806,6 @@
  "8a0018bd1383": {
   "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
   "t": "价格以美元计，按每家门店收取。可按月付（$179）或按年付（$1,948，可节省$200）。如适用销售税，将在结账时另行加收。"
- },
- "9bdf8fdc8c31": {
-  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
-  "t": "每家餐厅均可享受14天免费试用，开始试用需绑定信用卡或借记卡。<1>在线发票扫描工具</1>仍可免费使用，无需账户。"
  },
  "319aaae4dec4": {
   "en": "Cancellation",
@@ -982,10 +970,6 @@
  "db37d13c1094": {
   "en": "How does billing work?",
   "t": "如何计费？"
- },
- "ff6a8ba79902": {
-  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
-  "t": "先享14天免费试用；开始试用需绑定信用卡或借记卡。之后，MiseView的价格为每家门店每月$179，或每家门店每年$1,948，可节省$200。价格以美元计，如适用销售税，将在结账时另行加收。"
  },
  "69e9d117f29b": {
   "en": "Can I cancel my subscription?",
@@ -3430,5 +3414,21 @@
  "584a3de23aee": {
   "en": "Review price",
   "t": "需复核售价"
+ },
+ "f10160f31c8d": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. Cancel any time.</4>",
+  "t": "<1><2>14</2><3>天</3></1><4>免费试用。可随时取消。</4>"
+ },
+ "0a1129e8edc6": {
+  "en": "Start with a 14-day free trial.",
+  "t": "先享14天免费试用。"
+ },
+ "f63ca40b8733": {
+  "en": "Every restaurant gets a 14-day free trial. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "每家餐厅均可享受14天免费试用。<1>在线发票扫描工具</1>仍可免费使用，无需账户。"
+ },
+ "dac80e2467ff": {
+  "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "先享14天免费试用。之后，MiseView的价格为每家门店每月$179，或每家门店每年$1,948，可节省$200。价格以美元计，如适用销售税，将在结账时另行加收。"
  }
 }

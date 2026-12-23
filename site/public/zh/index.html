@@ -28,7 +28,7 @@
 <link rel="alternate" hreflang="am" href="https://miseview.com/am/">
 <link rel="alternate" hreflang="he" href="https://miseview.com/he/">
 <link rel="alternate" hreflang="x-default" href="https://miseview.com/">
-<meta name="theme-color" content="#081426">
+<meta name="theme-color" content="#05060a">
 <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
@@ -191,7 +191,7 @@
   <div class="scene-stage"><div class="container">
     <div class="ring-wrap">
       <svg viewBox="-220 -220 440 440" aria-hidden="true">
-        <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eceae6"/><stop offset="1" stop-color="#eceae6"/></linearGradient></defs>
+        
         <circle class="track" r="200"/>
         <circle class="cost" r="200" style="stroke-dasharray:0 2000"/>
         <circle class="profit" r="200" style="stroke-dasharray:0 2000"/>
@@ -225,15 +225,16 @@
       <p class="lede-xl" style="margin:0;max-width:24em">每份菜品上的几美分，一年累积下来就是数千美元。下面看看这些钱都去了哪里。</p>
     </div>
     <div class="leak-track">
-      <article class="leak-card"><span class="n">01</span><div><h3>价格上涨，却没人注意到。</h3><p>每磅涨几美分，一张发票接一张发票。</p></div></article>
-      <article class="leak-card"><span class="n">02</span><div><h3>菜单价格一成不变。</h3><p>菜单是按去年的成本定价的。</p></div></article>
-      <article class="leak-card"><span class="n">03</span><div><h3>经理手动录入发票。</h3><p>本该在前场的时间，耗在了办公桌前。</p></div></article>
-      <article class="leak-card"><span class="n">04</span><div><h3>配方电子表格早已过时。</h3><p>成本核算过一次，之后就很少再动。</p></div></article>
-      <article class="leak-card"><span class="n">05</span><div><h3>每份成本全靠猜。</h3><p>毛利率是估算的，不是实测的。</p></div></article>
-      <article class="leak-card"><span class="n">06</span><div><h3>订货全凭感觉。</h3><p>不清楚上个月进价是多少。</p></div></article>
-      <article class="leak-card"><span class="n">07</span><div><h3>文书工作变成加班。</h3><p>下班后才做完，常常还要按加班费率支付工资。</p></div></article>
-      <article class="leak-card fix"><span class="n">解决办法</span><div><h3>当天发生，当天看到。</h3><p>MiseView把每张发票转化为最新成本、最新毛利率和清晰的下一步行动。</p></div></article>
+      <article class="leak-card"><span class="n">01</span><div class="lk-vis lk-rise" aria-hidden="true"><span style="--h:22px"><i></i><b>$2.12</b></span><span style="--h:36px"><i></i><b>$2.19</b></span><span class="hot" style="--h:56px"><i></i><b>$2.35</b></span></div><div><h3>价格上涨，却没人注意到。</h3><p>每磅涨几美分，一张发票接一张发票。</p></div></article>
+      <article class="leak-card"><span class="n">02</span><div class="lk-vis lk-rows" aria-hidden="true"><div class="r"><div class="l">菜单价格</div><div class="v"><b>$16.00</b><em>→</em><b>$16.00</b></div></div><div class="r hot"><div class="l">每份成本</div><div class="v"><b>$4.10</b><em>→</em><b>$4.67</b></div></div></div><div><h3>菜单价格一成不变。</h3><p>菜单是按去年的成本定价的。</p></div></article>
+      <article class="leak-card"><span class="n">03</span><div class="lk-vis lk-typing" aria-hidden="true"><div class="sheet"><i></i><i></i><i class="cur"></i><i class="todo"></i></div><div class="count"><b>38/112</b><span><i style="width:34%"></i></span></div></div><div><h3>经理手动录入发票。</h3><p>本该在前场的时间，耗在了办公桌前。</p></div></article>
+      <article class="leak-card"><span class="n">04</span><div class="lk-vis lk-grid" aria-hidden="true"><b class="stamp">01/2025</b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div><h3>配方电子表格早已过时。</h3><p>成本核算过一次，之后就很少再动。</p></div></article>
+      <article class="leak-card"><span class="n">05</span><div class="lk-vis lk-guess" aria-hidden="true"><b>$3.<em>??</em></b></div><div><h3>每份成本全靠猜。</h3><p>毛利率是估算的，不是实测的。</p></div></article>
+      <article class="leak-card"><span class="n">06</span><div class="lk-vis lk-rows" aria-hidden="true"><div class="r hot"><div class="l">上一张发票</div><div class="v"><b>$ —</b></div></div></div><div><h3>订货全凭感觉。</h3><p>不清楚上个月进价是多少。</p></div></article>
+      <article class="leak-card"><span class="n">07</span><div class="lk-vis lk-clock" aria-hidden="true"><svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M32 32V12M32 32l-4.2-14.8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="32" r="2.6" fill="currentColor"/></svg><b>1.5×</b></div><div><h3>文书工作变成加班。</h3><p>下班后才做完，常常还要按加班费率支付工资。</p></div></article>
+      <article class="leak-card fix"><span class="n">解决办法</span><div class="lk-vis lk-rows lk-fix" aria-hidden="true"><div class="r"><div class="l">成本</div><div class="v"><b>$2.35</b></div></div><div class="r"><div class="l">毛利率</div><div class="v"><b>75.8%</b></div></div><div class="r"><div class="l">需复核售价</div><div class="v"><em class="go">→</em></div></div></div><div><h3>当天发生，当天看到。</h3><p>MiseView把每张发票转化为最新成本、最新毛利率和清晰的下一步行动。</p></div></article>
     </div>
+    <p class="container tag-illustrative lk-note">示意界面，使用示例数据。</p>
   </div>
 </section>
 
@@ -245,7 +246,7 @@
       <div class="spec" data-reveal><strong><span data-count="1">1</span><small>张照片</small></strong><span>即可录入一张发票，手机或电脑都行。</span></div>
       <div class="spec" data-reveal style="--d:.08s"><strong>每一<small>行</small></strong><span>在计入成本之前，都会与发票总额核对。</span></div>
       <div class="spec" data-reveal style="--d:.16s"><strong>1<small>小时</small> <span data-count="39">39</span><small>分钟</small></strong><span>每周节省的带薪工时即可抵消套餐费用（按每小时$25计）。</span></div>
-      <div class="spec" data-reveal style="--d:.24s"><strong><span data-count="14">14</span><small>天</small></strong><span>免费试用。开始试用需绑定信用卡或借记卡；可随时取消。</span></div>
+      <div class="spec" data-reveal style="--d:.24s"><strong><span data-count="14">14</span><small>天</small></strong><span>免费试用。可随时取消。</span></div>
     </div>
   </div>
 </section>
@@ -452,7 +453,7 @@
     <div class="section-head split-head">
       <p class="eyebrow">价格</p>
       <h2 class="h2" id="pricing-h">一个套餐，一个价格。</h2>
-      <p class="lede">先享14天免费试用。开始试用需绑定信用卡或借记卡。</p>
+      <p class="lede">先享14天免费试用。</p>
     </div>
     <article class="plan">
       <div class="plan-offer">
@@ -470,7 +471,7 @@
     </article>
     <div class="plan-terms">
       <div><h3>账单</h3><p>价格以美元计，按每家门店收取。可按月付（$179）或按年付（$1,948，可节省$200）。如适用销售税，将在结账时另行加收。</p></div>
-      <div><h3>免费试用</h3><p>每家餐厅均可享受14天免费试用，开始试用需绑定信用卡或借记卡。<a class="inline-link" href="/zh/demo">在线发票扫描工具</a>仍可免费使用，无需账户。</p></div>
+      <div><h3>免费试用</h3><p>每家餐厅均可享受14天免费试用。<a class="inline-link" href="/zh/demo">在线发票扫描工具</a>仍可免费使用，无需账户。</p></div>
       <div><h3>取消订阅</h3><p>可随时在应用的“账单”（Billing）中取消。您的套餐将持续到已付费周期结束；已付费的时间不予退款。</p></div>
       <div><h3>门店、限制与支持</h3><p>每家门店单独订阅。如需支持，请通过<a class="inline-link" href="/zh/contact?topic=support">联系表单</a>与我们联系。</p></div>
     </div>
@@ -507,7 +508,7 @@
         <p class="muted" style="margin-top:18px">直截了当地说明MiseView能做什么，以及如何计费。</p>
         <div class="actions" style="margin-top:28px;flex-direction:column;align-items:flex-start;gap:12px"><a class="link" href="/zh/faq">查看全部问题<span class="arr">→</span></a><a class="link" href="/zh/contact">直接咨询我们<span class="arr">→</span></a></div>
       </div>
-      <div class="faq"><details><summary>MiseView是什么？</summary><div class="answer"><p>MiseView是一款餐厅财务智能软件。它把供应商发票、配方和食材价格转化为清晰的数字：每道菜品的制作成本是多少、赚了多少，以及哪些价格变动正在影响您的毛利率。</p><p>发票读取、配方成本核算、价格追踪、菜单盈利分析和每周损益表，如今都已在应用中提供。您可以先开始14天免费试用，或者无需账户，直接在本网站试用免费发票扫描工具。</p></div></details><details><summary>发票扫描是如何运作的？</summary><div class="answer"><p>拍摄或上传供应商发票，支持JPEG、PNG、WebP或PDF格式，大小不超过7 MB。MiseView会读取每一行（食材、包装规格、数量、单价和行合计），算出您每磅、每加仑或每个的价格，并核对各行加总是否与发票总额相符。</p><p><a class="inline-link" href="/zh/demo#scan">在线扫描工具</a>不会存储您的文件或结果。它们只保留在您的浏览器标签页中，直到您关闭标签页或将其下载为CSV文件。</p></div></details><details><summary>可以拍摄手写配方吗？</summary><div class="answer"><p>可以。上传配方的照片或PDF，手写或打印的都行，MiseView会将其导入，供您在保存前核对。</p></div></details><details><summary>AI的准确度如何？</summary><div class="answer"><p>准确度取决于照片质量和发票版式，我们目前尚未公布准确率。每次扫描都会核对每行的数量 × 单价是否等于该行合计，以及各行加总是否等于小计，并标记置信度低的明细行。请务必将提取的数值与原始发票进行比对。</p></div></details><details><summary>MiseView能与我的收银系统（POS）集成吗？</summary><div class="answer"><p>可以。Square和Toast可直接关联，同步您的销售数据和菜品。其他任何收银系统可通过上传销售CSV文件使用。如果您希望直接关联其他系统，<a class="inline-link" href="/zh/contact">请告诉我们您使用的是哪一个</a>。</p></div></details><details><summary>我的财务信息安全吗？</summary><div class="answer"><p>以下是目前的实际情况：网站和应用仅通过HTTPS提供服务；每家餐厅的数据在数据库中通过行级安全机制相互隔离，每个请求都在服务器端进行授权；老板可通过团队角色决定谁能看到哪些内容；付款由Stripe处理，因此MiseView永远不会看到卡号。本网站上的免费扫描工具不会存储您的发票或其结果。</p><p>我们不宣称未获得的认证。详情请参阅我们的<a class="inline-link" href="/zh/security">安全页面</a>。</p></div></details><details><summary>如何计费？</summary><div class="answer"><p>先享14天免费试用；开始试用需绑定信用卡或借记卡。之后，MiseView的价格为每家门店每月$179，或每家门店每年$1,948，可节省$200。价格以美元计，如适用销售税，将在结账时另行加收。</p></div></details><details><summary>可以取消订阅吗？</summary><div class="answer"><p>可以。可随时在应用的“账单”（Billing）中取消。您的套餐将持续到已付费周期结束；已付费的时间不予退款。请参阅我们的<a class="inline-link" href="/terms">服务条款 <small class="in-english">（英文）</small></a>。</p></div></details></div>
+      <div class="faq"><details><summary>MiseView是什么？</summary><div class="answer"><p>MiseView是一款餐厅财务智能软件。它把供应商发票、配方和食材价格转化为清晰的数字：每道菜品的制作成本是多少、赚了多少，以及哪些价格变动正在影响您的毛利率。</p><p>发票读取、配方成本核算、价格追踪、菜单盈利分析和每周损益表，如今都已在应用中提供。您可以先开始14天免费试用，或者无需账户，直接在本网站试用免费发票扫描工具。</p></div></details><details><summary>发票扫描是如何运作的？</summary><div class="answer"><p>拍摄或上传供应商发票，支持JPEG、PNG、WebP或PDF格式，大小不超过7 MB。MiseView会读取每一行（食材、包装规格、数量、单价和行合计），算出您每磅、每加仑或每个的价格，并核对各行加总是否与发票总额相符。</p><p><a class="inline-link" href="/zh/demo#scan">在线扫描工具</a>不会存储您的文件或结果。它们只保留在您的浏览器标签页中，直到您关闭标签页或将其下载为CSV文件。</p></div></details><details><summary>可以拍摄手写配方吗？</summary><div class="answer"><p>可以。上传配方的照片或PDF，手写或打印的都行，MiseView会将其导入，供您在保存前核对。</p></div></details><details><summary>AI的准确度如何？</summary><div class="answer"><p>准确度取决于照片质量和发票版式，我们目前尚未公布准确率。每次扫描都会核对每行的数量 × 单价是否等于该行合计，以及各行加总是否等于小计，并标记置信度低的明细行。请务必将提取的数值与原始发票进行比对。</p></div></details><details><summary>MiseView能与我的收银系统（POS）集成吗？</summary><div class="answer"><p>可以。Square和Toast可直接关联，同步您的销售数据和菜品。其他任何收银系统可通过上传销售CSV文件使用。如果您希望直接关联其他系统，<a class="inline-link" href="/zh/contact">请告诉我们您使用的是哪一个</a>。</p></div></details><details><summary>我的财务信息安全吗？</summary><div class="answer"><p>以下是目前的实际情况：网站和应用仅通过HTTPS提供服务；每家餐厅的数据在数据库中通过行级安全机制相互隔离，每个请求都在服务器端进行授权；老板可通过团队角色决定谁能看到哪些内容；付款由Stripe处理，因此MiseView永远不会看到卡号。本网站上的免费扫描工具不会存储您的发票或其结果。</p><p>我们不宣称未获得的认证。详情请参阅我们的<a class="inline-link" href="/zh/security">安全页面</a>。</p></div></details><details><summary>如何计费？</summary><div class="answer"><p>先享14天免费试用。之后，MiseView的价格为每家门店每月$179，或每家门店每年$1,948，可节省$200。价格以美元计，如适用销售税，将在结账时另行加收。</p></div></details><details><summary>可以取消订阅吗？</summary><div class="answer"><p>可以。可随时在应用的“账单”（Billing）中取消。您的套餐将持续到已付费周期结束；已付费的时间不予退款。请参阅我们的<a class="inline-link" href="/terms">服务条款 <small class="in-english">（英文）</small></a>。</p></div></details></div>
     </div>
   </div>
 </section>

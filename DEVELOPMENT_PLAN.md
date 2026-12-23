@@ -698,3 +698,42 @@ Founder request: an invoice maker for private events, catering and buyouts that 
 - Champagne accent #D9A441 (founder) on the dark homepage sections only: section labels, the highlighted words of the
   "walks out the back door" line, the over-30% weeks in the chart, price-rise labels and the "Watch" state in the
   chicken-price toy. Blue stays the action color (buttons, links). Contrast on the dark background ≈ 8.6:1.
+
+## 2026-12-23 — New color palette (website and dashboard)
+- Founder palette: blue #2675FF, cool black #090B10, warm black #100C09, off-white #F4F1EA, lavender #EEEAF4, orange #FF8026.
+- Applied by exact color swaps (navy → cool black, white page background → off-white, light greys → lavender/warm,
+  amber warnings → orange, champagne accent → orange). The homepage hero photo keeps its warm black.
+- Accessibility: palette blue on off-white is 3.7:1, below the 4.5:1 text minimum, so blue *text* on light backgrounds
+  uses #1A5FDB (5.0:1); orange text on light backgrounds uses #A8480A (5.2–5.8:1). Buttons keep #2675FF.
+- Found and fixed: ko/tl/uk were missing from the language list in tools/i18n.mjs (their pages existed, but a full
+  build skipped them). Now registered; site tests 35/35, linkcheck 244 pages 0 problems; app tsc clean, vitest 245/245.
+- No green (founder, same day): "good" states (on-target food cost, savings, done/OK badges, credits) are palette blue
+  (#1A5FDB text, #2675FF fills, #7FAEFF on dark). Spending chart: "Left after food cost" line is charcoal #24262C so it
+  stays distinct from the blue Food sales line. The Google sign-in logo keeps Google's own colors.
+
+## 2026-12-23 — Dark palette (replaces the earlier palette the same day)
+- Founder palette: Obsidian Black #05060A (background), Electric Blue #0066FF (brand/buttons), Neon Teal #00E6B8
+  (success/growth), Slate Gray #1F2937 (cards/panels), Cool Silver #A1AEBF (secondary text), White (text), Royal Purple
+  #7C3AED (special accents). Website and dashboard are now fully dark.
+- Contrast: #0066FF and #7C3AED are below 4.5:1 as small text on dark, so text uses tints #5C9BFF and #A78BFA; buttons
+  and fills use the exact colors (white on #0066FF 4.8:1). Warnings/errors keep amber/red (no warning color in the palette).
+- Purple marks the AI Advisor nav icon and the homepage highlights (section labels, key words, over-30% weeks).
+- Kept light on purpose: invoice-paper mockups on the site, the printable event invoice, and the weekly recap email.
+- Automated contrast scan: 16 English site pages and all 16 dashboard pages pass (fixed the footer labels and the
+  flag-count badge). Site tests 35/35, linkcheck 0 problems; app tsc clean, vitest 245/245.
+- Solid colors only (founder: gradients "look AI generated"): removed every visible gradient, glow, fade and the
+  ledger-line patterns on the website and dashboard (sidebar, page headers, sign-in, hero, pricing, chart area fill,
+  skeletons now pulse instead of shimmer, blurred backdrops). The hero photo has a flat dark tint so the headline stays
+  readable on phones. Only hard-stop tricks that draw solid shapes remain (slider fill, select arrows, +/- icons).
+- Accent: founder prefers champagne #D9A441 over Royal Purple. Champagne now marks the homepage highlights (section
+  labels, key words, over-30% weeks, price rises, "Watch" dishes) and the AI Advisor icon. 9.0:1 on Obsidian, 6.5:1 on Slate.
+- "Where profit leaks" cards (founder: "look really empty"): each card now shows a small illustrative example (rising
+  chicken price, flat menu price vs rising plate cost, an invoice typed by hand, a spreadsheet last touched 01/2025, a
+  guessed "$3.??" plate cost, an unknown last price, a near-midnight clock at 1.5×, and the fix: "$2.35 · Recipe costs
+  updated"). Four across on desktop, two on tablets, one on phones; cards rise in one after another. Labels reuse
+  existing translated strings, so all 20 languages needed no new translation; RTL keeps "old → new" prices left-to-right.
+  Marked "Illustrative interface with sample data."
+- The fix card now matches the others (dark card, blue outline, teal label) and its example shows what its copy says: Cost $2.35, Margin 75.8%, "Review price →" (all existing translated labels).
+- Removed "A card is required to start" (founder) from the homepage, pricing, FAQ, signup page and the FAQ search data,
+  in all 20 languages (each translation edited by removing exactly that sentence or clause; validator passes). The site
+  does not say a card is *not* needed. The app's billing page still states the charge date before the card is entered.
