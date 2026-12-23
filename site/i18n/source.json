@@ -701,8 +701,8 @@
   ]
  },
  {
-  "id": "c5021abb8acd",
-  "text": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
+  "id": "f10160f31c8d",
+  "text": "<1><2>14</2><3>days</3></1><4>free trial. Cancel any time.</4>",
   "pages": [
    "index"
   ]
@@ -1455,8 +1455,8 @@
   ]
  },
  {
-  "id": "504d8c5092d8",
-  "text": "Start with a 14-day free trial. A card is required to start.",
+  "id": "0a1129e8edc6",
+  "text": "Start with a 14-day free trial.",
   "pages": [
    "index",
    "pricing"
@@ -1567,8 +1567,8 @@
   ]
  },
  {
-  "id": "9bdf8fdc8c31",
-  "text": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
+  "id": "f63ca40b8733",
+  "text": "Every restaurant gets a 14-day free trial. The <1>live invoice scanner</1> stays free to use without an account.",
   "pages": [
    "index",
    "pricing"
@@ -1902,8 +1902,8 @@
   ]
  },
  {
-  "id": "ff6a8ba79902",
-  "text": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "id": "dac80e2467ff",
+  "text": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
   "pages": [
    "index",
    "pricing",

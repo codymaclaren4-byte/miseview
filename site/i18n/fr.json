@@ -367,10 +367,6 @@
   "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
   "t": "<1>1<2>h</2> <3>39</3><4>min</4></1><5>de temps rémunéré économisé par semaine couvre le coût de la formule, à $25 de l’heure.</5>"
  },
- "c5021abb8acd": {
-  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
-  "t": "<1><2>14</2><3>jours</3></1><4>d’essai gratuit. Une carte bancaire est nécessaire pour commencer ; vous pouvez résilier à tout moment.</4>"
- },
  "7ddd66b689c9": {
   "en": "Try it",
   "t": "Essayer"
@@ -770,10 +766,6 @@
   "en": "One plan. One price.",
   "t": "Une formule. Un prix."
  },
- "504d8c5092d8": {
-  "en": "Start with a 14-day free trial. A card is required to start.",
-  "t": "Commencez par un essai gratuit de 14 jours. Une carte bancaire est requise pour commencer."
- },
  "b1cba2db1f69": {
   "en": "MiseView",
   "t": "MiseView",
@@ -826,10 +818,6 @@
  "8a0018bd1383": {
   "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
   "t": "Les prix sont en dollars américains, par établissement. Payez au mois ($179) ou à l’année ($1,948, soit $200 d’économie). La taxe de vente, le cas échéant, est ajoutée lors du paiement."
- },
- "9bdf8fdc8c31": {
-  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
-  "t": "Chaque restaurant bénéficie d’un essai gratuit de 14 jours. Une carte bancaire est requise pour le démarrer. Le <1>scanner de factures en direct</1> reste gratuit et utilisable sans compte."
  },
  "319aaae4dec4": {
   "en": "Cancellation",
@@ -995,10 +983,6 @@
  "db37d13c1094": {
   "en": "How does billing work?",
   "t": "Comment fonctionne la facturation ?"
- },
- "ff6a8ba79902": {
-  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
-  "t": "Commencez par un essai gratuit de 14 jours ; une carte bancaire est requise pour commencer. Ensuite, MiseView coûte $179 par établissement et par mois, ou $1,948 par établissement et par an, soit $200 d’économie. Les prix sont en dollars américains, et la taxe de vente, le cas échéant, est ajoutée lors du paiement."
  },
  "69e9d117f29b": {
   "en": "Can I cancel my subscription?",
@@ -3489,5 +3473,21 @@
  "584a3de23aee": {
   "en": "Review price",
   "t": "Revoir le prix"
+ },
+ "f10160f31c8d": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. Cancel any time.</4>",
+  "t": "<1><2>14</2><3>jours</3></1><4>d’essai gratuit. Vous pouvez résilier à tout moment.</4>"
+ },
+ "0a1129e8edc6": {
+  "en": "Start with a 14-day free trial.",
+  "t": "Commencez par un essai gratuit de 14 jours."
+ },
+ "f63ca40b8733": {
+  "en": "Every restaurant gets a 14-day free trial. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "Chaque restaurant bénéficie d’un essai gratuit de 14 jours. Le <1>scanner de factures en direct</1> reste gratuit et utilisable sans compte."
+ },
+ "dac80e2467ff": {
+  "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "Commencez par un essai gratuit de 14 jours. Ensuite, MiseView coûte $179 par établissement et par mois, ou $1,948 par établissement et par an, soit $200 d’économie. Les prix sont en dollars américains, et la taxe de vente, le cas échéant, est ajoutée lors du paiement."
  }
 }

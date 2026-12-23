@@ -365,10 +365,6 @@
   "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
   "t": "<1>1<2>giờ</2> <3>39</3><4>phút</4></1><5>thời gian có trả lương tiết kiệm được mỗi tuần là đủ bù gói dịch vụ, với mức $25 một giờ.</5>"
  },
- "c5021abb8acd": {
-  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
-  "t": "<1><2>14</2><3>ngày</3></1><4>dùng thử miễn phí. Cần thẻ tín dụng hoặc thẻ ghi nợ để bắt đầu; hủy bất cứ lúc nào.</4>"
- },
  "7ddd66b689c9": {
   "en": "Try it",
   "t": "Thử ngay"
@@ -765,10 +761,6 @@
   "en": "One plan. One price.",
   "t": "Một gói. Một giá."
  },
- "504d8c5092d8": {
-  "en": "Start with a 14-day free trial. A card is required to start.",
-  "t": "Bắt đầu với 14 ngày dùng thử miễn phí. Cần thẻ tín dụng hoặc thẻ ghi nợ để bắt đầu."
- },
  "b1cba2db1f69": {
   "en": "MiseView",
   "t": "MiseView",
@@ -821,10 +813,6 @@
  "8a0018bd1383": {
   "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
   "t": "Giá tính bằng đô la Mỹ, theo từng địa điểm. Trả hàng tháng ($179) hoặc hàng năm ($1,948, tiết kiệm $200). Thuế bán hàng, nếu có áp dụng, được cộng khi thanh toán."
- },
- "9bdf8fdc8c31": {
-  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
-  "t": "Mọi nhà hàng đều được dùng thử miễn phí 14 ngày. Cần thẻ tín dụng hoặc thẻ ghi nợ để bắt đầu dùng thử. <1>Công cụ quét hóa đơn trực tuyến</1> vẫn miễn phí, không cần tài khoản."
  },
  "319aaae4dec4": {
   "en": "Cancellation",
@@ -989,10 +977,6 @@
  "db37d13c1094": {
   "en": "How does billing work?",
   "t": "Cách tính phí như thế nào?"
- },
- "ff6a8ba79902": {
-  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
-  "t": "Bắt đầu với 14 ngày dùng thử miễn phí; cần thẻ tín dụng hoặc thẻ ghi nợ để bắt đầu. Sau đó, MiseView có giá $179 mỗi địa điểm mỗi tháng, hoặc $1,948 mỗi địa điểm mỗi năm, tiết kiệm $200. Giá tính bằng đô la Mỹ, và thuế bán hàng, nếu có áp dụng, được cộng khi thanh toán."
  },
  "69e9d117f29b": {
   "en": "Can I cancel my subscription?",
@@ -3475,5 +3459,21 @@
  "584a3de23aee": {
   "en": "Review price",
   "t": "Xem lại giá"
+ },
+ "f10160f31c8d": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. Cancel any time.</4>",
+  "t": "<1><2>14</2><3>ngày</3></1><4>dùng thử miễn phí. Hủy bất cứ lúc nào.</4>"
+ },
+ "0a1129e8edc6": {
+  "en": "Start with a 14-day free trial.",
+  "t": "Bắt đầu với 14 ngày dùng thử miễn phí."
+ },
+ "f63ca40b8733": {
+  "en": "Every restaurant gets a 14-day free trial. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "Mọi nhà hàng đều được dùng thử miễn phí 14 ngày. <1>Công cụ quét hóa đơn trực tuyến</1> vẫn miễn phí, không cần tài khoản."
+ },
+ "dac80e2467ff": {
+  "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "Bắt đầu với 14 ngày dùng thử miễn phí. Sau đó, MiseView có giá $179 mỗi địa điểm mỗi tháng, hoặc $1,948 mỗi địa điểm mỗi năm, tiết kiệm $200. Giá tính bằng đô la Mỹ, và thuế bán hàng, nếu có áp dụng, được cộng khi thanh toán."
  }
 }

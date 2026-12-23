@@ -365,10 +365,6 @@
   "en": "<1>1<2>hr</2> <3>39</3><4>min</4></1><5>of saved paid time a week covers the plan, at $25 an hour.</5>",
   "t": "<1>1<2>घंटा</2> <3>39</3><4>मिनट</4></1><5>का बचाया गया पेड टाइम हर हफ़्ते, $25 प्रति घंटे के हिसाब से, प्लान का खर्च निकाल देता है।</5>"
  },
- "c5021abb8acd": {
-  "en": "<1><2>14</2><3>days</3></1><4>free trial. A card is needed to start; cancel any time.</4>",
-  "t": "<1><2>14</2><3>दिन</3></1><4>का फ़्री ट्रायल। शुरू करने के लिए क्रेडिट या डेबिट कार्ड ज़रूरी है; कभी भी रद्द कर सकते हैं।</4>"
- },
  "7ddd66b689c9": {
   "en": "Try it",
   "t": "आज़माएँ"
@@ -765,10 +761,6 @@
   "en": "One plan. One price.",
   "t": "एक प्लान। एक कीमत।"
  },
- "504d8c5092d8": {
-  "en": "Start with a 14-day free trial. A card is required to start.",
-  "t": "14 दिन के फ़्री ट्रायल से शुरू करें। शुरू करने के लिए क्रेडिट या डेबिट कार्ड ज़रूरी है।"
- },
  "b1cba2db1f69": {
   "en": "MiseView",
   "t": "MiseView",
@@ -821,10 +813,6 @@
  "8a0018bd1383": {
   "en": "Prices are in US dollars, per location. Pay monthly ($179) or yearly ($1,948, which saves $200). Sales tax, where it applies, is added at checkout.",
   "t": "कीमतें US डॉलर में, प्रति लोकेशन हैं। हर महीने ($179) या हर साल ($1,948, जिससे $200 बचते हैं) भुगतान करें। जहाँ लागू हो, सेल्स टैक्स चेकआउट पर जोड़ा जाता है।"
- },
- "9bdf8fdc8c31": {
-  "en": "Every restaurant gets a 14-day free trial. A card is required to start it. The <1>live invoice scanner</1> stays free to use without an account.",
-  "t": "हर रेस्टोरेंट को 14 दिन का फ़्री ट्रायल मिलता है। इसे शुरू करने के लिए क्रेडिट या डेबिट कार्ड ज़रूरी है। <1>लाइव इनवॉइस स्कैनर</1> बिना अकाउंट के मुफ़्त ही रहता है।"
  },
  "319aaae4dec4": {
   "en": "Cancellation",
@@ -989,10 +977,6 @@
  "db37d13c1094": {
   "en": "How does billing work?",
   "t": "बिलिंग कैसे काम करती है?"
- },
- "ff6a8ba79902": {
-  "en": "Start with a 14-day free trial; a card is required to start. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
-  "t": "14 दिन के फ़्री ट्रायल से शुरू करें; शुरू करने के लिए क्रेडिट या डेबिट कार्ड ज़रूरी है। उसके बाद MiseView की कीमत $179 प्रति लोकेशन प्रति माह है, या $1,948 प्रति लोकेशन प्रति वर्ष, जिससे $200 बचते हैं। कीमतें US डॉलर में हैं, और जहाँ लागू हो, सेल्स टैक्स चेकआउट पर जोड़ा जाता है।"
  },
  "69e9d117f29b": {
   "en": "Can I cancel my subscription?",
@@ -3449,5 +3433,21 @@
  "584a3de23aee": {
   "en": "Review price",
   "t": "कीमत जाँचें"
+ },
+ "f10160f31c8d": {
+  "en": "<1><2>14</2><3>days</3></1><4>free trial. Cancel any time.</4>",
+  "t": "<1><2>14</2><3>दिन</3></1><4>का फ़्री ट्रायल। कभी भी रद्द कर सकते हैं।</4>"
+ },
+ "0a1129e8edc6": {
+  "en": "Start with a 14-day free trial.",
+  "t": "14 दिन के फ़्री ट्रायल से शुरू करें।"
+ },
+ "f63ca40b8733": {
+  "en": "Every restaurant gets a 14-day free trial. The <1>live invoice scanner</1> stays free to use without an account.",
+  "t": "हर रेस्टोरेंट को 14 दिन का फ़्री ट्रायल मिलता है। <1>लाइव इनवॉइस स्कैनर</1> बिना अकाउंट के मुफ़्त ही रहता है।"
+ },
+ "dac80e2467ff": {
+  "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
+  "t": "14 दिन के फ़्री ट्रायल से शुरू करें। उसके बाद MiseView की कीमत $179 प्रति लोकेशन प्रति माह है, या $1,948 प्रति लोकेशन प्रति वर्ष, जिससे $200 बचते हैं। कीमतें US डॉलर में हैं, और जहाँ लागू हो, सेल्स टैक्स चेकआउट पर जोड़ा जाता है।"
  }
 }

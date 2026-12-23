@@ -734,3 +734,6 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   existing translated strings, so all 20 languages needed no new translation; RTL keeps "old → new" prices left-to-right.
   Marked "Illustrative interface with sample data."
 - The fix card now matches the others (dark card, blue outline, teal label) and its example shows what its copy says: Cost $2.35, Margin 75.8%, "Review price →" (all existing translated labels).
+- Removed "A card is required to start" (founder) from the homepage, pricing, FAQ, signup page and the FAQ search data,
+  in all 20 languages (each translation edited by removing exactly that sentence or clause; validator passes). The site
+  does not say a card is *not* needed. The app's billing page still states the charge date before the card is entered.
