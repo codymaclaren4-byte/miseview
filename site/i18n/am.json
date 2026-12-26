@@ -2997,10 +2997,6 @@
   "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
   "t": "በአጭር ጊዜ ውስጥ ብዙ ኢንቮይሶችን ስካን አድርገዋል። እባክዎ ለጥቂት ጊዜ ቆይተው እንደገና ይሞክሩ።"
  },
- "45a7a7158639": {
-  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
-  "t": "ለነፃው ስካነር የዛሬውን ገደብ ደርሰዋል። ተጨማሪ ስካን ለማድረግ https://app.miseview.com/signup ላይ የMiseView ነፃ ሙከራ ይጀምሩ።"
- },
  "0c65f192a173": {
   "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
   "t": "ነፃው ስካነር የዕለቱ ገደብ ላይ ደርሷል። እባክዎ ነገ እንደገና ይሞክሩ።"
@@ -3452,5 +3448,9 @@
  "dac80e2467ff": {
   "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
   "t": "በ14 ቀን ነፃ ሙከራ ይጀምሩ። ከዚያ በኋላ MiseView በአንድ ቅርንጫፍ በወር $179፣ ወይም በአንድ ቅርንጫፍ በዓመት $1,948 ነው፣ ይህም $200 ይቆጥባል። ዋጋዎች በአሜሪካ ዶላር ናቸው፤ የሽያጭ ታክስ፣ በሚመለከትበት ቦታ፣ በክፍያ ወቅት ይጨመራል።"
+ },
+ "cedce25d0b0e": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
+  "t": "ለነፃው ስካነር የዛሬውን ገደብ ደርሰዋል። ተጨማሪ ስካን ለማድረግ https://miseview.com/signup ላይ የMiseView ነፃ ሙከራ ይጀምሩ።"
  }
 }

@@ -3008,10 +3008,6 @@
   "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
   "t": "Bạn đã quét rất nhiều hóa đơn trong thời gian ngắn. Vui lòng chờ một lúc rồi thử lại."
  },
- "45a7a7158639": {
-  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
-  "t": "Bạn đã đạt giới hạn hôm nay của công cụ quét miễn phí. Bắt đầu dùng thử MiseView miễn phí tại https://app.miseview.com/signup để quét thêm."
- },
  "0c65f192a173": {
   "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
   "t": "Công cụ quét miễn phí đã đạt giới hạn trong ngày. Vui lòng thử lại vào ngày mai."
@@ -3475,5 +3471,9 @@
  "dac80e2467ff": {
   "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
   "t": "Bắt đầu với 14 ngày dùng thử miễn phí. Sau đó, MiseView có giá $179 mỗi địa điểm mỗi tháng, hoặc $1,948 mỗi địa điểm mỗi năm, tiết kiệm $200. Giá tính bằng đô la Mỹ, và thuế bán hàng, nếu có áp dụng, được cộng khi thanh toán."
+ },
+ "cedce25d0b0e": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
+  "t": "Bạn đã đạt giới hạn hôm nay của công cụ quét miễn phí. Bắt đầu dùng thử MiseView miễn phí tại https://miseview.com/signup để quét thêm."
  }
 }

@@ -2997,10 +2997,6 @@
   "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
   "t": "짧은 시간에 너무 많은 인보이스를 스캔하셨습니다. 잠시 후 다시 시도해 주세요."
  },
- "45a7a7158639": {
-  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
-  "t": "오늘의 무료 스캐너 한도에 도달했습니다. 더 스캔하려면 https://app.miseview.com/signup 에서 MiseView 무료 체험을 시작하세요."
- },
  "0c65f192a173": {
   "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
   "t": "무료 스캐너가 일일 한도에 도달했습니다. 내일 다시 시도해 주세요."
@@ -3463,5 +3459,9 @@
  "dac80e2467ff": {
   "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
   "t": "14일 무료 체험으로 시작하세요. 이후 MiseView는 매장당 월 $179, 또는 매장당 연 $1,948($200 절약)입니다. 가격은 미국 달러 기준이며, 판매세는 해당되는 경우 결제 시 추가됩니다."
+ },
+ "cedce25d0b0e": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
+  "t": "오늘의 무료 스캐너 한도에 도달했습니다. 더 스캔하려면 https://miseview.com/signup 에서 MiseView 무료 체험을 시작하세요."
  }
 }

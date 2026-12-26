@@ -231,7 +231,7 @@ const T_CALL = new RegExp(String.raw`\bT\(\s*(?:[^()'"\`]*?\?\s*)?` + LIT + Stri
 export const EXTRA_STRINGS = [
   // scanner server messages (netlify/server/index.mjs)
   'You have scanned a lot of invoices in a short time. Please wait a while and try again.',
-  'You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.',
+  'You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.',
   'The free scanner has reached its daily limit. Please try again tomorrow.',
   'The free scanner is temporarily unavailable. Please try again later.',
   'This scanner can only be used from miseview.com.',
@@ -304,6 +304,7 @@ const localHref = (v, lang) => {
   const [path, rest = ''] = v.split(/(?=[?#])/);
   if (path === '/' || path === '/index' || path === '/index.html') return `/${lang}/${rest}`;
   const clean = path.replace(/\.html$/, '');
+  if (clean === '/signup' || clean === '/login') return `/${lang}${clean}${rest}`;   // netlify.toml decides where these go
   return PAGE_PATHS.has(clean) ? `/${lang}${clean}${rest}` : v;
 };
 /** One translated page: English HTML in, the same page in `lang` out (only text, attributes and links change). */

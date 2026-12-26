@@ -738,3 +738,8 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   in all 20 languages (each translation edited by removing exactly that sentence or clause; validator passes). The site
   does not say a card is *not* needed. The app's billing page still states the charge date before the card is entered.
 - "In the app today" section (founder: hard to read): it still had the old cream background behind white text. Now Obsidian with Slate tiles, teal "Available now" badges, champagne label; all text ≥ 4.5:1.
+- Website buttons (founder: fix them, 2026-12-26): every Get Started / Log In went straight to app.miseview.com, which
+  isn't hosted yet (dead link). Buttons now link to /signup and /login (/<lang>/signup on translated pages); the redirect
+  rules in both netlify.toml files send them, temporarily (302), to the contact form with "Request a demo" / "Support"
+  picked, in the visitor's language. AT LAUNCH: change those rules' targets to the app (LAUNCH_CHECKLIST step 12). Scanner
+  limit message now says miseview.com/signup in all languages. The FAQ's "open app.miseview.com in Safari" stays (true at launch).

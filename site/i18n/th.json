@@ -2975,10 +2975,6 @@
   "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
   "t": "คุณสแกนใบแจ้งหนี้จำนวนมากในเวลาสั้นๆ โปรดรอสักครู่แล้วลองใหม่อีกครั้ง"
  },
- "45a7a7158639": {
-  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
-  "t": "คุณใช้ตัวสแกนฟรีครบโควตาของวันนี้แล้ว เริ่มทดลองใช้ MiseView ฟรีได้ที่ https://app.miseview.com/signup เพื่อสแกนเพิ่ม"
- },
  "0c65f192a173": {
   "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
   "t": "ตัวสแกนฟรีใช้ครบโควตารายวันแล้ว โปรดลองใหม่พรุ่งนี้"
@@ -3430,5 +3426,9 @@
  "dac80e2467ff": {
   "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
   "t": "เริ่มด้วยการทดลองใช้ฟรี 14 วัน หลังจากนั้น MiseView ราคา $179 ต่อสาขาต่อเดือน หรือ $1,948 ต่อสาขาต่อปี ซึ่งประหยัด $200 ราคาเป็นดอลลาร์สหรัฐ และภาษีการขาย (หากมี) จะบวกเพิ่มตอนชำระเงิน"
+ },
+ "cedce25d0b0e": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
+  "t": "คุณใช้ตัวสแกนฟรีครบโควตาของวันนี้แล้ว เริ่มทดลองใช้ MiseView ฟรีได้ที่ https://miseview.com/signup เพื่อสแกนเพิ่ม"
  }
 }
