@@ -31,7 +31,8 @@ click-by-click details for each technical step. Claude can run anything that's c
 11. **Netlify Forms** – turn on form detection on the marketing site and send yourself a test message. DEPLOY.md §3.
 
 ## Launch day
-12. **Turn the website buttons on**: ask Claude to point "Get Started" and "Log In" at the app (until then they open the
+12. Work through `LAUNCH_DAY_TESTS.md` (about 2 hours, with Claude).
+    **Turn the website buttons on**: ask Claude to point "Get Started" and "Log In" at the app (until then they open the
     contact form; the switch is the redirect rules in both netlify.toml files).
     Run the "after the first deploy" checks in DEPLOY.md §8 (sign-up on your phone, test card, invoice photo from your
     iPhone, scheduled jobs, Stripe webhooks).

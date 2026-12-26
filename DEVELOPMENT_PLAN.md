@@ -753,3 +753,15 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   The email button wasn't clicked (it would send to a fake address); it uses the same call as the forgot page.
 - Small known gap: after a reset, a restaurant without access lands on Billing, where the "password updated" note
   isn't shown.
+
+## 2026-12-26 — pre-launch fixes (branch feature/prelaunch-fixes)
+- Unknown is never 0%: a week with sales but no approved invoices shows food cost "—" and "No invoices" (P&L list,
+  Overview), and the Monday recap says food cost isn't known yet (no bought-vs-used claim; subject without a %). Saved
+  weeks are read through `lib/pnl/read.ts` (display only, stored numbers unchanged).
+- Menu average food cost counts only fully costed items (unpriced items cost $0 and dragged it to 0.0%); a $0 item shows "—".
+- "Nothing is estimated" removed from Overview, Setup and Spending: some figures are estimates (marked "Estimated").
+- Site calculator: "1 day" (was "1 days"), added in all 19 languages.
+- Change password (branch feature/password-change) merged in and retested on staging with a synthetic login: wrong
+  current password and mismatch refused; change works; old password rejected, new accepted; other sessions signed out.
+  Fixed: the Account page said "You log in with Google" when the user lookup failed.
+- `LAUNCH_DAY_TESTS.md`: the launch-day test script (36 steps, go/no-go), linked from LAUNCH_CHECKLIST step 12.
