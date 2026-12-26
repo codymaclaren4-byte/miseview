@@ -6,7 +6,7 @@ click-by-click details for each technical step. Claude can run anything that's c
 
 ## Must do before the first paying customer
 1. **Company** – form the business (e.g. an LLC) so the Terms name a legal entity, with its state and address.
-2. **Terms and Privacy** – have a lawyer finish them. Drafts are on the `legal-drafts` branch; the live site still has
+2. **Terms and Privacy** – have a lawyer finish them. Drafts are on the `legal-drafts` branch (scanner sections removed 2026-12-26); the live site still has
    the old early-access versions, which say no payment is taken. They must cover the 14-day trial (card required),
    automatic renewal, monthly and annual billing, cancellation (runs to the end of the paid period, no refunds), the
    AI processing of documents, and the services that handle data (Supabase, Stripe, Anthropic, Postmark, Netlify,
@@ -21,7 +21,8 @@ click-by-click details for each technical step. Claude can run anything that's c
    reconnect it if asked; CI keeps running (private repositories get 2,000 free CI minutes a month).
 5. **Live database** – approve the Supabase Pro project (~$25/month). DEPLOY.md §1.
 6. **Email** – Postmark account, request approval, verify the miseview.com domain. DEPLOY.md §4. Without this, real
-   customers can't receive the sign-up confirmation email.
+   customers can't receive the sign-up confirmation email. It also sends the Monday recap email, which the website promises
+   (demo page, weekly recap), so email must be working before the first customer signs up.
 7. **Hosting** – create the two Netlify sites (app and marketing site), add the settings, connect the domains.
    DEPLOY.md §2–3. Check your Netlify plan includes Background Functions.
 8. **Google sign-in** – fill in the consent screen and publish the app. DEPLOY.md §5.
@@ -29,6 +30,9 @@ click-by-click details for each technical step. Claude can run anything that's c
 10. **Stripe** – in test mode first: Customer portal, webhook, renewal reminders, and one test sign-up. Then going live:
     business details, bank account, and the same settings again in live mode. DEPLOY.md §6.
 11. **Netlify Forms** – turn on form detection on the marketing site and send yourself a test message. DEPLOY.md §3.
+    While there: once the scanner removal is live, delete the old website settings ANTHROPIC_API_KEY, SUPABASE_SECRET_KEY,
+    SUPABASE_URL, SCANNER_IP_SALT and TURNSTILE_SECRET_KEY from the marketing site, and revoke that Anthropic key
+    (DEPLOY.md step 2). The marketing site no longer needs any settings.
 
 ## Launch day
 12. Work through `LAUNCH_DAY_TESTS.md` (about 2 hours, with Claude).

@@ -814,3 +814,12 @@ arrows pointing out the best parts, minimal and classy.
   frame 17.6 ms (no dropped frames at 60 fps). Scenes pause off screen. Reduced-motion visitors see final states; without
   JavaScript the five screens are shown stacked.
 - Checked: desktop 1440, laptop 998, phone 375, Hebrew (RTL). Site tests 22/22.
+
+### 2026-12-26 — Housekeeping
+- Deleted the temporary synthetic staging login (viewer-…@example.test, manager on the sample restaurant); verified gone,
+  local credentials file removed. The sample restaurant itself is kept.
+- Legal drafts (`legal-drafts` branch, 0b4c3ee): scanner paragraph and mentions removed from the draft Privacy Policy
+  and Terms. When published, the draft text must be moved onto the current page design (header/footer are from Dec 1).
+- Monday recap email: wording on the site kept. Postmark is already required before anyone can sign up (confirmation
+  email), so every real customer gets the recap. LAUNCH_CHECKLIST step 6 now says so; step 11 lists the old website
+  settings to delete on Netlify.
