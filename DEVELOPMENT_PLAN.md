@@ -765,3 +765,21 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   current password and mismatch refused; change works; old password rejected, new accepted; other sessions signed out.
   Fixed: the Account page said "You log in with Google" when the user lookup failed.
 - `LAUNCH_DAY_TESTS.md`: the launch-day test script (36 steps, go/no-go), linked from LAUNCH_CHECKLIST step 12.
+
+## 2026-12-26 — Supplier credits (/credits) — new feature, same branch
+Founder chose this as the stand-out feature: MiseView finds billing problems on approved invoices, writes the credit
+request, and watches later invoices for the credit. MiseView never emails suppliers; the restaurant sends it.
+- Finds (last 90 days, `core/claims.ts findProblems`): quiet price rises (same item/pack, stable 2 orders, then up >2%
+  and ≥$1), lines that don't add up, invoice totals above their lines, possible double charges. Owners can also mark
+  items short or damaged from the invoice page. Amounts are always recomputed on the server.
+- Flow: Worth checking → Write the credit request (one email per supplier, Copy / Open in my email) → I sent it →
+  Waiting (follow-up email drafted at 14+ days) → credit found on a later credit invoice (exact amount, same supplier;
+  owner confirms) or typed in (partial allowed) → Recovered. "Not an error", "Take out", "They won't credit it" keep
+  history (status dismissed, Bring back); claims are never hard-deleted.
+- DB: `supplier_claims` (039), `credit_line_id` (040), delete revoked (041: older Supabase default grants allowed
+  owners to delete). `suppliers.claims_email`. All applied to staging.
+- Tests: DB 123/123 in both default modes (5 new claims tests), app vitest 260/260 (12 new), tsc + eslint clean,
+  site 35/35. End to end on staging with a throwaway synthetic restaurant (deleted afterwards): 5 planted problems all
+  found ($79); not-an-error, request email, I sent it, found $13 credit confirmed, $4 of $6 typed in, short delivery
+  added from the invoice page — Recovered showed $17.00.
+- Not done: the website doesn't mention this yet (add only after launch testing); no Overview card yet.

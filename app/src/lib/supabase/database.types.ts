@@ -2495,6 +2495,105 @@ export type Database = {
           },
         ]
       }
+      supplier_claims: {
+        Row: {
+          amount: number
+          created_at: string
+          created_by: string | null
+          credit_invoice_id: string | null
+          credit_line_id: string | null
+          credited_amount: number | null
+          detail: string
+          detection_key: string
+          id: string
+          invoice_id: string
+          invoice_line_id: string | null
+          kind: string
+          note: string | null
+          org_id: string
+          quantity: number | null
+          requested_at: string | null
+          resolved_at: string | null
+          status: string
+          supplier_name: string | null
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          amount: number
+          created_at?: string
+          created_by?: string | null
+          credit_invoice_id?: string | null
+          credit_line_id?: string | null
+          credited_amount?: number | null
+          detail: string
+          detection_key: string
+          id?: string
+          invoice_id: string
+          invoice_line_id?: string | null
+          kind: string
+          note?: string | null
+          org_id: string
+          quantity?: number | null
+          requested_at?: string | null
+          resolved_at?: string | null
+          status?: string
+          supplier_name?: string | null
+          updated_at?: string
+        }
+        Update: {
+          amount?: number
+          created_at?: string
+          created_by?: string | null
+          credit_invoice_id?: string | null
+          credit_line_id?: string | null
+          credited_amount?: number | null
+          detail?: string
+          detection_key?: string
+          id?: string
+          invoice_id?: string
+          invoice_line_id?: string | null
+          kind?: string
+          note?: string | null
+          org_id?: string
+          quantity?: number | null
+          requested_at?: string | null
+          resolved_at?: string | null
+          status?: string
+          supplier_name?: string | null
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "supplier_claims_credit_invoice_id_fkey"
+            columns: ["credit_invoice_id"]
+            isOneToOne: false
+            referencedRelation: "invoices"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "supplier_claims_invoice_id_fkey"
+            columns: ["invoice_id"]
+            isOneToOne: false
+            referencedRelation: "invoices"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "supplier_claims_invoice_line_id_fkey"
+            columns: ["invoice_line_id"]
+            isOneToOne: false
+            referencedRelation: "invoice_lines"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "supplier_claims_org_id_fkey"
+            columns: ["org_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       supplier_items: {
         Row: {
           created_at: string
@@ -2540,6 +2639,7 @@ export type Database = {
       }
       suppliers: {
         Row: {
+          claims_email: string | null
           created_at: string
           id: string
           name: string
@@ -2549,6 +2649,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          claims_email?: string | null
           created_at?: string
           id?: string
           name: string
@@ -2557,6 +2658,7 @@ export type Database = {
           updated_at?: string
         }
         Update: {
+          claims_email?: string | null
           created_at?: string
           id?: string
           name?: string
