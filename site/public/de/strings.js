@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "Nicht durch Barersparnis",
  "Under 1 day": "Unter 1 Tag",
  "More than a year": "Mehr als ein Jahr",
+ "1 day": "1 Tag",
  "{n} days": "{n} Tage",
  "Per-location revenue × {n} locations = {total} a year.": "Umsatz pro Standort × {n} Standorte = {total} pro Jahr.",
  "Per-location revenue × 1 location = {total} a year.": "Umsatz pro Standort × 1 Standort = {total} pro Jahr.",

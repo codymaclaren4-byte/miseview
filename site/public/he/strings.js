@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "לא מהחיסכון במזומן",
  "Under 1 day": "פחות מ-1 יום",
  "More than a year": "יותר משנה",
+ "1 day": "1 יום",
  "{n} days": "{n} ימים",
  "Per-location revenue × {n} locations = {total} a year.": "הכנסות לסניף × {n} סניפים = {total} בשנה.",
  "Per-location revenue × 1 location = {total} a year.": "הכנסות לסניף × 1 סניף = {total} בשנה.",

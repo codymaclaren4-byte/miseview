@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "无法通过现金节省回本",
  "Under 1 day": "不到1天",
  "More than a year": "超过一年",
+ "1 day": "1天",
  "{n} days": "{n}天",
  "Per-location revenue × {n} locations = {total} a year.": "单家门店营业额 × {n}家门店 = 每年{total}。",
  "Per-location revenue × 1 location = {total} a year.": "单家门店营业额 × 1家门店 = 每年{total}。",

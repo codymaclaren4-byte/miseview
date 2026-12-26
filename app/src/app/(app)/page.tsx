@@ -95,7 +95,7 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
       {!allDone && (
         <section className="empty-panel" aria-labelledby="gs-h">
           <h2 id="gs-h" className="h4">Getting started</h2>
-          <p className="muted">Numbers appear as your data comes in. Nothing is estimated or filled in for you.</p>
+          <p className="muted">Numbers appear as your data comes in. Anything MiseView estimates is clearly marked as an estimate.</p>
           <ol className="steps">{steps.map((s) => (
             <li key={s.text} className={s.done ? 'done' : ''}><strong><Link className="inline-link" href={s.href}>{s.text}</Link></strong><span>{s.done ? (s.detail || 'Done') : s.detail}</span></li>
           ))}</ol>
@@ -110,7 +110,7 @@ export default async function OverviewPage({ searchParams }: { searchParams: Pro
           </div>
           <dl className="kpis">
             <div><dt>Food sales</dt><dd className="tnum">{formatMoney(week.data.foodSales ?? week.data.netSales)}</dd></div>
-            <div><dt>Food purchases</dt><dd className="tnum">{formatMoney(week.data.purchases)}</dd></div>
+            <div><dt>Food purchases</dt><dd className="tnum">{week.data.invoiceCount === 0 ? <>—<small>no invoices approved for this week</small></> : formatMoney(week.data.purchases)}</dd></div>
             <div><dt>Actual food cost</dt><dd className={`tnum ${pctClass(parseAmount(week.data.actualPct), target)}`}>{formatPct(week.data.actualPct)}</dd></div>
             <div><dt>Theoretical</dt><dd className={`tnum ${pctClass(parseAmount(week.data.theoreticalPct), target)}`}>{formatPct(week.data.theoreticalPct)}<small>target {formatPct(target)}</small></dd></div>
           </dl>

@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "Haitokani na akiba ya pesa",
  "Under 1 day": "Chini ya siku 1",
  "More than a year": "Zaidi ya mwaka mmoja",
+ "1 day": "Siku 1",
  "{n} days": "Siku {n}",
  "Per-location revenue × {n} locations = {total} a year.": "Mapato ya kila tawi × matawi {n} = {total} kwa mwaka.",
  "Per-location revenue × 1 location = {total} a year.": "Mapato ya kila tawi × tawi 1 = {total} kwa mwaka.",

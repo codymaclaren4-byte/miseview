@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "현금 절감으로는 회수되지 않음",
  "Under 1 day": "1일 미만",
  "More than a year": "일 년 이상",
+ "1 day": "1일",
  "{n} days": "{n}일",
  "Per-location revenue × {n} locations = {total} a year.": "매장당 매출 × 매장 {n}곳 = 연 {total}.",
  "Per-location revenue × 1 location = {total} a year.": "매장당 매출 × 매장 1곳 = 연 {total}.",

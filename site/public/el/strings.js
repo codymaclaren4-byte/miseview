@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "Όχι από ταμειακή εξοικονόμηση",
  "Under 1 day": "Κάτω από 1 ημέρα",
  "More than a year": "Πάνω από ένα έτος",
+ "1 day": "1 ημέρα",
  "{n} days": "{n} ημ.",
  "Per-location revenue × {n} locations = {total} a year.": "Έσοδα ανά κατάστημα × {n} καταστήματα = {total} τον χρόνο.",
  "Per-location revenue × 1 location = {total} a year.": "Έσοδα ανά κατάστημα × 1 κατάστημα = {total} τον χρόνο.",

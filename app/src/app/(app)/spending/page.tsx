@@ -210,7 +210,7 @@ export default async function SpendingPage({ searchParams }: { searchParams: Pro
       {withData.length === 0 ? (
         <section className="empty-panel">
           <h2 className="h4">No approved invoices in the last 12 months</h2>
-          <p className="muted">Spending appears here once invoices are reviewed and approved. Nothing is estimated.</p>
+          <p className="muted">Spending appears here once invoices are reviewed and approved.</p>
           <p><Link className="btn" href="/invoices/new">Upload invoices</Link></p>
         </section>
       ) : (

@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "नकद बचत से नहीं",
  "Under 1 day": "1 दिन से कम",
  "More than a year": "एक साल से ज़्यादा",
+ "1 day": "1 दिन",
  "{n} days": "{n} दिन",
  "Per-location revenue × {n} locations = {total} a year.": "प्रति लोकेशन आमदनी × {n} लोकेशन = {total} प्रति वर्ष।",
  "Per-location revenue × 1 location = {total} a year.": "प्रति लोकेशन आमदनी × 1 लोकेशन = {total} प्रति वर्ष।",

@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "Non couvert par les économies de trésorerie",
  "Under 1 day": "Moins de 1 jour",
  "More than a year": "Plus d’un an",
+ "1 day": "1 jour",
  "{n} days": "{n} jours",
  "Per-location revenue × {n} locations = {total} a year.": "Chiffre d’affaires par établissement × {n} établissements = {total} par an.",
  "Per-location revenue × 1 location = {total} a year.": "Chiffre d’affaires par établissement × 1 établissement = {total} par an.",

@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "No se cubre con el ahorro en efectivo",
  "Under 1 day": "Menos de 1 día",
  "More than a year": "Más de un año",
+ "1 day": "1 día",
  "{n} days": "{n} días",
  "Per-location revenue × {n} locations = {total} a year.": "Ingresos por local × {n} locales = {total} al año.",
  "Per-location revenue × 1 location = {total} a year.": "Ingresos por local × 1 local = {total} al año.",

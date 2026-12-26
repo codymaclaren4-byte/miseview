@@ -95,7 +95,7 @@ export default async function SetupPage() {
       <header className="page-head">
         <p className="eyebrow">Setup</p>
         <h1 className="h3">Setup assistant</h1>
-        <p className="muted">Everything MiseView needs for complete, accurate costs. Work down the list; nothing here is estimated for you.</p>
+        <p className="muted">Everything MiseView needs for complete, accurate costs. Work down the list.</p>
       </header>
       <section className="empty-panel">
         <ol className="steps">

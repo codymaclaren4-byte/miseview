@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "เงินสดที่ประหยัดได้ไม่ครอบคลุม",
  "Under 1 day": "ไม่ถึง 1 วัน",
  "More than a year": "มากกว่าหนึ่งปี",
+ "1 day": "1 วัน",
  "{n} days": "{n} วัน",
  "Per-location revenue × {n} locations = {total} a year.": "รายได้ต่อสาขา × {n} สาขา = {total} ต่อปี",
  "Per-location revenue × 1 location = {total} a year.": "รายได้ต่อสาขา × 1 สาขา = {total} ต่อปี",

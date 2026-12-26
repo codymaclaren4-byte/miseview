@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "በጥሬ ገንዘብ ቁጠባ አይሸፈንም",
  "Under 1 day": "ከ1 ቀን በታች",
  "More than a year": "ከአንድ ዓመት በላይ",
+ "1 day": "1 ቀን",
  "{n} days": "{n} ቀን",
  "Per-location revenue × {n} locations = {total} a year.": "የአንድ ቅርንጫፍ ገቢ × {n} ቅርንጫፍ = በዓመት {total}።",
  "Per-location revenue × 1 location = {total} a year.": "የአንድ ቅርንጫፍ ገቢ × 1 ቅርንጫፍ = በዓመት {total}።",

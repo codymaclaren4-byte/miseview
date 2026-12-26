@@ -10,7 +10,7 @@ const DISCLAIMER = 'Figures are estimates based on the invoices, recipes and sal
 /** Subject, plain text and HTML for one restaurant's recap. `appUrl` has no trailing slash. */
 export function recapEmail(r: Recap, orgName: string, appUrl: string, unsubscribeUrl: string) {
   const period = `${short(r.weekStart)} – ${short(r.weekEnd)}`;
-  const subject = `${orgName}: food cost ${formatPct(r.actualPct)} last week (${period})`;
+  const subject = r.actualPct ? `${orgName}: food cost ${formatPct(r.actualPct)} last week (${period})` : `${orgName}: last week's recap (${period})`;
   const link = (href: string) => `${appUrl}${href}`;
   const footer = `You get this because you’re an owner or manager of ${orgName} in MiseView.`;
 

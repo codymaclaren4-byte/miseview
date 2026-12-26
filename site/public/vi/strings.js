@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "Không bù được bằng tiết kiệm tiền mặt",
  "Under 1 day": "Dưới 1 ngày",
  "More than a year": "Hơn một năm",
+ "1 day": "1 ngày",
  "{n} days": "{n} ngày",
  "Per-location revenue × {n} locations = {total} a year.": "Doanh thu mỗi địa điểm × {n} địa điểm = {total} mỗi năm.",
  "Per-location revenue × 1 location = {total} a year.": "Doanh thu mỗi địa điểm × 1 địa điểm = {total} mỗi năm.",

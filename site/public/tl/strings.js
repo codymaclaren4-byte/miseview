@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "Hindi mula sa cash na matitipid",
  "Under 1 day": "Wala pang 1 araw",
  "More than a year": "Mahigit isang taon",
+ "1 day": "1 araw",
  "{n} days": "{n} araw",
  "Per-location revenue × {n} locations = {total} a year.": "Benta kada branch × {n} branch = {total} kada taon.",
  "Per-location revenue × 1 location = {total} a year.": "Benta kada branch × 1 branch = {total} kada taon.",

@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "Не з грошової економії",
  "Under 1 day": "Менше 1 дня",
  "More than a year": "Понад рік",
+ "1 day": "1 день",
  "{n} days": "{n} дн.",
  "Per-location revenue × {n} locations = {total} a year.": "Виторг одного закладу × кількість закладів ({n}) = {total} на рік.",
  "Per-location revenue × 1 location = {total} a year.": "Виторг одного закладу × 1 заклад = {total} на рік.",

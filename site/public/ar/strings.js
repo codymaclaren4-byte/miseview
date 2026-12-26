@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "لا يغطيه التوفير النقدي",
  "Under 1 day": "أقل من 1 يوم",
  "More than a year": "أكثر من عام",
+ "1 day": "1 يوم",
  "{n} days": "{n} يوم",
  "Per-location revenue × {n} locations = {total} a year.": "إيرادات الفرع الواحد × عدد الفروع ({n}) = {total} سنويًا.",
  "Per-location revenue × 1 location = {total} a year.": "إيرادات الفرع الواحد × 1 فرع = {total} سنويًا.",

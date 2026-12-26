@@ -47,6 +47,7 @@ window.MV_STRINGS = {
  "Not from cash savings": "現金削減からではありません",
  "Under 1 day": "1日未満",
  "More than a year": "一年超",
+ "1 day": "1日",
  "{n} days": "{n}日",
  "Per-location revenue × {n} locations = {total} a year.": "店舗あたりの売上 × {n}店舗 = 年間{total}。",
  "Per-location revenue × 1 location = {total} a year.": "店舗あたりの売上 × 1店舗 = 年間{total}。",
