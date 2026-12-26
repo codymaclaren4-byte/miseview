@@ -3014,10 +3014,6 @@
   "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
   "t": "Marami kang na-scan na invoice sa maikling panahon. Maghintay muna nang kaunti at subukan ulit."
  },
- "45a7a7158639": {
-  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
-  "t": "Naabot mo na ang limitasyon ngayong araw para sa libreng scanner. Magsimula ng libreng MiseView trial sa https://app.miseview.com/signup para makapag-scan pa."
- },
  "0c65f192a173": {
   "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
   "t": "Naabot na ng libreng scanner ang pang-araw-araw na limitasyon nito. Subukan ulit bukas."
@@ -3479,5 +3475,9 @@
  "dac80e2467ff": {
   "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
   "t": "Magsimula sa 14 na araw na free trial. Pagkatapos nito, ang MiseView ay $179 kada branch kada buwan, o $1,948 kada branch kada taon, kaya makakatipid ng $200. Ang mga presyo ay nasa US dollar, at idinadagdag sa checkout ang sales tax, kung saan ito naaangkop."
+ },
+ "cedce25d0b0e": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
+  "t": "Naabot mo na ang limitasyon ngayong araw para sa libreng scanner. Magsimula ng libreng MiseView trial sa https://miseview.com/signup para makapag-scan pa."
  }
 }

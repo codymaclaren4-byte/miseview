@@ -2975,10 +2975,6 @@
   "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
   "t": "您在短时间内扫描了大量发票。请稍等一会儿再试。"
  },
- "45a7a7158639": {
-  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
-  "t": "您已达到免费扫描工具今天的使用上限。请在https://app.miseview.com/signup开始MiseView免费试用，以扫描更多发票。"
- },
  "0c65f192a173": {
   "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
   "t": "免费扫描工具已达到每日上限。请明天再试。"
@@ -3430,5 +3426,9 @@
  "dac80e2467ff": {
   "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
   "t": "先享14天免费试用。之后，MiseView的价格为每家门店每月$179，或每家门店每年$1,948，可节省$200。价格以美元计，如适用销售税，将在结账时另行加收。"
+ },
+ "cedce25d0b0e": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
+  "t": "您已达到免费扫描工具今天的使用上限。请在https://miseview.com/signup开始MiseView免费试用，以扫描更多发票。"
  }
 }

@@ -31,7 +31,9 @@ click-by-click details for each technical step. Claude can run anything that's c
 11. **Netlify Forms** – turn on form detection on the marketing site and send yourself a test message. DEPLOY.md §3.
 
 ## Launch day
-12. Run the "after the first deploy" checks in DEPLOY.md §8 (sign-up on your phone, test card, invoice photo from your
+12. **Turn the website buttons on**: ask Claude to point "Get Started" and "Log In" at the app (until then they open the
+    contact form; the switch is the redirect rules in both netlify.toml files).
+    Run the "after the first deploy" checks in DEPLOY.md §8 (sign-up on your phone, test card, invoice photo from your
     iPhone, scheduled jobs, Stripe webhooks).
 13. Mark your beta restaurants at app.miseview.com/admin/beta before they check out (up to 20).
 14. Delete the sample restaurant (Harborview Bistro) from the test database when you no longer need it (ask Claude).

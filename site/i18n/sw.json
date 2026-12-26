@@ -3007,10 +3007,6 @@
   "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
   "t": "Umechanganua ankara nyingi kwa muda mfupi. Tafadhali subiri kidogo kisha ujaribu tena."
  },
- "45a7a7158639": {
-  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
-  "t": "Umefikia kikomo cha leo cha skana ya bure. Anza jaribio la bure la MiseView kwenye https://app.miseview.com/signup ili kuchanganua zaidi."
- },
  "0c65f192a173": {
   "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
   "t": "Skana ya bure imefikia kikomo chake cha siku. Tafadhali jaribu tena kesho."
@@ -3474,5 +3470,9 @@
  "dac80e2467ff": {
   "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
   "t": "Anza na jaribio la bure la siku 14. Baada ya hapo, MiseView ni $179 kwa kila tawi kwa mwezi, au $1,948 kwa kila tawi kwa mwaka, hivyo unaokoa $200. Bei ni kwa dola za Marekani, na kodi ya mauzo, inapohusika, huongezwa wakati wa kulipa."
+ },
+ "cedce25d0b0e": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
+  "t": "Umefikia kikomo cha leo cha skana ya bure. Anza jaribio la bure la MiseView kwenye https://miseview.com/signup ili kuchanganua zaidi."
  }
 }

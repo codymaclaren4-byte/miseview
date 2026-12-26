@@ -3009,10 +3009,6 @@
   "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
   "t": "Σαρώσατε πολλά τιμολόγια σε σύντομο χρόνο. Περιμένετε λίγο και δοκιμάστε ξανά."
  },
- "45a7a7158639": {
-  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
-  "t": "Φτάσατε το σημερινό όριο του δωρεάν σαρωτή. Ξεκινήστε μια δωρεάν δοκιμή του MiseView στο https://app.miseview.com/signup για να σαρώσετε περισσότερα."
- },
  "0c65f192a173": {
   "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
   "t": "Ο δωρεάν σαρωτής έφτασε το ημερήσιο όριό του. Δοκιμάστε ξανά αύριο."
@@ -3476,5 +3472,9 @@
  "dac80e2467ff": {
   "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
   "t": "Ξεκινήστε με δωρεάν δοκιμή 14 ημερών. Στη συνέχεια, το MiseView κοστίζει $179 ανά κατάστημα τον μήνα ή $1,948 ανά κατάστημα τον χρόνο, με εξοικονόμηση $200. Οι τιμές είναι σε δολάρια ΗΠΑ και ο φόρος πωλήσεων, όπου ισχύει, προστίθεται κατά την πληρωμή."
+ },
+ "cedce25d0b0e": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
+  "t": "Φτάσατε το σημερινό όριο του δωρεάν σαρωτή. Ξεκινήστε μια δωρεάν δοκιμή του MiseView στο https://miseview.com/signup για να σαρώσετε περισσότερα."
  }
 }

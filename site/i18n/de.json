@@ -3015,10 +3015,6 @@
   "en": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
   "t": "Sie haben in kurzer Zeit sehr viele Rechnungen gescannt. Bitte warten Sie eine Weile und versuchen Sie es dann erneut."
  },
- "45a7a7158639": {
-  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://app.miseview.com/signup to scan more.",
-  "t": "Sie haben das heutige Limit des kostenlosen Scanners erreicht. Starten Sie unter https://app.miseview.com/signup eine kostenlose MiseView-Testphase, um mehr zu scannen."
- },
  "0c65f192a173": {
   "en": "The free scanner has reached its daily limit. Please try again tomorrow.",
   "t": "Der kostenlose Scanner hat sein Tageslimit erreicht. Bitte versuchen Sie es morgen erneut."
@@ -3481,5 +3477,9 @@
  "dac80e2467ff": {
   "en": "Start with a 14-day free trial. After that, MiseView is $179 per location per month, or $1,948 per location per year, which saves $200. Prices are in US dollars, and sales tax, where it applies, is added at checkout.",
   "t": "Starten Sie mit einer 14-tägigen kostenlosen Testphase. Danach kostet MiseView $179 pro Standort und Monat oder $1,948 pro Standort und Jahr, eine Ersparnis von $200. Die Preise sind in US-Dollar, und Umsatzsteuer wird, sofern sie anfällt, beim Bezahlvorgang hinzugefügt."
+ },
+ "cedce25d0b0e": {
+  "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
+  "t": "Sie haben das heutige Limit des kostenlosen Scanners erreicht. Starten Sie unter https://miseview.com/signup eine kostenlose MiseView-Testphase, um mehr zu scannen."
  }
 }
