@@ -15,7 +15,8 @@ export default async function AccountPage() {
     supabase.auth.getUser(),
   ]);
   // An "email" identity means the login has a password; Google-only logins don't (they can set one by email link).
-  const hasPassword = (auth.user?.identities ?? []).some((i) => i.provider === 'email');
+  // If the lookup fails (e.g. the session was just ended elsewhere), show the password form rather than wrongly saying "Google".
+  const hasPassword = auth.user ? (auth.user.identities ?? []).some((i) => i.provider === 'email') : true;
   return (
     <div className="page narrow">
       <header className="page-head">
