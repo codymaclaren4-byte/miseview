@@ -3478,5 +3478,197 @@
  "2d8a6f7c3446": {
   "en": "1 day",
   "t": "Siku 1"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "Tazama ziara kamili ya bidhaa"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "Ziara ya bidhaa"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "Hii ndiyo MiseView."
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "Mgahawa mmoja wa mfano, ankara za wiki moja, na skrini utakazotumia kila siku. Sogeza chini: tutakuonyesha mambo mazuri."
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>Ankara</1><2>Gharama za menyu</2><3>Muhtasari wa wiki</3><4>Marejesho kutoka kwa wasambazaji</4><5>Mshauri</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>Mgahawa wa mfano</1> Ankara, wasambazaji na takwimu ni za kubuni."
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>Ankara"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "Ipige picha. MiseView inaisoma."
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "Weka picha au PDF. Kila mstari, ukubwa wa kifurushi na bei hutolewa, na kukaguliwa kabla chochote hakijahesabiwa."
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>Udhibiti unabaki kwako.</1> Hakuna kinachohesabiwa kwenye gharama zako hadi ukiidhinishe."
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>Hesabu inakaguliwa kwa ajili yako.</1> Idadi × bei kwenye kila mstari, na mistari dhidi ya jumla."
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>Kupanda kwa bei kunaonekana wazi.</1> Bei ya kuku imepanda 10.8% tangu ankara iliyopita."
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>Bei kwa pauni, imekokotolewa.</1> Inatokana na ukubwa wa kifurushi, haikisiwi kamwe na AI."
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>Gharama za menyu"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "Gharama ya kila sahani hukokotolewa upya kiotomatiki."
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "Bei ya kiungo inapobadilika, kila mlo unaokitumia husasishwa."
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>Kila sehemu inahesabiwa.</1> Viungo vya kuloweka, unga wa kupaka, hata mafuta ya kukaangia yanayotumika kwa kila oda."
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>Imesasishwa mara tu bei ya kuku ilipopanda.</1> Gharama ya chakula ya vipande vya kuku ilipanda kutoka 31.2% hadi 32.2%."
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>Nyekundu inamaanisha chukua hatua.</1> Zaidi ya pointi 5 juu ya lengo lako: badilisha bei au kiasi cha mlo."
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>Muhtasari wa wiki"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "Jumatatu asubuhi, tayari unajua."
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "Gharama ya chakula ya wiki iliyopita na pesa zilikokwenda, kwenye dashibodi yako na katika barua pepe yako."
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>Sentensi moja inakueleza wiki ilivyokwenda.</1> Muhtasari huo huo hutumwa kwa barua pepe kila Jumatatu."
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>Takwimu halisi, si makisio.</1> Hutokana tu na ankara zilizoidhinishwa na mauzo yako."
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>Pesa zilikokwenda.</1> Viungo vilivyobadilisha gharama zako, kwa dola."
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>Marejesho kutoka kwa wasambazaji"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "Rejesha pesa ulizotozwa zaidi na wasambazaji."
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "MiseView hugundua makosa ya utozaji kwenye ankara zako na kukuandikia ombi la kurejeshewa pesa."
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>Pesa ambazo usingegundua kamwe.</1> Kila ankara iliyoidhinishwa hukaguliwa kubaini makosa ya utozaji."
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>Umetozwa mara mbili? Imegunduliwa.</1> Pamoja na mistari na jumla zisizolingana, na bei zinazopanda kimyakimya."
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>Barua pepe imeandikwa kwa ajili yako.</1> Unaituma kutoka kwenye barua pepe yako mwenyewe. MiseView hufuatilia marejesho."
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>Mshauri"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "Uliza chochote kuhusu takwimu zako."
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "Maswali rahisi, majibu ya moja kwa moja, kulingana na ankara, mauzo na mapishi yako mwenyewe."
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>Majibu yanatokana na data yako.</1> Husoma takwimu zako na haiwezi kubadilisha chochote."
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>Mawazo unayoweza kutekeleza leo.</1> Kama vile badiliko dogo la bei lingeleta nini."
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "Uko tayari kuona takwimu zako mwenyewe?"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "Anza na jaribio la bure la siku 14, au jaribu skana halisi ya ankara sasa hivi bila akaunti."
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>Anza sasa</1><2>Jaribu skana halisi</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "Skrini zimetengenezwa upya kutoka kwenye programu ya MiseView kwa kutumia mgahawa wa mfano. Ankara, wasambazaji na takwimu ni za kubuni."
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Ziara ya Bidhaa: Tazama MiseView na Mgahawa wa Mfano | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Pata ziara ya kuongozwa ya MiseView: kuskani ankara, kukokotoa gharama za menyu kiotomatiki, muhtasari wa wiki, marejesho kutoka kwa wasambazaji na mshauri, vikionyeshwa kwa mgahawa wa mfano."
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "Sehemu za ziara"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "Skrini ya ankara ya mfano ya MiseView"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "Skrini ya menyu ya mfano ya MiseView"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "Muhtasari wa wiki wa mfano wa MiseView"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "Skrini ya mfano ya marejesho kutoka kwa wasambazaji ya MiseView"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "Mazungumzo ya mfano na mshauri wa MiseView"
  }
 }

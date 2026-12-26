@@ -3480,5 +3480,197 @@
  "2d8a6f7c3446": {
   "en": "1 day",
   "t": "1 ημέρα"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "Κάντε την πλήρη περιήγηση στο προϊόν"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "Περιήγηση στο προϊόν"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "Αυτό είναι το MiseView."
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "Ένα δείγμα εστιατορίου, μία εβδομάδα τιμολογίων και οι οθόνες που θα χρησιμοποιείτε κάθε μέρα. Κάντε κύλιση προς τα κάτω: θα σας δείξουμε τα καλύτερα σημεία."
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>Τιμολόγια</1><2>Κόστος μενού</2><3>Εβδομαδιαία σύνοψη</3><4>Πιστώσεις προμηθευτών</4><5>Σύμβουλος</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>Δείγμα εστιατορίου</1> Τα τιμολόγια, οι προμηθευτές και οι αριθμοί είναι φανταστικά."
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>Τιμολόγια"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "Βγάλτε φωτογραφία. Το MiseView τη διαβάζει."
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "Βάζετε φωτογραφία ή PDF. Παίρνετε κάθε γραμμή, συσκευασία και τιμή, ελεγμένες πριν μετρήσει οτιδήποτε."
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>Εσείς έχετε τον έλεγχο.</1> Τίποτα δεν προσμετράται στο κόστος σας μέχρι να το εγκρίνετε."
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>Οι πράξεις ελέγχονται για εσάς.</1> Ποσότητα × τιμή σε κάθε γραμμή, και οι γραμμές σε σχέση με το σύνολο."
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>Οι αυξήσεις τιμών ξεχωρίζουν.</1> Το κοτόπουλο ακρίβυνε κατά 10.8% από το τελευταίο τιμολόγιο."
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>Τιμή ανά λίβρα, υπολογισμένη.</1> Βγαίνει από τη συσκευασία, ποτέ από εικασία της τεχνητής νοημοσύνης."
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>Κόστος μενού"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "Κάθε πιάτο κοστολογείται ξανά αυτόματα."
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "Όταν αλλάζει η τιμή ενός υλικού, ενημερώνεται κάθε πιάτο που το χρησιμοποιεί."
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>Μετράει κάθε συστατικό.</1> Μαρινάδες, πανάρισμα, ακόμη και το λάδι τηγανίσματος που χρειάζεται κάθε παραγγελία."
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>Ενημερώθηκε τη στιγμή που ακρίβυνε το κοτόπουλο.</1> Τα φιλετάκια κοτόπουλου πήγαν από 31.2% σε 32.2% κόστος πρώτων υλών."
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>Το κόκκινο σημαίνει δράση.</1> Πάνω από 5 μονάδες πάνω από τον στόχο σας: αλλάξτε τιμή ή μερίδα."
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>Εβδομαδιαία σύνοψη"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "Δευτέρα πρωί, το ξέρετε ήδη."
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "Το κόστος πρώτων υλών της προηγούμενης εβδομάδας και πού πήγαν τα χρήματα, στον πίνακα ελέγχου σας και στα εισερχόμενά σας."
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>Μία πρόταση σας λέει πώς πήγε η εβδομάδα.</1> Η ίδια σύνοψη στέλνεται με email κάθε Δευτέρα."
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>Πραγματικοί αριθμοί, ποτέ εικασίες.</1> Βασίζονται μόνο σε εγκεκριμένα τιμολόγια και στις πωλήσεις σας."
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>Πού πήγαν τα χρήματα.</1> Τα υλικά που επηρέασαν το κόστος σας, σε δολάρια."
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>Πιστώσεις προμηθευτών"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "Πάρτε πίσω ό,τι σας χρέωσαν παραπάνω οι προμηθευτές."
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "Το MiseView εντοπίζει λάθη χρέωσης στα τιμολόγιά σας και συντάσσει για εσάς το αίτημα πίστωσης."
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>Χρήματα που δεν θα είχατε προσέξει ποτέ.</1> Κάθε εγκεκριμένο τιμολόγιο ελέγχεται για λάθη χρέωσης."
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>Διπλή χρέωση; Εντοπίστηκε.</1> Όπως και γραμμές και σύνολα που δεν βγαίνουν, και αθόρυβες αυξήσεις τιμών."
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>Το email είναι έτοιμο για εσάς.</1> Το στέλνετε από τον δικό σας λογαριασμό email. Το MiseView παρακολουθεί την πίστωση."
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>Σύμβουλος"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "Ρωτήστε οτιδήποτε για τους αριθμούς σας."
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "Απλές ερωτήσεις, ξεκάθαρες απαντήσεις, με βάση τα δικά σας τιμολόγια, πωλήσεις και συνταγές."
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>Οι απαντήσεις βγαίνουν από τα δεδομένα σας.</1> Διαβάζει τους αριθμούς σας και δεν μπορεί να αλλάξει τίποτα."
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>Ιδέες που μπορείτε να εφαρμόσετε σήμερα.</1> Όπως τι θα έκανε μια μικρή αλλαγή τιμής."
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "Έτοιμοι να δείτε τους δικούς σας αριθμούς;"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "Ξεκινήστε με δωρεάν δοκιμή 14 ημερών ή δοκιμάστε τώρα τον ζωντανό σαρωτή τιμολογίων χωρίς λογαριασμό."
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>Ξεκινήστε</1><2>Δοκιμάστε τον ζωντανό σαρωτή</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "Οθόνες αναπαραγμένες από την εφαρμογή MiseView με ένα δείγμα εστιατορίου. Τα τιμολόγια, οι προμηθευτές και τα ποσά είναι φανταστικά."
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Περιήγηση στο προϊόν: Δείτε το MiseView με ένα δείγμα εστιατορίου | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Κάντε μια ξενάγηση στο MiseView: σάρωση τιμολογίων, αυτόματη κοστολόγηση μενού, εβδομαδιαία σύνοψη, πιστώσεις προμηθευτών και ο σύμβουλος, με ένα δείγμα εστιατορίου."
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "Ενότητες περιήγησης"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "Δείγμα οθόνης τιμολογίου του MiseView"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "Δείγμα οθόνης μενού του MiseView"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "Δείγμα εβδομαδιαίας σύνοψης του MiseView"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "Δείγμα οθόνης πιστώσεων προμηθευτών του MiseView"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "Δείγμα συνομιλίας με τον σύμβουλο του MiseView"
  }
 }

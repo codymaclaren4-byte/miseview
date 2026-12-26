@@ -3456,5 +3456,197 @@
  "2d8a6f7c3446": {
   "en": "1 day",
   "t": "1 ቀን"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "ሙሉውን የምርት ጉብኝት ይመልከቱ"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "የምርት ጉብኝት"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "ይህ MiseView ነው።"
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "አንድ የናሙና ምግብ ቤት፣ የአንድ ሳምንት ኢንቮይሶች፣ እና በየቀኑ የሚጠቀሙባቸው ስክሪኖች። ወደ ታች ያሸብልሉ፤ ዋና ዋናዎቹን እናሳይዎታለን።"
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>ኢንቮይሶች</1><2>የሜኑ ወጪዎች</2><3>ሳምንታዊ ማጠቃለያ</3><4>ከአቅራቢዎች የሚመለስ ገንዘብ</4><5>አማካሪ</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>የናሙና ምግብ ቤት</1> ኢንቮይሶቹ፣ አቅራቢዎቹና ቁጥሮቹ ምናባዊ ናቸው።"
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>ኢንቮይሶች"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "ፎቶ ያንሱት። MiseView ያነበዋል።"
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "ፎቶ ወይም PDF ያስገቡ። እያንዳንዱ መስመር፣ የጥቅል መጠንና ዋጋ ይወጣል፤ ምንም ነገር ከመቆጠሩ በፊት ይመረመራል።"
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>ቁጥጥሩ በእጅዎ ነው።</1> እርስዎ እስኪያጸድቁት ድረስ ምንም ነገር በወጪዎ ውስጥ አይቆጠርም።"
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>ሂሳቡ ይመረመርልዎታል።</1> በእያንዳንዱ መስመር ብዛት × ዋጋ፣ መስመሮቹም ከጠቅላላው ጋር ይመሳከራሉ።"
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>የዋጋ ጭማሪዎች ጎልተው ይታያሉ።</1> ዶሮ ካለፈው ኢንቮይስ ወዲህ በ10.8% ጨምሯል።"
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>የአንድ ፓውንድ ዋጋ፣ ተሰልቶ።</1> ከጥቅል መጠኑ ይሰላል፤ በAI ፈጽሞ አይገመትም።"
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>የሜኑ ወጪዎች"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "የእያንዳንዱ ምግብ ወጪ በራስ-ሰር እንደገና ይሰላል።"
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "የአንድ ግብዓት ዋጋ ሲቀየር፣ ያንን ግብዓት የሚጠቀም እያንዳንዱ ምግብ ይዘመናል።"
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>እያንዳንዱ ክፍል ይቆጠራል።</1> ማሪኔዶች፣ የዳቦ ዱቄት ልባስ፣ እያንዳንዱ ትዕዛዝ የሚጠቀመው የመጥበሻ ዘይት ሳይቀር።"
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>ዶሮ በጨመረበት ቅጽበት ተዘመነ።</1> የዶሮ ቁርጥራጭ የምግብ ወጪ ከ31.2% ወደ 32.2% ተሸጋገረ።"
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>ቀይ ማለት እርምጃ ይውሰዱ ማለት ነው።</1> ከግብዎ ከ5 ነጥብ በላይ ከሆነ፦ ዋጋውን ወይም የምግቡን መጠን ያስተካክሉ።"
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>ሳምንታዊ ማጠቃለያ"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "ሰኞ ጠዋት፣ አስቀድመው ያውቃሉ።"
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "ያለፈው ሳምንት የምግብ ወጪና ገንዘቡ የት እንደሄደ፣ በዳሽቦርድዎና በኢሜይል ሳጥንዎ።"
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>አንድ ዓረፍተ ነገር ሳምንቱ እንዴት እንደሄደ ይነግርዎታል።</1> ያው ማጠቃለያ በየሰኞ በኢሜይል ይላካል።"
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>እውነተኛ ቁጥሮች፣ ግምት አይደሉም።</1> የሚዘጋጁት ከጸደቁ ኢንቮይሶችና ከሽያጭዎ ብቻ ነው።"
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>ገንዘቡ የት እንደሄደ።</1> ወጪዎን ያንቀሳቀሱት ግብዓቶች፣ በዶላር።"
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>ከአቅራቢዎች የሚመለስ ገንዘብ"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "አቅራቢዎች በትርፍ ያስከፈሉዎትን መልሰው ያግኙ።"
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "MiseView በኢንቮይሶችዎ ላይ ያሉ የሂሳብ ስህተቶችን ለይቶ ያገኛል፣ የተመላሽ ገንዘብ ጥያቄውንም ይጽፍልዎታል።"
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>ፈጽሞ ልብ የማይሉት ገንዘብ።</1> እያንዳንዱ የጸደቀ ኢንቮይስ ለሂሳብ ስህተቶች ይመረመራል።"
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>ድርብ ክፍያ? ተይዟል።</1> ከማይጣጣሙ መስመሮችና ድምሮች፣ እንዲሁም በዝምታ ከሚጨምሩ ዋጋዎች ጋር።"
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>ኢሜይሉ ተጽፎልዎታል።</1> ከራስዎ ኢሜይል ይልኩታል። MiseView ተመላሹን ይከታተላል።"
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>አማካሪ"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "ስለ ቁጥሮችዎ ማንኛውንም ነገር ይጠይቁ።"
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "ቀላል ጥያቄዎች፣ ቀጥተኛ መልሶች፣ በራስዎ ኢንቮይሶች፣ ሽያጮችና የምግብ አዘገጃጀቶች ላይ የተመሠረቱ።"
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>መልሶቹ ከመረጃዎ ይመጣሉ።</1> ቁጥሮችዎን ያነባል፤ ምንም ነገር መቀየር ግን አይችልም።"
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>ዛሬውኑ ሊተገብሯቸው የሚችሏቸው ሀሳቦች።</1> ለምሳሌ ትንሽ የዋጋ ለውጥ ምን እንደሚያመጣ።"
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "የራስዎን ቁጥሮች ለማየት ዝግጁ ነዎት?"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "በ14 ቀን ነፃ ሙከራ ይጀምሩ፣ ወይም ያለ መለያ የቀጥታ ኢንቮይስ ስካነሩን አሁኑኑ ይሞክሩ።"
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>ይጀምሩ</1><2>የቀጥታ ስካነሩን ይሞክሩ</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "ስክሪኖቹ ከMiseView መተግበሪያ በናሙና ምግብ ቤት እንደገና የተሠሩ ናቸው። ኢንቮይሶቹ፣ አቅራቢዎቹና አሃዞቹ ምናባዊ ናቸው።"
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "የምርት ጉብኝት፦ MiseViewን በናሙና ምግብ ቤት ይመልከቱ | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "የMiseView የተመራ ጉብኝት ያድርጉ፦ ኢንቮይስ ስካን ማድረግ፣ በራስ-ሰር የሜኑ ወጪ ስሌት፣ ሳምንታዊ ማጠቃለያ፣ ከአቅራቢዎች የሚመለስ ገንዘብ እና አማካሪው፣ በናሙና ምግብ ቤት የቀረቡ።"
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "የጉብኝቱ ምዕራፎች"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "የMiseView ናሙና የኢንቮይስ ስክሪን"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "የMiseView ናሙና የሜኑ ስክሪን"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "የMiseView ናሙና ሳምንታዊ ማጠቃለያ"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "የMiseView ናሙና የአቅራቢ ተመላሽ ገንዘብ ስክሪን"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "የMiseView ናሙና የአማካሪ ውይይት"
  }
 }

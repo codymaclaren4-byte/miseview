@@ -3479,5 +3479,197 @@
  "2d8a6f7c3446": {
   "en": "1 day",
   "t": "1 ngày"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "Xem toàn bộ phần giới thiệu sản phẩm"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "Giới thiệu sản phẩm"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "Đây là MiseView."
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "Một nhà hàng mẫu, một tuần hóa đơn và những màn hình bạn sẽ dùng mỗi ngày. Hãy cuộn xuống: chúng tôi sẽ chỉ ra những điểm đáng giá."
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>Hóa đơn</1><2>Chi phí món ăn</2><3>Tóm tắt hàng tuần</3><4>Hoàn tiền từ nhà cung cấp</4><5>Trợ lý</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>Nhà hàng mẫu</1> Hóa đơn, nhà cung cấp và số liệu đều là hư cấu."
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>Hóa đơn"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "Chụp ảnh. MiseView sẽ đọc."
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "Đưa vào ảnh hoặc PDF. Nhận lại từng dòng, quy cách đóng gói và giá, tất cả đều được kiểm tra trước khi tính vào chi phí."
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>Bạn luôn nắm quyền kiểm soát.</1> Không có gì được tính vào chi phí cho đến khi bạn duyệt."
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>Phép tính được kiểm tra giúp bạn.</1> Số lượng × giá trên từng dòng, và tổng các dòng so với tổng hóa đơn."
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>Giá tăng đột biến hiện rõ ngay.</1> Giá gà tăng 10.8% so với hóa đơn trước."
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>Giá mỗi pound, đã tính sẵn.</1> Tính từ quy cách đóng gói, không bao giờ do AI đoán."
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>Chi phí món ăn"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "Mọi món đều được tính lại chi phí tự động."
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "Khi giá một nguyên liệu thay đổi, mọi món dùng nguyên liệu đó đều được cập nhật."
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>Không bỏ sót thành phần nào.</1> Nước ướp, lớp bột chiên, cả lượng dầu chiên mỗi phần sử dụng."
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>Cập nhật ngay khi giá gà tăng.</1> Chi phí nguyên liệu của món gà tẩm bột tăng từ 31.2% lên 32.2%."
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>Màu đỏ nghĩa là cần hành động.</1> Vượt mục tiêu hơn 5 điểm: điều chỉnh giá bán hoặc khẩu phần."
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>Tóm tắt hàng tuần"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "Sáng thứ Hai, bạn đã nắm rõ mọi thứ."
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "Chi phí nguyên liệu tuần trước và tiền đã đi đâu, trên bảng điều khiển và trong hộp thư của bạn."
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>Một câu cho bạn biết tuần qua thế nào.</1> Bản tóm tắt này được gửi qua email mỗi sáng thứ Hai."
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>Số liệu thật, không phỏng đoán.</1> Chỉ dựa trên hóa đơn đã duyệt và doanh số của bạn."
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>Tiền đã đi đâu.</1> Những nguyên liệu làm chi phí của bạn thay đổi, tính bằng đô la."
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>Hoàn tiền từ nhà cung cấp"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "Lấy lại khoản nhà cung cấp tính dư."
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "MiseView phát hiện lỗi tính tiền trên hóa đơn và soạn sẵn yêu cầu hoàn tiền cho bạn."
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>Những khoản tiền bạn sẽ không bao giờ để ý.</1> Mọi hóa đơn đã duyệt đều được kiểm tra lỗi tính tiền."
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>Bị tính tiền hai lần? Phát hiện ngay.</1> Cùng với các dòng và tổng không khớp, và những lần tăng giá âm thầm."
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>Email được soạn sẵn cho bạn.</1> Bạn gửi từ chính hộp thư của mình. MiseView theo dõi khoản hoàn tiền."
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>Trợ lý"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "Hỏi bất cứ điều gì về số liệu của bạn."
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "Câu hỏi đơn giản, câu trả lời thẳng thắn, dựa trên chính hóa đơn, doanh số và công thức của bạn."
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>Câu trả lời đến từ dữ liệu của bạn.</1> Trợ lý chỉ đọc số liệu và không thể thay đổi bất cứ thứ gì."
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>Gợi ý bạn có thể làm ngay hôm nay.</1> Chẳng hạn một thay đổi giá nhỏ sẽ tác động thế nào."
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "Sẵn sàng xem số liệu của chính bạn?"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "Bắt đầu với 14 ngày dùng thử miễn phí, hoặc thử ngay công cụ quét hóa đơn trực tuyến mà không cần tài khoản."
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>Bắt đầu</1><2>Thử công cụ quét trực tuyến</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "Màn hình được dựng lại từ ứng dụng MiseView với một nhà hàng mẫu. Hóa đơn, nhà cung cấp và số liệu đều là hư cấu."
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Giới thiệu sản phẩm: Xem MiseView với một nhà hàng mẫu | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Tham quan MiseView có hướng dẫn: quét hóa đơn, tự động tính chi phí món ăn, bản tóm tắt hàng tuần, hoàn tiền từ nhà cung cấp và trợ lý, minh họa với một nhà hàng mẫu."
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "Các phần giới thiệu"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "Màn hình hóa đơn mẫu của MiseView"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "Màn hình thực đơn mẫu của MiseView"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "Bản tóm tắt hàng tuần mẫu của MiseView"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "Màn hình hoàn tiền từ nhà cung cấp mẫu của MiseView"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "Cuộc trò chuyện mẫu với trợ lý MiseView"
  }
 }

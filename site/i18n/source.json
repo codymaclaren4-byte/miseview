@@ -5,6 +5,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -30,6 +31,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -55,6 +57,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -773,6 +776,13 @@
   ]
  },
  {
+  "id": "333e2a41c515",
+  "text": "Take the full product tour",
+  "pages": [
+   "index"
+  ]
+ },
+ {
   "id": "3c4a18a19252",
   "text": "In the app today",
   "pages": [
@@ -908,6 +918,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -1434,6 +1445,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -1738,6 +1750,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -1966,6 +1979,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -1984,6 +1998,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2002,6 +2017,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2020,6 +2036,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2038,6 +2055,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2056,6 +2074,26 @@
   "pages": [
    "index",
    "product",
+   "tour",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
+  ]
+ },
+ {
+  "id": "19ba777b38fc",
+  "text": "Product tour",
+  "pages": [
+   "index",
+   "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2074,6 +2112,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2092,6 +2131,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2110,6 +2150,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2128,6 +2169,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2146,6 +2188,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2164,6 +2207,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2182,6 +2226,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2200,6 +2245,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2218,6 +2264,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2236,6 +2283,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2254,6 +2302,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2272,6 +2321,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2290,6 +2340,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2308,6 +2359,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2340,6 +2392,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2358,6 +2411,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2376,6 +2430,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2394,6 +2449,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2412,6 +2468,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2431,6 +2488,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2449,6 +2507,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2581,6 +2640,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2599,6 +2659,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2617,6 +2678,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2635,6 +2697,7 @@
   "pages": [
    "index",
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2652,6 +2715,7 @@
   "text": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
   "pages": [
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -2669,6 +2733,7 @@
   "text": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
   "pages": [
    "product",
+   "tour",
    "pricing",
    "restaurants",
    "demo",
@@ -3684,6 +3749,328 @@
    "demo",
    "faq",
    "about"
+  ]
+ },
+ {
+  "id": "af656ee343cc",
+  "text": "This is MiseView.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "a49a63a42a93",
+  "text": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "350eb8520aed",
+  "text": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "f9300618b0a3",
+  "text": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "2aee34d9e0ce",
+  "text": "<1>01</1>Invoices",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "6e32956182e8",
+  "text": "Snap it. MiseView reads it.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "c1028e2f18c7",
+  "text": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "5f61350a8f88",
+  "text": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "59b74f702001",
+  "text": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "71bfb178cdf4",
+  "text": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "de6b03766ee8",
+  "text": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "940cf50eaa92",
+  "text": "<1>02</1>Menu costs",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "d764bff020ab",
+  "text": "Every plate, re-costed automatically.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "ecbeed6caa50",
+  "text": "When an ingredient’s price changes, every dish that uses it updates.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "f971a3b9cd3c",
+  "text": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "28dadd01a86f",
+  "text": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "d933271aa043",
+  "text": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "4575cbc119dc",
+  "text": "<1>03</1>Weekly recap",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "d8d5d777fec4",
+  "text": "Monday morning, you already know.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "71e2bde5ade3",
+  "text": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "5bf905bae341",
+  "text": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "fc745cd00a9c",
+  "text": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "bc9a4f4ebfab",
+  "text": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "acc3b4d57e7d",
+  "text": "<1>04</1>Supplier credits",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "b0943f35a9af",
+  "text": "Get back what suppliers overcharged.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "04a0b7f99e9b",
+  "text": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "de46ba711763",
+  "text": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "1c81001cf9eb",
+  "text": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "2ae83ed83ce7",
+  "text": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "7c09983b80b9",
+  "text": "<1>05</1>Advisor",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "e68b09febf80",
+  "text": "Ask anything about your numbers.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "73eaa719b422",
+  "text": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "2a53d1d19ce4",
+  "text": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "e0f86c5de696",
+  "text": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "b8a1e8d0ccea",
+  "text": "Ready to see your own numbers?",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "cb18e59abddf",
+  "text": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "2dabbeb879fe",
+  "text": "<1>Get started</1><2>Try the live scanner</2>",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "742d9ab54eba",
+  "text": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "afb03a2414cd",
+  "text": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "1346b32f602c",
+  "text": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "ac39908cbb20",
+  "text": "Tour chapters",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "7a63c51811b2",
+  "text": "Sample MiseView invoice screen",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "8c3b2192f5e9",
+  "text": "Sample MiseView menu screen",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "b17303a9ec1d",
+  "text": "Sample MiseView weekly recap",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "ffbb6d8ece84",
+  "text": "Sample MiseView supplier credits screen",
+  "pages": [
+   "tour"
+  ]
+ },
+ {
+  "id": "dd96f149ff61",
+  "text": "Sample MiseView advisor conversation",
+  "pages": [
+   "tour"
   ]
  },
  {

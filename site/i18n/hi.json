@@ -3453,5 +3453,197 @@
  "2d8a6f7c3446": {
   "en": "1 day",
   "t": "1 दिन"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "पूरा प्रोडक्ट टूर देखें"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "प्रोडक्ट टूर"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "यह है MiseView।"
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "एक सैंपल रेस्टोरेंट, एक हफ़्ते के इनवॉइस, और वे स्क्रीन जिन्हें आप हर दिन इस्तेमाल करेंगे। नीचे स्क्रॉल करें: हम खास बातें दिखाते चलेंगे।"
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>इनवॉइस</1><2>मेन्यू लागत</2><3>साप्ताहिक सारांश</3><4>सप्लायर क्रेडिट</4><5>सलाहकार</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>सैंपल रेस्टोरेंट</1> इनवॉइस, सप्लायर और आँकड़े काल्पनिक हैं।"
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>इनवॉइस"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "फ़ोटो लें। MiseView उसे पढ़ लेता है।"
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "फ़ोटो या PDF डालें। हर लाइन, पैक साइज़ और कीमत निकल आती है, और कुछ भी गिने जाने से पहले जाँची जाती है।"
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>नियंत्रण आपके हाथ में।</1> जब तक आप मंज़ूरी न दें, कुछ भी आपकी लागत में नहीं जुड़ता।"
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>हिसाब आपके लिए जाँचा जाता है।</1> हर लाइन पर मात्रा × कीमत, और सभी लाइनों का मिलान कुल रकम से।"
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>कीमतों में उछाल तुरंत दिखता है।</1> पिछले इनवॉइस के बाद से चिकन 10.8% महँगा हुआ है।"
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>प्रति पाउंड कीमत, पहले से निकाली हुई।</1> पैक साइज़ से गणना की जाती है, AI कभी अंदाज़ा नहीं लगाता।"
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>मेन्यू लागत"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "हर डिश की लागत, अपने आप दोबारा निकाली जाती है।"
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "जब किसी सामग्री की कीमत बदलती है, तो उसे इस्तेमाल करने वाली हर डिश अपडेट हो जाती है।"
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>हर हिस्सा गिना जाता है।</1> मैरिनेड, ब्रेडिंग, यहाँ तक कि हर ऑर्डर में लगने वाला फ़्रायर का तेल भी।"
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>चिकन महँगा होते ही अपडेट।</1> टेंडर्स की फ़ूड कॉस्ट 31.2% से 32.2% हो गई।"
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>लाल का मतलब है कदम उठाएँ।</1> आपके लक्ष्य से 5 पॉइंट से ज़्यादा ऊपर: कीमत या पोर्शन बदलें।"
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>साप्ताहिक सारांश"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "सोमवार सुबह, आपको पहले से पता होता है।"
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "पिछले हफ़्ते की फ़ूड कॉस्ट और पैसा कहाँ गया, आपके डैशबोर्ड पर और आपके इनबॉक्स में।"
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>एक वाक्य में पता चलता है कि हफ़्ता कैसा रहा।</1> यही सारांश हर सोमवार ईमेल किया जाता है।"
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>असली आँकड़े, कभी अंदाज़े नहीं।</1> सिर्फ़ मंज़ूर किए गए इनवॉइस और आपकी बिक्री से तैयार।"
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>पैसा कहाँ गया।</1> वे सामग्रियाँ जिन्होंने आपकी लागत बदली, डॉलर में।"
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>सप्लायर क्रेडिट"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "सप्लायर ने जो ज़्यादा वसूला, वह वापस पाएँ।"
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "MiseView आपके इनवॉइस में बिलिंग की गलतियाँ पकड़ता है और आपके लिए क्रेडिट का अनुरोध लिख देता है।"
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>वह पैसा जो आपकी नज़र से छूट जाता।</1> हर मंज़ूर इनवॉइस को बिलिंग की गलतियों के लिए जाँचा जाता है।"
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>दो बार चार्ज किया? पकड़ा गया।</1> साथ ही ऐसी लाइनें और कुल रकम जो मेल नहीं खातीं, और चुपचाप बढ़ी कीमतें भी।"
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>ईमेल आपके लिए लिखा जाता है।</1> आप इसे अपने इनबॉक्स से भेजते हैं। MiseView क्रेडिट पर नज़र रखता है।"
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>सलाहकार"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "अपने आँकड़ों के बारे में कुछ भी पूछें।"
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "सीधे सवाल, साफ़ जवाब, आपके अपने इनवॉइस, बिक्री और रेसिपी के आधार पर।"
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>जवाब आपके डेटा से आते हैं।</1> यह आपके आँकड़े पढ़ता है और कुछ भी बदल नहीं सकता।"
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>ऐसे सुझाव जिन पर आज ही अमल कर सकें।</1> जैसे कीमत में छोटा बदलाव क्या असर डालेगा।"
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "अपने खुद के आँकड़े देखने के लिए तैयार हैं?"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "14 दिन के फ़्री ट्रायल से शुरू करें, या बिना अकाउंट के अभी लाइव इनवॉइस स्कैनर आज़माएँ।"
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>शुरू करें</1><2>लाइव स्कैनर आज़माएँ</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "स्क्रीन एक सैंपल रेस्टोरेंट के साथ MiseView ऐप से दोबारा बनाई गई हैं। इनवॉइस, सप्लायर और आँकड़े काल्पनिक हैं।"
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "प्रोडक्ट टूर: सैंपल रेस्टोरेंट के साथ MiseView देखें | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "MiseView का गाइडेड टूर लें: इनवॉइस स्कैनिंग, अपने आप मेन्यू लागत, साप्ताहिक सारांश, सप्लायर क्रेडिट और सलाहकार, एक सैंपल रेस्टोरेंट के साथ।"
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "टूर के अध्याय"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "MiseView की सैंपल इनवॉइस स्क्रीन"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "MiseView की सैंपल मेन्यू स्क्रीन"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "MiseView का सैंपल साप्ताहिक सारांश"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "MiseView की सैंपल सप्लायर क्रेडिट स्क्रीन"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "MiseView सलाहकार के साथ सैंपल बातचीत"
  }
 }

@@ -3434,5 +3434,197 @@
  "2d8a6f7c3446": {
   "en": "1 day",
   "t": "1 день"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "Пройти повний огляд продукту"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "Огляд продукту"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "Це MiseView."
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "Один зразковий ресторан, тиждень рахунків і екрани, якими ви користуватиметеся щодня. Прокрутіть вниз: ми покажемо найцікавіше."
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>Рахунки</1><2>Собівартість меню</2><3>Щотижневий підсумок</3><4>Відшкодування від постачальників</4><5>Радник</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>Зразковий ресторан</1> Рахунки, постачальники й цифри вигадані."
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>Рахунки"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "Сфотографуйте. MiseView прочитає."
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "На вході фото або PDF. На виході кожен рядок, фасування й ціна, перевірені, перш ніж щось буде враховано."
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>Усе під вашим контролем.</1> Ніщо не потрапляє у ваші витрати, доки ви це не схвалите."
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>Розрахунки перевіряються за вас.</1> Кількість × ціна в кожному рядку, а рядки звіряються з підсумком."
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>Стрибки цін одразу помітні.</1> Курятина подорожчала на 10.8% з останнього рахунку."
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>Ціна за фунт уже розрахована.</1> Обчислюється за фасуванням, а не вгадується ШІ."
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>Собівартість меню"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "Собівартість кожної страви перераховується автоматично."
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "Коли змінюється ціна інгредієнта, оновлюється кожна страва, де він використовується."
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>Враховується кожен компонент.</1> Маринади, панірування і навіть олія для фритюру на кожне замовлення."
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>Оновлено щойно курятина подорожчала.</1> Собівартість продуктів курячих стрипсів зросла з 31.2% до 32.2%."
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>Червоний означає діяти.</1> Понад 5 пунктів вище за ціль: перегляньте ціну або порцію."
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>Щотижневий підсумок"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "У понеділок зранку ви вже все знаєте."
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "Собівартість продуктів за минулий тиждень і куди пішли гроші — на вашій панелі та у вашій поштовій скриньці."
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>Одне речення про те, як минув тиждень.</1> Той самий підсумок надходить на пошту щопонеділка."
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>Реальні цифри, жодних здогадок.</1> Лише на основі схвалених рахунків і ваших продажів."
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>Куди пішли гроші.</1> Інгредієнти, що вплинули на ваші витрати, у доларах."
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>Відшкодування від постачальників"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "Поверніть те, що постачальники нарахували вам зайвого."
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "MiseView знаходить помилки в нарахуваннях у ваших рахунках і складає за вас запит на відшкодування."
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>Гроші, яких ви б не помітили.</1> Кожен схвалений рахунок перевіряється на помилки в нарахуваннях."
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>Нарахували двічі? Помічено.</1> Як і рядки та підсумки, що не сходяться, і тихі підвищення цін."
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>Лист уже написано за вас.</1> Ви надсилаєте його зі своєї пошти. MiseView стежить за надходженням відшкодування."
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>Радник"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "Питайте будь-що про свої цифри."
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "Прості запитання, прямі відповіді на основі ваших власних рахунків, продажів і рецептів."
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>Відповіді ґрунтуються на ваших даних.</1> Він читає ваші цифри й нічого не може змінити."
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>Ідеї, які можна втілити вже сьогодні.</1> Наприклад, до чого призведе невелика зміна ціни."
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "Готові побачити власні цифри?"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "Почніть із 14-денного безкоштовного пробного періоду або спробуйте онлайн-сканер рахунків просто зараз, без облікового запису."
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>Почати</1><2>Спробувати онлайн-сканер</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "Екрани відтворено із застосунку MiseView на прикладі зразкового ресторану. Рахунки, постачальники й цифри вигадані."
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Огляд продукту: MiseView на прикладі зразкового ресторану | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Пройдіть огляд MiseView: розпізнавання рахунків, автоматична калькуляція меню, щотижневий підсумок, відшкодування від постачальників і радник — на прикладі зразкового ресторану."
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "Розділи огляду"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "Зразок екрана рахунків MiseView"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "Зразок екрана меню MiseView"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "Зразок щотижневого підсумку MiseView"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "Зразок екрана відшкодувань від постачальників MiseView"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "Зразок розмови з радником MiseView"
  }
 }

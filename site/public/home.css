@@ -489,3 +489,4 @@ html:not(.fx) .h-chart { display: none; }   /* without motion the hero is the ph
 .tile p, .tile.dark p, .tile.blue p { color: var(--text-dim); }
 .tile .badge-now, .tile.dark .badge-now, .tile.blue .badge-now { background: rgba(0, 230, 184, .12); color: var(--teal); }
 .tiles .not-yet { color: var(--text-dim); }
+.toy-more { margin: 10px 0 0; text-align: center; font-size: 14.5px; }

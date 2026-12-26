@@ -25,7 +25,7 @@ const CODE = { es: 'ES', fr: 'FR', de: 'DE', it: 'IT', pt: 'PT', ru: 'RU', uk: '
 // Written by hand, not by a translator: shown next to links to the English-only Terms and Privacy pages.
 const IN_ENGLISH = { es: '(en inglés)', fr: '(en anglais)', de: '(auf Englisch)', it: '(in inglese)', pt: '(em inglês)', ru: '(на английском)', uk: '(англійською)', tl: '(sa Ingles)', ko: '(영어)', hi: '(अंग्रेज़ी में)', vi: '(bằng tiếng Anh)', th: '(ภาษาอังกฤษ)', ja: '（英語）', zh: '（英文）', sw: '(kwa Kiingereza)', ar: '(بالإنجليزية)', el: '(στα αγγλικά)', am: '(በእንግሊዝኛ)', he: '(באנגלית)' };
 // Pages that are translated. Terms and Privacy stay English (legal text); login/signup only redirect to the app.
-export const PAGES = ['index', 'product', 'pricing', 'restaurants', 'demo', 'faq', 'about', 'security', 'contact', 'enquiry', 'thanks', '404'];
+export const PAGES = ['index', 'product', 'tour', 'pricing', 'restaurants', 'demo', 'faq', 'about', 'security', 'contact', 'enquiry', 'thanks', '404'];
 const PAGE_PATHS = new Set(PAGES.filter((p) => p !== 'index' && p !== '404').map((p) => '/' + p));
 
 const VOID = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
@@ -376,7 +376,7 @@ export function renderPage(html, p, lang, tr, { raw = false } = {}) {   // raw: 
 
 // Sitemap with every language version of each page linked to the others (hreflang), so search engines show the
 // Spanish page to Spanish searchers, and so on. Terms and Privacy are English only.
-const SITEMAP_PAGES = ['index', 'product', 'restaurants', 'pricing', 'about', 'demo', 'faq', 'contact', 'enquiry', 'security'];
+const SITEMAP_PAGES = ['index', 'product', 'tour', 'restaurants', 'pricing', 'about', 'demo', 'faq', 'contact', 'enquiry', 'security'];
 function sitemap(today) {
   const url = (l, p) => `https://miseview.com${l === 'en' ? '' : '/' + l}${p === 'index' ? '/' : '/' + p}`;
   const langs = ['en', ...Object.keys(LANGS)];

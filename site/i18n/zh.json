@@ -3434,5 +3434,197 @@
  "2d8a6f7c3446": {
   "en": "1 day",
   "t": "1天"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "浏览完整产品导览"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "产品导览"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "这就是MiseView。"
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "一家示例餐厅、一周的发票，以及您每天都会用到的界面。向下滚动，我们会为您指出亮点。"
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>发票</1><2>菜品成本</2><3>每周回顾</3><4>供应商退款</4><5>顾问</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>示例餐厅</1> 发票、供应商和数字均为虚构。"
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>发票"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "拍张照，MiseView来读取。"
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "上传照片或PDF，每一行明细、包装规格和价格都会被提取出来，并在计入之前完成核对。"
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>一切由您掌控。</1> 未经您批准，任何内容都不会计入成本。"
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>自动帮您核算。</1> 逐行核对数量 × 单价，并将各行与总额比对。"
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>价格上涨一目了然。</1> 鸡肉比上一张发票上涨了10.8%。"
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>每磅价格，自动算好。</1> 根据包装规格计算，绝非AI猜测。"
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>菜品成本"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "每道菜，自动重新核算成本。"
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "某种食材价格一变，所有用到它的菜品都会随之更新。"
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>每个部分都计算在内。</1> 腌料、裹粉，甚至每份订单用掉的炸油。"
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>鸡肉一涨价，立即更新。</1> 鸡柳的食材成本率从31.2%升至32.2%。"
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>红色意味着需要行动。</1> 超出目标5个百分点以上：调整售价或份量。"
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>每周回顾"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "周一早上，您已心中有数。"
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "上周的食材成本以及钱花在了哪里，显示在您的仪表板上，也会发到您的邮箱。"
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>一句话告诉您这周表现如何。</1> 同样的回顾每周一通过电子邮件发送。"
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>真实数字，绝不猜测。</1> 仅根据已批准的发票和您的销售额生成。"
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>钱花在了哪里。</1> 以金额显示影响您成本的食材。"
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>供应商退款"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "追回供应商多收的钱。"
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "MiseView会发现发票上的计费错误，并为您写好退款申请。"
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>您原本不会注意到的钱。</1> 每张已批准的发票都会检查是否存在计费错误。"
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>重复收费？立即发现。</1> 还有对不上的明细和总额，以及悄悄上涨的价格。"
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>邮件已为您写好。</1> 您从自己的邮箱发送，MiseView会跟进退款是否到账。"
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>顾问"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "关于您的数据，尽管提问。"
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "简单的问题，直接的答案，全部基于您自己的发票、销售额和配方。"
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>答案来自您的数据。</1> 它只读取您的数字，无法更改任何内容。"
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>今天就能付诸行动的建议。</1> 比如小幅调价会带来什么影响。"
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "准备好看看您自己的数据了吗？"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "先享14天免费试用，或者无需账户，立即试用在线发票扫描工具。"
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>立即开始</1><2>试用在线扫描工具</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "界面根据MiseView应用以示例餐厅重现。发票、供应商和数字均为虚构。"
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "产品导览：通过示例餐厅了解MiseView | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "跟随导览了解MiseView：发票扫描、自动菜品成本核算、每周回顾、供应商退款和顾问，均以示例餐厅演示。"
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "导览章节"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "MiseView示例发票界面"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "MiseView示例菜单界面"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "MiseView示例每周回顾"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "MiseView示例供应商退款界面"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "MiseView示例顾问对话"
  }
 }

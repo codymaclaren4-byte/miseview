@@ -3439,5 +3439,197 @@
  "2d8a6f7c3446": {
   "en": "1 day",
   "t": "1 día"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "Haga el recorrido completo por el producto"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "Recorrido por el producto"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "Esto es MiseView."
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "Un restaurante de ejemplo, una semana de facturas y las pantallas que usará todos los días. Desplácese hacia abajo: le mostraremos lo mejor."
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>Facturas</1><2>Costos del menú</2><3>Resumen semanal</3><4>Créditos de proveedores</4><5>Asesor</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>Restaurante de ejemplo</1> Las facturas, los proveedores y las cifras son ficticios."
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>Facturas"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "Tome una foto. MiseView la lee."
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "Entra una foto o un PDF. Sale cada línea, presentación y precio, verificado antes de que nada cuente."
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>Usted mantiene el control.</1> Nada cuenta en sus costos hasta que usted lo apruebe."
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>Las cuentas se verifican por usted.</1> Cantidad × precio en cada línea, y las líneas contra el total."
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>Las subidas de precio resaltan.</1> El pollo subió 10.8% desde la última factura."
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>El precio por libra, ya calculado.</1> Se obtiene de la presentación, nunca lo adivina la IA."
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>Costos del menú"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "Cada plato, recosteado automáticamente."
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "Cuando cambia el precio de un ingrediente, se actualiza cada plato que lo usa."
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>Se cuenta cada componente.</1> Marinadas, empanizados e incluso el aceite de freír que usa cada orden."
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>Actualizado en cuanto subió el pollo.</1> Las tiras de pollo pasaron de 31.2% a 32.2% de costo de alimentos."
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>Rojo significa actuar.</1> Más de 5 puntos por encima de su objetivo: ajuste el precio o la porción."
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>Resumen semanal"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "El lunes por la mañana, ya lo sabe."
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "El costo de alimentos de la semana pasada y adónde se fue el dinero, en su panel y en su bandeja de entrada."
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>Una sola frase le dice cómo fue la semana.</1> El mismo resumen le llega por correo cada lunes."
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>Cifras reales, nunca suposiciones.</1> Basado solo en facturas aprobadas y en sus ventas."
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>Adónde se fue el dinero.</1> Los ingredientes que movieron sus costos, en dólares."
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>Créditos de proveedores"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "Recupere lo que los proveedores le cobraron de más."
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "MiseView detecta errores de facturación en sus facturas y redacta la solicitud de crédito por usted."
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>Dinero que nunca habría notado.</1> Cada factura aprobada se revisa en busca de errores de facturación."
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>¿Le cobraron dos veces? Detectado.</1> Junto con líneas y totales que no cuadran, y subidas de precio silenciosas."
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>El correo ya está redactado.</1> Usted lo envía desde su propia bandeja de entrada. MiseView da seguimiento al crédito."
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>Asesor"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "Pregunte lo que quiera sobre sus cifras."
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "Preguntas sencillas, respuestas directas, basadas en sus propias facturas, ventas y recetas."
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>Las respuestas salen de sus datos.</1> Lee sus cifras y no puede modificar nada."
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>Ideas que puede aplicar hoy.</1> Por ejemplo, el efecto de un pequeño cambio de precio."
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "¿Listo para ver sus propias cifras?"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "Empiece con una prueba gratuita de 14 días, o pruebe ahora mismo el escáner de facturas en vivo sin una cuenta."
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>Comenzar</1><2>Pruebe el escáner en vivo</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "Pantallas recreadas a partir de la aplicación MiseView con un restaurante de ejemplo. Las facturas, los proveedores y las cifras son ficticios."
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Recorrido por el producto: vea MiseView con un restaurante de ejemplo | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Haga un recorrido guiado por MiseView: escaneo de facturas, costeo automático del menú, el resumen semanal, los créditos de proveedores y el asesor, mostrados con un restaurante de ejemplo."
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "Secciones del recorrido"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "Pantalla de facturas de ejemplo de MiseView"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "Pantalla de menú de ejemplo de MiseView"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "Resumen semanal de ejemplo de MiseView"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "Pantalla de créditos de proveedores de ejemplo de MiseView"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "Conversación de ejemplo con el asesor de MiseView"
  }
 }

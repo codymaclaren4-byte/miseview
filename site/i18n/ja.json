@@ -3457,5 +3457,197 @@
  "2d8a6f7c3446": {
   "en": "1 day",
   "t": "1日"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "製品ツアーをすべて見る"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "製品ツアー"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "これが MiseView です。"
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "サンプル店舗の一週間分の請求書と、毎日使う画面をご覧ください。スクロールしながら、注目のポイントをご紹介します。"
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>請求書</1><2>メニュー原価</2><3>週次サマリー</3><4>仕入先クレジット</4><5>アドバイザー</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>サンプル店舗</1> 請求書、仕入先、数値はすべて架空のものです。"
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>請求書"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "撮るだけ。MiseView が読み取ります。"
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "写真やPDFを入れるだけ。すべての行、規格、価格を読み取り、反映前にチェックします。"
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>主導権はあなたに。</1> 承認するまで、原価には一切反映されません。"
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>計算は自動でチェック。</1> 各行の数量 × 単価、そして各行の合計と請求総額を照合します。"
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>値上がりがひと目でわかる。</1> 鶏肉は前回の請求書から10.8%値上がりしています。"
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>ポンドあたりの価格も算出済み。</1> 規格から計算するので、AIが推測することはありません。"
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>メニュー原価"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "すべての料理の原価を自動で再計算。"
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "食材の価格が変わると、その食材を使うすべての料理が更新されます。"
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>すべての要素を計上。</1> マリネ液、衣、さらに各オーダーで使う揚げ油まで。"
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>鶏肉の値上がりと同時に更新。</1> テンダーの原価率は31.2%から32.2%に上がりました。"
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>赤は対応のサイン。</1> 目標を5ポイント以上上回ったら、価格かポーションを見直しましょう。"
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>週次サマリー"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "月曜の朝には、もうわかっている。"
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "先週の原価率とお金の行き先を、ダッシュボードと受信トレイでお届けします。"
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>ひと目で今週の状況がわかる。</1> 同じサマリーが毎週月曜にメールで届きます。"
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>推測ではなく、実際の数字。</1> 承認済みの請求書と売上だけをもとに作成します。"
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>お金の行き先。</1> 原価を動かした食材を金額で示します。"
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>仕入先クレジット"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "仕入先の過請求を取り戻す。"
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "MiseView が請求書の請求ミスを見つけ、クレジットの依頼文を作成します。"
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>気づかなかったはずのお金。</1> 承認済みの請求書はすべて、請求ミスがないかチェックされます。"
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>二重請求も見逃しません。</1> 合わない明細や合計、目立たない値上げも検出します。"
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>メールは作成済み。</1> ご自身の受信トレイから送信するだけ。クレジットの反映は MiseView が見守ります。"
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>アドバイザー"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "数字のことなら何でも質問を。"
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "シンプルな質問に、率直な答えを。あなたの請求書、売上、レシピに基づいて回答します。"
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>回答はあなたのデータから。</1> 数字を読み取るだけで、何かを変更することはできません。"
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>今日から実行できるアイデア。</1> たとえば、小さな価格変更がどう影響するかなど。"
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "自店の数字を見てみませんか？"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "14日間の無料トライアルから始めるか、アカウントなしで今すぐライブ請求書スキャナーをお試しください。"
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>今すぐ始める</1><2>ライブスキャナーを試す</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "画面はサンプル店舗を使って MiseView アプリから再現したものです。請求書、仕入先、数値はすべて架空のものです。"
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "製品ツアー：サンプル店舗で MiseView を体験 | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "MiseView のガイド付きツアー：請求書のスキャン、メニュー原価の自動計算、週次サマリー、仕入先クレジット、アドバイザーを、サンプル店舗でご紹介します。"
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "ツアーの章"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "MiseView のサンプル請求書画面"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "MiseView のサンプルメニュー画面"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "MiseView のサンプル週次サマリー"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "MiseView のサンプル仕入先クレジット画面"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "MiseView アドバイザーとのサンプル会話"
  }
 }

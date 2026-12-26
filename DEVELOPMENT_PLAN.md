@@ -783,3 +783,16 @@ request, and watches later invoices for the credit. MiseView never emails suppli
   found ($79); not-an-error, request email, I sent it, found $13 credit confirmed, $4 of $6 typed in, short delivery
   added from the invoice page — Recovered showed $17.00.
 - Not done: the website doesn't mention this yet (add only after launch testing); no Overview card yet.
+
+## 2026-12-26 — Website: product tour (/tour)
+Founder asked for a "try it" page showing what the software will look like, with fake invoices, scroll animations and
+arrows pointing out the best parts, minimal and classy.
+- New `site/public/tour.html` + `tour.css` + `tour.js`: five recreated app screens (invoice, menu, weekly recap, supplier
+  credits, advisor) for a sample restaurant ("Harbor Street Kitchen"), in the app's own palette, fonts and menu icons.
+  Each screen gets numbered gold callouts with thin lines to short notes; on scroll the screen rises, rows appear, dots pop
+  and lines draw. Reduced-motion visitors get everything static. Phones: the screen scales to fit (sidebar hidden) and the
+  notes list sits underneath. The `<ol class="notes">` is the real, translated text; the drawn callouts are decorative.
+- App screens stay English (`translate="no"`; the app is English); the notes around them are translated (19 languages).
+- Sample math is consistent (e.g. $94 / 40 lb = $2.35/lb; $11,180 / $38,420 = 29.1%). Labeled as sample/fictional twice.
+- "Try It" in the homepage menu now opens /tour; footer "Product tour" link on every page; link under the chicken slider.
+- Shows Supplier credits, which is built and tested on staging (same branch) but not live yet, like the rest of the app.
