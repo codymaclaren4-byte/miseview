@@ -743,3 +743,13 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   rules in both netlify.toml files send them, temporarily (302), to the contact form with "Request a demo" / "Support"
   picked, in the visitor's language. AT LAUNCH: change those rules' targets to the app (LAUNCH_CHECKLIST step 12). Scanner
   limit message now says miseview.com/signup in all languages. The FAQ's "open app.miseview.com in Safari" stays (true at launch).
+## 2026-12-03 — Password: change it from Account & data (founder asked for forgot/reset)
+- "Forgot your password?" (login → email link → /reset-password) already existed; tested end to end on staging with a
+  synthetic login: reset link signs in, mismatched confirmation is refused, new password works, old one is rejected.
+- New: Account & data → Password. Change password needs the current one (checked with a throwaway sign-in that never
+  touches the session; Supabase's sign-in rate limits apply), then signs out other devices. "Email me a reset link"
+  sends the same reset email; Google-only logins see "Email me a link to set a password" instead.
+  Tested on staging: wrong current password refused, correct one changes it (old rejected, new works), still signed in.
+  The email button wasn't clicked (it would send to a fake address); it uses the same call as the forgot page.
+- Small known gap: after a reset, a restaurant without access lands on Billing, where the "password updated" note
+  isn't shown.
