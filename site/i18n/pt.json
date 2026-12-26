@@ -3483,5 +3483,297 @@
  "cedce25d0b0e": {
   "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
   "t": "Você atingiu o limite de hoje do scanner gratuito. Comece um teste grátis do MiseView em https://miseview.com/signup para escanear mais."
+ },
+ "2d8a6f7c3446": {
+  "en": "1 day",
+  "t": "1 dia"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "Faça o tour completo pelo produto"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "Tour pelo produto"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "Este é o MiseView."
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "Um restaurante de exemplo, uma semana de faturas e as telas que você vai usar todos os dias. Role para baixo: vamos mostrar o que há de melhor."
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>Faturas</1><2>Custos do cardápio</2><3>Resumo semanal</3><4>Créditos de fornecedores</4><5>Consultor</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>Restaurante de exemplo</1> Faturas, fornecedores e números são fictícios."
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>Faturas"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "Tire uma foto. O MiseView lê."
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "Entra uma foto ou um PDF. Sai cada linha, embalagem e preço, conferidos antes que qualquer coisa conte."
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>Você no controle.</1> Nada entra nos seus custos até você aprovar."
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>As contas são conferidas para você.</1> Quantidade × preço em cada linha, e as linhas com o total."
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>Aumentos de preço ficam em destaque.</1> O frango subiu 10.8% desde a última fatura."
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>Preço por libra, já calculado.</1> Calculado a partir da embalagem, nunca adivinhado pela IA."
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>Custos do cardápio"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "Cada prato, recalculado automaticamente."
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "Quando o preço de um ingrediente muda, todos os pratos que o usam são atualizados."
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>Cada componente é contado.</1> Marinadas, empanados e até o óleo de fritura que cada pedido usa."
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>Atualizado assim que o frango subiu.</1> As tiras de frango passaram de 31.2% para 32.2% de custo de alimentos."
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>Vermelho significa agir.</1> Mais de 5 pontos acima da sua meta: reajuste o preço ou a porção."
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>Resumo semanal"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "Segunda de manhã, você já sabe."
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "O custo de alimentos da semana passada e para onde foi o dinheiro, no seu painel e na sua caixa de entrada."
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>Uma frase diz como foi a semana.</1> O mesmo resumo chega por e-mail toda segunda-feira."
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>Números reais, nunca palpites.</1> Feito apenas com faturas aprovadas e suas vendas."
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>Para onde foi o dinheiro.</1> Os ingredientes que mexeram nos seus custos, em dólares."
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>Créditos de fornecedores"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "Recupere o que os fornecedores cobraram a mais."
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "O MiseView identifica erros de cobrança nas suas faturas e escreve o pedido de crédito para você."
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>Dinheiro que você nunca teria percebido.</1> Cada fatura aprovada é verificada em busca de erros de cobrança."
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>Cobrado duas vezes? Identificado.</1> Assim como linhas e totais que não batem, e aumentos de preço discretos."
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>O e-mail já vem escrito.</1> Você envia da sua própria caixa de entrada. O MiseView acompanha o crédito."
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>Consultor"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "Pergunte o que quiser sobre os seus números."
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "Perguntas simples, respostas diretas, com base nas suas próprias faturas, vendas e receitas."
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>As respostas vêm dos seus dados.</1> Ele lê os seus números e não pode alterar nada."
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>Ideias para colocar em prática hoje.</1> Como o efeito de uma pequena mudança de preço."
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "Pronto para ver os seus próprios números?"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "Comece com um teste grátis de 14 dias ou experimente agora mesmo o scanner de faturas ao vivo, sem conta."
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>Começar</1><2>Experimente o scanner ao vivo</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "Telas recriadas a partir do app MiseView com um restaurante de exemplo. Faturas, fornecedores e valores são fictícios."
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Tour pelo produto: conheça o MiseView com um restaurante de exemplo | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Faça um tour guiado pelo MiseView: leitura de faturas, custeio automático do cardápio, resumo semanal, créditos de fornecedores e o consultor, mostrados com um restaurante de exemplo."
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "Capítulos do tour"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "Tela de faturas de exemplo do MiseView"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "Tela de cardápio de exemplo do MiseView"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "Resumo semanal de exemplo do MiseView"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "Tela de créditos de fornecedores de exemplo do MiseView"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "Conversa de exemplo com o consultor do MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Produto</1><2>Como funciona</2><3>Experimente</3><4>Preços</4><5>Sobre</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Produto</1><2>Como funciona</2><3>Experimente</3><4>Preços</4><5>Sobre</5><6>Demonstração do painel</6><7>Entrar</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "Tudo acima já está disponível no app. Veja na <1>demonstração do painel</1>."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "Todo restaurante tem um teste grátis de 14 dias."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "Leitura de faturas, custeio de receitas, acompanhamento de preços, lucratividade do cardápio e DRE semanal já estão disponíveis no app. Comece com um teste grátis de 14 dias ou veja antes a demonstração do painel."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "Veja o que já está em vigor hoje: o site e o app são servidos apenas por HTTPS; os dados de cada restaurante ficam separados no banco de dados com segurança em nível de linha, e cada solicitação é autorizada no servidor; os donos decidem quem vê o quê com funções de equipe; e os pagamentos são processados pela Stripe, então o MiseView nunca vê números de cartão."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "Demonstração do painel"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Produto</1><2>Como funciona</2><3>Economia</3><4>Preços</4><5>Sobre</5><6>Demonstração do painel</6><7>Entrar</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>Começar</1><2>Veja a demonstração do painel</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>Onde o MiseView está hoje.</1> Leitura de faturas, custeio de receitas, histórico de preços de ingredientes, lucratividade do cardápio e relatórios já estão disponíveis no app. O que ainda está planejado aparece indicado abaixo."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "Seus dados são seus. Baixe tudo como um ZIP de arquivos CSV a qualquer momento, e um proprietário pode excluir permanentemente o restaurante e seus dados em Conta (Account & data), no app."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "Comece com um teste grátis de 14 dias e veja suas próprias faturas, receitas e cardápio no MiseView."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>Começar</1><2>Ver preços</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Demonstração do painel: conheça o MiseView com um restaurante de exemplo | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Veja o painel do MiseView: leitura de faturas, custeio automático do cardápio, resumo semanal, créditos de fornecedores e o consultor, mostrados com um restaurante de exemplo."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Sim. O MiseView não está preso ao formato de um único distribuidor. Ele lê faturas de distribuidores gerais e de fornecedores de hortifrúti, carnes, laticínios, padaria, bebidas e descartáveis. Layouts incomuns ou fotos difíceis de ler podem exigir mais revisão."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "Sim. No app, cada fatura que o MiseView lê aguarda a sua revisão, e você pode corrigir qualquer valor antes que ele entre nos seus preços e custos."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "Sim. Baixe todos os seus dados como um ZIP de arquivos CSV a qualquer momento, para que suas informações nunca fiquem presas."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "Veja antes"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "Este site."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "Nada sensível vai no código do site."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Veja a demonstração do painel</1><2>Voltar ao início <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>Voltar ao início</1><2>Veja a demonstração do painel</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>Produto</1><2>Como funciona</2><3>Experimente</3><4>Preços</4><5>Sobre</5><6>Entrar</6>"
  }
 }

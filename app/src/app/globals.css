@@ -819,3 +819,20 @@ p { margin: 0; text-wrap: pretty; }
 @keyframes mv-pulse { from { opacity: 1; } to { opacity: .55; } }
 :root { --glow: none; }
 .org-chip, .modal-backdrop { -webkit-backdrop-filter: none; backdrop-filter: none; } .modal-backdrop { background: rgba(5, 6, 10, .75); }
+
+/* Supplier credits (/credits and the invoice page) */
+.h5 { font-size: 15px; font-weight: 650; margin: 0 0 8px; }
+.claim-group { margin: 16px 0; }
+.claim-list { list-style: none; margin: 0 0 12px; padding: 0; border-top: 1px solid var(--line); }
+.claim-list > li { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; align-items: start; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.claim-list > li > p, .claim-list > li > span.small:last-child { grid-column: 1 / -1; margin: 0; }
+.claim-list.compact > li { grid-template-columns: 1fr auto auto; align-items: center; padding: 8px 0; }
+.claim-list.compact > li > span.small:last-child { grid-column: auto; }
+.claim-check { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+.claim-check input { margin-top: 4px; accent-color: var(--blue); }
+.claim-amt { font-weight: 650; white-space: nowrap; }
+.draft-email { margin-top: 8px; }
+.draft-body { width: 100%; font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--field); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 12px; resize: vertical; }
+.inline-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.inline-form input, .inline-form select { min-height: 32px; padding: 4px 8px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--field); color: var(--ink); }
+.claim-found { margin-top: 6px; }

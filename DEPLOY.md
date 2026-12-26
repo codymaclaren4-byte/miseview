@@ -71,10 +71,9 @@ for the order of the whole launch.
 ## 3. Netlify: the marketing site (miseview.com)
 1. A second Netlify site from the same repository, **Base directory: `site`** (`site/netlify.toml` sets the rest). If the
    base directory is left empty, the root `netlify.toml` points Netlify at `site` anyway (keep the two files in sync).
-2. Environment variables (Production scope) for the free invoice scanner: `ANTHROPIC_API_KEY` (a separate key with its
-   own small spending limit is best), `SUPABASE_URL` and `SUPABASE_SECRET_KEY` (the production project: the scanner
-   keeps its daily limits there), `SCANNER_IP_SALT` (random, 32+ characters). Leave `TURNSTILE_SECRET_KEY` unset (the
-   page doesn't load the Turnstile widget yet; setting it would block every scan).
+2. Environment variables: none. The site is static since the live invoice scanner was removed (2026-12-26). If
+   `ANTHROPIC_API_KEY`, `SUPABASE_SECRET_KEY`, `SUPABASE_URL`, `SCANNER_IP_SALT` or `TURNSTILE_SECRET_KEY` are set
+   on this Netlify site from before, delete them there (and revoke that Anthropic key in the Anthropic console).
 3. **Forms**: Site configuration → Forms → enable form detection, redeploy, then send one test from Contact and one
    from Enquiry and check they arrive (Forms → notifications: add your email).
 4. **Domain**: add `miseview.com` and `www.miseview.com` (Netlify shows the DNS records). Log In / Get Started already

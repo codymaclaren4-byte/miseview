@@ -4,6 +4,7 @@ import type { Database } from '@/lib/supabase/database.types';
 import { adminClient } from '@/lib/supabase/admin';
 import { addDays, weekStart as weekStartOf } from '@/core/costing';
 import { computeWeekData, latestDataChange, type WeekData } from './week';
+import { readWeekData } from './read';
 
 export type WeekView = { data: WeekData; frozen: boolean; frozenAt: string | null; newerData: boolean };
 
@@ -17,7 +18,7 @@ export async function getWeek(supabase: SupabaseClient<Database>, orgId: string,
   const locationKey = locationId ?? 'all';
   const { data: snap } = await supabase.from('pnl_weeks').select('data, frozen_at').eq('org_id', orgId).eq('location_key', locationKey).eq('week_start', weekStart).maybeSingle();
   if (snap) {
-    const data = snap.data as unknown as WeekData;
+    const data = readWeekData(snap.data);
     const changed = await latestDataChange(supabase, orgId, weekStart, locationId);
     return { data, frozen: true, frozenAt: snap.frozen_at, newerData: !!changed && changed > data.computedAt };
   }

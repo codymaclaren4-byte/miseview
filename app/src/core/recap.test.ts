@@ -44,6 +44,13 @@ const recap = (over: Partial<Parameters<typeof buildRecap>[0]> = {}) => buildRec
 });
 
 describe('weekly recap', () => {
+  it('says food cost is unknown (never 0%) when no invoices were approved for the week', () => {
+    const r = recap({ week: { ...week, purchases: d(0), actualPct: null } });
+    expect(r.headline).toContain("isn't known yet");
+    expect(r.headline).not.toContain('0.0%');
+    expect(r.headline).not.toContain('less food');   // no bought-vs-used claim without purchases
+  });
+
   it('works out ingredient usage through sub-recipes and trim yield', () => {
     const u = recipeUsage('plate', d(1), ctx, new Map());
     expect(u.get('beef')!.toFixed()).toBe('200');

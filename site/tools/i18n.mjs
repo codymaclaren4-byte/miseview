@@ -225,24 +225,10 @@ export function problems(src, t, lang, same = false) {   // same: the translator
 /* ---------------- script strings ---------------- */
 // Text the site's scripts put on the page: every literal passed to T(...), plus messages that come from the scanner
 // server and unit names the scanner may return. Translations go to public/<lang>/strings.js.
-const SCRIPTS = ['site.js', 'home.js', 'demo.js', 'scanner.js', 'scenes.js'];
+const SCRIPTS = ['site.js', 'home.js', 'scenes.js'];
 const LIT = String.raw`('(?:[^'\\]|\\.)*'|"(?:[^"\\]|\\.)*")`;
 const T_CALL = new RegExp(String.raw`\bT\(\s*(?:[^()'"\`]*?\?\s*)?` + LIT + String.raw`(?:\s*:\s*` + LIT + ')?', 'g');
-export const EXTRA_STRINGS = [
-  // scanner server messages (netlify/server/index.mjs)
-  'You have scanned a lot of invoices in a short time. Please wait a while and try again.',
-  'You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.',
-  'The free scanner has reached its daily limit. Please try again tomorrow.',
-  'The free scanner is temporarily unavailable. Please try again later.',
-  'This scanner can only be used from miseview.com.',
-  'The upload could not be read.',
-  'That file is too large. Please use a file under 7 MB.',
-  'Please upload a photo (JPEG, PNG, WebP) or a PDF.',
-  'That file doesn’t look like a valid photo or PDF. Please try another file.',
-  'Please complete the verification and try again.',
-  // units the scanner may return (shown after a price, e.g. "$2.35 / lb")
-  'lb', 'oz', 'fl oz', 'gal', 'qt', 'pt', 'ea', 'each', 'kg', 'g', 'l', 'L', 'ml', 'unit', 'case', 'dozen',
-];
+export const EXTRA_STRINGS = [];   // text shown by scripts but not written with T() (none since the scanner was removed)
 const unq = (lit) => (0, eval)(lit);   // a JS string literal from our own source files
 export function scriptStrings() {
   const out = new Set(EXTRA_STRINGS);

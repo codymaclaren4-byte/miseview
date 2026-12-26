@@ -3479,5 +3479,297 @@
  "cedce25d0b0e": {
   "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
   "t": "Naabot mo na ang limitasyon ngayong araw para sa libreng scanner. Magsimula ng libreng MiseView trial sa https://miseview.com/signup para makapag-scan pa."
+ },
+ "2d8a6f7c3446": {
+  "en": "1 day",
+  "t": "1 araw"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "Silipin ang buong product tour"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "Tour ng produkto"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "Ito ang MiseView."
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "Isang sample na restaurant, isang linggong invoice, at ang mga screen na gagamitin mo araw-araw. Mag-scroll pababa: ituturo namin ang magagandang bahagi."
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>Invoice</1><2>Gastos ng menu</2><3>Lingguhang recap</3><4>Supplier credit</4><5>Advisor</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>Sample na restaurant</1> Kathang-isip ang mga invoice, supplier at numero."
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>Invoice"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "Kunan ng litrato. Babasahin ito ng MiseView."
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "Litrato o PDF ang ipasok. Lalabas ang bawat linya, pack size at presyo, na sinusuri bago may maibilang."
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>Ikaw pa rin ang may kontrol.</1> Walang naibibilang sa gastos mo hangga't hindi mo inaaprubahan."
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>Sinusuri ang kuwenta para sa iyo.</1> Dami × presyo sa bawat linya, at ang mga linya laban sa kabuuan."
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>Kita agad ang pagtaas ng presyo.</1> Tumaas nang 10.8% ang manok mula sa huling invoice."
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>Presyo kada pound, nakuwenta na.</1> Kinukuwenta mula sa pack size, hindi kailanman hinuhulaan ng AI."
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>Gastos ng menu"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "Bawat plato, awtomatikong kinukuwenta ulit."
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "Kapag nagbago ang presyo ng isang sangkap, nag-a-update ang bawat putaheng gumagamit nito."
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>Bawat bahagi ay kasama sa bilang.</1> Marinade, breading, pati ang mantika sa fryer na nagagamit ng bawat order."
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>Na-update agad nang tumaas ang manok.</1> Mula 31.2% naging 32.2% ang food cost ng tenders."
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>Ang pula ay hudyat na kumilos.</1> Higit 5 puntos lampas sa target mo: baguhin ang presyo o ang portion."
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>Lingguhang recap"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "Lunes ng umaga, alam mo na."
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "Ang food cost noong nakaraang linggo at kung saan napunta ang pera, nasa dashboard at inbox mo."
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>Isang pangungusap lang, alam mo na kung kumusta ang linggo.</1> Ang parehong recap ay ini-email tuwing Lunes."
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>Totoong numero, hindi hula.</1> Binuo lamang mula sa mga inaprubahang invoice at sa benta mo."
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>Kung saan napunta ang pera.</1> Ang mga sangkap na nagpagalaw sa gastos mo, sa dolyar."
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>Supplier credit"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "Bawiin ang sobrang singil ng mga supplier."
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "Nakikita ng MiseView ang mga mali sa singil sa iyong mga invoice at isinusulat ang credit request para sa iyo."
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>Perang hindi mo sana napansin.</1> Sinusuri ang bawat inaprubahang invoice para sa mga mali sa singil."
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>Dalawang beses siningil? Huli.</1> Kasama ang mga linya at kabuuang hindi nagtutugma, at ang tahimik na pagtaas ng presyo."
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>Nakasulat na ang email para sa iyo.</1> Ipapadala mo ito mula sa sarili mong inbox. Babantayan ng MiseView ang credit."
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>AI advisor"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "Itanong ang kahit ano tungkol sa mga numero mo."
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "Simpleng tanong, diretsong sagot, batay sa sarili mong mga invoice, benta at recipe."
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>Galing sa data mo ang mga sagot.</1> Binabasa nito ang mga numero mo at wala itong mababago."
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>Mga ideyang magagawa mo ngayon din.</1> Tulad ng magiging epekto ng maliit na pagbabago sa presyo."
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "Handa ka na bang makita ang sarili mong mga numero?"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "Magsimula sa 14 na araw na free trial, o subukan ngayon din ang live na invoice scanner nang walang account."
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>Magsimula</1><2>Subukan ang live na scanner</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "Mga screen na ginaya mula sa MiseView app gamit ang isang sample na restaurant. Kathang-isip ang mga invoice, supplier at numero."
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Product Tour: Silipin ang MiseView Gamit ang Sample na Restaurant | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Sumama sa guided tour ng MiseView: pag-scan ng invoice, awtomatikong pagkuwenta ng gastos ng menu, lingguhang recap, supplier credit at advisor, ipinakita gamit ang isang sample na restaurant."
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "Mga bahagi ng tour"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "Sample na invoice screen ng MiseView"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "Sample na menu screen ng MiseView"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "Sample na lingguhang recap ng MiseView"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "Sample na supplier credit screen ng MiseView"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "Sample na usapan sa advisor ng MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Produkto</1><2>Paano Ito Gumagana</2><3>Subukan</3><4>Presyo</4><5>Tungkol</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Produkto</1><2>Paano Ito Gumagana</2><3>Subukan</3><4>Presyo</4><5>Tungkol</5><6>Demo ng dashboard</6><7>Mag-log In</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "Lahat ng nasa itaas ay available na sa app ngayon. Makikita ito sa <1>demo ng dashboard</1>."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "Bawat restaurant ay may 14 na araw na free trial."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "Ang pagbasa ng invoice, pagkuwenta ng recipe, pagsubaybay sa presyo, kita ng menu at lingguhang P&L ay available na lahat sa app ngayon. Magsimula sa 14 na araw na free trial, o tingnan muna ang demo ng dashboard."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "Ito ang totoo ngayon: gumagana lamang sa HTTPS ang site at app; hiwalay ang data ng bawat restaurant sa database gamit ang row-level security, at bawat request ay ina-authorize sa server; ang mga may-ari ang nagpapasya kung sino ang makakakita ng ano gamit ang team roles; at ang mga bayad ay hinahawakan ng Stripe, kaya hindi kailanman nakikita ng MiseView ang card number."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "Demo ng dashboard"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Produkto</1><2>Paano Ito Gumagana</2><3>Matitipid</3><4>Presyo</4><5>Tungkol</5><6>Demo ng dashboard</6><7>Mag-log In</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>Magsimula</1><2>Tingnan ang demo ng dashboard</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>Nasaan ang MiseView ngayon.</1> Ang pagbasa ng invoice, pagkuwenta ng recipe, history ng presyo ng sangkap, kita ng menu at reporting ay available na lahat sa app ngayon. May label sa ibaba ang anumang pinaplano pa lang."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "Sa iyo ang data mo. I-download ang lahat bilang ZIP ng mga CSV file anumang oras, at puwedeng permanenteng burahin ng owner ang restaurant at ang data nito mula sa Account sa app."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "Magsimula sa 14 na araw na free trial at makita ang sarili mong mga invoice, recipe at menu sa MiseView."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>Magsimula</1><2>Tingnan ang presyo</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Demo ng Dashboard: Tingnan ang MiseView Gamit ang Isang Sample na Restaurant | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Tingnan ang dashboard ng MiseView: pag-scan ng invoice, awtomatikong pagkuwenta ng gastos ng menu, lingguhang recap, supplier credit at advisor, ipinakita gamit ang isang sample na restaurant."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Oo. Hindi nakatali ang MiseView sa format ng iisang distributor. Binabasa nito ang mga invoice mula sa mga broadline distributor at mula sa mga supplier ng gulay at prutas, karne, dairy, bakery, inumin at paper goods. Maaaring kailanganin ng mas maraming review ang mga kakaibang layout o malabong litrato."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "Oo. Sa app, bawat invoice na binabasa ng MiseView ay naghihintay ng review mo, at puwede mong itama ang anumang value bago ito isama sa mga presyo at gastos mo."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "Oo. I-download ang lahat ng data mo bilang ZIP ng mga CSV file anumang oras, kaya hindi kailanman nakakulong ang impormasyon mo."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "Tingnan muna"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "Ang website na ito."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "Walang sensitibong ipinapadala sa code ng website."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Tingnan ang demo ng dashboard</1><2>Bumalik sa home <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>Bumalik sa home</1><2>Tingnan ang demo ng dashboard</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>Produkto</1><2>Paano Ito Gumagana</2><3>Subukan</3><4>Presyo</4><5>Tungkol</5><6>Mag-log In</6>"
  }
 }

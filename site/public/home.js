@@ -168,7 +168,8 @@
       put('yr', Math.round(r.annualHrs).toLocaleString('en-US'));
       put('newFc', (st.fc - r.red).toFixed(1) + '%');
       put('be', r.beMin == null ? '—' : fmtMinutes(r.beMin));
-      put('payback', r.payback == null ? T('Not from cash savings') : r.payback < 1 ? T('Under 1 day') : r.payback > 365 ? T('More than a year') : T('{n} days', { n: Math.round(r.payback) }));
+      const payDays = r.payback == null ? null : Math.round(r.payback);   // '1 day', never '1 days'
+      put('payback', r.payback == null ? T('Not from cash savings') : r.payback < 1 ? T('Under 1 day') : r.payback > 365 ? T('More than a year') : T(payDays === 1 ? '1 day' : '{n} days', { n: payDays }));
       put('basisNote', st.basis === 'per'
         ? T(r.locs > 1 ? 'Per-location revenue × {n} locations = {total} a year.' : 'Per-location revenue × 1 location = {total} a year.', { n: r.locs, total: money(r.annualRev) })
         : T(r.locs > 1 ? 'Combined revenue for all {n} locations = {total} a year, not multiplied again.' : 'Combined revenue for your location = {total} a year, not multiplied again.', { n: r.locs, total: money(r.annualRev) }));

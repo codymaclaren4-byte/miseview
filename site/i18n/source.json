@@ -18,8 +18,8 @@
   ]
  },
  {
-  "id": "8791f32ca243",
-  "text": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>Scanner</5><6>About</6>",
+  "id": "e7ef145dbabb",
+  "text": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
   "pages": [
    "index"
   ]
@@ -43,8 +43,8 @@
   ]
  },
  {
-  "id": "1e0fbc1468d6",
-  "text": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "id": "b067920d859c",
+  "text": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
   "pages": [
    "index"
   ]
@@ -367,8 +367,7 @@
   "text": "Chicken sandwich",
   "pages": [
    "index"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "ea562931f20e",
@@ -388,8 +387,7 @@
   "id": "792fe4aaafb2",
   "text": "Margin",
   "pages": [
-   "index",
-   "demo"
+   "index"
   ]
  },
  {
@@ -397,16 +395,14 @@
   "text": "Chicken tenders",
   "pages": [
    "index"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "4cedcb229327",
   "text": "Grilled chicken salad",
   "pages": [
    "index"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "2fe8641ccfc8",
@@ -631,8 +627,7 @@
   "text": "Cost",
   "pages": [
    "index",
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
@@ -746,8 +741,7 @@
   "id": "4d7a8d454bc5",
   "text": "Chicken breast price per pound",
   "pages": [
-   "index",
-   "demo"
+   "index"
   ]
  },
  {
@@ -768,6 +762,13 @@
  {
   "id": "2036001c6db0",
   "text": "Sample menu and volumes, fictional prices. Healthy at or below 28% food cost, watch up to 32%, review above.",
+  "pages": [
+   "index"
+  ]
+ },
+ {
+  "id": "333e2a41c515",
+  "text": "Take the full product tour",
   "pages": [
    "index"
   ]
@@ -828,8 +829,7 @@
   "text": "Menu profitability",
   "pages": [
    "index",
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
@@ -1045,8 +1045,7 @@
   "id": "e6e1b5861255",
   "text": "Food cost",
   "pages": [
-   "index",
-   "demo"
+   "index"
   ]
  },
  {
@@ -1543,8 +1542,8 @@
   ]
  },
  {
-  "id": "275d0d6e964a",
-  "text": "Everything above is available in the app today. The <1>live invoice scanner</1> on this website is free to try without an account.",
+  "id": "290af1ea6802",
+  "text": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
   "pages": [
    "index",
    "pricing"
@@ -1567,8 +1566,8 @@
   ]
  },
  {
-  "id": "f63ca40b8733",
-  "text": "Every restaurant gets a 14-day free trial. The <1>live invoice scanner</1> stays free to use without an account.",
+  "id": "be1de464c248",
+  "text": "Every restaurant gets a 14-day free trial.",
   "pages": [
    "index",
    "pricing"
@@ -1789,8 +1788,8 @@
   ]
  },
  {
-  "id": "e1a61c830c44",
-  "text": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or try the free invoice scanner on this website without an account.",
+  "id": "3c592f34bf7e",
+  "text": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
   "pages": [
    "index",
    "faq"
@@ -1807,14 +1806,6 @@
  {
   "id": "22ddfafebb1b",
   "text": "Photograph or upload a supplier invoice as a JPEG, PNG, WebP or PDF up to 7 MB. MiseView reads each line (ingredient, pack size, quantity, unit price and line total), works out your price per pound, gallon or each, and checks that the lines add up to the invoice totals.",
-  "pages": [
-   "index",
-   "faq"
-  ]
- },
- {
-  "id": "dd79a90224c9",
-  "text": "The <1>live scanner</1> does not store your file or the results. They stay in your browser tab until you close it or download them as a CSV.",
   "pages": [
    "index",
    "faq"
@@ -1877,8 +1868,8 @@
   ]
  },
  {
-  "id": "989fe311eab4",
-  "text": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers. The free scanner on this website does not store your invoice or its results.",
+  "id": "89007be0507a",
+  "text": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
   "pages": [
    "index",
    "faq"
@@ -2087,8 +2078,8 @@
   ]
  },
  {
-  "id": "65c0f53ee780",
-  "text": "Live invoice scanner",
+  "id": "59588b6928fc",
+  "text": "Dashboard demo",
   "pages": [
    "index",
    "product",
@@ -2665,8 +2656,8 @@
   ]
  },
  {
-  "id": "92a9f0040167",
-  "text": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Live invoice scanner</6><7>Log In</7>",
+  "id": "3d909a76ee16",
+  "text": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
   "pages": [
    "product",
    "pricing",
@@ -2703,15 +2694,15 @@
   ]
  },
  {
-  "id": "31c353f1bac9",
-  "text": "<1>Get Started</1><2>Try the live invoice scanner</2>",
+  "id": "50a6a72cc9b9",
+  "text": "<1>Get Started</1><2>See the dashboard demo</2>",
   "pages": [
    "product"
   ]
  },
  {
-  "id": "caf8c32e58e8",
-  "text": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below. The free invoice scanner on this website works without an account.",
+  "id": "f62bd000b8db",
+  "text": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
   "pages": [
    "product"
   ]
@@ -2811,24 +2802,21 @@
   "id": "7ddfd264324f",
   "text": "Ingredient",
   "pages": [
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
   "id": "152a5035bf6b",
   "text": "Pack",
   "pages": [
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
   "id": "16a067af179c",
   "text": "Your price",
   "pages": [
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
@@ -2842,8 +2830,7 @@
   "id": "72b4bd5f7137",
   "text": "4/10 LB",
   "pages": [
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
@@ -2864,8 +2851,7 @@
   "id": "414d8929ce21",
   "text": "4/12 CT",
   "pages": [
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
@@ -2886,8 +2872,7 @@
   "id": "5cb051b0fe17",
   "text": "4/1 GAL",
   "pages": [
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
@@ -2908,8 +2893,7 @@
   "id": "e91930370a51",
   "text": "50 LB",
   "pages": [
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
@@ -2930,8 +2914,7 @@
   "id": "9a9bca33e417",
   "text": "35 LB",
   "pages": [
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
@@ -3022,8 +3005,7 @@
   "id": "1e5ff9e500c2",
   "text": "Qty",
   "pages": [
-   "product",
-   "demo"
+   "product"
   ]
  },
  {
@@ -3031,32 +3013,28 @@
   "text": "Chicken breast",
   "pages": [
    "product"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "96772d93705a",
   "text": "8 oz",
   "pages": [
    "product"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "073967aa3184",
   "text": "Brioche bun",
   "pages": [
    "product"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "b6acd13a6d98",
   "text": "1 ea",
   "pages": [
    "product"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "fd362cfc9ad7",
@@ -3077,48 +3055,42 @@
   "text": "Pickles",
   "pages": [
    "product"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "34ae80bdb6a2",
   "text": "2 oz",
   "pages": [
    "product"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "499833d11fcf",
   "text": "Seasoning",
   "pages": [
    "product"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "a50d72d50b5e",
   "text": "0.4 oz",
   "pages": [
    "product"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "4b1427aeddd9",
   "text": "Mayonnaise",
   "pages": [
    "product"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "f594b72ee707",
   "text": "1.5 fl oz",
   "pages": [
    "product"
-  ],
-  "script": true
+  ]
  },
  {
   "id": "e20bf16cd3e0",
@@ -3641,7 +3613,6 @@
    "product",
    "pricing",
    "restaurants",
-   "demo",
    "faq",
    "about"
   ]
@@ -3681,7 +3652,6 @@
    "product",
    "pricing",
    "restaurants",
-   "demo",
    "faq",
    "about"
   ]
@@ -3716,8 +3686,8 @@
   ]
  },
  {
-  "id": "93f0ec41f391",
-  "text": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app. The free scanner on this website doesn’t keep your invoices.",
+  "id": "21cae77f81d1",
+  "text": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
   "pages": [
    "pricing",
    "faq"
@@ -4118,621 +4088,288 @@
   ]
  },
  {
-  "id": "667a2a11d5ba",
-  "text": "<1>Live</1> · Try it with a real invoice",
+  "id": "af656ee343cc",
+  "text": "This is MiseView.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "05ae803557fa",
-  "text": "Photograph an invoice. Get your real prices.",
+  "id": "a49a63a42a93",
+  "text": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "e8386ddd7382",
-  "text": "Upload a supplier invoice and MiseView reads every line, works out what you’re actually paying per pound, gallon or each, and checks the math against the invoice totals.",
+  "id": "350eb8520aed",
+  "text": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "72bda7590852",
-  "text": "<1>Scan an invoice</1><2>Or explore the sample demo <3>→</3></2>",
+  "id": "f9300618b0a3",
+  "text": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "909f1386a2ce",
-  "text": "01 · Upload",
+  "id": "2aee34d9e0ce",
+  "text": "<1>01</1>Invoices",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "52a70b1be7e1",
-  "text": "<1>Take a photo or choose a file</1><2>JPEG, PNG, WebP or PDF · up to 7 MB · or drag it here</2>",
+  "id": "6e32956182e8",
+  "text": "Snap it. MiseView reads it.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "c2a6c079078b",
-  "text": "Scan invoice",
+  "id": "c1028e2f18c7",
+  "text": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
   "pages": [
    "demo"
-  ],
-  "script": true
- },
- {
-  "id": "e43fe31e0446",
-  "text": "Lay the invoice flat, fill the frame and avoid shadows. Your file is sent securely to an AI model to read the prices. MiseView does not store it. Please avoid documents with personal or payment card details.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "84cf171fe5eb",
-  "text": "02 · Results",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "8407dd952665",
-  "text": "Every line, priced per unit.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "fa7096837573",
-  "text": "Upload an invoice to see each item, its pack size and the true cost per pound, gallon or each, with a math check against the invoice totals.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "8d8a6d77241f",
-  "text": "<1>Reading the invoice…</1><2>Scanning</2>",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "02ab23067735",
-  "text": "This usually takes 10 to 40 seconds.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "e75fa4bf0311",
-  "text": "Extracted",
-  "pages": [
-   "demo"
-  ],
-  "script": true
- },
- {
-  "id": "7fd7c1ce27ce",
-  "text": "Line total",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "eaa216ad406c",
-  "text": "Download CSV",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "b3fe964286dd",
-  "text": "Scan another",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "e1571ff18b02",
-  "text": "Always check extracted values against the original invoice. Rows marked for review had low confidence or didn’t add up.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "ac1f0cabd1bc",
-  "text": "<1>Your price list</1><2>Built from the invoices scanned on this visit. Scan a second invoice to see price changes.</2>",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "55edd462872a",
-  "text": "Supplier",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "d57abbaa0244",
-  "text": "Latest price",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "50f94286ba30",
-  "text": "Previous",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "64fbd995d3b6",
-  "text": "Change",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "841e7988e343",
-  "text": "Kept in this browser tab only. Saving price history is part of <1>a MiseView account</1>: start with a 14-day free trial.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "a8bde815700e",
-  "text": "Sample demonstration",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "de140434e69c",
-  "text": "See where it’s heading.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "148185655069",
-  "text": "Once invoices and recipes are connected, this is how one price change reaches your menu. Pre-set sample data, clearly labeled.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "df5c6311c73c",
-  "text": "<1>1</1><2>Sample invoice</2>",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "e78cd0da9a33",
-  "text": "<1>2</1><2>Extracted data</2>",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "ee444497a904",
-  "text": "<1>3</1><2>Recipe cost</2>",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "95fcd943f7f4",
-  "text": "<1>4</1><2>Menu impact</2>",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "0d06b0ac3100",
-  "text": "Sample data · no AI processing",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "be901314a481",
-  "text": "<1>Harbor Foodservice</1><2>Broadline distribution · Route 14</2>",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "75d5f4cd9330",
-  "text": "<1>INVOICE</1><2>#10482</2><3/><4>Nov 24, 2026</4>",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "ecdda59aea5e",
-  "text": "Item",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "82b4b0e4204e",
-  "text": "Ext.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "98dfa1aa2f4b",
-  "text": "CHKN BRST BNLS SKLS",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "b4f336ed339f",
-  "text": "BUN BRIOCHE 4IN",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "58e272ffdfcb",
-  "text": "MAYO HVY DTY",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "2252da2b0092",
-  "text": "FLOUR AP BLEACHED",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "a81dc11a3443",
-  "text": "OIL CANOLA FRY",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "b1473a364316",
-  "text": "FUEL SURCHARGE",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "42cd897cc035",
-  "text": "<1>Subtotal 231.65</1><2><3>Total $236.60</3></2>",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "63c33a961ca7",
-  "text": "Run sample extraction",
-  "pages": [
-   "demo"
-  ],
-  "script": true
- },
- {
-  "id": "44c57abd888a",
-  "text": "Reset",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "dfd4fdbf14f8",
-  "text": "This demonstration replays pre-set results for a fictional invoice. Nothing is uploaded or analyzed.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "8340fb8af926",
-  "text": "<1>Start with the sample invoice.</1>Run the extraction to see each printed line become structured, priced ingredient data.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "b98ddd554f31",
-  "text": "Extracted from invoice #10482",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "ce0ae6cf9633",
-  "text": "Math checked",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "fa9efb286c81",
-  "text": "vs #10391",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "5cc2fbb8ec5b",
-  "text": "Update recipe costs",
-  "pages": [
-   "demo"
-  ],
-  "script": true
- },
- {
-  "id": "80e2160b218c",
-  "text": "3 price changes affect 4 menu items.",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "5ebec63a5c1b",
-  "text": "Chicken sandwich · per portion",
-  "pages": [
-   "demo"
-  ]
- },
- {
-  "id": "819ce1b1f2fd",
-  "text": "Recipe re-costed",
-  "pages": [
-   "demo"
   ]
  },
  {
-  "id": "74f39697ac32",
-  "text": "Before",
+  "id": "5f61350a8f88",
+  "text": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "e3b82040565b",
-  "text": "Now",
+  "id": "59b74f702001",
+  "text": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "cf1136492054",
-  "text": "<1>Ingredient cost</1><2>$3.21</2>",
+  "id": "71bfb178cdf4",
+  "text": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "c639f3529c33",
-  "text": "<1>Gross profit</1><2>$10.04</2>",
+  "id": "de6b03766ee8",
+  "text": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "ffd9929d9d2f",
-  "text": "<1>Ingredient margin</1><2>75.8%</2>",
+  "id": "940cf50eaa92",
+  "text": "<1>02</1>Menu costs",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "8951800e397d",
-  "text": "What if chicken keeps climbing?",
+  "id": "d764bff020ab",
+  "text": "Every plate, re-costed automatically.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "7f9f989de604",
-  "text": "Move the price to see how a single ingredient changes the margin on every dish that uses it.",
+  "id": "ecbeed6caa50",
+  "text": "When an ingredient’s price changes, every dish that uses it updates.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "1f052df02370",
-  "text": "Chicken breast price<1>Per lb · last invoice $2.12</1>",
+  "id": "f971a3b9cd3c",
+  "text": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "b4578557f597",
-  "text": "/lb",
+  "id": "28dadd01a86f",
+  "text": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "e412d03e920c",
-  "text": "<1>Monthly gross profit change vs. $2.12/lb</1><2>−$276</2><3>Assumes sample monthly volumes: 1,100 sandwiches, 800 tenders, 450 salads.</3>",
+  "id": "d933271aa043",
+  "text": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "ea085a242e62",
-  "text": "Sample menu profitability",
+  "id": "4575cbc119dc",
+  "text": "<1>03</1>Weekly recap",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "f23d4cbe2896",
-  "text": "Menu item",
+  "id": "d8d5d777fec4",
+  "text": "Monday morning, you already know.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "3e8248e32edf",
-  "text": "Price",
+  "id": "71e2bde5ade3",
+  "text": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "bae7d5be7082",
-  "text": "Status",
+  "id": "5bf905bae341",
+  "text": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "8729bbd7a1d6",
-  "text": "Status compares food cost with a 28% target: healthy at or below 28%, watch up to 32%, review above 32%. Sample menu, fictional prices.",
+  "id": "fc745cd00a9c",
+  "text": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "55da96efdded",
-  "text": "<1>Have a real invoice? The live scanner reads your own file.</1> <2>Scan your own invoice <3>→</3></2>",
+  "id": "bc9a4f4ebfab",
+  "text": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "a7f126e13ea3",
-  "text": "Menu margin calculator <1>Available now</1>",
+  "id": "acc3b4d57e7d",
+  "text": "<1>04</1>Supplier credits",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "37a914dc0a3f",
-  "text": "Price with confidence.",
+  "id": "b0943f35a9af",
+  "text": "Get back what suppliers overcharged.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "a2e81e801a97",
-  "text": "Enter a plate cost and menu price to see food cost, gross profit and the price that hits your target.",
+  "id": "04a0b7f99e9b",
+  "text": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "26b572fb77fc",
-  "text": "Ingredient cost per plate ($)",
+  "id": "de46ba711763",
+  "text": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "e6af524b3b15",
-  "text": "Menu price ($)",
+  "id": "1c81001cf9eb",
+  "text": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "8e001ace4705",
-  "text": "Target food cost (%)",
+  "id": "2ae83ed83ce7",
+  "text": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "ee156044ac0c",
-  "text": "Gross profit before other expenses",
+  "id": "7c09983b80b9",
+  "text": "<1>05</1>Advisor",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "66438575c6dc",
-  "text": "Ingredient-level gross margin",
+  "id": "e68b09febf80",
+  "text": "Ask anything about your numbers.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "c9500815cd77",
-  "text": "Price that hits your target",
+  "id": "73eaa719b422",
+  "text": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "0263e63b1d2c",
-  "text": "Ready for the full picture?",
+  "id": "2a53d1d19ce4",
+  "text": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "16ec2e691416",
-  "text": "Recipe costing, price history and menu profitability are ready in the app. Start with a 14-day free trial.",
+  "id": "e0f86c5de696",
+  "text": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "32e36722a23e",
-  "text": "Restaurant Invoice Scanning: Try It Free | MiseView",
+  "id": "b8a1e8d0ccea",
+  "text": "Ready to see your own numbers?",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "cdc27bc32a72",
-  "text": "Photograph a real supplier invoice and MiseView reads every line, works out your price per pound, gallon or each, and checks the math. Free to try.",
+  "id": "0add34ed09a9",
+  "text": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "b292bce4522e",
-  "text": "Selected invoice preview",
+  "id": "ce63098181d9",
+  "text": "<1>Get started</1><2>See pricing</2>",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "304b14ba1a64",
-  "text": "Remove file",
+  "id": "742d9ab54eba",
+  "text": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "d626d497a8e0",
-  "text": "Demonstration steps",
+  "id": "1292cab42563",
+  "text": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "44a6805a8ec4",
-  "text": "Sample supplier invoice from Harbor Foodservice, number 10482, five product lines totaling $236.60",
+  "id": "85084b4e8c8e",
+  "text": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
   "pages": [
    "demo"
   ]
  },
  {
-  "id": "84ec117c2ac3",
-  "text": "Chicken breast price slider",
+  "id": "ac39908cbb20",
+  "text": "Tour chapters",
   "pages": [
    "demo"
   ]
@@ -4780,8 +4417,8 @@
   ]
  },
  {
-  "id": "1dd6b9dbfaa4",
-  "text": "Yes. The scanner isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "id": "688d86280799",
+  "text": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
   "pages": [
    "faq"
   ]
@@ -4794,8 +4431,8 @@
   ]
  },
  {
-  "id": "29501d8ff51d",
-  "text": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs. The free scanner on this website highlights lines that need review, and you can download its results as a CSV.",
+  "id": "436b9624633c",
+  "text": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
   "pages": [
    "faq"
   ]
@@ -4857,8 +4494,8 @@
   ]
  },
  {
-  "id": "64c0b81756cf",
-  "text": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in. Scans from the free scanner on this website download as a CSV.",
+  "id": "1bb9985483b9",
+  "text": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
   "pages": [
    "faq"
   ]
@@ -5004,8 +4641,8 @@
   ]
  },
  {
-  "id": "63402aa8de91",
-  "text": "Free without an account",
+  "id": "5fbd8e71eb9d",
+  "text": "See it first",
   "pages": [
    "about"
   ]
@@ -5067,8 +4704,8 @@
   ]
  },
  {
-  "id": "9f56b83174ef",
-  "text": "The live invoice scanner and this website.",
+  "id": "8cfeb439abe7",
+  "text": "This website.",
   "pages": [
    "security"
   ]
@@ -5088,48 +4725,6 @@
   ]
  },
  {
-  "id": "15c1148de617",
-  "text": "Invoices aren’t stored",
-  "pages": [
-   "security"
-  ]
- },
- {
-  "id": "32adefdaeb1c",
-  "text": "Files you scan are sent to an AI model provider, through our hosting provider, only to read their line items and prices. MiseView doesn’t save the file or the results; they stay in your browser tab until you close it or download them.",
-  "pages": [
-   "security"
-  ]
- },
- {
-  "id": "78d5368d3477",
-  "text": "Upload checks on the server",
-  "pages": [
-   "security"
-  ]
- },
- {
-  "id": "ee243e7a4c64",
-  "text": "The scanner accepts JPEG, PNG, WebP, GIF and PDF files up to 7 MB. File type, size and content signature are checked on the server before anything is processed.",
-  "pages": [
-   "security"
-  ]
- },
- {
-  "id": "e663f74edb9d",
-  "text": "Rate limiting",
-  "pages": [
-   "security"
-  ]
- },
- {
-  "id": "45ee77bf67de",
-  "text": "Repeated scans from the same connection are limited to prevent abuse.",
-  "pages": [
-   "security"
-  ]
- },
- {
   "id": "c42a4d527308",
   "text": "No secrets in your browser",
   "pages": [
@@ -5137,8 +4732,8 @@
   ]
  },
  {
-  "id": "d7f555b7533c",
-  "text": "Keys for the AI service live on the server only. Nothing sensitive is shipped in the website’s code.",
+  "id": "1a65ed1900e6",
+  "text": "Nothing sensitive is shipped in the website’s code.",
   "pages": [
    "security"
   ]
@@ -5470,8 +5065,8 @@
   ]
  },
  {
-  "id": "d477cfb0aed5",
-  "text": "<1>Try the live scanner</1><2>Back to home <3>→</3></2>",
+  "id": "77b79b7c6224",
+  "text": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
   "pages": [
    "contact",
    "enquiry"
@@ -5759,8 +5354,8 @@
   ]
  },
  {
-  "id": "786c530adb2e",
-  "text": "<1>Back to home</1><2>Scan an invoice</2>",
+  "id": "6663d82cea67",
+  "text": "<1>Back to home</1><2>See the dashboard demo</2>",
   "pages": [
    "thanks"
   ]
@@ -5813,162 +5408,6 @@
   "pages": [
    "404"
   ]
- },
- {
-  "id": "222fb16a1201",
-  "text": "You have scanned a lot of invoices in a short time. Please wait a while and try again.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "cedce25d0b0e",
-  "text": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "0c65f192a173",
-  "text": "The free scanner has reached its daily limit. Please try again tomorrow.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "b4feb5e6fd80",
-  "text": "The free scanner is temporarily unavailable. Please try again later.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "39c5c101c45a",
-  "text": "This scanner can only be used from miseview.com.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "38f42dd10d48",
-  "text": "The upload could not be read.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "6af936763549",
-  "text": "That file is too large. Please use a file under 7 MB.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "51be37af90d2",
-  "text": "Please upload a photo (JPEG, PNG, WebP) or a PDF.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "593dae07ecf5",
-  "text": "That file doesn’t look like a valid photo or PDF. Please try another file.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "1329e565b465",
-  "text": "Please complete the verification and try again.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "cba41814177b",
-  "text": "lb",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "526c6e03564b",
-  "text": "oz",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "212a18f0a2b1",
-  "text": "fl oz",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "03ec648cb18e",
-  "text": "gal",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "b6f9e6ea09c1",
-  "text": "qt",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "bc811258ae9f",
-  "text": "pt",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "2c80b2a2bbaf",
-  "text": "ea",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "b32f279e548b",
-  "text": "each",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "1389845b02c0",
-  "text": "kg",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "54fd1711209f",
-  "text": "g",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "07c342be6e56",
-  "text": "l",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "d160e0986aca",
-  "text": "L",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "b331fc67af2f",
-  "text": "ml",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "0df9eea0bad5",
-  "text": "unit",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "6406510c31e0",
-  "text": "case",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "04500e0d54e0",
-  "text": "dozen",
-  "pages": [],
-  "script": true
  },
  {
   "id": "6c9fc9908984",
@@ -6091,6 +5530,12 @@
   "script": true
  },
  {
+  "id": "2d8a6f7c3446",
+  "text": "1 day",
+  "pages": [],
+  "script": true
+ },
+ {
   "id": "c752c6dea2f9",
   "text": "{n} days",
   "pages": [],
@@ -6129,282 +5574,6 @@
  {
   "id": "039dbf6c70ce",
   "text": "At {price}/month and ${rate}/hour.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "e3cacdcf6ecf",
-  "text": "Chicken breast, boneless",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "2d6b29b467e0",
-  "text": "Brioche buns, 4\"",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "8dd067efd326",
-  "text": "Mayonnaise, heavy duty",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "1ae1d8d51021",
-  "text": "All-purpose flour",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "a68666bdf0e8",
-  "text": "Canola fry oil",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "20afaf977e12",
-  "text": "Breading",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "e9c35cbc519b",
-  "text": "flour, buttermilk, oil",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "a99a6854c87d",
-  "text": "Smash burger",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "95ec05297c8c",
-  "text": "No change",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "4753ca76c7f3",
-  "text": "Reading sample invoice…",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "b25928c69902",
-  "text": "Total",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "074ab1871c9c",
-  "text": "Recipe costs updated",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "d91ebf5887cf",
-  "text": "Watch",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "e29a79fe0c34",
-  "text": "Review",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "30aa2f6018b3",
-  "text": "No chicken",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "5558e64ba1db",
-  "text": "Reading the invoice…",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "3416f9b80b60",
-  "text": "Finding every line item…",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "5ad37b4f819f",
-  "text": "Reading pack sizes…",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "183dfde0b391",
-  "text": "Working out your price per unit…",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "ff2538b7cbed",
-  "text": "Checking the math…",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "03eb00f1916e",
-  "text": "Almost there…",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "de747d6222f2",
-  "text": "Please choose a photo or a PDF of your invoice.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "4f2a21b92f34",
-  "text": "That PDF is larger than 7 MB. Try exporting a smaller copy or photographing the page.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "08e491317b1d",
-  "text": "This photo format can’t be opened in your browser. Please use a JPEG or PNG, or set your camera to “Most compatible”.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "40751042e595",
-  "text": "We couldn’t scan that one.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "36c4a06fc249",
-  "text": "Scanning…",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "9a3ea0598e7f",
-  "text": "Something went wrong. Please try again.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "5c20ad9c30cb",
-  "text": "The scan was interrupted. Please try again.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "67124f44ff88",
-  "text": "This doesn’t look like a supplier invoice. Try a photo of the full invoice page.",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "5807972952d4",
-  "text": "Pack size unclear",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "ba03aa8b94b1",
-  "text": "Supplier invoice",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "f71106fefb6b",
-  "text": "Invoice {n}",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "d0e61e115e0b",
-  "text": "Invoice details not printed",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "4a76e9ac398a",
-  "text": "1 item read",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "9aee2e9572ab",
-  "text": "{n} items read",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "e77e8b5fd3a3",
-  "text": "{n} priced per unit",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "ddf9d0a939fb",
-  "text": "Lines add up to the subtotal",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "2ce8b683121f",
-  "text": "Lines total {lines}, invoice says {subtotal}",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "1f4d16b001d4",
-  "text": "{n} to review",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "ddb3cacefb82",
-  "text": "Check flags",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "9591213329cb",
-  "text": "Math doesn’t add up",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "99d4ceaeba01",
-  "text": "Low confidence",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "97f7359ed801",
-  "text": "Subtotal",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "9be70f66f8dd",
-  "text": "Tax",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "50d6d206a126",
-  "text": "1 ingredient",
-  "pages": [],
-  "script": true
- },
- {
-  "id": "175d2d030d82",
-  "text": "{n} ingredients",
   "pages": [],
   "script": true
  },
@@ -6465,6 +5634,12 @@
  {
   "id": "cef0efe31b8c",
   "text": "cost {cost} · food cost {fc}",
+  "pages": [],
+  "script": true
+ },
+ {
+  "id": "d91ebf5887cf",
+  "text": "Watch",
   "pages": [],
   "script": true
  }

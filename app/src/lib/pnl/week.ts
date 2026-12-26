@@ -121,7 +121,8 @@ export async function computeWeekData(supabase: SupabaseClient<Database>, orgId:
     notInFoodCost: { alcohol: s(split.alcohol.minus(stockOut.alcohol)), nonFood: s(split.nonFood.minus(stockOut.nonFood)), taxAndFees: s(split.taxAndFees), unitemized: s(split.unitemized), billed: s(split.billed) },
     ongoingNonFoodCost: s(w.ongoingNonFoodCost),
     menuCost: s(w.menuCost), ongoingCost: s(w.ongoingCost), theoreticalCost: s(w.theoreticalCost),
-    actualPct: w.actualFoodCostPct ? s(w.actualFoodCostPct) : null, theoreticalPct: w.theoreticalFoodCostPct ? s(w.theoreticalFoodCostPct) : null,
+    // No approved invoices for the week means food purchases are unknown, not $0: never show 0% food cost.
+    actualPct: invoices.length && w.actualFoodCostPct ? s(w.actualFoodCostPct) : null, theoreticalPct: w.theoreticalFoodCostPct ? s(w.theoreticalFoodCostPct) : null,
     invoiceCount: invoices.length, salesRowCount,
     items, unmatched: w.unmatchedSales.map((u) => ({ itemName: u.itemName, quantity: s(u.quantity), netSales: s(u.netSales) })),
     incomplete: w.incompleteItems, ongoing: ongoingDetail,

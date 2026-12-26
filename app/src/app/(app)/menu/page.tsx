@@ -52,7 +52,8 @@ export default async function MenuPage() {
   const incomplete = rows.filter((r) => r.m.active && r.needs.length > 0);
   const fromPos = incomplete.filter((r) => r.m.source === 'square' || r.m.source === 'toast').length;
   const active = rows.filter((r) => r.m.active);
-  const costed = active.filter((r) => r.c.cost && r.c.foodCostPct);
+  // Only fully costed items count: an item with no ingredient prices yet costs "$0", which would drag the average to 0%.
+  const costed = active.filter((r) => r.c.complete && r.c.cost?.greaterThan(0) && r.c.foodCostPct);
   const avg = costed.length ? costed.reduce((s, r) => s.plus(r.c.foodCostPct!), new Decimal(0)).dividedBy(costed.length) : null;
   const partRecipes: PartRecipe[] = (recipes ?? []).filter((r) => !r.is_plate).map((r) => ({ id: r.id, name: r.name, yieldUnit: r.yield_unit, isPrep: r.is_prep }));
   const partIngredients = (ings ?? []) as PartIngredient[];
@@ -108,7 +109,7 @@ export default async function MenuPage() {
       <dl className="kpis">
         <div><dt>Items on the menu</dt><dd className="tnum">{active.length}</dd></div>
         <div><dt>Fully costed</dt><dd className="tnum">{active.filter((r) => r.c.complete).length}<small>of {active.length}</small></dd></div>
-        <div><dt>Average food cost</dt><dd className={`tnum ${pctClass(avg, target)}`}>{avg ? formatPct(avg) : '—'}<small>simple average of costed items</small></dd></div>
+        <div><dt>Average food cost</dt><dd className={`tnum ${pctClass(avg, target)}`}>{avg ? formatPct(avg) : '—'}<small>{costed.length ? `simple average of ${costed.length} fully costed item${costed.length === 1 ? '' : 's'}` : 'no item is fully costed yet'}</small></dd></div>
         <div><dt>Target</dt><dd className="tnum">{formatPct(target)}<TargetForm current={target.toString()} canEdit={canDelete} /></dd></div>
       </dl>
 
@@ -132,7 +133,7 @@ export default async function MenuPage() {
                   <td className="num tnum">{formatMoney(m.price)}</td>
                   <td className="num tnum">{c.cost ? <>{formatMoney(c.cost)}{!c.complete && '+'}</> : '—'}{c.oil && <span className="addon-note">incl. {formatUnitMoney(c.oil)} fryer oil</span>}</td>
                   <td className="num tnum">{c.margin ? formatMoney(c.margin) : '—'}</td>
-                  <td className={`num tnum ${pctClass(c.foodCostPct, target)}`}>{c.foodCostPct ? <>{formatPct(c.foodCostPct)}{!c.complete && '+'}</> : '—'}</td>
+                  <td className={`num tnum ${pctClass(c.cost?.greaterThan(0) ? c.foodCostPct : null, target)}`}>{c.foodCostPct && c.cost?.greaterThan(0) ? <>{formatPct(c.foodCostPct)}{!c.complete && '+'}</> : '—'}</td>
                   <td className="small">{s ? <Link className="inline-link" href={`/recipes/${m.recipe_id}`}>{s}</Link> : <span className="muted">Nothing added yet</span>}</td>
                   <td className="actions"><MenuItemForm id={m.id} ingredients={partIngredients} recipes={partRecipes} canDelete={canDelete} initial={draftOf(m)} /></td>
                 </tr>

@@ -3463,5 +3463,297 @@
  "cedce25d0b0e": {
   "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
   "t": "오늘의 무료 스캐너 한도에 도달했습니다. 더 스캔하려면 https://miseview.com/signup 에서 MiseView 무료 체험을 시작하세요."
+ },
+ "2d8a6f7c3446": {
+  "en": "1 day",
+  "t": "1일"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "전체 제품 둘러보기"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "제품 둘러보기"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "이것이 MiseView입니다."
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "샘플 레스토랑 한 곳, 일주일 치 인보이스, 그리고 매일 사용하게 될 화면들. 스크롤을 내려 보세요. 핵심 기능을 짚어 드립니다."
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>인보이스</1><2>메뉴 원가</2><3>주간 요약</3><4>거래처 크레딧</4><5>어드바이저</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>샘플 레스토랑</1> 인보이스, 거래처, 수치는 모두 가상입니다."
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>인보이스"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "찍기만 하세요. MiseView가 읽습니다."
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "사진이나 PDF를 넣으면 모든 항목, 포장 규격, 가격이 나오고, 반영되기 전에 모두 검증됩니다."
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>결정은 언제나 직접.</1> 승인하기 전까지는 어떤 것도 원가에 반영되지 않습니다."
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>계산은 자동으로 검증됩니다.</1> 모든 항목의 수량 × 가격, 그리고 항목 합계와 총액을 대조합니다."
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>가격 급등이 한눈에 보입니다.</1> 닭고기 가격이 지난 인보이스보다 10.8% 올랐습니다."
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>파운드당 가격까지 계산 완료.</1> 포장 규격으로 계산하며, AI가 추측하지 않습니다."
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>메뉴 원가"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "모든 메뉴의 원가를 자동으로 다시 계산합니다."
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "식자재 가격이 바뀌면 그 식자재를 사용하는 모든 메뉴가 업데이트됩니다."
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>모든 구성 요소를 계산합니다.</1> 마리네이드, 튀김옷, 주문마다 쓰이는 튀김 기름까지."
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>닭고기 가격이 오르자마자 업데이트.</1> 텐더의 식자재 원가율이 31.2%에서 32.2%로 올랐습니다."
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>빨간색은 조치가 필요하다는 뜻.</1> 목표보다 5포인트 이상 높다면 가격이나 양을 조정하세요."
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>주간 요약"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "월요일 아침이면 이미 알고 있습니다."
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "지난주 식자재 원가와 돈이 어디에 쓰였는지, 대시보드와 받은편지함에서 확인하세요."
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>한 문장으로 한 주를 파악합니다.</1> 같은 요약이 매주 월요일 이메일로 발송됩니다."
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>추측이 아닌 실제 숫자.</1> 승인된 인보이스와 매출만으로 만듭니다."
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>돈이 어디에 쓰였는지.</1> 원가를 움직인 식자재를 달러 금액으로 보여 드립니다."
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>거래처 크레딧"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "거래처가 과다 청구한 금액을 돌려받으세요."
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "MiseView가 인보이스의 청구 오류를 찾아내고 크레딧 요청서를 대신 작성해 드립니다."
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>몰랐을 뻔한 돈.</1> 승인된 모든 인보이스에서 청구 오류를 확인합니다."
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>이중 청구? 잡아냅니다.</1> 맞지 않는 항목과 합계, 슬며시 오른 가격도 함께 찾아냅니다."
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>이메일은 미리 작성되어 있습니다.</1> 내 받은편지함에서 보내기만 하세요. 크레딧 처리는 MiseView가 지켜봅니다."
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>어드바이저"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "내 숫자에 대해 무엇이든 물어보세요."
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "쉬운 질문에 명확한 답을, 내 인보이스, 매출, 레시피를 바탕으로 드립니다."
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>답은 내 데이터에서 나옵니다.</1> 숫자를 읽기만 할 뿐, 아무것도 변경할 수 없습니다."
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>오늘 바로 실행할 수 있는 아이디어.</1> 예를 들어 가격을 조금 바꾸면 어떻게 되는지."
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "내 숫자를 직접 확인할 준비가 되셨나요?"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "14일 무료 체험으로 시작하거나, 계정 없이 지금 바로 실시간 인보이스 스캐너를 사용해 보세요."
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>시작하기</1><2>실시간 스캐너 체험하기</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "화면은 샘플 레스토랑을 사용해 MiseView 앱을 재현한 것입니다. 인보이스, 거래처, 수치는 모두 가상입니다."
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "제품 둘러보기: 샘플 레스토랑으로 MiseView 살펴보기 | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "MiseView 가이드 투어: 인보이스 스캔, 메뉴 원가 자동 계산, 주간 요약, 거래처 크레딧, 어드바이저를 샘플 레스토랑으로 보여 드립니다."
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "둘러보기 목차"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "MiseView 샘플 인보이스 화면"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "MiseView 샘플 메뉴 화면"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "MiseView 샘플 주간 요약"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "MiseView 샘플 거래처 크레딧 화면"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "MiseView 어드바이저 샘플 대화"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>제품</1><2>작동 방식</2><3>체험하기</3><4>요금</4><5>회사 소개</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>제품</1><2>작동 방식</2><3>체험하기</3><4>요금</4><5>회사 소개</5><6>대시보드 데모</6><7>로그인</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "위 기능은 모두 현재 앱에서 사용할 수 있습니다. <1>대시보드 데모</1>에서 확인해 보세요."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "모든 레스토랑에 14일 무료 체험이 제공됩니다."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "인보이스 판독, 레시피 원가 계산, 가격 추적, 메뉴 수익성, 주간 손익계산서(P&L)를 모두 현재 앱에서 사용할 수 있습니다. 14일 무료 체험으로 시작하거나, 먼저 대시보드 데모를 살펴보세요."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "현재 실제로 적용되고 있는 내용은 다음과 같습니다. 사이트와 앱은 HTTPS로만 제공됩니다. 각 레스토랑의 데이터는 행 수준 보안(row-level security)으로 데이터베이스에서 분리되어 있고, 모든 요청은 서버에서 권한을 확인합니다. 소유자는 팀 역할로 누가 무엇을 볼지 정합니다. 결제는 Stripe가 처리하므로 MiseView는 카드 번호를 볼 수 없습니다."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "대시보드 데모"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>제품</1><2>작동 방식</2><3>절감액</3><4>요금</4><5>회사 소개</5><6>대시보드 데모</6><7>로그인</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>시작하기</1><2>대시보드 데모 보기</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>현재 MiseView의 상황.</1> 인보이스 판독, 레시피 원가 계산, 식자재 가격 기록, 메뉴 수익성, 리포트를 모두 지금 앱에서 사용할 수 있습니다. 아직 계획 중인 기능은 아래에 표시되어 있습니다."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "데이터는 고객님의 것입니다. 언제든 모든 데이터를 CSV 파일 ZIP으로 다운로드할 수 있으며, 소유자는 앱의 계정 메뉴에서 레스토랑과 데이터를 영구 삭제할 수 있습니다."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "14일 무료 체험으로 시작해 내 인보이스, 레시피, 메뉴를 MiseView에서 직접 확인하세요."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>시작하기</1><2>요금 보기</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "대시보드 데모: 샘플 레스토랑으로 MiseView 살펴보기 | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "MiseView 대시보드 살펴보기: 인보이스 스캔, 메뉴 원가 자동 계산, 주간 요약, 거래처 크레딧, 어드바이저를 샘플 레스토랑으로 보여 드립니다."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "네. MiseView는 특정 도매업체의 형식에 묶여 있지 않습니다. 종합 식자재 유통업체는 물론 농산물, 육류, 유제품, 베이커리, 음료, 종이 제품 거래처의 인보이스도 읽습니다. 특이한 형식이나 알아보기 어려운 사진은 더 많은 검토가 필요할 수 있습니다."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "네. 앱에서는 MiseView가 읽은 모든 인보이스가 검토를 기다리며, 가격과 원가에 반영되기 전에 어떤 값이든 수정할 수 있습니다."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "네. 언제든 모든 데이터를 CSV 파일 ZIP으로 다운로드할 수 있어, 정보가 묶이는 일이 없습니다."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "먼저 살펴보기"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "이 웹사이트."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "웹사이트 코드에는 민감한 정보가 포함되지 않습니다."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>대시보드 데모 보기</1><2>홈으로 돌아가기 <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>홈으로 돌아가기</1><2>대시보드 데모 보기</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>제품</1><2>작동 방식</2><3>체험하기</3><4>요금</4><5>회사 소개</5><6>로그인</6>"
  }
 }

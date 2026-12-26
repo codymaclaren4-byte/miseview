@@ -743,3 +743,83 @@ Founder request: an invoice maker for private events, catering and buyouts that 
   rules in both netlify.toml files send them, temporarily (302), to the contact form with "Request a demo" / "Support"
   picked, in the visitor's language. AT LAUNCH: change those rules' targets to the app (LAUNCH_CHECKLIST step 12). Scanner
   limit message now says miseview.com/signup in all languages. The FAQ's "open app.miseview.com in Safari" stays (true at launch).
+## 2026-12-03 — Password: change it from Account & data (founder asked for forgot/reset)
+- "Forgot your password?" (login → email link → /reset-password) already existed; tested end to end on staging with a
+  synthetic login: reset link signs in, mismatched confirmation is refused, new password works, old one is rejected.
+- New: Account & data → Password. Change password needs the current one (checked with a throwaway sign-in that never
+  touches the session; Supabase's sign-in rate limits apply), then signs out other devices. "Email me a reset link"
+  sends the same reset email; Google-only logins see "Email me a link to set a password" instead.
+  Tested on staging: wrong current password refused, correct one changes it (old rejected, new works), still signed in.
+  The email button wasn't clicked (it would send to a fake address); it uses the same call as the forgot page.
+- Small known gap: after a reset, a restaurant without access lands on Billing, where the "password updated" note
+  isn't shown.
+
+## 2026-12-26 — pre-launch fixes (branch feature/prelaunch-fixes)
+- Unknown is never 0%: a week with sales but no approved invoices shows food cost "—" and "No invoices" (P&L list,
+  Overview), and the Monday recap says food cost isn't known yet (no bought-vs-used claim; subject without a %). Saved
+  weeks are read through `lib/pnl/read.ts` (display only, stored numbers unchanged).
+- Menu average food cost counts only fully costed items (unpriced items cost $0 and dragged it to 0.0%); a $0 item shows "—".
+- "Nothing is estimated" removed from Overview, Setup and Spending: some figures are estimates (marked "Estimated").
+- Site calculator: "1 day" (was "1 days"), added in all 19 languages.
+- Change password (branch feature/password-change) merged in and retested on staging with a synthetic login: wrong
+  current password and mismatch refused; change works; old password rejected, new accepted; other sessions signed out.
+  Fixed: the Account page said "You log in with Google" when the user lookup failed.
+- `LAUNCH_DAY_TESTS.md`: the launch-day test script (36 steps, go/no-go), linked from LAUNCH_CHECKLIST step 12.
+
+## 2026-12-26 — Supplier credits (/credits) — new feature, same branch
+Founder chose this as the stand-out feature: MiseView finds billing problems on approved invoices, writes the credit
+request, and watches later invoices for the credit. MiseView never emails suppliers; the restaurant sends it.
+- Finds (last 90 days, `core/claims.ts findProblems`): quiet price rises (same item/pack, stable 2 orders, then up >2%
+  and ≥$1), lines that don't add up, invoice totals above their lines, possible double charges. Owners can also mark
+  items short or damaged from the invoice page. Amounts are always recomputed on the server.
+- Flow: Worth checking → Write the credit request (one email per supplier, Copy / Open in my email) → I sent it →
+  Waiting (follow-up email drafted at 14+ days) → credit found on a later credit invoice (exact amount, same supplier;
+  owner confirms) or typed in (partial allowed) → Recovered. "Not an error", "Take out", "They won't credit it" keep
+  history (status dismissed, Bring back); claims are never hard-deleted.
+- DB: `supplier_claims` (039), `credit_line_id` (040), delete revoked (041: older Supabase default grants allowed
+  owners to delete). `suppliers.claims_email`. All applied to staging.
+- Tests: DB 123/123 in both default modes (5 new claims tests), app vitest 260/260 (12 new), tsc + eslint clean,
+  site 35/35. End to end on staging with a throwaway synthetic restaurant (deleted afterwards): 5 planted problems all
+  found ($79); not-an-error, request email, I sent it, found $13 credit confirmed, $4 of $6 typed in, short delivery
+  added from the invoice page — Recovered showed $17.00.
+- Not done: the website doesn't mention this yet (add only after launch testing); no Overview card yet.
+
+## 2026-12-26 — Website: product tour (/tour)
+Founder asked for a "try it" page showing what the software will look like, with fake invoices, scroll animations and
+arrows pointing out the best parts, minimal and classy.
+- New `site/public/tour.html` + `tour.css` + `tour.js`: five recreated app screens (invoice, menu, weekly recap, supplier
+  credits, advisor) for a sample restaurant ("Harbor Street Kitchen"), in the app's own palette, fonts and menu icons.
+  Each screen gets numbered gold callouts with thin lines to short notes; on scroll the screen rises, rows appear, dots pop
+  and lines draw. Reduced-motion visitors get everything static. Phones: the screen scales to fit (sidebar hidden) and the
+  notes list sits underneath. The `<ol class="notes">` is the real, translated text; the drawn callouts are decorative.
+- App screens stay English (`translate="no"`; the app is English); the notes around them are translated (19 languages).
+- Sample math is consistent (e.g. $94 / 40 lb = $2.35/lb; $11,180 / $38,420 = 29.1%). Labeled as sample/fictional twice.
+- "Try It" in the homepage menu now opens /tour; footer "Product tour" link on every page; link under the chicken slider.
+- Shows Supplier credits, which is built and tested on staging (same branch) but not live yet, like the rest of the app.
+- Same day, founder: "get rid of the live invoice scanner and replace it with a little demo of the actual dashboard".
+  The dashboard demo now IS `/demo` (old links keep working; `/tour` 301s to it). Removed: scanner page code
+  (`demo.js`, `scanner.js`), its server function (`site/netlify/server/`, the only server code on the site), its test,
+  the `@anthropic-ai/sdk` / `@netlify/server` packages, scanner strings, and every "free scanner" mention (menus, footers,
+  FAQ, pricing, product, about, security, privacy, terms). The site no longer calls any AI service or needs any env var.
+  The `scanner_quota`/`scanner_spend` tables stay in the database (applied migration; unused now).
+  Legal drafts on `legal-drafts` should drop their scanner sections too before they replace privacy/terms.
+
+### 2026-12-26 — Dashboard demo rebuilt as one live, animated dashboard
+- /demo is now a single pinned recreation of the dashboard (sample restaurant) that switches page as visitors scroll the
+  five chapters: invoice scanned line by line, menu re-costing live after a price change, recap bars growing, supplier
+  credits being found, the advisor typing its answer. Gold focus corners and a caption glide between each page's
+  highlights (captions are the translated chapter notes, so every language gets them).
+- Files: `site/public/dash.css`, `site/public/dash.js`, generator `site/tools/demo-build.mjs` (old tour.css/tour.js removed).
+- Performance: only transform/opacity animate; measured 718 frames over a 12 s scroll through every chapter, slowest
+  frame 17.6 ms (no dropped frames at 60 fps). Scenes pause off screen. Reduced-motion visitors see final states; without
+  JavaScript the five screens are shown stacked.
+- Checked: desktop 1440, laptop 998, phone 375, Hebrew (RTL). Site tests 22/22.
+
+### 2026-12-26 — Housekeeping
+- Deleted the temporary synthetic staging login (viewer-…@example.test, manager on the sample restaurant); verified gone,
+  local credentials file removed. The sample restaurant itself is kept.
+- Legal drafts (`legal-drafts` branch, 0b4c3ee): scanner paragraph and mentions removed from the draft Privacy Policy
+  and Terms. When published, the draft text must be moved onto the current page design (header/footer are from Dec 1).
+- Monday recap email: wording on the site kept. Postmark is already required before anyone can sign up (confirmation
+  email), so every real customer gets the recap. LAUNCH_CHECKLIST step 6 now says so; step 11 lists the old website
+  settings to delete on Netlify.

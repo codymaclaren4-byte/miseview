@@ -16,6 +16,9 @@ import { HeaderForm } from './HeaderForm';
 import { LineRow, type LineView } from './LineRow';
 import { jumpFor, lastPrices } from '@/lib/invoices/price-jumps';
 import { InvoiceActions } from './InvoiceActions';
+import { ShortButton } from '../../credits/CreditControls';
+import { problemsForInvoice } from '@/lib/claims/load';
+import { CLAIM_KIND_TEXT } from '@/core/claims';
 import { invoiceImpact } from '@/lib/insights/invoice-impact';
 import { ingredientPrices } from '@/core/display';
 
@@ -46,6 +49,15 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
     // What this invoice's price changes mean a month at current sales (owners/managers: it's based on sales).
     canSeeImpact ? invoiceImpact(supabase, ws.org.id, id, inv.invoice_date) : Promise.resolve(null),
   ]);
+  // Supplier credits: billing problems found on this approved invoice, and what's already been asked for.
+  const canClaim = inv.status === 'approved' && ws.org.role !== 'employee' && !!inv.invoice_date;
+  const [problems, { data: claimsHere }] = canClaim
+    ? await Promise.all([
+      problemsForInvoice(supabase, ws.org.id, id, inv.invoice_date!),
+      supabase.from('supplier_claims').select('id, kind, amount::text, status, invoice_line_id').eq('invoice_id', id).neq('status', 'dismissed'),
+    ])
+    : [[], { data: [] }];
+  const claimedLines = new Set((claimsHere ?? []).filter((c) => c.kind === 'short' || c.kind === 'damaged').map((c) => c.invoice_line_id));
   const jumpText = (l: NonNullable<typeof lines>[number]) => {
     const j = jumpFor(l, lastPrice);
     if (!j) return [];
@@ -154,6 +166,24 @@ export default async function InvoicePage({ params }: { params: Promise<{ id: st
               )}
               {impact.unused.length > 0 && <p className="muted small">Price changed, but not used in any dish you sold lately: {impact.unused.slice(0, 6).join(', ')}{impact.unused.length > 6 ? '…' : ''}.</p>}
               <p className="muted small">Compared with what you paid before {formatDate(impact.since)}. Uses your recipes and the last 4 weeks of sales; the same number of dishes is assumed.</p>
+            </section>
+          )}
+
+          {canClaim && (
+            <section className="chart-card" aria-labelledby="cr-h">
+              <div className="section-row"><h2 id="cr-h" className="h4">Supplier credits</h2><Link className="inline-link small" href="/credits">All supplier credits</Link></div>
+              {problems.length > 0
+                ? <><p>Worth checking on this invoice: <strong className="tnum">{formatMoney(problems.reduce((a, x) => a.plus(x.amount), new Decimal(0)))}</strong>.</p>
+                  <ul className="plain-list">{problems.map((x) => <li key={x.key}><span className="badge badge-warn">{CLAIM_KIND_TEXT[x.kind]}</span> {x.title} · <span className="tnum">{formatMoney(x.amount)}</span></li>)}</ul>
+                  <p className="small"><Link className="btn btn-sm" href="/credits">Review and ask for a credit</Link></p></>
+                : <p className="muted small">No billing problems found on this invoice.</p>}
+              {(claimsHere ?? []).length > 0 && <p className="muted small">Already asked about on this invoice: {(claimsHere ?? []).map((c) => `${CLAIM_KIND_TEXT[c.kind as keyof typeof CLAIM_KIND_TEXT].toLowerCase()} (${formatMoney(c.amount)}, ${c.status === 'open' ? 'ready to send' : c.status === 'requested' ? 'waiting' : 'credited'})`).join('; ')}.</p>}
+              <details>
+                <summary className="small">Something short or damaged on delivery?</summary>
+                <ul className="claim-list compact">{(lines ?? []).filter((l) => l.kind === 'product' && l.unit_price !== null && Number(l.unit_price) > 0 && !claimedLines.has(l.id)).map((l) => (
+                  <li key={l.id}><span>{l.description}</span><span className="muted small tnum">{l.quantity ?? ''} {l.quantity_unit ?? ''}</span><ShortButton lineId={l.id} unit={l.quantity_unit} /></li>
+                ))}</ul>
+              </details>
             </section>
           )}
 

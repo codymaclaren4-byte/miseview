@@ -6,6 +6,7 @@ import { z } from 'zod';
 import type { Database } from '@/lib/supabase/database.types';
 import { loadCosting, today } from '@/lib/costing/context';
 import { computeWeekData, type WeekData } from '@/lib/pnl/week';
+import { readWeekData } from '@/lib/pnl/read';
 import { recentWeeks } from '@/lib/pnl/freeze';
 import { addDays, costMenuItem, costRecipe, ISSUE_TEXT, type RecipeCost } from '@/core/costing';
 import { categoryLabel } from '@/core/categories';
@@ -52,7 +53,7 @@ const pct = (v: unknown) => { const d = parseAmount(v as string); return d ? `${
 
 async function weekRead(t: ToolCtx, weekStart: string): Promise<{ data: WeekData; frozen: boolean }> {
   const { data: snap } = await t.supabase.from('pnl_weeks').select('data').eq('org_id', t.orgId).eq('location_key', 'all').eq('week_start', weekStart).maybeSingle();
-  if (snap) return { data: snap.data as unknown as WeekData, frozen: true };
+  if (snap) return { data: readWeekData(snap.data), frozen: true };
   return { data: await computeWeekData(t.supabase, t.orgId, weekStart, null), frozen: false };
 }
 

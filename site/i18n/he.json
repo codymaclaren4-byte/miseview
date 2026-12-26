@@ -3472,5 +3472,297 @@
  "cedce25d0b0e": {
   "en": "You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.",
   "t": "הגעת למגבלה היומית של הסורק החינמי. כדי לסרוק עוד, התחל תקופת ניסיון חינם של MiseView בכתובת https://miseview.com/signup."
+ },
+ "2d8a6f7c3446": {
+  "en": "1 day",
+  "t": "1 יום"
+ },
+ "333e2a41c515": {
+  "en": "Take the full product tour",
+  "t": "לסיור המלא במוצר"
+ },
+ "19ba777b38fc": {
+  "en": "Product tour",
+  "t": "סיור במוצר"
+ },
+ "af656ee343cc": {
+  "en": "This is MiseView.",
+  "t": "זה MiseView."
+ },
+ "a49a63a42a93": {
+  "en": "One sample restaurant, one week of invoices, and the screens you’ll use every day. Scroll down: we’ll point out the good parts.",
+  "t": "מסעדה אחת לדוגמה, שבוע אחד של חשבוניות, והמסכים שישמשו אותך כל יום. גוללים למטה: נראה לך את הדברים הטובים."
+ },
+ "350eb8520aed": {
+  "en": "<1>Invoices</1><2>Menu costs</2><3>Weekly recap</3><4>Supplier credits</4><5>Advisor</5>",
+  "t": "<1>חשבוניות</1><2>עלויות התפריט</2><3>סיכום שבועי</3><4>זיכויים מספקים</4><5>יועץ</5>"
+ },
+ "f9300618b0a3": {
+  "en": "<1>Sample restaurant</1> Invoices, suppliers and numbers are fictional.",
+  "t": "<1>מסעדה לדוגמה</1> החשבוניות, הספקים והמספרים בדיוניים."
+ },
+ "2aee34d9e0ce": {
+  "en": "<1>01</1>Invoices",
+  "t": "<1>01</1>חשבוניות"
+ },
+ "6e32956182e8": {
+  "en": "Snap it. MiseView reads it.",
+  "t": "מצלמים. MiseView קורא."
+ },
+ "c1028e2f18c7": {
+  "en": "Photo or PDF in. Every line, pack size and price out, checked before anything counts.",
+  "t": "נכנסת תמונה או PDF. יוצאים כל שורה, גודל אריזה ומחיר, בדוקים לפני שמשהו נספר."
+ },
+ "5f61350a8f88": {
+  "en": "<1>You stay in control.</1> Nothing counts toward your costs until you approve it.",
+  "t": "<1>השליטה נשארת אצלך.</1> שום דבר לא נכנס לעלויות שלך עד שתאשר אותו."
+ },
+ "59b74f702001": {
+  "en": "<1>The math is checked for you.</1> Quantity × price on every line, and the lines against the total.",
+  "t": "<1>החשבון נבדק בשבילך.</1> כמות × מחיר בכל שורה, והשורות מול הסכום הכולל."
+ },
+ "71bfb178cdf4": {
+  "en": "<1>Price jumps stand out.</1> Chicken is up 10.8% since the last invoice.",
+  "t": "<1>קפיצות מחיר בולטות.</1> העוף עלה ב-10.8% מאז החשבונית האחרונה."
+ },
+ "de6b03766ee8": {
+  "en": "<1>Price per pound, worked out.</1> Calculated from the pack size, never guessed by AI.",
+  "t": "<1>מחיר לפאונד, מחושב.</1> מחושב לפי גודל האריזה, אף פעם לא ניחוש של AI."
+ },
+ "940cf50eaa92": {
+  "en": "<1>02</1>Menu costs",
+  "t": "<1>02</1>עלויות התפריט"
+ },
+ "d764bff020ab": {
+  "en": "Every plate, re-costed automatically.",
+  "t": "כל מנה מתומחרת מחדש אוטומטית."
+ },
+ "ecbeed6caa50": {
+  "en": "When an ingredient’s price changes, every dish that uses it updates.",
+  "t": "כשמחיר של מרכיב משתנה, כל מנה שמשתמשת בו מתעדכנת."
+ },
+ "f971a3b9cd3c": {
+  "en": "<1>Every part is counted.</1> Marinades, breading, even the fryer oil each order uses.",
+  "t": "<1>כל רכיב נספר.</1> מרינדות, ציפוי, ואפילו שמן הטיגון שכל הזמנה צורכת."
+ },
+ "28dadd01a86f": {
+  "en": "<1>Updated the moment chicken went up.</1> Tenders moved from 31.2% to 32.2% food cost.",
+  "t": "<1>התעדכן ברגע שהעוף התייקר.</1> רצועות העוף עברו מ-31.2% ל-32.2% עלות מזון."
+ },
+ "d933271aa043": {
+  "en": "<1>Red means act.</1> More than 5 points over your target: re-price or re-portion.",
+  "t": "<1>אדום אומר לפעול.</1> יותר מ-5 נקודות מעל היעד שלך: לשנות מחיר או גודל מנה."
+ },
+ "4575cbc119dc": {
+  "en": "<1>03</1>Weekly recap",
+  "t": "<1>03</1>סיכום שבועי"
+ },
+ "d8d5d777fec4": {
+  "en": "Monday morning, you already know.",
+  "t": "יום שני בבוקר, וכבר הכול ידוע לך."
+ },
+ "71e2bde5ade3": {
+  "en": "Last week’s food cost and where the money went, on your dashboard and in your inbox.",
+  "t": "עלות המזון של השבוע שעבר ולאן הלך הכסף, בלוח הבקרה ובתיבת הדואר שלך."
+ },
+ "5bf905bae341": {
+  "en": "<1>One sentence tells you how the week went.</1> The same recap is emailed every Monday.",
+  "t": "<1>משפט אחד מספר לך איך עבר השבוע.</1> אותו סיכום נשלח במייל בכל יום שני."
+ },
+ "fc745cd00a9c": {
+  "en": "<1>Real numbers, never guesses.</1> Built only from approved invoices and your sales.",
+  "t": "<1>מספרים אמיתיים, אף פעם לא ניחושים.</1> מבוסס רק על חשבוניות מאושרות ועל המכירות שלך."
+ },
+ "bc9a4f4ebfab": {
+  "en": "<1>Where the money went.</1> The ingredients that moved your costs, in dollars.",
+  "t": "<1>לאן הלך הכסף.</1> המרכיבים שהזיזו את העלויות שלך, בדולרים."
+ },
+ "acc3b4d57e7d": {
+  "en": "<1>04</1>Supplier credits",
+  "t": "<1>04</1>זיכויים מספקים"
+ },
+ "b0943f35a9af": {
+  "en": "Get back what suppliers overcharged.",
+  "t": "להחזיר את מה שספקים גבו ביתר."
+ },
+ "04a0b7f99e9b": {
+  "en": "MiseView spots billing mistakes on your invoices and writes the credit request for you.",
+  "t": "MiseView מזהה טעויות חיוב בחשבוניות שלך וכותב בשבילך את בקשת הזיכוי."
+ },
+ "de46ba711763": {
+  "en": "<1>Money you’d never have noticed.</1> Every approved invoice is checked for billing mistakes.",
+  "t": "<1>כסף שלא היית שם לב אליו.</1> כל חשבונית מאושרת נבדקת לאיתור טעויות חיוב."
+ },
+ "1c81001cf9eb": {
+  "en": "<1>Charged twice? Caught.</1> Along with lines and totals that don’t add up, and quiet price rises.",
+  "t": "<1>חיוב כפול? נתפס.</1> וגם שורות וסכומים שלא מסתדרים, ועליות מחיר שקטות."
+ },
+ "2ae83ed83ce7": {
+  "en": "<1>The email is written for you.</1> You send it from your own inbox. MiseView watches for the credit.",
+  "t": "<1>המייל כבר כתוב בשבילך.</1> שולחים אותו מתיבת הדואר שלך. MiseView עוקב אחרי הזיכוי."
+ },
+ "7c09983b80b9": {
+  "en": "<1>05</1>Advisor",
+  "t": "<1>05</1>יועץ"
+ },
+ "e68b09febf80": {
+  "en": "Ask anything about your numbers.",
+  "t": "אפשר לשאול כל דבר על המספרים שלך."
+ },
+ "73eaa719b422": {
+  "en": "Plain questions, straight answers, based on your own invoices, sales and recipes.",
+  "t": "שאלות פשוטות, תשובות ישירות, על סמך החשבוניות, המכירות והמתכונים שלך."
+ },
+ "2a53d1d19ce4": {
+  "en": "<1>Answers come from your data.</1> It reads your numbers and can’t change anything.",
+  "t": "<1>התשובות מגיעות מהנתונים שלך.</1> הוא קורא את המספרים שלך ולא יכול לשנות שום דבר."
+ },
+ "e0f86c5de696": {
+  "en": "<1>Ideas you can act on today.</1> Like what a small price change would do.",
+  "t": "<1>רעיונות שאפשר ליישם כבר היום.</1> למשל, מה ישנה שינוי מחיר קטן."
+ },
+ "b8a1e8d0ccea": {
+  "en": "Ready to see your own numbers?",
+  "t": "רוצה לראות את המספרים שלך?"
+ },
+ "cb18e59abddf": {
+  "en": "Start with a 14-day free trial, or try the live invoice scanner right now without an account.",
+  "t": "מתחילים בתקופת ניסיון חינם של 14 יום, או מנסים את סורק החשבוניות האונליין עכשיו, בלי חשבון."
+ },
+ "2dabbeb879fe": {
+  "en": "<1>Get started</1><2>Try the live scanner</2>",
+  "t": "<1>להתחיל</1><2>לנסות את הסורק האונליין</2>"
+ },
+ "742d9ab54eba": {
+  "en": "Screens recreated from the MiseView app with a sample restaurant. Invoices, suppliers and figures are fictional.",
+  "t": "מסכים ששוחזרו מאפליקציית MiseView עם מסעדה לדוגמה. החשבוניות, הספקים והנתונים בדיוניים."
+ },
+ "afb03a2414cd": {
+  "en": "Product Tour: See MiseView With a Sample Restaurant | MiseView",
+  "t": "סיור במוצר: MiseView עם מסעדה לדוגמה | MiseView"
+ },
+ "1346b32f602c": {
+  "en": "Take a guided tour of MiseView: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "סיור מודרך ב-MiseView: סריקת חשבוניות, תמחור תפריט אוטומטי, הסיכום השבועי, זיכויים מספקים והיועץ, עם מסעדה לדוגמה."
+ },
+ "ac39908cbb20": {
+  "en": "Tour chapters",
+  "t": "פרקי הסיור"
+ },
+ "7a63c51811b2": {
+  "en": "Sample MiseView invoice screen",
+  "t": "מסך חשבונית לדוגמה ב-MiseView"
+ },
+ "8c3b2192f5e9": {
+  "en": "Sample MiseView menu screen",
+  "t": "מסך תפריט לדוגמה ב-MiseView"
+ },
+ "b17303a9ec1d": {
+  "en": "Sample MiseView weekly recap",
+  "t": "סיכום שבועי לדוגמה ב-MiseView"
+ },
+ "ffbb6d8ece84": {
+  "en": "Sample MiseView supplier credits screen",
+  "t": "מסך זיכויים מספקים לדוגמה ב-MiseView"
+ },
+ "dd96f149ff61": {
+  "en": "Sample MiseView advisor conversation",
+  "t": "שיחה לדוגמה עם היועץ של MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>המוצר</1><2>איך זה עובד</2><3>לנסות</3><4>מחירים</4><5>אודות</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>המוצר</1><2>איך זה עובד</2><3>לנסות</3><4>מחירים</4><5>אודות</5><6>הדגמת לוח הבקרה</6><7>התחברות</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "כל מה שלמעלה זמין באפליקציה כבר היום. אפשר לראות את זה ב<1>הדגמת לוח הבקרה</1>."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "כל מסעדה מקבלת תקופת ניסיון חינם של 14 יום."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "קריאת חשבוניות, תמחור מתכונים, מעקב מחירים, רווחיות התפריט ודוח רווח והפסד שבועי זמינים כולם באפליקציה כבר היום. אפשר להתחיל בתקופת ניסיון חינם של 14 יום, או לצפות קודם בהדגמת לוח הבקרה."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "זה מה שנכון היום: האתר והאפליקציה מוגשים רק דרך HTTPS; הנתונים של כל מסעדה נשמרים בנפרד במסד הנתונים עם אבטחה ברמת השורה, וההרשאות של כל בקשה נבדקות בשרת; הבעלים מחליטים מי רואה מה באמצעות תפקידי צוות; והתשלומים מטופלים על ידי Stripe, כך ש-MiseView אף פעם לא רואה מספרי כרטיסים."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "הדגמת לוח הבקרה"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>המוצר</1><2>איך זה עובד</2><3>חיסכון</3><4>מחירים</4><5>אודות</5><6>הדגמת לוח הבקרה</6><7>התחברות</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>להתחיל</1><2>לצפות בהדגמת לוח הבקרה</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>איפה MiseView עומד היום.</1> קריאת חשבוניות, תמחור מתכונים, היסטוריית מחירי מרכיבים, רווחיות התפריט ודוחות זמינים כולם באפליקציה כבר עכשיו. כל מה שעדיין מתוכנן מסומן בהמשך."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "הנתונים שלך שייכים לך. אפשר להוריד הכול כקובץ ZIP של קובצי CSV בכל עת, ובעלים יכול למחוק לצמיתות את המסעדה ואת הנתונים שלה מהמסך ״חשבון״ (Account & data) באפליקציה."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "מתחילים בתקופת ניסיון חינם של 14 יום ורואים את החשבוניות, המתכונים והתפריט שלך ב-MiseView."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>להתחיל</1><2>לראות מחירים</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "הדגמת לוח הבקרה: MiseView עם מסעדה לדוגמה | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "לוח הבקרה של MiseView: סריקת חשבוניות, תמחור תפריט אוטומטי, הסיכום השבועי, זיכויים מספקים והיועץ, עם מסעדה לדוגמה."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "כן. MiseView לא קשור לפורמט של מפיץ אחד. הוא קורא חשבוניות ממפיצים כלליים ומספקים של ירקות ופירות, בשר, מוצרי חלב, מאפים, משקאות ומוצרי נייר. מבנים יוצאי דופן או תמונות שקשה לקרוא עשויים לדרוש יותר בדיקה."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "כן. באפליקציה, כל חשבונית ש-MiseView קורא ממתינה לבדיקה שלך, ואפשר לתקן כל ערך לפני שהוא נכנס למחירים ולעלויות שלך."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "כן. אפשר להוריד את כל הנתונים שלך כקובץ ZIP של קובצי CSV בכל עת, כך שהמידע שלך אף פעם לא נעול."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "לראות קודם"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "האתר הזה."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "שום דבר רגיש לא נשלח בקוד של האתר."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>לצפות בהדגמת לוח הבקרה</1><2>חזרה לדף הבית <3>←</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>חזרה לדף הבית</1><2>לצפות בהדגמת לוח הבקרה</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>המוצר</1><2>איך זה עובד</2><3>לנסות</3><4>מחירים</4><5>אודות</5><6>התחברות</6>"
  }
 }

@@ -232,8 +232,12 @@ export function buildRecap(input: {
 
   // Headline: the week's numbers in one or two sentences.
   const gap = week.purchases.minus(week.theoretical);
-  let headline = `Food cost was ${formatPct(week.actualPct)} last week (target ${formatPct(target)}) on ${formatMoney(week.foodSales, 'USD', 0)} of food sales.`;
-  if (week.theoretical.greaterThan(0)) {
+  // No approved invoices: food purchases are unknown (not $0), so no food cost % and no bought-vs-used comparison.
+  const purchasesKnown = week.actualPct !== null;
+  let headline = purchasesKnown
+    ? `Food cost was ${formatPct(week.actualPct)} last week (target ${formatPct(target)}) on ${formatMoney(week.foodSales, 'USD', 0)} of food sales.`
+    : `Food cost for last week isn't known yet: no invoices for it have been approved. Food sales were ${formatMoney(week.foodSales, 'USD', 0)}.`;
+  if (purchasesKnown && week.theoretical.greaterThan(0)) {
     headline += gap.greaterThan(0)
       ? ` You bought ${money0(gap)} more food than the dishes you sold should have used (recipes say ${formatPct(week.theoreticalPct)}).`
       : ` You bought ${money0(gap.abs())} less food than the dishes you sold used (recipes say ${formatPct(week.theoreticalPct)}), so you likely used stock from earlier weeks.`;

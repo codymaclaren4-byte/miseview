@@ -2,13 +2,21 @@ import type { Metadata } from 'next';
 import { requireWorkspace } from '@/lib/workspace';
 import { createClient } from '@/lib/supabase/server';
 import { DeleteLogin, DeleteRestaurant, RecapEmailToggle } from './AccountControls';
+import { PasswordForm } from './PasswordForm';
 
 export const metadata: Metadata = { title: 'Account & data' };
 
 export default async function AccountPage() {
   const ws = await requireWorkspace();
   const canExport = ws.org.role === 'owner' || ws.org.role === 'manager';
-  const { data: profile } = await (await createClient()).from('profiles').select('weekly_recap_email').eq('id', ws.user.id).maybeSingle();
+  const supabase = await createClient();
+  const [{ data: profile }, { data: auth }] = await Promise.all([
+    supabase.from('profiles').select('weekly_recap_email').eq('id', ws.user.id).maybeSingle(),
+    supabase.auth.getUser(),
+  ]);
+  // An "email" identity means the login has a password; Google-only logins don't (they can set one by email link).
+  // If the lookup fails (e.g. the session was just ended elsewhere), show the password form rather than wrongly saying "Google".
+  const hasPassword = auth.user ? (auth.user.identities ?? []).some((i) => i.provider === 'email') : true;
   return (
     <div className="page narrow">
       <header className="page-head">
@@ -16,6 +24,12 @@ export default async function AccountPage() {
         <h1 className="h3">Account &amp; data</h1>
         <p className="muted small">Your data belongs to you. Download it any time, or delete it.</p>
       </header>
+      {ws.user.email && (
+        <section className="equip-card" id="password" aria-labelledby="pw-h">
+          <h2 id="pw-h" className="h4">Password</h2>
+          <PasswordForm hasPassword={hasPassword} email={ws.user.email} />
+        </section>
+      )}
       <section className="equip-card" aria-labelledby="exp-h">
         <h2 id="exp-h" className="h4">Download your data</h2>
         {canExport ? (

@@ -114,7 +114,7 @@ export default async function PnlPage({ searchParams }: { searchParams: Promise<
             <tr key={week} className={`clickable${week === selected ? ' selected-row' : ''}`}>
               <td><Link className="row-link" href={href(week)}>{formatDate(week, { month: 'short', day: 'numeric' })} – {formatDate(view.data.weekEnd, { month: 'short', day: 'numeric', year: 'numeric' })}</Link></td>
               <td className="num tnum">{view.data.salesRowCount ? formatMoney(view.data.foodSales ?? view.data.netSales) : <span className="muted">No sales</span>}</td>
-              <td className="num tnum">{formatMoney(view.data.purchases)}</td>
+              <td className="num tnum">{view.data.invoiceCount === 0 ? <span className="muted">No invoices</span> : formatMoney(view.data.purchases)}</td>
               <td className={`num tnum ${pctClass(view.data.actualPct, target)}`}>{formatPct(view.data.actualPct)}</td>
               <td className={`num tnum ${pctClass(view.data.theoreticalPct, target)}`}>{formatPct(view.data.theoreticalPct)}</td>
               <td>{view.frozen ? <span className="badge badge-neutral">Frozen{view.newerData ? ' · new data' : ''}</span> : <span className="badge badge-info">Live</span>}</td>
