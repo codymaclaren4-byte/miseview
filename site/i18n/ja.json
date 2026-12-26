@@ -3649,5 +3649,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "MiseView アドバイザーとのサンプル会話"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>製品</1><2>仕組み</2><3>試してみる</3><4>料金</4><5>会社概要</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>製品</1><2>仕組み</2><3>試してみる</3><4>料金</4><5>会社概要</5><6>ダッシュボードのデモ</6><7>ログイン</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "上記はすべて、現在アプリで利用できます。<1>ダッシュボードのデモ</1>でご覧ください。"
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "すべてのレストランに14日間の無料トライアルがあります。"
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "請求書の読み取り、レシピの原価計算、価格の追跡、メニューの収益性分析、週次損益（P&L）は、すべて現在アプリで利用できます。14日間の無料トライアルから始めるか、まずはダッシュボードのデモをご覧ください。"
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "現時点で事実としてお伝えできるのは次のとおりです：サイトとアプリはHTTPSでのみ配信されています。各レストランのデータは行レベルセキュリティによってデータベース内で分離され、すべてのリクエストはサーバー側で認可されます。オーナーはチームの役割によって誰が何を見られるかを決められます。お支払いはStripeが処理するため、MiseViewがカード番号を目にすることはありません。"
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "ダッシュボードのデモ"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>製品</1><2>仕組み</2><3>削減効果</3><4>料金</4><5>会社概要</5><6>ダッシュボードのデモ</6><7>ログイン</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>今すぐ始める</1><2>ダッシュボードのデモを見る</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>MiseViewの現状。</1>請求書の読み取り、レシピの原価計算、食材価格の履歴、メニューの収益性分析、レポートは、すべて現在アプリで利用できます。まだ計画段階のものは、以下にその旨を記載しています。"
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "データはお客様のものです。いつでもすべてのデータをCSVファイルのZIPとしてダウンロードでき、オーナーはアプリの「アカウント（Account & data）」からレストランとそのデータを完全に削除できます。"
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "14日間の無料トライアルから始めて、ご自身の請求書、レシピ、メニューをMiseViewでご確認ください。"
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>今すぐ始める</1><2>料金を見る</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "ダッシュボードのデモ：サンプル店舗でMiseViewを体験 | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "MiseViewのダッシュボードをご覧ください：請求書のスキャン、メニュー原価の自動計算、週次サマリー、仕入先クレジット、アドバイザーを、サンプル店舗でご紹介します。"
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "はい。MiseViewは特定の卸売業者の書式に縛られません。総合食品卸のほか、青果、精肉、乳製品、ベーカリー、飲料、紙製品の仕入先の請求書も読み取れます。珍しいレイアウトや読みにくい写真は、より多くの確認が必要になる場合があります。"
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "はい。アプリでは、MiseViewが読み取ったすべての請求書があなたの確認を待ち、価格や原価に反映される前にどの値でも修正できます。"
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "はい。いつでもすべてのデータをCSVファイルのZIPとしてダウンロードできるので、情報が囲い込まれることはありません。"
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "まずは見てみる"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "このウェブサイト。"
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "ウェブサイトのコードに機密情報は一切含まれていません。"
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>ダッシュボードのデモを見る</1><2>ホームに戻る <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>ホームに戻る</1><2>ダッシュボードのデモを見る</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>製品</1><2>仕組み</2><3>試してみる</3><4>料金</4><5>会社概要</5><6>ログイン</6>"
  }
 }

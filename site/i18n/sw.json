@@ -3670,5 +3670,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "Mazungumzo ya mfano na mshauri wa MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Bidhaa</1><2>Jinsi Inavyofanya Kazi</2><3>Ijaribu</3><4>Bei</4><5>Kuhusu</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Bidhaa</1><2>Jinsi Inavyofanya Kazi</2><3>Ijaribu</3><4>Bei</4><5>Kuhusu</5><6>Onyesho la dashibodi</6><7>Ingia</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "Kila kitu hapo juu kinapatikana kwenye programu leo. Ione kwenye <1>onyesho la dashibodi</1>."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "Kila mgahawa unapata jaribio la bure la siku 14."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "Usomaji wa ankara, kukokotoa gharama za mapishi, kufuatilia bei, faida ya menyu na taarifa ya faida na hasara ya kila wiki vyote vinapatikana kwenye programu leo. Anza na jaribio la bure la siku 14, au tazama onyesho la dashibodi kwanza."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "Hiki ndicho kilicho kweli leo: tovuti na programu hutolewa kupitia HTTPS pekee; data ya kila mgahawa imetenganishwa kwenye hifadhidata kwa usalama wa ngazi ya safu (row-level security), na kila ombi huidhinishwa kwenye seva; wamiliki huamua nani anaona nini kwa kutumia majukumu ya timu; na malipo hushughulikiwa na Stripe, kwa hiyo MiseView haioni kamwe namba za kadi."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "Onyesho la dashibodi"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Bidhaa</1><2>Jinsi Inavyofanya Kazi</2><3>Akiba</3><4>Bei</4><5>Kuhusu</5><6>Onyesho la dashibodi</6><7>Ingia</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>Anza</1><2>Tazama onyesho la dashibodi</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>MiseView ilipo leo.</1> Usomaji wa ankara, kukokotoa gharama za mapishi, historia ya bei za viungo, faida ya menyu na ripoti vyote vinapatikana kwenye programu sasa. Chochote ambacho bado kimepangwa kwa siku zijazo kimeandikwa hivyo hapa chini."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "Data yako ni mali yako. Pakua kila kitu kama ZIP ya faili za CSV wakati wowote, na mmiliki anaweza kufuta kabisa mgahawa na data yake kutoka sehemu ya Akaunti (Account & data) kwenye programu."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "Anza na jaribio la bure la siku 14 na uone ankara, mapishi na menyu yako mwenyewe ndani ya MiseView."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>Anza sasa</1><2>Tazama bei</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Onyesho la Dashibodi: Tazama MiseView na Mgahawa wa Mfano | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Tazama dashibodi ya MiseView: kuskani ankara, kukokotoa gharama za menyu kiotomatiki, muhtasari wa wiki, marejesho kutoka kwa wasambazaji na mshauri, vikionyeshwa kwa mgahawa wa mfano."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Ndiyo. MiseView haifungamani na muundo wa msambazaji mmoja. Husoma ankara kutoka kwa wasambazaji wa jumla na kutoka kwa wasambazaji wa mboga na matunda, nyama, maziwa, mikate, vinywaji na bidhaa za karatasi. Mipangilio isiyo ya kawaida au picha ngumu kusoma huenda zikahitaji ukaguzi zaidi."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "Ndiyo. Kwenye programu, kila ankara ambayo MiseView inasoma husubiri ukaguzi wako, na unaweza kusahihisha thamani yoyote kabla haijahesabiwa kwenye bei na gharama zako."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "Ndiyo. Pakua data yako yote kama ZIP ya faili za CSV wakati wowote, ili taarifa zako zisifungiwe kamwe."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "Ione kwanza"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "Tovuti hii."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "Hakuna kitu nyeti kinachotumwa ndani ya msimbo wa tovuti."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Tazama onyesho la dashibodi</1><2>Rudi mwanzo <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>Rudi mwanzo</1><2>Tazama onyesho la dashibodi</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>Bidhaa</1><2>Jinsi Inavyofanya Kazi</2><3>Ijaribu</3><4>Bei</4><5>Kuhusu</5><6>Ingia</6>"
  }
 }

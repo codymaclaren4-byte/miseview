@@ -3626,5 +3626,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "Зразок розмови з радником MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Продукт</1><2>Як це працює</2><3>Спробувати</3><4>Ціни</4><5>Про нас</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Продукт</1><2>Як це працює</2><3>Спробувати</3><4>Ціни</4><5>Про нас</5><6>Демонстрація панелі</6><7>Увійти</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "Усе перелічене вже доступне в застосунку. Подивіться, як це виглядає, у <1>демонстрації панелі</1>."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "Кожен ресторан отримує 14-денний безкоштовний пробний період."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "Розпізнавання рахунків, калькуляція рецептів, відстеження цін, прибутковість меню і щотижневий P&L уже доступні в застосунку. Почніть із 14-денного безкоштовного пробного періоду або спершу перегляньте демонстрацію панелі."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "Ось що діє вже сьогодні: сайт і застосунок працюють лише через HTTPS; дані кожного ресторану зберігаються окремо в базі даних із захистом на рівні рядків, а кожен запит авторизується на сервері; власники вирішують, хто що бачить, за допомогою ролей у команді; платежі обробляє Stripe, тому MiseView ніколи не бачить номерів карток."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "Демонстрація панелі"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Продукт</1><2>Як це працює</2><3>Економія</3><4>Ціни</4><5>Про нас</5><6>Демонстрація панелі</6><7>Увійти</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>Почати</1><2>Переглянути демонстрацію панелі</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>Де MiseView сьогодні.</1> Розпізнавання рахунків, калькуляція рецептів, історія цін на інгредієнти, прибутковість меню та звітність уже доступні в застосунку. Усе, що ще заплановано, позначено нижче."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "Ваші дані належать вам. Будь-коли завантажте все як ZIP-архів із файлами CSV, а власник може остаточно видалити ресторан і його дані в розділі «Обліковий запис» у застосунку."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "Почніть із 14-денного безкоштовного пробного періоду й побачте власні рахунки, рецепти та меню в MiseView."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>Почати</1><2>Переглянути ціни</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Демонстрація панелі: MiseView на прикладі зразкового ресторану | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Перегляньте панель MiseView: розпізнавання рахунків, автоматична калькуляція меню, щотижневий підсумок, відшкодування від постачальників і радник — на прикладі зразкового ресторану."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Так. MiseView не привʼязаний до формату одного дистрибʼютора. Він читає рахунки від широкопрофільних дистрибʼюторів, а також від постачальників овочів і фруктів, мʼяса, молочних продуктів, випічки, напоїв і паперової продукції. Незвичні макети чи фото, які важко прочитати, можуть потребувати ретельнішої перевірки."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "Так. У застосунку кожен рахунок, який прочитав MiseView, чекає на вашу перевірку, і ви можете виправити будь-яке значення, перш ніж воно вплине на ваші ціни й витрати."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "Так. Будь-коли завантажте всі свої дані як ZIP-архів із файлами CSV, тож ваша інформація ніколи не буде заблокована."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "Спершу подивіться"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "Цей сайт."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "У коді сайту немає нічого конфіденційного."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Переглянути демонстрацію панелі</1><2>На головну <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>На головну</1><2>Переглянути демонстрацію панелі</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>Продукт</1><2>Як це працює</2><3>Спробувати</3><4>Ціни</4><5>Про нас</5><6>Увійти</6>"
  }
 }

@@ -3645,5 +3645,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "محادثة نموذجية مع مستشار MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>المنتج</1><2>طريقة العمل</2><3>جرّبه</3><4>الأسعار</4><5>من نحن</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>المنتج</1><2>طريقة العمل</2><3>جرّبه</3><4>الأسعار</4><5>من نحن</5><6>عرض توضيحي للوحة التحكم</6><7>تسجيل الدخول</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "كل ما سبق متاح في التطبيق اليوم. شاهده في <1>العرض التوضيحي للوحة التحكم</1>."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "يحصل كل مطعم على تجربة مجانية لمدة 14 يومًا."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "قراءة الفواتير وحساب تكلفة الوصفات وتتبّع الأسعار وربحية القائمة وقائمة الأرباح والخسائر الأسبوعية (P&L) كلها متاحة في التطبيق اليوم. ابدأ بتجربة مجانية لمدة 14 يومًا، أو شاهد العرض التوضيحي للوحة التحكم أولًا."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "إليك ما هو صحيح اليوم: يُقدَّم الموقع والتطبيق عبر HTTPS فقط؛ وتُحفظ بيانات كل مطعم منفصلةً في قاعدة البيانات بأمان على مستوى الصفوف، ويُفوَّض كل طلب على الخادم؛ ويحدد المالكون من يرى ماذا عبر أدوار الفريق؛ وتتولى Stripe معالجة المدفوعات، فلا يرى MiseView أرقام البطاقات أبدًا."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "عرض توضيحي للوحة التحكم"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>المنتج</1><2>طريقة العمل</2><3>التوفير</3><4>الأسعار</4><5>من نحن</5><6>عرض توضيحي للوحة التحكم</6><7>تسجيل الدخول</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>ابدأ الآن</1><2>شاهد العرض التوضيحي للوحة التحكم</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>أين يقف MiseView اليوم.</1> قراءة الفواتير وحساب تكلفة الوصفات وسجل أسعار المكوّنات وربحية القائمة والتقارير كلها متاحة في التطبيق الآن. وكل ما لا يزال مخططًا له موضَّح أدناه."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "بياناتك ملك لك. نزّل كل شيء كملف ZIP يضم ملفات CSV في أي وقت، ويمكن للمالك حذف المطعم وبياناته نهائيًا من صفحة الحساب (Account & data) في التطبيق."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "ابدأ بتجربة مجانية لمدة 14 يومًا وشاهد فواتيرك ووصفاتك وقائمتك أنت في MiseView."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>ابدأ الآن</1><2>اطّلع على الأسعار</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "عرض توضيحي للوحة التحكم: شاهد MiseView مع مطعم نموذجي | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "شاهد لوحة تحكم MiseView: مسح الفواتير، وحساب تكاليف القائمة تلقائيًا، والملخص الأسبوعي، واستردادات الموردين، والمستشار، معروضة مع مطعم نموذجي."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "نعم. MiseView غير مرتبط بتنسيق موزّع واحد. فهو يقرأ فواتير الموزّعين الشاملين، وموردي الخضار والفواكه واللحوم والألبان والمخبوزات والمشروبات والمستلزمات الورقية. وقد تحتاج التنسيقات غير المعتادة أو الصور التي يصعب قراءتها إلى مزيد من المراجعة."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "نعم. في التطبيق، تنتظر كل فاتورة يقرؤها MiseView مراجعتك، ويمكنك تصحيح أي قيمة قبل احتسابها ضمن أسعارك وتكاليفك."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "نعم. نزّل جميع بياناتك كملف ZIP يضم ملفات CSV في أي وقت، فلا تبقى معلوماتك محتجزة أبدًا."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "شاهده أولًا"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "هذا الموقع."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "لا يُضمَّن أي شيء حساس في شيفرة الموقع."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>شاهد العرض التوضيحي للوحة التحكم</1><2>العودة إلى الرئيسية <3>←</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>العودة إلى الرئيسية</1><2>شاهد العرض التوضيحي للوحة التحكم</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>المنتج</1><2>طريقة العمل</2><3>جرّبه</3><4>الأسعار</4><5>من نحن</5><6>تسجيل الدخول</6>"
  }
 }

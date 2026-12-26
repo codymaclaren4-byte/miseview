@@ -3626,5 +3626,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "MiseView示例顾问对话"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>产品</1><2>工作原理</2><3>动手试试</3><4>价格</4><5>关于我们</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>产品</1><2>工作原理</2><3>动手试试</3><4>价格</4><5>关于我们</5><6>仪表板演示</6><7>登录</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "以上功能如今都已在应用中提供。可在<1>仪表板演示</1>中查看。"
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "每家餐厅均可享受14天免费试用。"
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "发票读取、配方成本核算、价格追踪、菜单盈利分析和每周损益表，如今都已在应用中提供。您可以先开始14天免费试用，或者先看看仪表板演示。"
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "以下是目前的实际情况：网站和应用仅通过HTTPS提供服务；每家餐厅的数据在数据库中通过行级安全机制相互隔离，每个请求都在服务器端进行授权；老板可通过团队角色决定谁能看到哪些内容；付款由Stripe处理，因此MiseView永远不会看到卡号。"
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "仪表板演示"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>产品</1><2>工作原理</2><3>节省测算</3><4>价格</4><5>关于我们</5><6>仪表板演示</6><7>登录</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>立即开始</1><2>查看仪表板演示</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>MiseView目前的状态。</1>发票读取、配方成本核算、食材价格历史、菜单盈利分析和报表，如今都已在应用中提供。仍在计划中的功能会在下方标明。"
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "您的数据归您所有。您可以随时将全部数据下载为CSV文件的ZIP压缩包，老板也可以在应用的“账户”（Account & data）中永久删除餐厅及其数据。"
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "先享14天免费试用，在MiseView中查看您自己的发票、配方和菜单。"
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>立即开始</1><2>查看价格</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "仪表板演示：通过示例餐厅了解MiseView | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "了解MiseView仪表板：发票扫描、自动菜品成本核算、每周回顾、供应商退款和顾问，均以示例餐厅演示。"
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "可以。MiseView不限于某一家批发商的格式。它可以读取综合食品批发商的发票，以及蔬果、肉类、乳制品、烘焙、饮料和纸品供应商的发票。版式特殊或照片难以辨认的发票，可能需要更多核对。"
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "可以。在应用中，MiseView读取的每张发票都会等待您核对，在计入价格和成本之前，您可以修正任何数值。"
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "可以。您可以随时将全部数据下载为CSV文件的ZIP压缩包，您的信息永远不会被锁定。"
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "先睹为快"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "本网站。"
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "网站代码中不包含任何敏感信息。"
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>查看仪表板演示</1><2>返回首页<3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>返回首页</1><2>查看仪表板演示</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>产品</1><2>工作原理</2><3>动手试试</3><4>价格</4><5>关于我们</5><6>登录</6>"
  }
 }

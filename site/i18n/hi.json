@@ -3645,5 +3645,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "MiseView सलाहकार के साथ सैंपल बातचीत"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>प्रोडक्ट</1><2>कैसे काम करता है</2><3>आज़माएँ</3><4>कीमतें</4><5>हमारे बारे में</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>प्रोडक्ट</1><2>कैसे काम करता है</2><3>आज़माएँ</3><4>कीमतें</4><5>हमारे बारे में</5><6>डैशबोर्ड डेमो</6><7>लॉग इन करें</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "ऊपर दी गई हर चीज़ आज ऐप में उपलब्ध है। इसे <1>डैशबोर्ड डेमो</1> में देखें।"
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "हर रेस्टोरेंट को 14 दिन का फ़्री ट्रायल मिलता है।"
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "इनवॉइस पढ़ना, रेसिपी की लागत, कीमतों पर नज़र, मेन्यू मुनाफ़ा और साप्ताहिक P&L, सब आज ऐप में उपलब्ध हैं। 14 दिन के फ़्री ट्रायल से शुरू करें, या पहले डैशबोर्ड डेमो देखें।"
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "आज की स्थिति यह है: साइट और ऐप सिर्फ़ HTTPS पर चलते हैं; हर रेस्टोरेंट का डेटा डेटाबेस में रो-लेवल सिक्योरिटी के साथ अलग रखा जाता है, और हर अनुरोध की अनुमति सर्वर पर जाँची जाती है; टीम रोल के ज़रिए मालिक तय करते हैं कि कौन क्या देखे; और भुगतान Stripe संभालता है, इसलिए MiseView कभी कार्ड नंबर नहीं देखता।"
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "डैशबोर्ड डेमो"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>प्रोडक्ट</1><2>कैसे काम करता है</2><3>बचत</3><4>कीमतें</4><5>हमारे बारे में</5><6>डैशबोर्ड डेमो</6><7>लॉग इन करें</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>शुरू करें</1><2>डैशबोर्ड डेमो देखें</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>MiseView आज कहाँ है।</1> इनवॉइस पढ़ना, रेसिपी की लागत, सामग्री की कीमतों का इतिहास, मेन्यू मुनाफ़ा और रिपोर्टिंग, सब अभी ऐप में उपलब्ध हैं। जो अभी योजना में है, उस पर नीचे लेबल लगा है।"
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "आपका डेटा आपका है। कभी भी सब कुछ CSV फ़ाइलों के ZIP के रूप में डाउनलोड करें, और मालिक ऐप में अकाउंट (Account & data) से रेस्टोरेंट और उसका डेटा हमेशा के लिए मिटा सकते हैं।"
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "14 दिन के फ़्री ट्रायल से शुरू करें और MiseView में अपने इनवॉइस, रेसिपी और मेन्यू देखें।"
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>शुरू करें</1><2>कीमतें देखें</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "डैशबोर्ड डेमो: एक सैंपल रेस्टोरेंट के साथ MiseView देखें | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "MiseView का डैशबोर्ड देखें: इनवॉइस स्कैनिंग, अपने आप मेन्यू लागत, साप्ताहिक सारांश, सप्लायर क्रेडिट और सलाहकार, एक सैंपल रेस्टोरेंट के साथ।"
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "हाँ। MiseView किसी एक डिस्ट्रीब्यूटर के फ़ॉर्मेट से बँधा नहीं है। यह ब्रॉडलाइन डिस्ट्रीब्यूटर के साथ-साथ फल-सब्ज़ी, मीट, डेयरी, बेकरी, बेवरेज और पेपर सप्लायरों के इनवॉइस भी पढ़ता है। असामान्य लेआउट या मुश्किल से पढ़ी जाने वाली फ़ोटो को ज़्यादा जाँच की ज़रूरत पड़ सकती है।"
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "हाँ। ऐप में, MiseView जो भी इनवॉइस पढ़ता है वह आपकी जाँच का इंतज़ार करता है, और आपकी कीमतों और लागत में गिने जाने से पहले आप कोई भी वैल्यू सुधार सकते हैं।"
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "हाँ। कभी भी अपना पूरा डेटा CSV फ़ाइलों के ZIP के रूप में डाउनलोड करें, ताकि आपकी जानकारी कभी कहीं फँसी न रहे।"
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "पहले देख लें"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "यह वेबसाइट।"
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "वेबसाइट के कोड में कुछ भी संवेदनशील नहीं भेजा जाता।"
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>डैशबोर्ड डेमो देखें</1><2>होम पर वापस <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>होम पर वापस</1><2>डैशबोर्ड डेमो देखें</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>प्रोडक्ट</1><2>कैसे काम करता है</2><3>आज़माएँ</3><4>कीमतें</4><5>हमारे बारे में</5><6>लॉग इन करें</6>"
  }
 }

@@ -25,7 +25,7 @@ const CODE = { es: 'ES', fr: 'FR', de: 'DE', it: 'IT', pt: 'PT', ru: 'RU', uk: '
 // Written by hand, not by a translator: shown next to links to the English-only Terms and Privacy pages.
 const IN_ENGLISH = { es: '(en inglés)', fr: '(en anglais)', de: '(auf Englisch)', it: '(in inglese)', pt: '(em inglês)', ru: '(на английском)', uk: '(англійською)', tl: '(sa Ingles)', ko: '(영어)', hi: '(अंग्रेज़ी में)', vi: '(bằng tiếng Anh)', th: '(ภาษาอังกฤษ)', ja: '（英語）', zh: '（英文）', sw: '(kwa Kiingereza)', ar: '(بالإنجليزية)', el: '(στα αγγλικά)', am: '(በእንግሊዝኛ)', he: '(באנגלית)' };
 // Pages that are translated. Terms and Privacy stay English (legal text); login/signup only redirect to the app.
-export const PAGES = ['index', 'product', 'tour', 'pricing', 'restaurants', 'demo', 'faq', 'about', 'security', 'contact', 'enquiry', 'thanks', '404'];
+export const PAGES = ['index', 'product', 'pricing', 'restaurants', 'demo', 'faq', 'about', 'security', 'contact', 'enquiry', 'thanks', '404'];
 const PAGE_PATHS = new Set(PAGES.filter((p) => p !== 'index' && p !== '404').map((p) => '/' + p));
 
 const VOID = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
@@ -225,24 +225,10 @@ export function problems(src, t, lang, same = false) {   // same: the translator
 /* ---------------- script strings ---------------- */
 // Text the site's scripts put on the page: every literal passed to T(...), plus messages that come from the scanner
 // server and unit names the scanner may return. Translations go to public/<lang>/strings.js.
-const SCRIPTS = ['site.js', 'home.js', 'demo.js', 'scanner.js', 'scenes.js'];
+const SCRIPTS = ['site.js', 'home.js', 'scenes.js'];
 const LIT = String.raw`('(?:[^'\\]|\\.)*'|"(?:[^"\\]|\\.)*")`;
 const T_CALL = new RegExp(String.raw`\bT\(\s*(?:[^()'"\`]*?\?\s*)?` + LIT + String.raw`(?:\s*:\s*` + LIT + ')?', 'g');
-export const EXTRA_STRINGS = [
-  // scanner server messages (netlify/server/index.mjs)
-  'You have scanned a lot of invoices in a short time. Please wait a while and try again.',
-  'You have reached today’s limit for the free scanner. Start a free MiseView trial at https://miseview.com/signup to scan more.',
-  'The free scanner has reached its daily limit. Please try again tomorrow.',
-  'The free scanner is temporarily unavailable. Please try again later.',
-  'This scanner can only be used from miseview.com.',
-  'The upload could not be read.',
-  'That file is too large. Please use a file under 7 MB.',
-  'Please upload a photo (JPEG, PNG, WebP) or a PDF.',
-  'That file doesn’t look like a valid photo or PDF. Please try another file.',
-  'Please complete the verification and try again.',
-  // units the scanner may return (shown after a price, e.g. "$2.35 / lb")
-  'lb', 'oz', 'fl oz', 'gal', 'qt', 'pt', 'ea', 'each', 'kg', 'g', 'l', 'L', 'ml', 'unit', 'case', 'dozen',
-];
+export const EXTRA_STRINGS = [];   // text shown by scripts but not written with T() (none since the scanner was removed)
 const unq = (lit) => (0, eval)(lit);   // a JS string literal from our own source files
 export function scriptStrings() {
   const out = new Set(EXTRA_STRINGS);
@@ -376,7 +362,7 @@ export function renderPage(html, p, lang, tr, { raw = false } = {}) {   // raw: 
 
 // Sitemap with every language version of each page linked to the others (hreflang), so search engines show the
 // Spanish page to Spanish searchers, and so on. Terms and Privacy are English only.
-const SITEMAP_PAGES = ['index', 'product', 'tour', 'restaurants', 'pricing', 'about', 'demo', 'faq', 'contact', 'enquiry', 'security'];
+const SITEMAP_PAGES = ['index', 'product', 'restaurants', 'pricing', 'about', 'demo', 'faq', 'contact', 'enquiry', 'security'];
 function sitemap(today) {
   const url = (l, p) => `https://miseview.com${l === 'en' ? '' : '/' + l}${p === 'index' ? '/' : '/' + p}`;
   const langs = ['en', ...Object.keys(LANGS)];

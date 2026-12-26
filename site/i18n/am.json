@@ -3648,5 +3648,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "የMiseView ናሙና የአማካሪ ውይይት"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>ምርት</1><2>እንዴት ይሠራል</2><3>ይሞክሩት</3><4>ዋጋ</4><5>ስለ እኛ</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>ምርት</1><2>እንዴት ይሠራል</2><3>ይሞክሩት</3><4>ዋጋ</4><5>ስለ እኛ</5><6>የዳሽቦርድ ማሳያ</6><7>ይግቡ</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "ከላይ ያለው ሁሉ ዛሬ በመተግበሪያው ውስጥ ይገኛል። <1>የዳሽቦርድ ማሳያውን</1> ይመልከቱ።"
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "እያንዳንዱ ምግብ ቤት የ14 ቀን ነፃ ሙከራ ያገኛል።"
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "ኢንቮይስ ማንበብ፣ የምግብ አዘገጃጀት ወጪ ማስላት፣ ዋጋ መከታተል፣ የሜኑ ትርፋማነትና ሳምንታዊ የትርፍና ኪሳራ ሪፖርት (P&L) ሁሉም ዛሬ በመተግበሪያው ውስጥ ይገኛሉ። በ14 ቀን ነፃ ሙከራ ይጀምሩ፣ ወይም መጀመሪያ የዳሽቦርድ ማሳያውን ይመልከቱ።"
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "ዛሬ እውነት የሆነው ይህ ነው፦ ድረ-ገጹና መተግበሪያው የሚቀርቡት በHTTPS ብቻ ነው፤ የእያንዳንዱ ምግብ ቤት መረጃ በዳታቤዙ ውስጥ በረድፍ ደረጃ ደህንነት (row-level security) ተለይቶ ይቀመጣል፣ የእያንዳንዱ ጥያቄ ፈቃድም በሰርቨሩ ላይ ይረጋገጣል፤ ባለቤቶች በቡድን ሚናዎች ማን ምን እንደሚያይ ይወስናሉ፤ ክፍያዎችም በStripe ይስተናገዳሉ፣ ስለዚህ MiseView የካርድ ቁጥሮችን ፈጽሞ አያይም።"
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "የዳሽቦርድ ማሳያ"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>ምርት</1><2>እንዴት ይሠራል</2><3>ቁጠባ</3><4>ዋጋ</4><5>ስለ እኛ</5><6>የዳሽቦርድ ማሳያ</6><7>ይግቡ</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>ይጀምሩ</1><2>የዳሽቦርድ ማሳያውን ይመልከቱ</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>MiseView ዛሬ ያለበት ደረጃ።</1> ኢንቮይስ ማንበብ፣ የምግብ አዘገጃጀት ወጪ ማስላት፣ የግብዓት ዋጋ ታሪክ፣ የሜኑ ትርፋማነትና ሪፖርት ሁሉም አሁን በመተግበሪያው ውስጥ ይገኛሉ። ገና በዕቅድ ላይ ያለ ማንኛውም ነገር ከታች ምልክት ተደርጎበታል።"
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "መረጃዎ የእርስዎ ነው። በማንኛውም ጊዜ ሁሉንም ነገር እንደ የCSV ፋይሎች ZIP ያውርዱ፤ ባለቤት ደግሞ ምግብ ቤቱንና መረጃውን በመተግበሪያው ውስጥ ካለው መለያ (Account & data) ገጽ እስከመጨረሻው ሊሰርዝ ይችላል።"
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "በ14 ቀን ነፃ ሙከራ ይጀምሩ፤ የራስዎን ኢንቮይሶች፣ የምግብ አዘገጃጀቶችና ሜኑ በMiseView ውስጥ ይመልከቱ።"
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>ይጀምሩ</1><2>ዋጋውን ይመልከቱ</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "የዳሽቦርድ ማሳያ፦ MiseViewን በናሙና ምግብ ቤት ይመልከቱ | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "የMiseView ዳሽቦርድን ይመልከቱ፦ ኢንቮይስ ስካን ማድረግ፣ በራስ-ሰር የሜኑ ወጪ ስሌት፣ ሳምንታዊ ማጠቃለያ፣ ከአቅራቢዎች የሚመለስ ገንዘብ እና አማካሪው፣ በናሙና ምግብ ቤት የቀረቡ።"
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "አዎ። MiseView ከአንድ አከፋፋይ ቅርጸት ጋር የተሳሰረ አይደለም። ከሰፊ ምርት አከፋፋዮች እንዲሁም ከአትክልትና ፍራፍሬ፣ ከሥጋ፣ ከወተት ተዋጽኦ፣ ከዳቦ ቤት፣ ከመጠጥና ከወረቀት ዕቃ አቅራቢዎች የሚመጡ ኢንቮይሶችን ያነባል። ያልተለመዱ አቀማመጦች ወይም ለማንበብ አስቸጋሪ የሆኑ ፎቶዎች ተጨማሪ ግምገማ ሊያስፈልጋቸው ይችላል።"
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "አዎ። በመተግበሪያው ውስጥ፣ MiseView የሚያነበው እያንዳንዱ ኢንቮይስ የእርስዎን ግምገማ ይጠብቃል፤ ወደ ዋጋዎችዎና ወጪዎችዎ ከመቆጠሩ በፊት ማንኛውንም እሴት ማስተካከል ይችላሉ።"
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "አዎ። በማንኛውም ጊዜ ሁሉንም መረጃዎን እንደ የCSV ፋይሎች ZIP ያውርዱ፤ ስለዚህ መረጃዎ ፈጽሞ ተቆልፎ አይቀርም።"
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "መጀመሪያ ይመልከቱት"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "ይህ ድረ-ገጽ።"
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "በድረ-ገጹ ኮድ ውስጥ ምንም ሚስጥራዊ ነገር አይላክም።"
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>የዳሽቦርድ ማሳያውን ይመልከቱ</1><2>ወደ መነሻ ገጽ ይመለሱ <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>ወደ መነሻ ገጽ ይመለሱ</1><2>የዳሽቦርድ ማሳያውን ይመልከቱ</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>ምርት</1><2>እንዴት ይሠራል</2><3>ይሞክሩት</3><4>ዋጋ</4><5>ስለ እኛ</5><6>ይግቡ</6>"
  }
 }

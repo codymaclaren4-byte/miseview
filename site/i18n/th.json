@@ -3626,5 +3626,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "บทสนทนาตัวอย่างกับที่ปรึกษาของ MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>ผลิตภัณฑ์</1><2>วิธีการทำงาน</2><3>ลองใช้</3><4>ราคา</4><5>เกี่ยวกับเรา</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>ผลิตภัณฑ์</1><2>วิธีการทำงาน</2><3>ลองใช้</3><4>ราคา</4><5>เกี่ยวกับเรา</5><6>เดโมแดชบอร์ด</6><7>เข้าสู่ระบบ</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "ทุกอย่างข้างต้นใช้งานได้ในแอปแล้ววันนี้ ดูได้ใน<1>เดโมแดชบอร์ด</1>"
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "ทุกร้านได้ทดลองใช้ฟรี 14 วัน"
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "การอ่านใบแจ้งหนี้ การคำนวณต้นทุนสูตรอาหาร การติดตามราคา การทำกำไรของเมนู และงบกำไรขาดทุนรายสัปดาห์ ใช้งานได้ในแอปแล้ววันนี้ เริ่มด้วยการทดลองใช้ฟรี 14 วัน หรือดูเดโมแดชบอร์ดก่อน"
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "นี่คือสิ่งที่เป็นจริงในวันนี้: เว็บไซต์และแอปให้บริการผ่าน HTTPS เท่านั้น ข้อมูลของแต่ละร้านถูกแยกจากกันในฐานข้อมูลด้วยการรักษาความปลอดภัยระดับแถว (row-level security) และทุกคำขอได้รับการตรวจสอบสิทธิ์บนเซิร์ฟเวอร์ เจ้าของร้านกำหนดได้ว่าใครเห็นอะไรด้วยบทบาทในทีม และการชำระเงินดำเนินการโดย Stripe ดังนั้น MiseView จึงไม่เห็นหมายเลขบัตรเลย"
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "เดโมแดชบอร์ด"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>ผลิตภัณฑ์</1><2>วิธีการทำงาน</2><3>การประหยัด</3><4>ราคา</4><5>เกี่ยวกับเรา</5><6>เดโมแดชบอร์ด</6><7>เข้าสู่ระบบ</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>เริ่มต้นใช้งาน</1><2>ดูเดโมแดชบอร์ด</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>MiseView ในวันนี้</1> การอ่านใบแจ้งหนี้ การคำนวณต้นทุนสูตรอาหาร ประวัติราคาวัตถุดิบ การทำกำไรของเมนู และรายงาน ใช้งานได้ในแอปแล้วตอนนี้ สิ่งที่ยังอยู่ในแผนจะระบุไว้ด้านล่าง"
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "ข้อมูลของคุณเป็นของคุณ ดาวน์โหลดทุกอย่างเป็นไฟล์ ZIP ของไฟล์ CSV ได้ทุกเมื่อ และเจ้าของร้านสามารถลบร้านและข้อมูลของร้านอย่างถาวรได้จากหน้าบัญชี (Account & data) ในแอป"
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "เริ่มด้วยการทดลองใช้ฟรี 14 วัน แล้วดูใบแจ้งหนี้ สูตรอาหาร และเมนูของคุณเองใน MiseView"
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>เริ่มต้นใช้งาน</1><2>ดูราคา</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "เดโมแดชบอร์ด: ดู MiseView ด้วยร้านอาหารตัวอย่าง | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "ดูแดชบอร์ดของ MiseView: การสแกนใบแจ้งหนี้ การคำนวณต้นทุนเมนูอัตโนมัติ สรุปรายสัปดาห์ เครดิตจากซัพพลายเออร์ และที่ปรึกษา แสดงด้วยร้านอาหารตัวอย่าง"
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "ได้ MiseView ไม่ได้ผูกกับรูปแบบของผู้จัดจำหน่ายรายใดรายหนึ่ง สามารถอ่านใบแจ้งหนี้จากผู้จัดจำหน่ายสินค้าครบวงจร และจากซัพพลายเออร์ผักผลไม้ เนื้อสัตว์ ผลิตภัณฑ์นม เบเกอรี่ เครื่องดื่ม และผลิตภัณฑ์กระดาษ รูปแบบที่ไม่ปกติหรือรูปที่อ่านยากอาจต้องตรวจสอบมากขึ้น"
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "ได้ ในแอป ทุกใบแจ้งหนี้ที่ MiseView อ่านจะรอให้คุณตรวจสอบ และคุณแก้ไขค่าใดก็ได้ก่อนที่ค่านั้นจะถูกนับรวมในราคาและต้นทุนของคุณ"
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "ได้ ดาวน์โหลดข้อมูลทั้งหมดของคุณเป็นไฟล์ ZIP ของไฟล์ CSV ได้ทุกเมื่อ ข้อมูลของคุณจึงไม่ถูกผูกติดไว้กับเรา"
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "ดูก่อน"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "เว็บไซต์นี้"
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "ไม่มีข้อมูลสำคัญใดๆ อยู่ในโค้ดของเว็บไซต์"
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>ดูเดโมแดชบอร์ด</1><2>กลับหน้าแรก <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>กลับหน้าแรก</1><2>ดูเดโมแดชบอร์ด</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>ผลิตภัณฑ์</1><2>วิธีการทำงาน</2><3>ลองใช้</3><4>ราคา</4><5>เกี่ยวกับเรา</5><6>เข้าสู่ระบบ</6>"
  }
 }

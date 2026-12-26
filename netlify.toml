@@ -42,6 +42,22 @@
   to = "/contact?topic=demo"
   status = 302
   force = true
+# The product tour briefly lived at /tour; the dashboard demo is /demo (it replaced the live invoice scanner).
+[[redirects]]
+  from = "/tour"
+  to = "/demo"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/tour.html"
+  to = "/demo"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/:lang/tour"
+  to = "/:lang/demo"
+  status = 301
+  force = true
 [[redirects]]
   from = "/get-started"
   to = "/contact?topic=demo"

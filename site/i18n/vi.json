@@ -3671,5 +3671,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "Cuộc trò chuyện mẫu với trợ lý MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Sản phẩm</1><2>Cách hoạt động</2><3>Thử ngay</3><4>Bảng giá</4><5>Giới thiệu</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Sản phẩm</1><2>Cách hoạt động</2><3>Thử ngay</3><4>Bảng giá</4><5>Giới thiệu</5><6>Demo bảng điều khiển</6><7>Đăng nhập</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "Mọi tính năng trên hiện đều đã có trong ứng dụng. Hãy xem trong <1>bản demo bảng điều khiển</1>."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "Mọi nhà hàng đều được dùng thử miễn phí 14 ngày."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "Đọc hóa đơn, tính chi phí công thức, theo dõi giá, lợi nhuận thực đơn và báo cáo lãi lỗ (P&L) hàng tuần hiện đều đã có trong ứng dụng. Bắt đầu với 14 ngày dùng thử miễn phí, hoặc xem bản demo bảng điều khiển trước."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "Thực tế hiện nay như sau: trang web và ứng dụng chỉ được phục vụ qua HTTPS; dữ liệu của mỗi nhà hàng được tách riêng trong cơ sở dữ liệu với bảo mật cấp dòng (row-level security), và mọi yêu cầu đều được xác thực quyền trên máy chủ; chủ nhà hàng quyết định ai được xem gì thông qua vai trò trong nhóm; và thanh toán do Stripe xử lý, nên MiseView không bao giờ thấy số thẻ."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "Demo bảng điều khiển"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Sản phẩm</1><2>Cách hoạt động</2><3>Tiết kiệm</3><4>Bảng giá</4><5>Giới thiệu</5><6>Demo bảng điều khiển</6><7>Đăng nhập</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>Bắt đầu</1><2>Xem bản demo bảng điều khiển</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>MiseView hiện nay.</1> Đọc hóa đơn, tính chi phí công thức, lịch sử giá nguyên liệu, lợi nhuận thực đơn và báo cáo đều có trong ứng dụng ngay bây giờ. Những gì còn đang lên kế hoạch đều được ghi rõ bên dưới."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "Dữ liệu là của bạn. Tải xuống toàn bộ dưới dạng tệp ZIP chứa các tệp CSV bất cứ lúc nào, và chủ nhà hàng có thể xóa vĩnh viễn nhà hàng cùng dữ liệu của nhà hàng trong mục Tài khoản (Account & data) của ứng dụng."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "Bắt đầu với 14 ngày dùng thử miễn phí và xem chính hóa đơn, công thức và thực đơn của bạn trong MiseView."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>Bắt đầu</1><2>Xem bảng giá</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Demo bảng điều khiển: Xem MiseView với một nhà hàng mẫu | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Xem bảng điều khiển MiseView: quét hóa đơn, tự động tính chi phí món ăn, bản tóm tắt hàng tuần, hoàn tiền từ nhà cung cấp và trợ lý, minh họa với một nhà hàng mẫu."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Có. MiseView không bị giới hạn ở định dạng của một nhà phân phối. MiseView đọc được hóa đơn từ các nhà phân phối tổng hợp và từ nhà cung cấp rau củ, thịt, sữa, bánh, đồ uống và đồ giấy. Bố cục lạ hoặc ảnh khó đọc có thể cần xem lại nhiều hơn."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "Có. Trong ứng dụng, mọi hóa đơn MiseView đọc đều chờ bạn xem lại, và bạn có thể sửa bất kỳ giá trị nào trước khi nó được tính vào giá và chi phí của bạn."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "Có. Tải xuống toàn bộ dữ liệu của bạn dưới dạng tệp ZIP chứa các tệp CSV bất cứ lúc nào, nên thông tin của bạn không bao giờ bị khóa chặt."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "Xem trước"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "Trang web này."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "Không có gì nhạy cảm được đưa vào mã của trang web."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Xem bản demo bảng điều khiển</1><2>Về trang chủ <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>Về trang chủ</1><2>Xem bản demo bảng điều khiển</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>Sản phẩm</1><2>Cách hoạt động</2><3>Thử ngay</3><4>Bảng giá</4><5>Giới thiệu</5><6>Đăng nhập</6>"
  }
 }

@@ -3631,5 +3631,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "Conversación de ejemplo con el asesor de MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Producto</1><2>Cómo funciona</2><3>Pruébelo</3><4>Precios</4><5>Nosotros</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Producto</1><2>Cómo funciona</2><3>Pruébelo</3><4>Precios</4><5>Nosotros</5><6>Demostración del panel</6><7>Iniciar sesión</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "Todo lo anterior está disponible hoy en la aplicación. Véalo en la <1>demostración del panel</1>."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "Cada restaurante recibe una prueba gratuita de 14 días."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "La lectura de facturas, el costeo de recetas, el seguimiento de precios, la rentabilidad del menú y un estado de resultados semanal (P&L) están disponibles hoy en la aplicación. Empiece con una prueba gratuita de 14 días, o vea primero la demostración del panel."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "Esto es lo que es cierto hoy: el sitio y la aplicación se sirven solo por HTTPS; los datos de cada restaurante se mantienen separados en la base de datos con seguridad a nivel de fila, y cada solicitud se autoriza en el servidor; los dueños deciden quién ve qué mediante roles de equipo; y los pagos los procesa Stripe, así que MiseView nunca ve los números de tarjeta."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "Demostración del panel"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Producto</1><2>Cómo funciona</2><3>Ahorro</3><4>Precios</4><5>Nosotros</5><6>Demostración del panel</6><7>Iniciar sesión</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>Comenzar</1><2>Vea la demostración del panel</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>Dónde está MiseView hoy.</1> La lectura de facturas, el costeo de recetas, el historial de precios de ingredientes, la rentabilidad del menú y los informes ya están disponibles en la aplicación. Lo que todavía está planeado se indica más abajo."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "Sus datos son suyos. Descargue todo como un ZIP de archivos CSV en cualquier momento, y un dueño puede eliminar de forma permanente el restaurante y sus datos desde Cuenta (Account & data) en la aplicación."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "Empiece con una prueba gratuita de 14 días y vea sus propias facturas, recetas y menú en MiseView."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>Comenzar</1><2>Ver precios</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Demostración del panel: vea MiseView con un restaurante de ejemplo | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Vea el panel de MiseView: escaneo de facturas, costeo automático del menú, el resumen semanal, los créditos de proveedores y el asesor, mostrados con un restaurante de ejemplo."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Sí. MiseView no está limitado al formato de un solo distribuidor. Lee facturas de distribuidores generales y de proveedores de frutas y verduras, carnes, lácteos, panadería, bebidas y artículos de papel. Los formatos poco comunes o las fotos difíciles de leer pueden requerir más revisión."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "Sí. En la aplicación, cada factura que lee MiseView espera su revisión, y usted puede corregir cualquier valor antes de que cuente para sus precios y costos."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "Sí. Descargue todos sus datos como un ZIP de archivos CSV en cualquier momento, para que su información nunca quede atrapada."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "Véalo primero"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "Este sitio web."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "No se incluye nada sensible en el código del sitio web."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Vea la demostración del panel</1><2>Volver al inicio <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>Volver al inicio</1><2>Vea la demostración del panel</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>Producto</1><2>Cómo funciona</2><3>Pruébelo</3><4>Precios</4><5>Nosotros</5><6>Iniciar sesión</6>"
  }
 }

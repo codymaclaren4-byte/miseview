@@ -3685,5 +3685,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "Exemple de conversation avec le conseiller MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Produit</1><2>Comment ça marche</2><3>Essayer</3><4>Tarifs</4><5>À propos</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Produit</1><2>Comment ça marche</2><3>Essayer</3><4>Tarifs</4><5>À propos</5><6>Démo du tableau de bord</6><7>Se connecter</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "Tout ce qui précède est disponible dans l’application dès aujourd’hui. Découvrez-le dans la <1>démo du tableau de bord</1>."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "Chaque restaurant bénéficie d’un essai gratuit de 14 jours."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "La lecture des factures, le chiffrage des recettes, le suivi des prix, la rentabilité de la carte et le compte de résultat hebdomadaire sont tous disponibles dans l’application dès aujourd’hui. Commencez par un essai gratuit de 14 jours, ou découvrez d’abord la démo du tableau de bord."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "Voici ce qui est vrai aujourd’hui : le site et l’application sont servis uniquement en HTTPS ; les données de chaque restaurant sont séparées dans la base de données grâce à la sécurité au niveau des lignes, et chaque requête fait l’objet d’un contrôle d’autorisation sur le serveur ; les propriétaires décident qui voit quoi grâce aux rôles d’équipe ; et les paiements sont gérés par Stripe, si bien que MiseView ne voit jamais les numéros de carte."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "Démo du tableau de bord"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Produit</1><2>Comment ça marche</2><3>Économies</3><4>Tarifs</4><5>À propos</5><6>Démo du tableau de bord</6><7>Se connecter</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>Commencer</1><2>Voir la démo du tableau de bord</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>Où en est MiseView aujourd’hui.</1> La lecture des factures, le chiffrage des recettes, l’historique des prix des ingrédients, la rentabilité de la carte et les rapports sont tous disponibles dans l’application dès maintenant. Tout ce qui est encore prévu est indiqué ci-dessous."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "Vos données vous appartiennent. Téléchargez tout sous forme de ZIP de fichiers CSV à tout moment, et un propriétaire peut supprimer définitivement le restaurant et ses données depuis la rubrique Compte (Account & data) de l’application."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "Commencez par un essai gratuit de 14 jours et retrouvez vos propres factures, recettes et carte dans MiseView."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>Commencer</1><2>Voir les tarifs</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Démo du tableau de bord : découvrez MiseView avec un restaurant d’exemple | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Découvrez le tableau de bord de MiseView : lecture des factures, calcul automatique du coût des plats, récapitulatif hebdomadaire, avoirs fournisseurs et conseiller, présentés avec un restaurant d’exemple."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Oui. MiseView n’est pas lié au format d’un seul distributeur. Il lit les factures des distributeurs généralistes et des fournisseurs de fruits et légumes, de viande, de produits laitiers, de boulangerie, de boissons et d’articles en papier. Les mises en page inhabituelles ou les photos difficiles à lire peuvent demander plus de vérification."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "Oui. Dans l’application, chaque facture lue par MiseView attend votre vérification, et vous pouvez corriger n’importe quelle valeur avant qu’elle ne soit prise en compte dans vos prix et vos coûts."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "Oui. Téléchargez toutes vos données sous forme de ZIP de fichiers CSV à tout moment : vos informations ne sont jamais bloquées."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "Découvrez-le d’abord"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "Ce site."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "Rien de sensible n’est intégré au code du site."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Voir la démo du tableau de bord</1><2>Retour à l’accueil <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>Retour à l’accueil</1><2>Voir la démo du tableau de bord</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>Produit</1><2>Comment ça marche</2><3>Essayer</3><4>Tarifs</4><5>À propos</5><6>Se connecter</6>"
  }
 }

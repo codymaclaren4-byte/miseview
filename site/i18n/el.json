@@ -3672,5 +3672,101 @@
  "dd96f149ff61": {
   "en": "Sample MiseView advisor conversation",
   "t": "Δείγμα συνομιλίας με τον σύμβουλο του MiseView"
+ },
+ "e7ef145dbabb": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
+  "t": "<1>Προϊόν</1><2>Πώς λειτουργεί</2><3>Δοκιμάστε το</3><4>Τιμές</4><5>Σχετικά</5>"
+ },
+ "5572f01e4cca": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Προϊόν</1><2>Πώς λειτουργεί</2><3>Δοκιμάστε το</3><4>Τιμές</4><5>Σχετικά</5><6>Επίδειξη πίνακα ελέγχου</6><7>Σύνδεση</7>"
+ },
+ "290af1ea6802": {
+  "en": "Everything above is available in the app today. See it in the <1>dashboard demo</1>.",
+  "t": "Όλα τα παραπάνω είναι διαθέσιμα στην εφαρμογή σήμερα. Δείτε τα στην <1>επίδειξη του πίνακα ελέγχου</1>."
+ },
+ "be1de464c248": {
+  "en": "Every restaurant gets a 14-day free trial.",
+  "t": "Κάθε εστιατόριο έχει δωρεάν δοκιμή 14 ημερών."
+ },
+ "3c592f34bf7e": {
+  "en": "Invoice reading, recipe costing, price tracking, menu profitability and a weekly P&L are all available in the app today. Start with a 14-day free trial, or see the dashboard demo first.",
+  "t": "Ανάγνωση τιμολογίων, κοστολόγηση συνταγών, παρακολούθηση τιμών, κερδοφορία μενού και εβδομαδιαία κατάσταση αποτελεσμάτων (P&L) είναι όλα διαθέσιμα στην εφαρμογή σήμερα. Ξεκινήστε με δωρεάν δοκιμή 14 ημερών ή δείτε πρώτα την επίδειξη του πίνακα ελέγχου."
+ },
+ "89007be0507a": {
+  "en": "Here is what’s true today: the site and app are served only over HTTPS; each restaurant’s data is kept separate in the database with row-level security, and every request is authorized on the server; owners decide who sees what with team roles; and payments are handled by Stripe, so MiseView never sees card numbers.",
+  "t": "Αυτά ισχύουν σήμερα: ο ιστότοπος και η εφαρμογή εξυπηρετούνται μόνο μέσω HTTPS· τα δεδομένα κάθε εστιατορίου κρατούνται χωριστά στη βάση δεδομένων με ασφάλεια σε επίπεδο γραμμής (row-level security) και κάθε αίτημα εξουσιοδοτείται στον διακομιστή· οι ιδιοκτήτες αποφασίζουν ποιος βλέπει τι μέσω ρόλων ομάδας· και τις πληρωμές τις διαχειρίζεται η Stripe, οπότε το MiseView δεν βλέπει ποτέ αριθμούς καρτών."
+ },
+ "59588b6928fc": {
+  "en": "Dashboard demo",
+  "t": "Επίδειξη πίνακα ελέγχου"
+ },
+ "3d909a76ee16": {
+  "en": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
+  "t": "<1>Προϊόν</1><2>Πώς λειτουργεί</2><3>Εξοικονόμηση</3><4>Τιμές</4><5>Σχετικά</5><6>Επίδειξη πίνακα ελέγχου</6><7>Σύνδεση</7>"
+ },
+ "50a6a72cc9b9": {
+  "en": "<1>Get Started</1><2>See the dashboard demo</2>",
+  "t": "<1>Ξεκινήστε</1><2>Δείτε την επίδειξη του πίνακα ελέγχου</2>"
+ },
+ "f62bd000b8db": {
+  "en": "<1>Where MiseView is today.</1> Invoice reading, recipe costing, ingredient price history, menu profitability and reporting are all available in the app now. Anything still planned is labeled below.",
+  "t": "<1>Πού βρίσκεται σήμερα το MiseView.</1> Ανάγνωση τιμολογίων, κοστολόγηση συνταγών, ιστορικό τιμών υλικών, κερδοφορία μενού και αναφορές είναι όλα διαθέσιμα στην εφαρμογή τώρα. Ό,τι είναι ακόμη προγραμματισμένο επισημαίνεται παρακάτω."
+ },
+ "21cae77f81d1": {
+  "en": "Your data is yours. Download everything as a ZIP of CSV files at any time, and an owner can permanently delete the restaurant and its data from Account in the app.",
+  "t": "Τα δεδομένα σας είναι δικά σας. Κατεβάστε τα όλα ως ZIP με αρχεία CSV οποτεδήποτε, και ένας ιδιοκτήτης μπορεί να διαγράψει οριστικά το εστιατόριο και τα δεδομένα του από τον «Λογαριασμό (Account & data)» στην εφαρμογή."
+ },
+ "0add34ed09a9": {
+  "en": "Start with a 14-day free trial and see your own invoices, recipes and menu in MiseView.",
+  "t": "Ξεκινήστε με δωρεάν δοκιμή 14 ημερών και δείτε τα δικά σας τιμολόγια, συνταγές και μενού στο MiseView."
+ },
+ "ce63098181d9": {
+  "en": "<1>Get started</1><2>See pricing</2>",
+  "t": "<1>Ξεκινήστε</1><2>Δείτε τις τιμές</2>"
+ },
+ "1292cab42563": {
+  "en": "Dashboard Demo: See MiseView With a Sample Restaurant | MiseView",
+  "t": "Επίδειξη πίνακα ελέγχου: Δείτε το MiseView με ένα δείγμα εστιατορίου | MiseView"
+ },
+ "85084b4e8c8e": {
+  "en": "See the MiseView dashboard: invoice scanning, automatic menu costing, the weekly recap, supplier credits and the advisor, shown with a sample restaurant.",
+  "t": "Δείτε τον πίνακα ελέγχου του MiseView: σάρωση τιμολογίων, αυτόματη κοστολόγηση μενού, εβδομαδιαία σύνοψη, πιστώσεις προμηθευτών και ο σύμβουλος, με ένα δείγμα εστιατορίου."
+ },
+ "688d86280799": {
+  "en": "Yes. MiseView isn’t tied to one distributor’s format. It reads invoices from broadline distributors and from produce, meat, dairy, bakery, beverage and paper suppliers. Unusual layouts or hard-to-read photos may need more review.",
+  "t": "Ναι. Το MiseView δεν είναι δεμένο με τη μορφή ενός διανομέα. Διαβάζει τιμολόγια από διανομείς ευρείας γκάμας και από προμηθευτές φρούτων και λαχανικών, κρεάτων, γαλακτοκομικών, αρτοποιίας, ποτών και ειδών χαρτιού. Ασυνήθιστες διατάξεις ή δυσανάγνωστες φωτογραφίες μπορεί να χρειαστούν περισσότερο έλεγχο."
+ },
+ "436b9624633c": {
+  "en": "Yes. In the app, every invoice MiseView reads waits for your review, and you can correct any value before it counts toward your prices and costs.",
+  "t": "Ναι. Στην εφαρμογή, κάθε τιμολόγιο που διαβάζει το MiseView περιμένει τον έλεγχό σας και μπορείτε να διορθώσετε οποιοδήποτε στοιχείο πριν μετρήσει στις τιμές και στο κόστος σας."
+ },
+ "1bb9985483b9": {
+  "en": "Yes. Download all of your data as a ZIP of CSV files at any time, so your information is never locked in.",
+  "t": "Ναι. Κατεβάστε όλα τα δεδομένα σας ως ZIP με αρχεία CSV οποτεδήποτε, ώστε οι πληροφορίες σας να μην είναι ποτέ εγκλωβισμένες."
+ },
+ "5fbd8e71eb9d": {
+  "en": "See it first",
+  "t": "Δείτε το πρώτα"
+ },
+ "8cfeb439abe7": {
+  "en": "This website.",
+  "t": "Αυτός ο ιστότοπος."
+ },
+ "1a65ed1900e6": {
+  "en": "Nothing sensitive is shipped in the website’s code.",
+  "t": "Τίποτα ευαίσθητο δεν περιλαμβάνεται στον κώδικα του ιστότοπου."
+ },
+ "77b79b7c6224": {
+  "en": "<1>See the dashboard demo</1><2>Back to home <3>→</3></2>",
+  "t": "<1>Δείτε την επίδειξη του πίνακα ελέγχου</1><2>Επιστροφή στην αρχική <3>→</3></2>"
+ },
+ "6663d82cea67": {
+  "en": "<1>Back to home</1><2>See the dashboard demo</2>",
+  "t": "<1>Επιστροφή στην αρχική</1><2>Δείτε την επίδειξη του πίνακα ελέγχου</2>"
+ },
+ "b067920d859c": {
+  "en": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
+  "t": "<1>Προϊόν</1><2>Πώς λειτουργεί</2><3>Δοκιμάστε το</3><4>Τιμές</4><5>Σχετικά</5><6>Σύνδεση</6>"
  }
 }

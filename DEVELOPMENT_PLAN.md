@@ -796,3 +796,10 @@ arrows pointing out the best parts, minimal and classy.
 - Sample math is consistent (e.g. $94 / 40 lb = $2.35/lb; $11,180 / $38,420 = 29.1%). Labeled as sample/fictional twice.
 - "Try It" in the homepage menu now opens /tour; footer "Product tour" link on every page; link under the chicken slider.
 - Shows Supplier credits, which is built and tested on staging (same branch) but not live yet, like the rest of the app.
+- Same day, founder: "get rid of the live invoice scanner and replace it with a little demo of the actual dashboard".
+  The dashboard demo now IS `/demo` (old links keep working; `/tour` 301s to it). Removed: scanner page code
+  (`demo.js`, `scanner.js`), its server function (`site/netlify/server/`, the only server code on the site), its test,
+  the `@anthropic-ai/sdk` / `@netlify/server` packages, scanner strings, and every "free scanner" mention (menus, footers,
+  FAQ, pricing, product, about, security, privacy, terms). The site no longer calls any AI service or needs any env var.
+  The `scanner_quota`/`scanner_spend` tables stay in the database (applied migration; unused now).
+  Legal drafts on `legal-drafts` should drop their scanner sections too before they replace privacy/terms.
