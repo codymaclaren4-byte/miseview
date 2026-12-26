@@ -21,7 +21,18 @@
   "id": "e7ef145dbabb",
   "text": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5>",
   "pages": [
-   "index"
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
   ]
  },
  {
@@ -46,7 +57,18 @@
   "id": "b067920d859c",
   "text": "<1>Product</1><2>How It Works</2><3>Try It</3><4>Pricing</4><5>About</5><6>Log In</6>",
   "pages": [
-   "index"
+   "index",
+   "product",
+   "pricing",
+   "restaurants",
+   "demo",
+   "faq",
+   "about",
+   "security",
+   "contact",
+   "enquiry",
+   "thanks",
+   "404"
   ]
  },
  {
@@ -2625,40 +2647,6 @@
   "text": "Legal",
   "pages": [
    "index",
-   "product",
-   "pricing",
-   "restaurants",
-   "demo",
-   "faq",
-   "about",
-   "security",
-   "contact",
-   "enquiry",
-   "thanks",
-   "404"
-  ]
- },
- {
-  "id": "95796acb2105",
-  "text": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5>",
-  "pages": [
-   "product",
-   "pricing",
-   "restaurants",
-   "demo",
-   "faq",
-   "about",
-   "security",
-   "contact",
-   "enquiry",
-   "thanks",
-   "404"
-  ]
- },
- {
-  "id": "3d909a76ee16",
-  "text": "<1>Product</1><2>How It Works</2><3>Savings</3><4>Pricing</4><5>About</5><6>Dashboard demo</6><7>Log In</7>",
-  "pages": [
    "product",
    "pricing",
    "restaurants",
