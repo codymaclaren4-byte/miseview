@@ -803,3 +803,14 @@ arrows pointing out the best parts, minimal and classy.
   FAQ, pricing, product, about, security, privacy, terms). The site no longer calls any AI service or needs any env var.
   The `scanner_quota`/`scanner_spend` tables stay in the database (applied migration; unused now).
   Legal drafts on `legal-drafts` should drop their scanner sections too before they replace privacy/terms.
+
+### 2026-12-26 — Dashboard demo rebuilt as one live, animated dashboard
+- /demo is now a single pinned recreation of the dashboard (sample restaurant) that switches page as visitors scroll the
+  five chapters: invoice scanned line by line, menu re-costing live after a price change, recap bars growing, supplier
+  credits being found, the advisor typing its answer. Gold focus corners and a caption glide between each page's
+  highlights (captions are the translated chapter notes, so every language gets them).
+- Files: `site/public/dash.css`, `site/public/dash.js`, generator `site/tools/demo-build.mjs` (old tour.css/tour.js removed).
+- Performance: only transform/opacity animate; measured 718 frames over a 12 s scroll through every chapter, slowest
+  frame 17.6 ms (no dropped frames at 60 fps). Scenes pause off screen. Reduced-motion visitors see final states; without
+  JavaScript the five screens are shown stacked.
+- Checked: desktop 1440, laptop 998, phone 375, Hebrew (RTL). Site tests 22/22.
